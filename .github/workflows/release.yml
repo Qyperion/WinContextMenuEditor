@@ -1,0 +1,111 @@
+# Makes a release of the tagged commit, as a draft: its page is not public until the owner publishes it.
+#
+# A tag v<version> goes through verify.yml, then the files are made and signed, and only the last job, which runs no code of the
+# repository, may write to it. A run by hand does the same without the draft and leaves the files with the run.
+#
+# To sign, set two secrets: SIGNING_CERTIFICATE, a .pfx file with an RSA key as base64, and SIGNING_PASSWORD, its password. Without them
+# the files are not signed, and the notes of the release say so. A build runs code of the packages it is made of, so it is over before the
+# secrets are there.
+name: release
+
+on:
+  push:
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    uses: ./.github/workflows/verify.yml
+
+  build:
+    needs: verify
+    runs-on: windows-2025
+    timeout-minutes: 30
+    env:
+      DOTNET_NOLOGO: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+      with:
+        global-json-file: global.json
+    - name: Compare the tag with the version of the app
+      if: github.ref_type == 'tag'
+      shell: powershell
+      env:
+        TAG: ${{ github.ref_name }}
+      run: |
+        $version = dotnet msbuild src/Domain/Domain.csproj -getProperty:VersionPrefix
+        if ($env:TAG -ne "v$version") { throw "The tag is $env:TAG, but VersionPrefix in Directory.Build.props is $version" }
+    - name: Make the files
+      shell: powershell
+      run: ./scripts/release.ps1
+    - name: Sign them
+      shell: powershell
+      env:
+        SIGNING_CERTIFICATE_BASE64: ${{ secrets.SIGNING_CERTIFICATE }}
+        SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+      run: |
+        if (-not $env:SIGNING_CERTIFICATE_BASE64) {
+          Write-Output '::warning::There is no certificate, so the files are not signed.'
+        }
+        else {
+          $file = Join-Path $env:RUNNER_TEMP 'signing.pfx'
+          try {
+            [IO.File]::WriteAllBytes($file, [Convert]::FromBase64String($env:SIGNING_CERTIFICATE_BASE64))
+            $env:SIGNING_CERTIFICATE_BASE64 = $null
+            ./scripts/release.ps1 -NoPublish -Certificate $file
+          }
+          finally { if (Test-Path $file) { Remove-Item $file } }
+        }
+    - name: Start the app and look into it
+      shell: powershell
+      run: ./scripts/smoke.ps1 -Folder artifacts/release/work/WinContextMenuEditor
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: release
+        path: |
+          artifacts/release/*.zip
+          artifacts/release/*.exe
+          artifacts/release/*.txt
+          artifacts/release/*.md
+          artifacts/release/winget/
+        if-no-files-found: error
+    # For reading a crash report of these very files. They are not a part of the release.
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: symbols
+        path: artifacts/release/work/symbols/
+        if-no-files-found: error
+
+  draft:
+    needs: build
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: release
+        path: release
+    - name: Make the draft
+      env:
+        GH_TOKEN: ${{ github.token }}
+        GH_REPO: ${{ github.repository }}
+        TAG: ${{ github.ref_name }}
+      run: |
+        gh release create "$TAG" --draft --verify-tag --title "WinContextMenuEditor ${TAG#v}" --notes-file release/release-notes.md \
+          release/*.zip release/*.exe release/SHA256SUMS.txt

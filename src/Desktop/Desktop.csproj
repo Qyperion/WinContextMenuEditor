@@ -1,0 +1,102 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+    <OutputType>WinExe</OutputType>
+    <UseWinUI>true</UseWinUI>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <DefaultLanguage>en-US</DefaultLanguage>
+
+    <!-- The icon in the notification area is the same program without WinUI: see Program.cs. -->
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+
+    <!-- The file the user starts carries the app's name, not this project's. -->
+    <AssemblyName>WinContextMenuEditor</AssemblyName>
+
+    <!-- The app has to start on a machine with neither .NET nor the Windows App SDK installed. -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <PublishAot>true</PublishAot>
+
+    <!-- The code that shows .NET lists to Windows is generated as unsafe code. Without it a list is refused as a source of
+         items, and the only sign of that is a crash on start. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!-- Without it a publish leaves out the compiled XAML and the texts, and the app ends on start with 0xC000027B. -->
+    <EnableMsixTooling>true</EnableMsixTooling>
+
+    <!-- Lists the packages with their folders, where the licenses are taken from. -->
+    <EmitLegacyAssetsFileItems>true</EmitLegacyAssetsFileItems>
+
+    <Product>WinContextMenuEditor</Product>
+    <AssemblyTitle>WinContextMenuEditor</AssemblyTitle>
+    <Company>Qyperion</Company>
+    <Copyright>Copyright © 2026 Qyperion</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure.Windows\Infrastructure.Windows.csproj" />
+
+    <!-- No libraries but programs of their own, which the window starts from its folder. -->
+    <Helper Include="..\Elevation\Elevation.csproj;..\Look\Look.csproj" />
+    <ProjectReference Include="@(Helper)" ReferenceOutputAssembly="false" Private="false" />
+
+    <!-- The library for Explorer, which only a publish makes. -->
+    <ProjectReference Include="..\ExplorerCommand\ExplorerCommand.csproj" ReferenceOutputAssembly="false" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Shown under Settings; whoever passes the app on has to pass them on too. -->
+    <None Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Beside the name of the app in its notifications. It has a ground of its own: without one Windows turns the colors around where the
+         contrast is low. -->
+    <None Include="Notification.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- A publish compiles the helpers anew, ahead of time. -->
+  <Target Name="CopyHelpers" AfterTargets="Build" Condition="'$(_IsPublishing)' != 'true'">
+    <MSBuild Projects="@(Helper)" Targets="GetTargetPath">
+      <Output TaskParameter="TargetOutputs" ItemName="_BuiltHelper" />
+    </MSBuild>
+    <ItemGroup>
+      <_HelperFile Include="@(_BuiltHelper->'%(RootDir)%(Directory)%(Filename).exe')" />
+      <_HelperFile Include="@(_BuiltHelper->'%(RootDir)%(Directory)%(Filename).dll')" />
+      <_HelperFile Include="@(_BuiltHelper->'%(RootDir)%(Directory)%(Filename).deps.json')" />
+      <_HelperFile Include="@(_BuiltHelper->'%(RootDir)%(Directory)%(Filename).runtimeconfig.json')" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_HelperFile)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+  <Target Name="PublishHelpers" AfterTargets="Publish">
+    <MSBuild Projects="@(Helper)" Targets="Publish" Properties="PublishDir=$([System.IO.Path]::GetFullPath($(PublishDir)))" />
+  </Target>
+
+  <!-- The licenses that are too long for THIRD-PARTY-NOTICES.md, from the packages this publish is made of. -->
+  <Target Name="PublishLicenses" AfterTargets="Publish" DependsOnTargets="RunResolvePackageDependencies;ResolveFrameworkReferences">
+    <ItemGroup>
+      <_Notice Include="@(ResolvedRuntimePack->'%(PackageDirectory)\THIRD-PARTY-NOTICES.TXT')" Condition="'%(ResolvedRuntimePack.FrameworkName)' == 'Microsoft.NETCore.App'" To="dotnet-notices.txt" />
+      <_Notice Include="@(PackageDefinitions->'%(ResolvedPath)\license.txt')" Condition="'%(PackageDefinitions.Name)' == 'Microsoft.WindowsAppSDK.Base'" To="windows-app-sdk-license.txt" />
+      <_Notice Include="@(PackageDefinitions->'%(ResolvedPath)\NOTICE.txt')" Condition="'%(PackageDefinitions.Name)' == 'Microsoft.WindowsAppSDK.Base'" To="windows-app-sdk-notices.txt" />
+      <_Notice Include="@(PackageDefinitions->'%(ResolvedPath)\NOTICE.txt')" Condition="'%(PackageDefinitions.Name)' == 'Microsoft.Web.WebView2'" To="webview2-notices.txt" />
+    </ItemGroup>
+    <Error Condition="'@(_Notice->Count())' != '4'" Text="The licenses of the packages were not found: @(_Notice)" />
+    <Copy SourceFiles="@(_Notice)" DestinationFiles="@(_Notice->'$(PublishDir)licenses\%(To)')" />
+  </Target>
+
+  <Target Name="PublishModernMenu" AfterTargets="Publish">
+    <MSBuild Projects="..\ExplorerCommand\ExplorerCommand.csproj" Targets="Publish" Properties="PublishDir=$([System.IO.Path]::GetFullPath($(PublishDir)))ModernMenu\" />
+  </Target>
+
+</Project>

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+
+    <!-- LibraryImport generates its marshalling as unsafe code. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Application\Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WinContextMenuEditor.ExplorerCommand" />
+    <InternalsVisibleTo Include="WinContextMenuEditor.IntegrationTests" />
+    <InternalsVisibleTo Include="WinContextMenuEditor.MenuCaller" />
+  </ItemGroup>
+
+</Project>

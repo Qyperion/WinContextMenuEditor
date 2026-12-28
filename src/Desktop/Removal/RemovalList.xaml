@@ -1,0 +1,16 @@
+﻿<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Removal.RemovalList"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:changes="using:WinContextMenuEditor.Desktop.Changes"
+    IsTabStop="False">
+
+    <StackPanel Spacing="8">
+        <ProgressBar x:Name="ReadingBar" x:Uid="RemovalReadingBar" IsIndeterminate="True" />
+        <CheckBox x:Name="AllUsersBox" IsChecked="True" Click="OnAllUsersClick" Visibility="Collapsed" />
+        <TextBlock x:Name="CountText" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" />
+        <changes:StepList x:Name="List" />
+        <TextBlock x:Name="NoteText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" Visibility="Collapsed" />
+    </StackPanel>
+
+</UserControl>

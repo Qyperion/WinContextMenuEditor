@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+    <OutputType>Exe</OutputType>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!-- The helper brings its own .NET, and the tests only use its code. -->
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AwesomeAssertions" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EchoArguments\EchoArguments.csproj" />
+    <ProjectReference Include="..\MenuCaller\MenuCaller.csproj" />
+    <ProjectReference Include="..\..\src\Elevation\Elevation.csproj" />
+    <ProjectReference Include="..\..\src\Infrastructure.Windows\Infrastructure.Windows.csproj" />
+    <ProjectReference Include="..\..\src\ExplorerCommand\ExplorerCommand.csproj" ReferenceOutputAssembly="false" Private="false" />
+  </ItemGroup>
+
+  <!-- The library as Explorer gets it: what is wrong with one compiled ahead of time is not seen in any other. -->
+  <Target Name="PublishModernMenu" AfterTargets="Build">
+    <MSBuild Projects="..\..\src\ExplorerCommand\ExplorerCommand.csproj" Targets="Publish" Properties="Configuration=Release;PublishDir=$([System.IO.Path]::GetFullPath($(OutDir)))ModernMenu\" />
+  </Target>
+
+</Project>

@@ -1,0 +1,29 @@
+<ContentDialog
+    x:Class="WinContextMenuEditor.Desktop.Commands.ChoiceDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:commands="using:WinContextMenuEditor.Desktop.Commands"
+    DefaultButton="Primary"
+    IsPrimaryButtonEnabled="False"
+    SizeChanged="OnSizeChanged"
+    Style="{StaticResource DefaultContentDialogStyle}">
+
+    <Grid x:Name="Body" RowDefinitions="Auto,Auto,*" RowSpacing="8">
+        <TextBlock x:Name="HintText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+        <TextBox x:Name="FilterBox" x:Uid="ChoiceFilterBox" Grid.Row="1" TextChanged="OnFilterChanged" />
+        <ListView x:Name="List" Grid.Row="2" Height="320" Margin="-12,0" ContainerContentChanging="OnContainerContentChanging" SelectionChanged="OnSelectionChanged">
+            <ListView.ItemTemplate>
+                <DataTemplate x:DataType="commands:ChoiceRow">
+                    <Grid MinHeight="44" ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        <Image Width="16" Height="16" Source="{x:Bind Icon, Mode=OneWay}" />
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                            <TextBlock Text="{x:Bind Title}" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Description}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+
+</ContentDialog>

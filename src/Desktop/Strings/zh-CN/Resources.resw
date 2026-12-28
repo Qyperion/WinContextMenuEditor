@@ -1,0 +1,4303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>zh-CN</value>
+    <comment>The name of the folder this file is in.</comment>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>WinContextMenuEditor</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FilesHint" xml:space="preserve">
+    <value>右键单击文件时显示的菜单。</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="FoldersHint" xml:space="preserve">
+    <value>右键单击文件夹时显示的菜单。</value>
+  </data>
+  <data name="FolderBackground" xml:space="preserve">
+    <value>文件夹空白处</value>
+  </data>
+  <data name="FolderBackgroundHint" xml:space="preserve">
+    <value>右键单击文件夹内的空白处时显示的菜单。</value>
+  </data>
+  <data name="Desktop" xml:space="preserve">
+    <value>桌面</value>
+  </data>
+  <data name="DesktopHint" xml:space="preserve">
+    <value>右键单击桌面空白处时显示的菜单。</value>
+  </data>
+  <data name="Drives" xml:space="preserve">
+    <value>驱动器</value>
+  </data>
+  <data name="DrivesHint" xml:space="preserve">
+    <value>在“此电脑”中右键单击驱动器时显示的菜单。</value>
+  </data>
+  <data name="ThisPC" xml:space="preserve">
+    <value>此电脑</value>
+  </data>
+  <data name="ThisPCHint" xml:space="preserve">
+    <value>在桌面上或文件资源管理器中右键单击“此电脑”时显示的菜单。</value>
+  </data>
+  <data name="RecycleBin" xml:space="preserve">
+    <value>回收站</value>
+  </data>
+  <data name="RecycleBinHint" xml:space="preserve">
+    <value>右键单击“回收站”时显示的菜单。</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="LibrariesHint" xml:space="preserve">
+    <value>右键单击库或库内的空白处时显示的菜单。</value>
+  </data>
+  <data name="ByApp" xml:space="preserve">
+    <value>按应用</value>
+  </data>
+  <data name="ByAppHint" xml:space="preserve">
+    <value>菜单中的全部内容，按添加它们的应用分组。特定文件类型的菜单项不会列出，除非你选择显示。</value>
+  </data>
+  <data name="ByAppWithTypesHint" xml:space="preserve">
+    <value>菜单中的全部内容，按添加它们的应用分组，包括特定文件类型的菜单项。</value>
+  </data>
+  <data name="Leftovers" xml:space="preserve">
+    <value>残留项</value>
+  </data>
+  <data name="LeftoversHint" xml:space="preserve">
+    <value>所属应用已不存在的菜单项：它们背后的程序或库文件已经没有了，或者卸载程序只留下了它们的文本。可能只是暂时无法访问的菜单项（例如位于未连接的驱动器上）不会列出。</value>
+  </data>
+  <data name="LeftoversDoubleClickHint" xml:space="preserve">
+    <value>双击所执行的操作绝不会被删除。</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>搜索结果</value>
+  </data>
+  <data name="SearchAllMenus" xml:space="preserve">
+    <value>搜索所有菜单</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="PlaceAllFiles" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="PlaceAllObjects" xml:space="preserve">
+    <value>文件和文件夹</value>
+  </data>
+  <data name="PlaceDirectory" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="PlaceFolder" xml:space="preserve">
+    <value>文件夹、驱动器和系统文件夹</value>
+  </data>
+  <data name="PlaceDirectoryBackground" xml:space="preserve">
+    <value>文件夹空白处和桌面</value>
+  </data>
+  <data name="PlaceDesktopBackground" xml:space="preserve">
+    <value>桌面</value>
+  </data>
+  <data name="PlaceDrive" xml:space="preserve">
+    <value>驱动器</value>
+  </data>
+  <data name="PlaceLibraryFolder" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="PlaceLibraryBackground" xml:space="preserve">
+    <value>库空白处</value>
+  </data>
+  <data name="PlaceUserLibraryFolder" xml:space="preserve">
+    <value>你自己的库</value>
+  </data>
+  <data name="ModernMenu" xml:space="preserve">
+    <value>现代菜单</value>
+  </data>
+  <data name="ModernMenuHint" xml:space="preserve">
+    <value>在 Windows 11 中首先打开</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenu" xml:space="preserve">
+    <value>经典菜单</value>
+  </data>
+  <data name="ModernMenuReplaced" xml:space="preserve">
+    <value>改为打开经典菜单，应用命令也在其中</value>
+  </data>
+  <data name="ClassicMenuOpensFirst" xml:space="preserve">
+    <value>首先打开</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuHint" xml:space="preserve">
+    <value>通过“显示更多选项”或 Shift+F10 打开</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuShiftHint" xml:space="preserve">
+    <value>通过 Shift + 右键单击打开</value>
+  </data>
+  <data name="ClassicMenuShiftOrMoreHint" xml:space="preserve">
+    <value>通过 Shift + 右键单击或“显示更多选项”打开</value>
+    <comment>“Show more options” is an entry of the menu of Windows.</comment>
+  </data>
+  <data name="UnknownApp" xml:space="preserve">
+    <value>未知应用</value>
+  </data>
+  <data name="StateOn" xml:space="preserve">
+    <value>已启用</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>已禁用</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateUnknown" xml:space="preserve">
+    <value>未知</value>
+    <comment>Whether an item is on or off.</comment>
+  </data>
+  <data name="StateUnknownHint" xml:space="preserve">
+    <value>此菜单项可以在多个位置被禁用，而 Windows 不允许读取其中的某些位置，因此它可能已被禁用。</value>
+  </data>
+  <data name="KindCommand" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="KindSubmenu" xml:space="preserve">
+    <value>子菜单</value>
+  </data>
+  <data name="KindExtension" xml:space="preserve">
+    <value>扩展。菜单项由它的库文件自行添加，因此在菜单中的名称可能不同。</value>
+  </data>
+  <data name="KindPackaged" xml:space="preserve">
+    <value>应用命令。它的文本由应用自行设置，因此在菜单中的名称可能不同。</value>
+  </data>
+  <data name="KindSystem" xml:space="preserve">
+    <value>Windows 自带的命令</value>
+  </data>
+  <data name="ScopeUser" xml:space="preserve">
+    <value>仅你自己</value>
+  </data>
+  <data name="ScopeAllUsers" xml:space="preserve">
+    <value>这台电脑的所有用户</value>
+  </data>
+  <data name="ScopePackage" xml:space="preserve">
+    <value>你的账户（该应用安装在此账户中）</value>
+  </data>
+  <data name="MarkLegacyDisable" xml:space="preserve">
+    <value>该命令被标记为已禁用 (LegacyDisable)。</value>
+  </data>
+  <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
+    <value>只有程序可以启动它，因此菜单中不显示 (ProgrammaticAccessOnly)。</value>
+  </data>
+  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
+    <value>它被隐藏了，隐藏方式与 Windows 隐藏已淘汰命令的方式相同 (HideBasedOnVelocityId)。</value>
+  </data>
+  <data name="MarkCommandFlags" xml:space="preserve">
+    <value>Windows 在它的位置显示一条分隔线 (CommandFlags)。</value>
+  </data>
+  <data name="MarkMovedAside" xml:space="preserve">
+    <value>它的注册表项被移到了 Windows 不会查找的位置 (-ContextMenuHandlers)。</value>
+  </data>
+  <data name="MarkClassHidden" xml:space="preserve">
+    <value>你有一个同名的注册表项，但其中没有指定类，因此 Windows 不会在此处为你加载任何内容。</value>
+  </data>
+  <data name="MarkBlocked" xml:space="preserve">
+    <value>它的类在被阻止的扩展列表中 (Blocked)。</value>
+  </data>
+  <data name="FactKind" xml:space="preserve">
+    <value>类型</value>
+    <comment>Beside it stands KindCommand, KindSubmenu and so on.</comment>
+  </data>
+  <data name="FactPlaces" xml:space="preserve">
+    <value>显示位置</value>
+    <comment>Beside it stand places such as PlaceDrive.</comment>
+  </data>
+  <data name="FactScope" xml:space="preserve">
+    <value>适用于</value>
+    <comment>Beside it stands ScopeUser and so on.</comment>
+  </data>
+  <data name="FieldCommand" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="FieldFile" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>注册表项</value>
+  </data>
+  <data name="FieldOtherKey" xml:space="preserve">
+    <value>另一注册位置；Windows 将两者显示为同一个菜单项</value>
+  </data>
+  <data name="FieldClass" xml:space="preserve">
+    <value>类 ID (CLSID)</value>
+  </data>
+  <data name="FieldRegisteredName" xml:space="preserve">
+    <value>注册名称</value>
+  </data>
+  <data name="FieldOtherName" xml:space="preserve">
+    <value>其他名称</value>
+  </data>
+  <data name="FieldPackage" xml:space="preserve">
+    <value>程序包</value>
+  </data>
+  <data name="SignatureLabel.Text" xml:space="preserve">
+    <value>签名</value>
+  </data>
+  <data name="ReadingSignature" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="NotSigned" xml:space="preserve">
+    <value>未签名</value>
+  </data>
+  <data name="SignedByFormat" xml:space="preserve">
+    <value>签名者：{0}</value>
+  </data>
+  <data name="SignedByStore" xml:space="preserve">
+    <value>由 Microsoft Store 签名</value>
+  </data>
+  <data name="SignedByNobody" xml:space="preserve">
+    <value>已签名，但没有名称</value>
+  </data>
+  <data name="SignedAsFormat" xml:space="preserve">
+    <value>以“{0}”的名义签名，但 Windows 无法判断是否属实</value>
+  </data>
+  <data name="SignatureInvalid" xml:space="preserve">
+    <value>签名无效：文件在签名后被更改过，或者 Windows 不信任签名者</value>
+  </data>
+  <data name="OpenRegistryEditor" xml:space="preserve">
+    <value>在注册表编辑器中打开</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>导出为 .reg…</value>
+  </data>
+  <data name="ShowFile" xml:space="preserve">
+    <value>打开文件所在的位置</value>
+  </data>
+  <data name="FileProperties" xml:space="preserve">
+    <value>文件属性</value>
+  </data>
+  <data name="OpenPackageFolder" xml:space="preserve">
+    <value>打开程序包文件夹</value>
+  </data>
+  <data name="AppSettings" xml:space="preserve">
+    <value>应用设置</value>
+  </data>
+  <data name="InstalledApps" xml:space="preserve">
+    <value>安装的应用</value>
+  </data>
+  <data name="StorePage" xml:space="preserve">
+    <value>Microsoft Store 页面</value>
+  </data>
+  <data name="WebSearch" xml:space="preserve">
+    <value>在网上搜索</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+    <comment>Opens a list of what can be put on the clipboard.</comment>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>未找到任何内容</value>
+  </data>
+  <data name="NothingFoundHint" xml:space="preserve">
+    <value>请尝试使用更少或更短的关键词。搜索范围包括名称、应用、命令、文件路径、注册表项、类 ID 和程序包。</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>清除搜索</value>
+  </data>
+  <data name="AllHidden" xml:space="preserve">
+    <value>此处的菜单项已全部禁用</value>
+  </data>
+  <data name="AllHiddenHint" xml:space="preserve">
+    <value>目前隐藏了已禁用的菜单项。</value>
+  </data>
+  <data name="ShowTurnedOff" xml:space="preserve">
+    <value>显示已禁用的菜单项</value>
+  </data>
+  <data name="NothingHere" xml:space="preserve">
+    <value>此处没有内容</value>
+  </data>
+  <data name="NothingHereHint" xml:space="preserve">
+    <value>没有任何应用或 Windows 组件向此菜单添加内容。</value>
+  </data>
+  <data name="ReadingFailed" xml:space="preserve">
+    <value>无法读取菜单</value>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>操作未成功</value>
+  </data>
+  <data name="KeyGone" xml:space="preserve">
+    <value>该注册表项已不存在。请刷新列表以查看当前内容。</value>
+  </data>
+  <data name="UnfitFile" xml:space="preserve">
+    <value>本应用无法更改此文件：它过大或已损坏，或者指向其他位置。</value>
+  </data>
+  <data name="SharedTemplate" xml:space="preserve">
+    <value>某个应用为所有用户设置了一个文件，无论你输入什么文本，Windows 都会在此处复制该文件。请改为选择“文件的副本”，并使用你自己的文件。</value>
+  </data>
+  <data name="ClipboardInUse" xml:space="preserve">
+    <value>另一个程序正在使用剪贴板。请重试。</value>
+  </data>
+  <data name="SettingsNotSaved" xml:space="preserve">
+    <value>无法保存设置</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>已导出</value>
+  </data>
+  <data name="RegistrationFile" xml:space="preserve">
+    <value>注册文件</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>在文件夹中显示</value>
+  </data>
+  <data name="SaveListButton.Label" xml:space="preserve">
+    <value>保存列表</value>
+  </data>
+  <data name="SaveShownItem.Text" xml:space="preserve">
+    <value>此页面显示的内容…</value>
+  </data>
+  <data name="SaveAllItem.Text" xml:space="preserve">
+    <value>所有菜单中的全部内容…</value>
+  </data>
+  <data name="AllMenus" xml:space="preserve">
+    <value>所有菜单</value>
+  </data>
+  <data name="TableFile" xml:space="preserve">
+    <value>Excel 表格</value>
+  </data>
+  <data name="WebPageFile" xml:space="preserve">
+    <value>网页</value>
+  </data>
+  <data name="SavingList" xml:space="preserve">
+    <value>正在保存列表</value>
+  </data>
+  <data name="ListSaved" xml:space="preserve">
+    <value>列表已保存</value>
+  </data>
+  <data name="ListSavedHintFormat" xml:space="preserve">
+    <value>{0}。其中包含这台电脑上的路径，可能会透露你的用户名：发送给他人之前，请先检查一遍。</value>
+  </data>
+  <data name="ListNoteFormat" xml:space="preserve">
+    <value>菜单项：{0} · {1} · {2} · WinContextMenuEditor {3}</value>
+    <comment>{1} is a time, {2} the version of Windows, {3} that of the app.</comment>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ColumnApp" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="ColumnPublisher" xml:space="preserve">
+    <value>发布者</value>
+  </data>
+  <data name="ColumnMenu" xml:space="preserve">
+    <value>菜单</value>
+  </data>
+  <data name="ColumnState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ColumnReason" xml:space="preserve">
+    <value>禁用原因</value>
+  </data>
+  <data name="ColumnStarts" xml:space="preserve">
+    <value>命令或文件</value>
+  </data>
+  <data name="ColumnRegisteredName" xml:space="preserve">
+    <value>注册名称</value>
+  </data>
+  <data name="ColumnRegistered" xml:space="preserve">
+    <value>注册表项、程序包或菜单文件</value>
+  </data>
+  <data name="ColumnProblems" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="MarkFileHidden" xml:space="preserve">
+    <value>它的文件已隐藏。</value>
+  </data>
+  <data name="MarkFileRenamed" xml:space="preserve">
+    <value>它的文件名以 .off 结尾，因此 Windows 会忽略它。</value>
+  </data>
+  <data name="ItemNameFormat" xml:space="preserve">
+    <value>{0}，{1}，{2}</value>
+    <comment>A screen reader says it. {0} is the name of an item, {1} is StateOn, StateOff or StateUnknown, {2} its app and where it is shown.</comment>
+  </data>
+  <data name="MoreTypesFormat" xml:space="preserve">
+    <value>{0}，更多文件类型：{1}</value>
+    <comment>{0} are types of files, {1} is how many more there are.</comment>
+  </data>
+  <data name="FoundFormat" xml:space="preserve">
+    <value>找到的菜单项：{0}</value>
+  </data>
+  <data name="HiddenCountFormat" xml:space="preserve">
+    <value>显示隐藏的已禁用菜单项：{0}</value>
+  </data>
+  <data name="CopyFieldFormat" xml:space="preserve">
+    <value>复制：{0}</value>
+    <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
+  </data>
+  <data name="GoneFormat" xml:space="preserve">
+    <value>{0} 已不存在。</value>
+  </data>
+  <data name="SetForUserFormat" xml:space="preserve">
+    <value>仅为你设置，位于 {0}</value>
+  </data>
+  <data name="SetForAllUsersFormat" xml:space="preserve">
+    <value>为所有用户设置，位于 {0}</value>
+  </data>
+  <data name="ProblemKeyUnreadableFormat" xml:space="preserve">
+    <value>Windows 不允许读取注册表项 {0}。</value>
+  </data>
+  <data name="ProblemNoClassIdFormat" xml:space="preserve">
+    <value>{0} 中的注册信息没有说明要加载哪个类，因此它不会向菜单添加任何内容。</value>
+  </data>
+  <data name="ProblemClassNotRegisteredFormat" xml:space="preserve">
+    <value>此菜单项背后的类 {0} 未注册。所属应用可能已被卸载。</value>
+  </data>
+  <data name="ProblemFileMissingFormat" xml:space="preserve">
+    <value>缺少文件 {0}。所属应用可能已被卸载。</value>
+  </data>
+  <data name="ProblemFileOutOfReachFormat" xml:space="preserve">
+    <value>找不到文件 {0}。它可能位于未连接的驱动器或服务器上，或者位于你无权查看的位置。</value>
+  </data>
+  <data name="ProblemClassOutOfReachFormat" xml:space="preserve">
+    <value>在注册类的位置找不到此菜单项背后的类 {0}。它可能属于某个应用，而 Windows 目前不提供该应用的任何信息。</value>
+  </data>
+  <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
+    <value>只有 32 位程序会在其打开和保存文件的窗口中显示此菜单项。文件资源管理器不会显示：类 {0} 没有为它注册。</value>
+  </data>
+  <data name="ProblemNoActionFormat" xml:space="preserve">
+    <value>该命令不会启动任何内容：{0} 没有指定程序、类或子菜单。</value>
+  </data>
+  <data name="ProblemPackageUnreadableFormat" xml:space="preserve">
+    <value>无法读取某个应用的程序包。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>搜索所有菜单</value>
+  </data>
+  <data name="MenusHeader.Content" xml:space="preserve">
+    <value>右键菜单</value>
+  </data>
+  <data name="HideTurnedOffButton.Label" xml:space="preserve">
+    <value>隐藏已禁用项</value>
+  </data>
+  <data name="CompactButton.Label" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="SelectButton.Label" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="DeleteAllButton.Label" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="RefreshButton.Label" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="GapBar.Title" xml:space="preserve">
+    <value>部分菜单无法读取</value>
+  </data>
+  <data name="GapBar.Message" xml:space="preserve">
+    <value>列表中可能缺少一些菜单项。</value>
+  </data>
+  <data name="ReadingText.Text" xml:space="preserve">
+    <value>正在读取菜单…</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>关闭 (Esc)</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>关闭详细信息</value>
+  </data>
+  <data name="DetailsPane.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>详细信息</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="ThemeHint.Text" xml:space="preserve">
+    <value>此窗口的颜色</value>
+  </data>
+  <data name="ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>使用系统设置</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="LanguageTitle.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguageHint.Text" xml:space="preserve">
+    <value>此窗口和通知的语言</value>
+  </data>
+  <data name="LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguageOfWindows" xml:space="preserve">
+    <value>与 Windows 相同</value>
+    <comment>A choice in the list of languages.</comment>
+  </data>
+  <data name="LanguageWaitsText.Text" xml:space="preserve">
+    <value>将在下次启动应用时生效。</value>
+  </data>
+  <data name="RestartAppButton.Content" xml:space="preserve">
+    <value>重启应用</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="NeedsAdministrator" xml:space="preserve">
+    <value>针对所有用户。更改它需要管理员权限。</value>
+  </data>
+  <data name="SwitchIsForYou" xml:space="preserve">
+    <value>它属于所有用户，但此开关仅对你生效。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="ShareIsInBothMenus" xml:space="preserve">
+    <value>此开关同时对两种菜单生效。文件资源管理器中的“共享”按钮会保留。</value>
+    <comment>Beside the switch of the item “Share”, which the modern and the classic menu both have. The button is the one at the top of a window of Explorer.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="TurnOffForAllUsers" xml:space="preserve">
+    <value>为所有用户禁用</value>
+  </data>
+  <data name="Block" xml:space="preserve">
+    <value>阻止</value>
+  </data>
+  <data name="BlockForUser" xml:space="preserve">
+    <value>在所有菜单中为你阻止</value>
+  </data>
+  <data name="BlockForAllUsers" xml:space="preserve">
+    <value>在所有菜单中为所有用户阻止</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="TurnAllOff" xml:space="preserve">
+    <value>全部禁用</value>
+  </data>
+  <data name="TurnAllOn" xml:space="preserve">
+    <value>全部启用</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>撤消</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>重做</value>
+  </data>
+  <data name="RestartExplorer" xml:space="preserve">
+    <value>重启文件资源管理器</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>重启</value>
+  </data>
+  <data name="ChangeForUser" xml:space="preserve">
+    <value>以下是注册表和菜单文件中的更改。它们仅对你生效，并且可以撤消。</value>
+  </data>
+  <data name="ChangeForAllUsers" xml:space="preserve">
+    <value>以下是注册表中的更改。它们对这台电脑的所有用户生效，并且可以撤消。</value>
+  </data>
+  <data name="ChangeForAllInPart" xml:space="preserve">
+    <value>以下是注册表和菜单文件中的更改。其中一部分对这台电脑的所有用户生效，其余仅对你生效。这些更改可以撤消。</value>
+  </data>
+  <data name="SeveralForUser" xml:space="preserve">
+    <value>此更改仅对你生效，并且可以撤消。</value>
+  </data>
+  <data name="SeveralForAllUsers" xml:space="preserve">
+    <value>此更改对这台电脑的所有用户生效，并且可以撤消。</value>
+  </data>
+  <data name="SeveralForAllInPart" xml:space="preserve">
+    <value>其中一部分对这台电脑的所有用户生效，其余仅对你生效。这些更改可以撤消。</value>
+  </data>
+  <data name="PermissionOnce" xml:space="preserve">
+    <value>Windows 会请求你的许可。它只询问一次：在你关闭此窗口之前，后续更改无需再次确认。</value>
+  </data>
+  <data name="OtherItemsChange" xml:space="preserve">
+    <value>其他菜单项也会更改</value>
+  </data>
+  <data name="GoOnAnyway" xml:space="preserve">
+    <value>仍然继续</value>
+  </data>
+  <data name="ConflictTitle" xml:space="preserve">
+    <value>这里的内容此后又被更改过</value>
+  </data>
+  <data name="ConflictHint" xml:space="preserve">
+    <value>这些注册表项中的内容已不是本应用写入的内容。如果继续，它们现在的内容将被替换；历史记录中也会保留现在的内容。</value>
+  </data>
+  <data name="RestartExplorerTitle" xml:space="preserve">
+    <value>要重启文件资源管理器吗？</value>
+  </data>
+  <data name="RestartExplorerHint" xml:space="preserve">
+    <value>任务栏和桌面会短暂消失，打开的文件资源管理器窗口会关闭。其他程序会继续运行。</value>
+  </data>
+  <data name="ExplorerRestarted" xml:space="preserve">
+    <value>文件资源管理器已重启</value>
+  </data>
+  <data name="AfterExplorerRestart" xml:space="preserve">
+    <value>重启文件资源管理器后即可看到。</value>
+  </data>
+  <data name="ClassicAfterExplorerRestart" xml:space="preserve">
+    <value>现代菜单会立即显示它，经典菜单则要在重启文件资源管理器后才显示。</value>
+  </data>
+  <data name="ClassicMenuFirst" xml:space="preserve">
+    <value>首先打开经典菜单</value>
+  </data>
+  <data name="ModernMenuFirst" xml:space="preserve">
+    <value>首先打开现代菜单</value>
+  </data>
+  <data name="ChangeUndone" xml:space="preserve">
+    <value>已撤消</value>
+  </data>
+  <data name="ChangeStays" xml:space="preserve">
+    <value>无法撤消：旧值曾使现代菜单无法打开</value>
+    <comment>Stands in the history in the place of ChangeUndone, for what has IsPutRightFormat or OwnIsPutRight as its title.</comment>
+  </data>
+  <data name="ChangeUnfinished" xml:space="preserve">
+    <value>未完成：请撤消，以确保一切恢复原状</value>
+  </data>
+  <data name="KeyIsMoved" xml:space="preserve">
+    <value>移动注册表项</value>
+  </data>
+  <data name="KeyIsAdded" xml:space="preserve">
+    <value>添加注册表项</value>
+  </data>
+  <data name="KeyIsRemoved" xml:space="preserve">
+    <value>删除注册表项</value>
+  </data>
+  <data name="DefaultValue" xml:space="preserve">
+    <value>(默认)</value>
+  </data>
+  <data name="EmptyValue" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="NothingToChange" xml:space="preserve">
+    <value>没有需要更改的内容</value>
+  </data>
+  <data name="NothingToChangeHint" xml:space="preserve">
+    <value>已经是这样了。列表显示的是当前内容。</value>
+  </data>
+  <data name="NothingChanged" xml:space="preserve">
+    <value>未作任何更改</value>
+  </data>
+  <data name="RightsDeclined" xml:space="preserve">
+    <value>你没有允许这项需要管理员权限的更改。</value>
+  </data>
+  <data name="NoAdministratorRights" xml:space="preserve">
+    <value>此账户没有管理员权限。</value>
+  </data>
+  <data name="HelperRefused" xml:space="preserve">
+    <value>本应用中负责为所有用户写入更改的组件不会更改此注册表项。</value>
+  </data>
+  <data name="HelperUnavailable" xml:space="preserve">
+    <value>无法启动本应用中负责为所有用户写入更改的组件。</value>
+  </data>
+  <data name="HelperTooMuch" xml:space="preserve">
+    <value>这超出了一次可以更改的数量。请少选一些菜单项。</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Windows 不允许此操作。安全软件或策略可能在保护此注册表项。</value>
+  </data>
+  <data name="ChangeIncomplete" xml:space="preserve">
+    <value>更改在中途停止</value>
+  </data>
+  <data name="ChangeIncompleteHint" xml:space="preserve">
+    <value>其中一部分未能恢复。请在历史记录中撤消它，以恢复全部内容。</value>
+  </data>
+  <data name="TurnOffItemFormat" xml:space="preserve">
+    <value>要禁用“{0}”吗？</value>
+  </data>
+  <data name="TurnOffForAllItemFormat" xml:space="preserve">
+    <value>要为所有用户禁用“{0}”吗？</value>
+  </data>
+  <data name="TurnOnItemFormat" xml:space="preserve">
+    <value>要启用“{0}”吗？</value>
+  </data>
+  <data name="BlockItemFormat" xml:space="preserve">
+    <value>要为你阻止“{0}”吗？</value>
+  </data>
+  <data name="BlockForAllItemFormat" xml:space="preserve">
+    <value>要为所有用户阻止“{0}”吗？</value>
+  </data>
+  <data name="DeleteItemFormat" xml:space="preserve">
+    <value>要删除“{0}”吗？</value>
+  </data>
+  <data name="TurnOffAppFormat" xml:space="preserve">
+    <value>要禁用 {0} 的 {1} 个菜单项吗？</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOnAppFormat" xml:space="preserve">
+    <value>要启用 {0} 的 {1} 个菜单项吗？</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOffSeveralFormat" xml:space="preserve">
+    <value>要禁用 {0} 个菜单项吗？</value>
+  </data>
+  <data name="TurnOffForAllSeveralFormat" xml:space="preserve">
+    <value>要为所有用户禁用 {0} 个菜单项吗？</value>
+  </data>
+  <data name="TurnOnSeveralFormat" xml:space="preserve">
+    <value>要启用 {0} 个菜单项吗？</value>
+  </data>
+  <data name="DeleteSeveralFormat" xml:space="preserve">
+    <value>要删除 {0} 个菜单项吗？</value>
+  </data>
+  <data name="TurnedOffFormat" xml:space="preserve">
+    <value>已禁用“{0}”</value>
+  </data>
+  <data name="TurnedOffForUserFormat" xml:space="preserve">
+    <value>已为你禁用“{0}”</value>
+  </data>
+  <data name="TurnedOffForAllFormat" xml:space="preserve">
+    <value>已为所有用户禁用“{0}”</value>
+  </data>
+  <data name="TurnedOnFormat" xml:space="preserve">
+    <value>已启用“{0}”</value>
+  </data>
+  <data name="BlockedFormat" xml:space="preserve">
+    <value>已为你阻止“{0}”</value>
+  </data>
+  <data name="BlockedForAllFormat" xml:space="preserve">
+    <value>已为所有用户阻止“{0}”</value>
+  </data>
+  <data name="DeletedFormat" xml:space="preserve">
+    <value>已删除“{0}”</value>
+  </data>
+  <data name="AppTurnedOffFormat" xml:space="preserve">
+    <value>已禁用 {0} 的 {1} 个菜单项</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForUserFormat" xml:space="preserve">
+    <value>已为你禁用 {0} 的 {1} 个菜单项</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForAllFormat" xml:space="preserve">
+    <value>已为所有用户禁用 {0} 的 {1} 个菜单项</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOnFormat" xml:space="preserve">
+    <value>已启用 {0} 的 {1} 个菜单项</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="SeveralTurnedOffFormat" xml:space="preserve">
+    <value>已禁用 {0} 个菜单项</value>
+  </data>
+  <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
+    <value>已为你禁用 {0} 个菜单项</value>
+  </data>
+  <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
+    <value>已为所有用户禁用 {0} 个菜单项</value>
+  </data>
+  <data name="SeveralTurnedOnFormat" xml:space="preserve">
+    <value>已启用 {0} 个菜单项</value>
+  </data>
+  <data name="SeveralDeletedFormat" xml:space="preserve">
+    <value>已删除 {0} 个菜单项</value>
+  </data>
+  <data name="StayAsTheyAreFormat" xml:space="preserve">
+    <value>无法对全部菜单项执行此操作。以下菜单项保持不变（{0}）：{1}。</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="DoubleClickWouldChange" xml:space="preserve">
+    <value>此后双击会执行其他操作，而本应用从不更改双击所执行的操作。</value>
+  </data>
+  <data name="DoubleClickStays" xml:space="preserve">
+    <value>此处不会更改双击所执行的操作。若要用其他程序打开文件，请在 Windows 中为它们选择其他程序。</value>
+  </data>
+  <data name="CameBackFormat" xml:space="preserve">
+    <value>以下菜单项背后的程序或库文件已重新出现，因此予以保留（{0}）：{1}。</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="SeveralOfNameFormat" xml:space="preserve">
+    <value>{0}（{1}）</value>
+    <comment>{0} is the name that several items have, {1} how many there are.</comment>
+  </data>
+  <data name="WhatChangesFormat" xml:space="preserve">
+    <value>注册表和菜单文件中的更改（{0}）</value>
+    <comment>{0} is how many changes there are.</comment>
+  </data>
+  <data name="UndoneFormat" xml:space="preserve">
+    <value>已撤消：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="UndoChangeFormat" xml:space="preserve">
+    <value>撤消：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="RedoChangeFormat" xml:space="preserve">
+    <value>重做：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="ActsInFormat" xml:space="preserve">
+    <value>同一个菜单项，出现在多个页面上：{0}。</value>
+    <comment>{0} are pages such as Files and Folders.</comment>
+  </data>
+  <data name="SharedClassFormat" xml:space="preserve">
+    <value>它们使用同一个类，而 Windows 会将该类整体禁用：{0}。</value>
+  </data>
+  <data name="LeavesOutFormat" xml:space="preserve">
+    <value>它们会随之从经典菜单中消失，因为 Windows 会在第一个被禁用的应用命令处停止：{0}。</value>
+  </data>
+  <data name="LeftOutFormat" xml:space="preserve">
+    <value>它已启用，但经典菜单不显示它（{0}）。Windows 在已禁用的“{1}”处停止。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case. {1} is an item.</comment>
+  </data>
+  <data name="AffectedItemFormat" xml:space="preserve">
+    <value>“{0}”（{1} · {2}）</value>
+    <comment>{0} is an item, {1} its app, {2} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ValueFormat" xml:space="preserve">
+    <value>值“{0}”</value>
+  </data>
+  <data name="ValueAddedFormat" xml:space="preserve">
+    <value>添加：{0}</value>
+  </data>
+  <data name="ValueRemovedFormat" xml:space="preserve">
+    <value>删除：{0}</value>
+  </data>
+  <data name="BeforeAfterFormat" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="MovedToFormat" xml:space="preserve">
+    <value>→ {0}</value>
+  </data>
+  <data name="KeySizeFormat" xml:space="preserve">
+    <value>值：{0}，子项：{1}</value>
+  </data>
+  <data name="QuotedFormat" xml:space="preserve">
+    <value>“{0}”</value>
+  </data>
+  <data name="ConflictFormat" xml:space="preserve">
+    <value>已在别处被更改：{0}。请刷新列表后重试。</value>
+    <comment>{0} is a registry key or a file.</comment>
+  </data>
+  <data name="HistoryUnreadableFormat" xml:space="preserve">
+    <value>无法读取的记录：{0}</value>
+  </data>
+  <data name="HistoryTitle.Text" xml:space="preserve">
+    <value>历史记录</value>
+  </data>
+  <data name="HistoryHint.Text" xml:space="preserve">
+    <value>本应用所做的全部更改。可以按任意顺序撤消。</value>
+  </data>
+  <data name="HistoryEmptyTitle.Text" xml:space="preserve">
+    <value>尚无更改</value>
+  </data>
+  <data name="HistoryEmptyHint.Text" xml:space="preserve">
+    <value>你禁用、启用或删除的内容会列在这里。</value>
+  </data>
+  <data name="FirstMenuTitle.Text" xml:space="preserve">
+    <value>首先打开的菜单</value>
+  </data>
+  <data name="FirstMenuHint.Text" xml:space="preserve">
+    <value>在文件资源管理器中和桌面上右键单击时打开的菜单。仅对你生效。</value>
+  </data>
+  <data name="StartAllBackHint.Text" xml:space="preserve">
+    <value>StartAllBack 会打开经典菜单。若要使用现代菜单，请在 StartAllBack 的设置中关闭“使用经典上下文菜单”。</value>
+  </data>
+  <data name="ArrangeTitle.Text" xml:space="preserve">
+    <value>调整现代菜单</value>
+  </data>
+  <data name="ArrangeSection.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>调整现代菜单</value>
+  </data>
+  <data name="ArrangeHint.Text" xml:space="preserve">
+    <value>与 Windows 设置中的开关相同：个性化 › 上下文菜单。仅对你生效。</value>
+  </data>
+  <data name="ArrangeNotSeen.Text" xml:space="preserve">
+    <value>现在右键单击会打开经典菜单，因此在重新设为首先打开现代菜单之前，你看不到这些效果。</value>
+  </data>
+  <data name="FirstMenuBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>首先打开的菜单</value>
+  </data>
+  <data name="FirstMenuModern.Content" xml:space="preserve">
+    <value>现代菜单</value>
+  </data>
+  <data name="FirstMenuClassic.Content" xml:space="preserve">
+    <value>经典菜单</value>
+  </data>
+  <data name="RestartTitle.Text" xml:space="preserve">
+    <value>重启文件资源管理器</value>
+  </data>
+  <data name="RestartHint.Text" xml:space="preserve">
+    <value>大多数更改无需重启即可显示。以下内容需要重启：首先打开的菜单、被阻止的菜单项、现代菜单中的应用命令、Bandizip 的条目，以及“发送到”和“打开方式”中针对所有用户的两个开关。</value>
+  </data>
+  <data name="RestartArrangedHint.Text" xml:space="preserve">
+    <value>大多数更改无需重启即可显示。以下内容需要重启：以经典菜单代替现代菜单、被阻止的菜单项、经典菜单中的应用命令、Bandizip 的条目，以及“发送到”和“打开方式”中针对所有用户的两个开关。</value>
+    <comment>In the place of RestartHint where Windows has the menu that can be arranged.</comment>
+  </data>
+  <data name="RestartButton.Content" xml:space="preserve">
+    <value>重启…</value>
+  </data>
+  <data name="TurnAllOffButton.Content" xml:space="preserve">
+    <value>全部禁用</value>
+  </data>
+  <data name="TurnAllOnButton.Content" xml:space="preserve">
+    <value>全部启用</value>
+  </data>
+  <data name="DetailsSwitch.OnContent" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="DetailsSwitch.OffContent" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="ChangeSteps.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>更改内容</value>
+  </data>
+  <data name="MyCommands" xml:space="preserve">
+    <value>我的命令</value>
+  </data>
+  <data name="MyCommandsHint" xml:space="preserve">
+    <value>你用本应用创建的命令。无论显示在何处，每个命令只列出一次。</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>创建副本…</value>
+  </data>
+  <data name="SaveCommand" xml:space="preserve">
+    <value>保存到文件…</value>
+  </data>
+  <data name="CommandSavedFormat" xml:space="preserve">
+    <value>已将“{0}”保存到文件</value>
+  </data>
+  <data name="CommandSavedHint" xml:space="preserve">
+    <value>在另一台电脑上，可以通过“新建 › 从文件”打开它。其中不包含你的电脑名称，但包含路径和参数。</value>
+  </data>
+  <data name="CopyOfNameFormat" xml:space="preserve">
+    <value>{0}（副本）</value>
+  </data>
+  <data name="CommandsFromFormat" xml:space="preserve">
+    <value>保存于 {0} 的命令</value>
+    <comment>{0} is a time.</comment>
+  </data>
+  <data name="NotInMenus" xml:space="preserve">
+    <value>不在你的菜单中</value>
+  </data>
+  <data name="NotInMenusHint" xml:space="preserve">
+    <value>还原会添加它们</value>
+  </data>
+  <data name="ReadyMadeCommands" xml:space="preserve">
+    <value>现成命令</value>
+  </data>
+  <data name="AddReadyMadeCommand" xml:space="preserve">
+    <value>添加现成命令</value>
+  </data>
+  <data name="NothingOwn" xml:space="preserve">
+    <value>你还没有自己的命令</value>
+  </data>
+  <data name="NothingOwnHint" xml:space="preserve">
+    <value>命令会针对你右键单击的内容启动一个程序。你可以自己创建，也可以选用现成命令。</value>
+  </data>
+  <data name="NewCommand" xml:space="preserve">
+    <value>新建命令</value>
+  </data>
+  <data name="NewSubmenu" xml:space="preserve">
+    <value>新建子菜单</value>
+  </data>
+  <data name="AddToModernMenu" xml:space="preserve">
+    <value>添加到现代菜单…</value>
+  </data>
+  <data name="EditInModernMenu" xml:space="preserve">
+    <value>在现代菜单中编辑</value>
+  </data>
+  <data name="TakenTitle" xml:space="preserve">
+    <value>添加到现代菜单</value>
+  </data>
+  <data name="TakenHint" xml:space="preserve">
+    <value>经典菜单中的命令保持不变。副本不会随它的应用变化：应用更改该命令或被卸载后，副本仍会保留，直到你更改或删除它。</value>
+  </data>
+  <data name="TakenSubmenuHint" xml:space="preserve">
+    <value>它的条目会一并添加，添加后你可以更改它们。经典菜单中的子菜单保持不变。副本不会随它的应用变化：应用更改该子菜单或被卸载后，副本仍会保留，直到你更改或删除它。</value>
+  </data>
+  <data name="TakenBar.Title" xml:space="preserve">
+    <value>用于现代菜单的副本</value>
+  </data>
+  <data name="TakenNotesBar.Title" xml:space="preserve">
+    <value>与原来的不完全相同</value>
+  </data>
+  <data name="TakenConditionUntoldFormat" xml:space="preserve">
+    <value>经典菜单仅在满足以下条件时显示它：{0}。现代菜单无法检查该条件，会对下方选择的所有对象显示它。</value>
+  </data>
+  <data name="TakenConditionOfCode" xml:space="preserve">
+    <value>在经典菜单中，何时显示它由应用自行决定。现代菜单会始终显示它。</value>
+  </data>
+  <data name="TakenNeedsShift" xml:space="preserve">
+    <value>经典菜单仅在按住 Shift 时显示它。现代菜单会始终显示它。</value>
+  </data>
+  <data name="TakenKindOfFolder" xml:space="preserve">
+    <value>它针对某一类文件夹，例如包含图片的文件夹。现代菜单会对所有文件夹显示它。</value>
+  </data>
+  <data name="TakenExtensionsOfNow" xml:space="preserve">
+    <value>它针对目前在经典菜单中有此命令的文件类型。以后才有此命令的类型不会自动添加。</value>
+  </data>
+  <data name="TakenExtensionsUntold" xml:space="preserve">
+    <value>它针对的文件无法通过扩展名识别。请输入你希望使用它的扩展名。</value>
+  </data>
+  <data name="TakenEntriesLeftOutFormat" xml:space="preserve">
+    <value>已略过以下无法添加的命令：{0}。</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="TakenEntriesWithConditionFormat" xml:space="preserve">
+    <value>经典菜单仅在满足条件时显示这些条目：{0}。现代菜单无法检查条件，会始终显示它们。</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="NotTakenRunByCode" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：应用用自己的代码执行它，没有指定要启动的程序。</value>
+  </data>
+  <data name="NotTakenSentToApp" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：Windows 会将它发送给正在运行的应用，而不是启动程序。</value>
+  </data>
+  <data name="NotTakenNoProgram" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：它没有指定要启动的程序。</value>
+  </data>
+  <data name="NotTakenProgramMissing" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：它的程序已不存在。</value>
+  </data>
+  <data name="NotTakenNeedsItem" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：它的程序需要的不只是路径，而现代菜单无法提供其他内容。</value>
+  </data>
+  <data name="NotTakenPlace" xml:space="preserve">
+    <value>此命令无法添加到现代菜单：现代菜单在此位置没有应用的命令。</value>
+  </data>
+  <data name="NotTakenNothingInside" xml:space="preserve">
+    <value>此子菜单无法添加到现代菜单：它的条目都没有指定要启动的程序。</value>
+  </data>
+  <data name="ChooseClassicCommand" xml:space="preserve">
+    <value>添加经典菜单中的命令</value>
+  </data>
+  <data name="ChooseClassicCommandHint" xml:space="preserve">
+    <value>经典菜单中会启动程序的命令。添加之前可以更改，原来的命令保持不变。</value>
+  </data>
+  <data name="CommandsOfTypesHint" xml:space="preserve">
+    <value>若要添加某一文件类型的命令，请转到“文件类型”，在那里添加。</value>
+  </data>
+  <data name="CommandsOfClassicMenu" xml:space="preserve">
+    <value>经典菜单中的命令</value>
+  </data>
+  <data name="NothingToTake" xml:space="preserve">
+    <value>没有可添加的内容</value>
+  </data>
+  <data name="NothingToTakeHint" xml:space="preserve">
+    <value>经典菜单中没有可以添加的命令，或者可以添加的命令已全部在现代菜单中。</value>
+  </data>
+  <data name="EditSettings" xml:space="preserve">
+    <value>编辑…</value>
+  </data>
+  <data name="EditEntries" xml:space="preserve">
+    <value>编辑其中的内容…</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>编辑…</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>放弃</value>
+  </data>
+  <data name="DiscardTitle" xml:space="preserve">
+    <value>要放弃你输入的内容吗？</value>
+  </data>
+  <data name="DiscardHint" xml:space="preserve">
+    <value>这些内容尚未保存。</value>
+  </data>
+  <data name="Separator" xml:space="preserve">
+    <value>分隔线</value>
+    <comment>A line between the items of a menu.</comment>
+  </data>
+  <data name="CommandOfWindows" xml:space="preserve">
+    <value>Windows 命令，或由应用自己的代码执行的命令</value>
+  </data>
+  <data name="ChooseCommandOfWindows" xml:space="preserve">
+    <value>添加 Windows 命令</value>
+  </data>
+  <data name="NotInThisWindows" xml:space="preserve">
+    <value>此版本的 Windows 没有它。</value>
+  </data>
+  <data name="AddSeparator" xml:space="preserve">
+    <value>要添加分隔线吗？</value>
+  </data>
+  <data name="DeleteSeparator" xml:space="preserve">
+    <value>要删除分隔线吗？</value>
+  </data>
+  <data name="MoveSeparator" xml:space="preserve">
+    <value>要移动分隔线吗？</value>
+  </data>
+  <data name="SeparatorAdded" xml:space="preserve">
+    <value>已添加分隔线</value>
+  </data>
+  <data name="SeparatorDeleted" xml:space="preserve">
+    <value>已删除分隔线</value>
+  </data>
+  <data name="SeparatorMoved" xml:space="preserve">
+    <value>已移动分隔线</value>
+  </data>
+  <data name="FieldCondition" xml:space="preserve">
+    <value>显示条件</value>
+  </data>
+  <data name="ProblemNameMissing" xml:space="preserve">
+    <value>请输入名称。</value>
+  </data>
+  <data name="ProblemNameIsReference" xml:space="preserve">
+    <value>名称不能以 @ 开头：Windows 会将它当作查找名称的位置。</value>
+  </data>
+  <data name="ProblemProgramMissing" xml:space="preserve">
+    <value>请选择要启动的内容。</value>
+  </data>
+  <data name="ProblemProgramNotFound" xml:space="preserve">
+    <value>没有这样的程序、文件或文件夹。请检查路径，或使用“浏览”。参数请填写在单独的框中。</value>
+  </data>
+  <data name="ProblemProgramIsDocument" xml:space="preserve">
+    <value>此文件不是程序，而且没有扩展名，因此 Windows 不知道用什么打开它。请在此处选择一个程序（例如记事本），并将该文件放入参数中。</value>
+  </data>
+  <data name="ProblemNotForAdministrator" xml:space="preserve">
+    <value>Windows 只能以管理员身份启动程序，不能这样启动链接、文档、文件夹或 .com 文件。请取消选择此项，或者选择用来打开它的程序，并将它放入参数中。</value>
+  </data>
+  <data name="ProblemShortcutToBatchFile" xml:space="preserve">
+    <value>此快捷方式指向 .bat 或 .cmd 文件。请选择该文件本身，以免文件名的某一部分被当作命令运行。</value>
+  </data>
+  <data name="ProblemArgumentsUnused" xml:space="preserve">
+    <value>只有程序才接收参数。链接、文档或文件夹只会被打开，因此请将此处留空。</value>
+  </data>
+  <data name="ProblemQuotationNotClosed" xml:space="preserve">
+    <value>有一个引号没有闭合。若要传递引号本身，请写 \"。</value>
+  </data>
+  <data name="ProblemPathNotQuoted" xml:space="preserve">
+    <value>请将它放在引号中，例如 "%V"。如果没有引号，包含空格的路径或名称会被拆成几段传给程序。</value>
+  </data>
+  <data name="ProblemPromptNotUnderstood" xml:space="preserve">
+    <value>本应用无法判断命令提示符会如何解读这一行。请先试一下该命令，确认无误后再使用：名称中含有 &amp; 或 % 的部分可能会被当作命令运行。</value>
+  </data>
+  <data name="ProblemFolderNotMarked" xml:space="preserve">
+    <value>命令提示符会用文件夹的路径替换 %CD%。请将它写在引号中，例如 "%CD%"：如果没有引号，名称中含有 &amp; 的部分会被当作命令运行。对于 start 和 cmd，只加引号还不够。</value>
+  </data>
+  <data name="ProblemSecondPrompt" xml:space="preserve">
+    <value>另一个命令提示符会再次读取这一行或其中的一部分。它可能会去掉引号，名称中含有 &amp; 或 % 的部分可能会被当作命令运行。把同一行写进 .bat 文件也不会更安全。安全的做法是不使用 start、cmd 和 for /f：将接收该名称的程序或 .bat 文件选为此命令的程序。</value>
+  </data>
+  <data name="ProblemRoomForOnePath" xml:space="preserve">
+    <value>选择多个文件时，命令提示符会在只接受一个路径的位置收到所有路径，并可能启动第二个文件。请在“更多选项”中为多个文件填写其他参数，或者让命令对每个文件各启动一次。</value>
+  </data>
+  <data name="ProblemMarksTakenAlong" xml:space="preserve">
+    <value>本应用会给路径或名称加上引号，使其保持完整，而在这里引号会被一并带入：echo 会输出引号，set 会保留引号，if 会比较引号；在 .bat 文件中，%1 带有引号，而 %~1 没有。</value>
+  </data>
+  <data name="ProblemItemOfBackground" xml:space="preserve">
+    <value>%I 在文件夹空白处或桌面空白处不起作用，因为那里没有单击任何文件或文件夹。请在那里使用 "%V"。</value>
+  </data>
+  <data name="ProblemIconNotFound" xml:space="preserve">
+    <value>没有这样的文件。图标是一个文件；如果其中有多个图标，请在后面加上逗号和图标的编号。</value>
+  </data>
+  <data name="ProblemPlaceMissing" xml:space="preserve">
+    <value>请至少选择一个位置。</value>
+  </data>
+  <data name="ReadyMadeGroupOpenHere" xml:space="preserve">
+    <value>在此处打开</value>
+  </data>
+  <data name="ReadyMadeGroupFilesAndFolders" xml:space="preserve">
+    <value>文件和文件夹</value>
+  </data>
+  <data name="ReadyMadeGroupPrograms" xml:space="preserve">
+    <value>程序和库文件</value>
+  </data>
+  <data name="ReadyMadeGroupExplorer" xml:space="preserve">
+    <value>文件资源管理器</value>
+  </data>
+  <data name="ReadyMadeGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="EditTitleFormat" xml:space="preserve">
+    <value>编辑“{0}”</value>
+  </data>
+  <data name="AddItemFormat" xml:space="preserve">
+    <value>添加“{0}”</value>
+  </data>
+  <data name="EditItemFormat" xml:space="preserve">
+    <value>要保存“{0}”吗？</value>
+  </data>
+  <data name="MoveItemFormat" xml:space="preserve">
+    <value>要移动“{0}”吗？</value>
+  </data>
+  <data name="AddedFormat" xml:space="preserve">
+    <value>已添加“{0}”</value>
+  </data>
+  <data name="EditedFormat" xml:space="preserve">
+    <value>已更改“{0}”</value>
+  </data>
+  <data name="MovedFormat" xml:space="preserve">
+    <value>已移动“{0}”</value>
+  </data>
+  <data name="DeleteEntryFormat" xml:space="preserve">
+    <value>删除“{0}”</value>
+  </data>
+  <data name="MoveUpFormat" xml:space="preserve">
+    <value>上移“{0}” (Alt+↑)</value>
+  </data>
+  <data name="MoveDownFormat" xml:space="preserve">
+    <value>下移“{0}” (Alt+↓)</value>
+  </data>
+  <data name="NameInMenuFormat" xml:space="preserve">
+    <value>在菜单中：{0}</value>
+    <comment>{0} is the name as the menu shows it.</comment>
+  </data>
+  <data name="NamedValueFormat" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="ShownForFormat" xml:space="preserve">
+    <value>显示位置：{0}</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ShownForAsAdministratorFormat" xml:space="preserve">
+    <value>显示位置：{0}。以管理员身份运行。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ProblemNameTooLongFormat" xml:space="preserve">
+    <value>名称过长。Windows 不会显示名称超过 {0} 个字符的命令。</value>
+    <comment>{0} is always 79.</comment>
+  </data>
+  <data name="TooManyEntriesFormat" xml:space="preserve">
+    <value>Windows 在“{0}”中最多显示 {1} 个命令和子菜单，其内部子菜单中的也计算在内。现在有 {2} 个，因此最后几个不会显示。</value>
+    <comment>{0} is a submenu, {1} always 16, {2} how many there are.</comment>
+  </data>
+  <data name="NewButton.Label" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="NewCommandItem.Text" xml:space="preserve">
+    <value>命令…</value>
+  </data>
+  <data name="NewSubmenuItem.Text" xml:space="preserve">
+    <value>子菜单…</value>
+  </data>
+  <data name="NewReadyMadeItem.Text" xml:space="preserve">
+    <value>现成命令…</value>
+  </data>
+  <data name="NewFromClassicItem.Text" xml:space="preserve">
+    <value>从经典菜单…</value>
+  </data>
+  <data name="NewFromFileItem.Text" xml:space="preserve">
+    <value>从文件…</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>返回 (Esc)</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="RunByCodeBar.Title" xml:space="preserve">
+    <value>此命令由应用自己的代码执行</value>
+  </data>
+  <data name="RunByCodeBar.Message" xml:space="preserve">
+    <value>因此这里没有可更改的程序，只能更改命令的显示方式。</value>
+  </data>
+  <data name="AdministratorByNameBar.Title" xml:space="preserve">
+    <value>它以管理员身份运行</value>
+  </data>
+  <data name="AdministratorByNameBar.Message" xml:space="preserve">
+    <value>对于注册表项名为“runas”的每个命令，Windows 都会这样做。</value>
+  </data>
+  <data name="NameLabel.Text" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="NameBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="NameBox.PlaceholderText" xml:space="preserve">
+    <value>在我的编辑器中打开</value>
+    <comment>An example of a name.</comment>
+  </data>
+  <data name="NameHint.Text" xml:space="preserve">
+    <value>在字母前加上 &amp;，即可用该键选择此命令。若要显示 &amp; 符号，请写 &amp;&amp;。</value>
+  </data>
+  <data name="ProgramLabel.Text" xml:space="preserve">
+    <value>程序、链接、文件或文件夹</value>
+  </data>
+  <data name="ProgramBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>程序、链接、文件或文件夹</value>
+  </data>
+  <data name="ProgramBox.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="BrowseProgramButton.Content" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="BrowseProgramButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>浏览要启动的内容</value>
+  </data>
+  <data name="BrowseProgramItem.Text" xml:space="preserve">
+    <value>程序或脚本…</value>
+  </data>
+  <data name="BrowseAppItem.Text" xml:space="preserve">
+    <value>已安装的应用…</value>
+  </data>
+  <data name="BrowseFileItem.Text" xml:space="preserve">
+    <value>要打开的文件…</value>
+  </data>
+  <data name="BrowseFolderItem.Text" xml:space="preserve">
+    <value>要打开的文件夹…</value>
+  </data>
+  <data name="ArgumentsLabel.Text" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="ArgumentsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="InsertButton.Content" xml:space="preserve">
+    <value>插入</value>
+  </data>
+  <data name="InsertButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>在参数中插入路径或名称</value>
+  </data>
+  <data name="InsertPathItem.Text" xml:space="preserve">
+    <value>右键单击的对象 (%V)</value>
+  </data>
+  <data name="InsertFolderItem.Text" xml:space="preserve">
+    <value>它所在的文件夹 (%W)</value>
+  </data>
+  <data name="InsertNameItem.Text" xml:space="preserve">
+    <value>它的名称 (%FileName%)</value>
+  </data>
+  <data name="InsertBaseNameItem.Text" xml:space="preserve">
+    <value>不带扩展名的名称 (%BaseName%)</value>
+  </data>
+  <data name="InsertExtensionItem.Text" xml:space="preserve">
+    <value>它的扩展名 (%Extension%)</value>
+  </data>
+  <data name="PreviewLabel.Text" xml:space="preserve">
+    <value>程序收到的内容</value>
+  </data>
+  <data name="ClassicPreviewLabel.Text" xml:space="preserve">
+    <value>在经典菜单中，同一路径会以另一种写法传给程序</value>
+  </data>
+  <data name="PreviewForFormat" xml:space="preserve">
+    <value>以 {0} 为例</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
+  <data name="PreviewForSeveralFormat" xml:space="preserve">
+    <value>以同时选择 {0} 和 {1} 为例</value>
+    <comment>{0} and {1} are names of files.</comment>
+  </data>
+  <data name="PreviewNothing" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="StartedByPowerShell" xml:space="preserve">
+    <value>在经典菜单中，它由 PowerShell 启动，因为 Windows 自身在那里做不到这一点。PowerShell 的窗口会短暂显示，然后程序才打开。在现代菜单中不会出现这个窗口。</value>
+  </data>
+  <data name="ArgumentsHint.Text" xml:space="preserve">
+    <value>"%V" 代表右键单击的对象的路径；在文件夹空白处，则代表该文件夹。“插入”中还有更多内容，例如文件的名称。选择多个文件时，程序会对每个文件各启动一次，除非你在“更多选项”中另作选择。%NAME% 是环境变量。</value>
+  </data>
+  <data name="AdministratorBox.Content" xml:space="preserve">
+    <value>以管理员身份运行</value>
+  </data>
+  <data name="AdministratorHint.Text" xml:space="preserve">
+    <value>Windows 每次都会请求许可。在经典菜单中，由 PowerShell 发起请求：它的窗口会短暂显示，然后程序才打开。在现代菜单中不会出现这个窗口。</value>
+  </data>
+  <data name="IconLabel.Text" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="IconBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="IconBox.PlaceholderText" xml:space="preserve">
+    <value>无图标</value>
+  </data>
+  <data name="ChooseIconButton.Content" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="ChooseIconButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>选择图标</value>
+  </data>
+  <data name="ShownForLabel.Text" xml:space="preserve">
+    <value>显示位置</value>
+  </data>
+  <data name="PlacesLabel.Text" xml:space="preserve">
+    <value>右键单击以下对象时显示</value>
+  </data>
+  <data name="PlaceList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>右键单击以下对象时显示</value>
+  </data>
+  <data name="ScopeBox.Header" xml:space="preserve">
+    <value>适用于</value>
+  </data>
+  <data name="ScopeBoxUser.Content" xml:space="preserve">
+    <value>仅你自己</value>
+  </data>
+  <data name="ScopeBoxAllUsers.Content" xml:space="preserve">
+    <value>这台电脑的所有用户（需要管理员权限）</value>
+  </data>
+  <data name="PositionBox.Header" xml:space="preserve">
+    <value>在经典菜单中的位置</value>
+  </data>
+  <data name="PositionUsual.Content" xml:space="preserve">
+    <value>通常位置</value>
+    <comment>Of the places in the menu.</comment>
+  </data>
+  <data name="PositionTop.Content" xml:space="preserve">
+    <value>顶部</value>
+  </data>
+  <data name="PositionBottom.Content" xml:space="preserve">
+    <value>底部</value>
+  </data>
+  <data name="ShiftBox.Content" xml:space="preserve">
+    <value>仅在按住 Shift 时显示（经典菜单）</value>
+  </data>
+  <data name="MoreExpander.Header" xml:space="preserve">
+    <value>更多选项</value>
+  </data>
+  <data name="SelectionBox.Header" xml:space="preserve">
+    <value>选择多个文件或文件夹时</value>
+  </data>
+  <data name="SelectionFifteen.Content" xml:space="preserve">
+    <value>选择不超过 15 个时显示</value>
+  </data>
+  <data name="SelectionOne.Content" xml:space="preserve">
+    <value>仅在选择一个时显示</value>
+  </data>
+  <data name="SelectionAny.Content" xml:space="preserve">
+    <value>无论选择多少个都显示</value>
+  </data>
+  <data name="OnlyInExplorerBox.Content" xml:space="preserve">
+    <value>仅在文件资源管理器窗口中显示，不在桌面上显示</value>
+  </data>
+  <data name="WorkingFolderBox.Content" xml:space="preserve">
+    <value>不将打开的文件夹用作程序的起始位置</value>
+  </data>
+  <data name="NeverDefaultBox.Content" xml:space="preserve">
+    <value>双击时绝不运行它</value>
+  </data>
+  <data name="ShieldBox.Content" xml:space="preserve">
+    <value>在图标上显示管理员盾牌</value>
+  </data>
+  <data name="ConditionLabel.Text" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="ConditionHint.Text" xml:space="preserve">
+    <value>Windows 仅在满足此条件时显示该命令。此处无法更改条件。</value>
+  </data>
+  <data name="GrayBox.Content" xml:space="preserve">
+    <value>不满足条件时显示为灰色</value>
+  </data>
+  <data name="StoredLineLabel.Text" xml:space="preserve">
+    <value>Windows 实际启动的内容</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="SubmenuHint" xml:space="preserve">
+    <value>按菜单中的顺序排列。此处的每次更改都会立即生效。</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>编辑子菜单本身</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>编辑子菜单本身</value>
+  </data>
+  <data name="SubmenuSettingsText.Text" xml:space="preserve">
+    <value>编辑子菜单</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>添加条目</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>添加条目</value>
+  </data>
+  <data name="AddEntryText.Text" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddCommandItem.Text" xml:space="preserve">
+    <value>命令…</value>
+  </data>
+  <data name="AddReadyMadeItem.Text" xml:space="preserve">
+    <value>现成命令…</value>
+  </data>
+  <data name="AddStoreCommandItem.Text" xml:space="preserve">
+    <value>Windows 命令…</value>
+  </data>
+  <data name="AddSubmenuItem.Text" xml:space="preserve">
+    <value>子菜单…</value>
+  </data>
+  <data name="AddSeparatorItem.Text" xml:space="preserve">
+    <value>分隔线</value>
+  </data>
+  <data name="LimitBar.Title" xml:space="preserve">
+    <value>条目过多</value>
+  </data>
+  <data name="ListOfWindowsBar.Title" xml:space="preserve">
+    <value>此子菜单按名称列出 Windows 命令</value>
+  </data>
+  <data name="ListOfWindowsBar.Message" xml:space="preserve">
+    <value>你可以添加 Windows 命令和分隔线、更改它们的顺序，也可以删除它们。其他命令不能放入这种子菜单。</value>
+  </data>
+  <data name="ItemList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>菜单中的菜单项</value>
+  </data>
+  <data name="EntryList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>子菜单中的条目</value>
+  </data>
+  <data name="SubmenuEmptyTitle.Text" xml:space="preserve">
+    <value>子菜单是空的</value>
+  </data>
+  <data name="SubmenuEmptyHint.Text" xml:space="preserve">
+    <value>使用“添加”将命令、分隔线和其他子菜单放入其中。</value>
+  </data>
+  <data name="CommandsOfWindowsHint" xml:space="preserve">
+    <value>Windows 在自己的菜单和窗口中使用这些命令。其中一些仅对特定的文件或位置有效，在其他地方会显示为灰色。</value>
+  </data>
+  <data name="ChoiceFilterBox.PlaceholderText" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="FilterCommands" xml:space="preserve">
+    <value>筛选命令</value>
+  </data>
+  <data name="CommandsOfWindows" xml:space="preserve">
+    <value>Windows 命令</value>
+  </data>
+  <data name="Choose" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="ChooseApp" xml:space="preserve">
+    <value>选择应用</value>
+  </data>
+  <data name="ChooseAppHint" xml:space="preserve">
+    <value>“开始”菜单中的应用。Microsoft Store 应用仅在列表中注明时才会收到右键单击的对象，其他的只会被打开。</value>
+  </data>
+  <data name="FilterApps" xml:space="preserve">
+    <value>筛选应用</value>
+  </data>
+  <data name="AppOfTheStore" xml:space="preserve">
+    <value>Microsoft Store 应用或链接；只会被打开</value>
+  </data>
+  <data name="StoreAppWithFile" xml:space="preserve">
+    <value>Microsoft Store 应用；会收到右键单击的对象</value>
+  </data>
+  <data name="StoreAppOnlyOpens" xml:space="preserve">
+    <value>它只会被打开：不会收到右键单击的文件或文件夹。</value>
+    <comment>Under the field for the program.</comment>
+  </data>
+  <data name="IconOnlyForYou" xml:space="preserve">
+    <value>此应用的图标只能对你显示。若要让所有用户都看到图标，请选择其他图标。</value>
+    <comment>Below the icon of a command for all users, when an app of the Store was chosen.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHere" xml:space="preserve">
+    <value>在此处打开终端</value>
+    <comment>The texts that begin with ReadyMade are the names of commands in the menus, but for those that end with Hint. What was added keeps its name when the user chooses another language. At most 79 characters.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHereHint" xml:space="preserve">
+    <value>在此文件夹中打开 Windows 终端。</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministrator" xml:space="preserve">
+    <value>以管理员身份在此处打开终端</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
+    <value>以管理员权限在此文件夹中打开 Windows 终端。</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
+    <value>在此处打开命令提示符</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereHint" xml:space="preserve">
+    <value>在此文件夹中打开命令提示符。</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministrator" xml:space="preserve">
+    <value>以管理员身份在此处打开命令提示符</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministratorHint" xml:space="preserve">
+    <value>以管理员权限在此文件夹中打开命令提示符。</value>
+  </data>
+  <data name="ReadyMadePowerShellHere" xml:space="preserve">
+    <value>在此处打开 PowerShell</value>
+  </data>
+  <data name="ReadyMadePowerShellHereHint" xml:space="preserve">
+    <value>在此文件夹中打开 Windows PowerShell。</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministrator" xml:space="preserve">
+    <value>以管理员身份在此处打开 PowerShell</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministratorHint" xml:space="preserve">
+    <value>以管理员权限在此文件夹中打开 Windows PowerShell。</value>
+  </data>
+  <data name="ReadyMadeCopyPath" xml:space="preserve">
+    <value>复制路径（不带引号）</value>
+  </data>
+  <data name="ReadyMadeCopyPathHint" xml:space="preserve">
+    <value>以纯文本形式复制完整路径。Windows 自带的“复制文件地址”会在路径两端加上引号。</value>
+  </data>
+  <data name="ReadyMadeCopyName" xml:space="preserve">
+    <value>复制名称</value>
+  </data>
+  <data name="ReadyMadeCopyNameHint" xml:space="preserve">
+    <value>复制文件或文件夹的名称，不含路径。</value>
+  </data>
+  <data name="ReadyMadeCopyText" xml:space="preserve">
+    <value>复制文件中的文本</value>
+  </data>
+  <data name="ReadyMadeCopyTextHint" xml:space="preserve">
+    <value>无需打开文本文件即可复制其中的全部内容。</value>
+  </data>
+  <data name="ReadyMadeCopyListing" xml:space="preserve">
+    <value>复制文件列表</value>
+  </data>
+  <data name="ReadyMadeCopyListingHint" xml:space="preserve">
+    <value>复制此文件夹中所有文件和文件夹的名称，每行一个。</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepad" xml:space="preserve">
+    <value>在记事本中打开</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadHint" xml:space="preserve">
+    <value>将任何文件作为文本打开，无论它是什么类型。</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministrator" xml:space="preserve">
+    <value>以管理员身份在记事本中打开</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministratorHint" xml:space="preserve">
+    <value>适用于只有管理员才能保存的文本文件，例如 hosts 文件。</value>
+  </data>
+  <data name="ReadyMadeCopyTo" xml:space="preserve">
+    <value>复制到</value>
+  </data>
+  <data name="ReadyMadeCopyToHint" xml:space="preserve">
+    <value>Windows 自带的子菜单，可将文件和文件夹复制到你选择的文件夹。它的文本由 Windows 提供。</value>
+  </data>
+  <data name="ReadyMadeMoveTo" xml:space="preserve">
+    <value>移动到</value>
+  </data>
+  <data name="ReadyMadeMoveToHint" xml:space="preserve">
+    <value>Windows 自带的子菜单，可将文件和文件夹移动到你选择的文件夹。它的文本由 Windows 提供。</value>
+  </data>
+  <data name="ReadyMadeNewWindow" xml:space="preserve">
+    <value>在新窗口中打开</value>
+  </data>
+  <data name="ReadyMadeNewWindowHint" xml:space="preserve">
+    <value>在单独的窗口中打开文件夹，而不是在标签页中打开。</value>
+  </data>
+  <data name="ReadyMadeFileHash" xml:space="preserve">
+    <value>文件哈希</value>
+  </data>
+  <data name="ReadyMadeFileHashHint" xml:space="preserve">
+    <value>一个子菜单，可计算文件的 SHA-256、SHA-1、MD5 或 SHA-512 校验和，以便与发布者公布的校验和进行比较。</value>
+  </data>
+  <data name="ReadyMadeFileHashSha256" xml:space="preserve">
+    <value>SHA-256</value>
+  </data>
+  <data name="ReadyMadeFileHashSha1" xml:space="preserve">
+    <value>SHA-1</value>
+  </data>
+  <data name="ReadyMadeFileHashMd5" xml:space="preserve">
+    <value>MD5</value>
+  </data>
+  <data name="ReadyMadeFileHashSha512" xml:space="preserve">
+    <value>SHA-512</value>
+  </data>
+  <data name="ReadyMadeAttributes" xml:space="preserve">
+    <value>隐藏和只读属性</value>
+  </data>
+  <data name="ReadyMadeAttributesHint" xml:space="preserve">
+    <value>一个子菜单，可隐藏文件和文件夹或重新显示它们，也可防止文件被更改或解除这种保护。</value>
+  </data>
+  <data name="ReadyMadeAttributesHide" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="ReadyMadeAttributesShow" xml:space="preserve">
+    <value>取消隐藏</value>
+  </data>
+  <data name="ReadyMadeAttributesProtect" xml:space="preserve">
+    <value>设为只读</value>
+  </data>
+  <data name="ReadyMadeAttributesUnprotect" xml:space="preserve">
+    <value>取消只读</value>
+  </data>
+  <data name="ReadyMadeRunWithArguments" xml:space="preserve">
+    <value>带参数运行</value>
+  </data>
+  <data name="ReadyMadeRunWithArgumentsHint" xml:space="preserve">
+    <value>先询问参数，然后用这些参数启动程序。</value>
+  </data>
+  <data name="ReadyMadeFirewall" xml:space="preserve">
+    <value>Internet 访问</value>
+  </data>
+  <data name="ReadyMadeFirewallHint" xml:space="preserve">
+    <value>一个子菜单，可在 Windows 防火墙中阻止程序，也可取消阻止。在其他地方创建的规则保持不变。</value>
+  </data>
+  <data name="ReadyMadeFirewallBlock" xml:space="preserve">
+    <value>阻止</value>
+  </data>
+  <data name="ReadyMadeFirewallAllow" xml:space="preserve">
+    <value>取消阻止</value>
+  </data>
+  <data name="ReadyMadeLibrary" xml:space="preserve">
+    <value>注册库文件</value>
+  </data>
+  <data name="ReadyMadeLibraryHint" xml:space="preserve">
+    <value>一个子菜单，适用于某些旧程序需要注册的 .dll 和 .ocx 文件。</value>
+  </data>
+  <data name="ReadyMadeLibraryRegister" xml:space="preserve">
+    <value>注册</value>
+  </data>
+  <data name="ReadyMadeLibraryUnregister" xml:space="preserve">
+    <value>取消注册</value>
+  </data>
+  <data name="ReadyMadeHiddenFiles" xml:space="preserve">
+    <value>显示隐藏的文件</value>
+  </data>
+  <data name="ReadyMadeHiddenFilesHint" xml:space="preserve">
+    <value>Windows 自带的开关：在文件资源管理器中显示隐藏的文件和文件夹，或重新隐藏它们。它的文本由 Windows 提供。</value>
+  </data>
+  <data name="ReadyMadeFileExtensions" xml:space="preserve">
+    <value>显示文件扩展名</value>
+  </data>
+  <data name="ReadyMadeFileExtensionsHint" xml:space="preserve">
+    <value>Windows 自带的开关：在文件资源管理器中显示 .txt 之类的扩展名，或重新隐藏它们。它的文本由 Windows 提供。</value>
+  </data>
+  <data name="ReadyMadeEmptyBin" xml:space="preserve">
+    <value>清空回收站</value>
+  </data>
+  <data name="ReadyMadeEmptyBinHint" xml:space="preserve">
+    <value>Windows 自带的命令。它会在删除前询问你，除非你关闭了此询问。它的文本由 Windows 提供。</value>
+  </data>
+  <data name="ReadyMadeRefreshIcons" xml:space="preserve">
+    <value>刷新图标</value>
+  </data>
+  <data name="ReadyMadeRefreshIconsHint" xml:space="preserve">
+    <value>当文件的图标显示为空白或过时时，让 Windows 重新绘制它们。</value>
+  </data>
+  <data name="ReadyMadeRestartExplorer" xml:space="preserve">
+    <value>重启文件资源管理器</value>
+  </data>
+  <data name="ReadyMadeRestartExplorerHint" xml:space="preserve">
+    <value>关闭文件资源管理器及其所有窗口，然后重新启动。任务栏会短暂消失。</value>
+  </data>
+  <data name="ReadyMadeScreenshot" xml:space="preserve">
+    <value>屏幕截图</value>
+  </data>
+  <data name="ReadyMadeScreenshotHint" xml:space="preserve">
+    <value>让你选取屏幕的一部分，与 Windows 徽标键 + Shift + S 的作用相同。</value>
+  </data>
+  <data name="ReadyMadeWindowsTools" xml:space="preserve">
+    <value>Windows 工具</value>
+  </data>
+  <data name="ReadyMadeWindowsToolsHint" xml:space="preserve">
+    <value>一个子菜单，包含任务管理器、设置、控制面板、设备管理器、注册表编辑器和其他工具。</value>
+  </data>
+  <data name="ReadyMadeTaskManager" xml:space="preserve">
+    <value>任务管理器</value>
+  </data>
+  <data name="ReadyMadeWindowsSettings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ReadyMadeInstalledApps" xml:space="preserve">
+    <value>安装的应用</value>
+  </data>
+  <data name="ReadyMadeControlPanel" xml:space="preserve">
+    <value>控制面板</value>
+  </data>
+  <data name="ReadyMadeDeviceManager" xml:space="preserve">
+    <value>设备管理器</value>
+  </data>
+  <data name="ReadyMadeDiskManagement" xml:space="preserve">
+    <value>磁盘管理</value>
+  </data>
+  <data name="ReadyMadeNetworkConnections" xml:space="preserve">
+    <value>网络连接</value>
+  </data>
+  <data name="ReadyMadeHostsFile" xml:space="preserve">
+    <value>编辑 hosts 文件</value>
+  </data>
+  <data name="ReadyMadeFlushDns" xml:space="preserve">
+    <value>清除 DNS 缓存</value>
+  </data>
+  <data name="ReadyMadeServices" xml:space="preserve">
+    <value>服务</value>
+  </data>
+  <data name="ReadyMadeEventViewer" xml:space="preserve">
+    <value>事件查看器</value>
+  </data>
+  <data name="ReadyMadeSystemInformation" xml:space="preserve">
+    <value>系统信息</value>
+  </data>
+  <data name="ReadyMadeRegistryEditor" xml:space="preserve">
+    <value>注册表编辑器</value>
+  </data>
+  <data name="ReadyMadeEnvironmentVariables" xml:space="preserve">
+    <value>环境变量</value>
+  </data>
+  <data name="ReadyMadePower" xml:space="preserve">
+    <value>电源</value>
+  </data>
+  <data name="ReadyMadePowerHint" xml:space="preserve">
+    <value>一个子菜单，可锁定电脑、注销、睡眠、重启或关机。有未保存内容的程序仍可能会询问你。</value>
+  </data>
+  <data name="ReadyMadePowerLock" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="ReadyMadePowerSignOut" xml:space="preserve">
+    <value>注销</value>
+  </data>
+  <data name="ReadyMadePowerSleep" xml:space="preserve">
+    <value>睡眠</value>
+  </data>
+  <data name="ReadyMadePowerHibernate" xml:space="preserve">
+    <value>休眠</value>
+  </data>
+  <data name="ReadyMadePowerRestart" xml:space="preserve">
+    <value>重启</value>
+  </data>
+  <data name="ReadyMadePowerRecovery" xml:space="preserve">
+    <value>重启并进入恢复选项</value>
+  </data>
+  <data name="ReadyMadePowerShutDown" xml:space="preserve">
+    <value>关机</value>
+  </data>
+  <data name="ReadyMadePowerPlan" xml:space="preserve">
+    <value>电源计划</value>
+  </data>
+  <data name="ReadyMadePowerPlanHint" xml:space="preserve">
+    <value>一个子菜单，可在 Windows 的电源计划之间切换。如果电脑没有所选的计划，则保持不变。</value>
+  </data>
+  <data name="ReadyMadePowerPlanSaver" xml:space="preserve">
+    <value>节能</value>
+  </data>
+  <data name="ReadyMadePowerPlanBalanced" xml:space="preserve">
+    <value>平衡</value>
+  </data>
+  <data name="ReadyMadePowerPlanPerformance" xml:space="preserve">
+    <value>高性能</value>
+  </data>
+  <data name="ReadyMadeCommandsHint" xml:space="preserve">
+    <value>单击一次即可添加命令，仅对你生效。以后可以像其他命令一样编辑或删除它。</value>
+  </data>
+  <data name="AddReadyMadeCommandHint" xml:space="preserve">
+    <value>单击一次即可将它放入子菜单。以后可以像其他命令一样编辑或删除它。</value>
+  </data>
+  <data name="MadeByYou" xml:space="preserve">
+    <value>由你创建</value>
+  </data>
+  <data name="BothMenus" xml:space="preserve">
+    <value>两种菜单</value>
+  </data>
+  <data name="BothMenusHint" xml:space="preserve">
+    <value>用于现代菜单和经典菜单</value>
+  </data>
+  <data name="ModernMenuReplacedForOwn" xml:space="preserve">
+    <value>改为打开经典菜单，其中没有这些命令</value>
+  </data>
+  <data name="MarkTurnedOff" xml:space="preserve">
+    <value>你在本应用中禁用了它。</value>
+  </data>
+  <data name="ProblemNotInModernMenu" xml:space="preserve">
+    <value>Windows 不显示它：本应用不在现代菜单中。请在“设置”中将它加入。</value>
+  </data>
+  <data name="ProblemMenuMissing" xml:space="preserve">
+    <value>请至少选择一种菜单。</value>
+  </data>
+  <data name="ProblemPlaceNotInModernMenu" xml:space="preserve">
+    <value>现代菜单在这些位置没有应用的命令。请同时选择文件、文件夹、文件夹空白处、桌面或驱动器。</value>
+  </data>
+  <data name="ProblemItemOfModernMenu" xml:space="preserve">
+    <value>%I 在现代菜单中不起作用。请使用 "%V" 表示路径。</value>
+  </data>
+  <data name="ProblemExtensionMissing" xml:space="preserve">
+    <value>请至少输入一个扩展名，例如 .jpg。</value>
+  </data>
+  <data name="ProblemExtensionInvalid" xml:space="preserve">
+    <value>扩展名以一个点开头，其中不能有空格或 *、? 等符号。</value>
+  </data>
+  <data name="ProblemPatternInvalid" xml:space="preserve">
+    <value>这不是正则表达式。</value>
+  </data>
+  <data name="OnlyInClassicMenu" xml:space="preserve">
+    <value>仅用于经典菜单</value>
+  </data>
+  <data name="MenuPackageNotIncluded" xml:space="preserve">
+    <value>你使用的这份应用程序不包含用于现代菜单的组件。</value>
+  </data>
+  <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
+    <value>对于没有签名的应用，Windows 仅在开发人员模式下接受其命令，而该模式目前未启用。</value>
+  </data>
+  <data name="MenuPackageRegistered" xml:space="preserve">
+    <value>Windows 会在那里显示你的命令。只有一个时单独显示，有多个时共用一个子菜单。</value>
+  </data>
+  <data name="MenuPackageNotRegistered" xml:space="preserve">
+    <value>Windows 还没有在那里显示你的命令。加入之前，本应用会先询问你。</value>
+  </data>
+  <data name="RegisterPackageTitle" xml:space="preserve">
+    <value>要将你的命令加入现代菜单吗？</value>
+  </data>
+  <data name="RegisterPackageHint" xml:space="preserve">
+    <value>在那里，Windows 只显示拥有程序包的应用的命令。本应用将注册一个小程序包，名为“WinContextMenuEditor (modern menu)”，仅为你注册，无需管理员权限。其中包含一个库文件，由 Windows 在单独的进程中运行；即使你移动或删除本应用，程序包也会保留。你可以在“设置”中将它移出。</value>
+  </data>
+  <data name="RegisterPackageMainMenu" xml:space="preserve">
+    <value>如果 Windows 有“应用扩展”子菜单，你的命令不会放在那里，而是会进入主菜单。</value>
+    <comment>Follows after RegisterPackageHint.</comment>
+  </data>
+  <data name="RegisterPackageExtensions" xml:space="preserve">
+    <value>如果 Windows 有“应用扩展”子菜单，你的命令会出现在那里：只能通过 Windows 的设置将它们放入主菜单。</value>
+    <comment>Follows after RegisterPackageHint, in the place of RegisterPackageMainMenu.</comment>
+  </data>
+  <data name="RegisterPackage" xml:space="preserve">
+    <value>加入</value>
+  </data>
+  <data name="RemovePackageTitle" xml:space="preserve">
+    <value>要将你的命令移出现代菜单吗？</value>
+  </data>
+  <data name="RemovePackageHint" xml:space="preserve">
+    <value>Windows 将移除程序包“WinContextMenuEditor (modern menu)”。你的命令会保留在本应用和经典菜单中。只要再次加入，用于现代菜单的命令就会恢复。</value>
+  </data>
+  <data name="RemovePackage" xml:space="preserve">
+    <value>移出</value>
+  </data>
+  <data name="PackageRemoved" xml:space="preserve">
+    <value>你的命令已移出现代菜单</value>
+  </data>
+  <data name="PackageFailed" xml:space="preserve">
+    <value>Windows 未能完成操作</value>
+  </data>
+  <data name="PackageNotDone" xml:space="preserve">
+    <value>尚未完成</value>
+  </data>
+  <data name="PackageNotDoneHint" xml:space="preserve">
+    <value>Windows 还没有处理完本应用的程序包。这可能需要几分钟。</value>
+  </data>
+  <data name="PackageNotRenewed" xml:space="preserve">
+    <value>无法更新本应用中用于现代菜单的组件</value>
+  </data>
+  <data name="PackageNotRenewedHint" xml:space="preserve">
+    <value>你的命令在那里照常可用。本应用会在每次启动时重试。</value>
+    <comment>Follows after PackageNotRenewed.</comment>
+  </data>
+  <data name="PackageNotRenewedLostHint" xml:space="preserve">
+    <value>现在那里看不到你的命令。本应用会在每次启动时重试。你也可以自行加入：设置 › 你在现代菜单中的命令。</value>
+    <comment>Follows after PackageNotRenewed when the commands are not in the menu any more. It names SettingsTitle and PackageTitle.</comment>
+  </data>
+  <data name="PackageLetIn" xml:space="preserve">
+    <value>你的命令已加入</value>
+    <comment>Of the modern menu. A text follows that says why they are not to be seen there yet.</comment>
+  </data>
+  <data name="OwnInModernMenu" xml:space="preserve">
+    <value>你的命令在现代菜单中</value>
+  </data>
+  <data name="OwnUnderExtensions" xml:space="preserve">
+    <value>你的命令在“应用扩展”下</value>
+    <comment>The submenu is one of Windows.</comment>
+  </data>
+  <data name="OpenDeveloperSettings" xml:space="preserve">
+    <value>开发者选项</value>
+  </data>
+  <data name="ModernMenuItselfHint" xml:space="preserve">
+    <value>当你的多个命令都适用于右键单击的对象时，它们会按此顺序共用这个子菜单。子菜单中的条目会逐个列出，因为现代菜单不能在子菜单中再打开子菜单。</value>
+  </data>
+  <data name="SubmenuInModernMenuHint" xml:space="preserve">
+    <value>现代菜单不显示分隔线和 Windows 命令，并会逐个列出内层子菜单的条目。</value>
+  </data>
+  <data name="ModernMenuButton.Label" xml:space="preserve">
+    <value>在现代菜单中的顺序</value>
+  </data>
+  <data name="IconOnDarkLabel.Text" xml:space="preserve">
+    <value>用于深色主题的图标</value>
+  </data>
+  <data name="IconOnDarkBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>用于深色主题的图标</value>
+  </data>
+  <data name="IconOnDarkBox.PlaceholderText" xml:space="preserve">
+    <value>与上面相同。只有现代菜单可以使用另一个图标。</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.Content" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>选择用于深色主题的图标</value>
+  </data>
+  <data name="MenusLabel.Text" xml:space="preserve">
+    <value>菜单</value>
+  </data>
+  <data name="ModernBox.Content" xml:space="preserve">
+    <value>现代菜单</value>
+  </data>
+  <data name="ClassicBox.Content" xml:space="preserve">
+    <value>经典菜单</value>
+  </data>
+  <data name="FilesBox.Header" xml:space="preserve">
+    <value>哪些文件</value>
+  </data>
+  <data name="FilesAll.Content" xml:space="preserve">
+    <value>所有文件</value>
+  </data>
+  <data name="FilesByExtension.Content" xml:space="preserve">
+    <value>具有以下扩展名的文件</value>
+  </data>
+  <data name="FilesByName.Content" xml:space="preserve">
+    <value>名称与表达式匹配的文件</value>
+  </data>
+  <data name="ExtensionsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>扩展名</value>
+  </data>
+  <data name="ExtensionsBox.PlaceholderText" xml:space="preserve">
+    <value>.jpg, .png</value>
+  </data>
+  <data name="PatternBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正则表达式</value>
+  </data>
+  <data name="PatternBox.PlaceholderText" xml:space="preserve">
+    <value>^IMG_\d+</value>
+  </data>
+  <data name="PatternHint.Text" xml:space="preserve">
+    <value>一个正则表达式，会在包含扩展名的名称中查找。不区分大小写。</value>
+  </data>
+  <data name="PatternOnlyInModernHint.Text" xml:space="preserve">
+    <value>经典菜单不支持此类表达式。在那里，会对所有文件显示该命令。</value>
+  </data>
+  <data name="SelectionTogether.Content" xml:space="preserve">
+    <value>无论选择多少个都显示，并且只启动一次，处理全部所选内容（现代菜单）</value>
+  </data>
+  <data name="TogetherHint.Text" xml:space="preserve">
+    <value>Windows 对启动程序时传入内容的长度有限制。如果容纳不下所有路径，程序会为其余的路径再次启动：对于 .bat 或 .cmd 文件或命令提示符，约为 7,500 个字符；对于任何其他程序，为 32,000 个字符。</value>
+  </data>
+  <data name="ManyFilesHint.Text" xml:space="preserve">
+    <value>选择的文件或文件夹超过 100 个时，经典菜单只会为其中一个启动它：这是 Windows 的限制。现代菜单会处理全部。</value>
+  </data>
+  <data name="WorkingFolderText.Header" xml:space="preserve">
+    <value>起始位置（现代菜单）</value>
+  </data>
+  <data name="WorkingFolderText.PlaceholderText" xml:space="preserve">
+    <value>当前打开的文件夹</value>
+  </data>
+  <data name="WindowBox.Header" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="WindowUsual.Content" xml:space="preserve">
+    <value>由程序决定</value>
+    <comment>Of the window of a program, as are the three after it.</comment>
+  </data>
+  <data name="WindowMinimized.Content" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="WindowMaximized.Content" xml:space="preserve">
+    <value>最大化</value>
+  </data>
+  <data name="WindowHidden.Content" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.Header" xml:space="preserve">
+    <value>用于多个对象的参数（现代菜单）</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.PlaceholderText" xml:space="preserve">
+    <value>与单个对象相同</value>
+  </data>
+  <data name="SeparatorBox.Header" xml:space="preserve">
+    <value>路径之间（现代菜单）</value>
+    <comment>What is put between the paths of several files.</comment>
+  </data>
+  <data name="SeparatorBox.PlaceholderText" xml:space="preserve">
+    <value>每个路径都是单独的参数</value>
+  </data>
+  <data name="SeparatorHint.Text" xml:space="preserve">
+    <value>如果程序要求将所有路径放在一个参数中，请填写 ; 或 , 之类的符号。名称（例如 %BaseName%）取自第一个文件。</value>
+  </data>
+  <data name="ReadyMadeMenusBox.Header" xml:space="preserve">
+    <value>添加到</value>
+  </data>
+  <data name="ReadyMadeInBoth.Content" xml:space="preserve">
+    <value>两种菜单</value>
+  </data>
+  <data name="ReadyMadeInModern.Content" xml:space="preserve">
+    <value>现代菜单</value>
+  </data>
+  <data name="ReadyMadeInClassic.Content" xml:space="preserve">
+    <value>经典菜单</value>
+  </data>
+  <data name="PackageTitle.Text" xml:space="preserve">
+    <value>你在现代菜单中的命令</value>
+  </data>
+  <data name="ClassicMenuOpensInstead" xml:space="preserve">
+    <value>在这台电脑上，打开的是经典菜单而不是现代菜单。仅用于现代菜单的命令不在其中。</value>
+  </data>
+  <data name="PlacesOnlyInClassicHint.Text" xml:space="preserve">
+    <value>对于“此电脑”、“回收站”和库，只有经典菜单中可以有你自己的命令。</value>
+  </data>
+  <data name="KeyIsLocked" xml:space="preserve">
+    <value>锁定注册表项</value>
+  </data>
+  <data name="KeyIsLockedHint" xml:space="preserve">
+    <value>谁都无法更改它的值，Windows 也不行。</value>
+  </data>
+  <data name="KeyIsUnlocked" xml:space="preserve">
+    <value>解锁注册表项</value>
+  </data>
+  <data name="KeyIsUnlockedHint" xml:space="preserve">
+    <value>Windows 可以再次更改它的值。</value>
+  </data>
+  <data name="FileIsRenamed" xml:space="preserve">
+    <value>重命名文件</value>
+  </data>
+  <data name="FileIsAdded" xml:space="preserve">
+    <value>添加文件</value>
+  </data>
+  <data name="FileIsRemoved" xml:space="preserve">
+    <value>删除文件</value>
+  </data>
+  <data name="FileIsChanged" xml:space="preserve">
+    <value>更改文件</value>
+  </data>
+  <data name="FileIsHidden" xml:space="preserve">
+    <value>隐藏文件</value>
+  </data>
+  <data name="FileIsShown" xml:space="preserve">
+    <value>重新显示文件</value>
+  </data>
+  <data name="GroupIsAdded" xml:space="preserve">
+    <value>添加组</value>
+  </data>
+  <data name="GroupIsRemoved" xml:space="preserve">
+    <value>删除空组</value>
+  </data>
+  <data name="FileSizeFormat" xml:space="preserve">
+    <value>{0:N0} 字节</value>
+  </data>
+  <data name="FileTypes" xml:space="preserve">
+    <value>文件类型</value>
+  </data>
+  <data name="FileTypesHint" xml:space="preserve">
+    <value>某一类型的文件在菜单中的内容，不含所有文件共有的菜单项</value>
+  </data>
+  <data name="FileTypesHintOfFolders" xml:space="preserve">
+    <value>此类文件夹在经典菜单中的内容，不含所有文件夹共有的菜单项</value>
+  </data>
+  <data name="FileTypesGroupHint" xml:space="preserve">
+    <value>在某一类型文件的经典菜单中</value>
+  </data>
+  <data name="TypeText" xml:space="preserve">
+    <value>文本文件</value>
+  </data>
+  <data name="TypeDocument" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="TypeImage" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="TypeVideo" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="TypeAudio" xml:space="preserve">
+    <value>音频文件</value>
+  </data>
+  <data name="TypeCompressed" xml:space="preserve">
+    <value>压缩文件</value>
+  </data>
+  <data name="TypeSystem" xml:space="preserve">
+    <value>系统文件</value>
+  </data>
+  <data name="TypeFolderDocument" xml:space="preserve">
+    <value>包含文档的文件夹</value>
+  </data>
+  <data name="TypeFolderImage" xml:space="preserve">
+    <value>包含图片的文件夹</value>
+  </data>
+  <data name="TypeFolderVideo" xml:space="preserve">
+    <value>包含视频的文件夹</value>
+  </data>
+  <data name="TypeFolderAudio" xml:space="preserve">
+    <value>包含音乐的文件夹</value>
+  </data>
+  <data name="TypeShortcut" xml:space="preserve">
+    <value>快捷方式</value>
+  </data>
+  <data name="TypeAppShortcut" xml:space="preserve">
+    <value>Microsoft Store 应用</value>
+  </data>
+  <data name="TypeDesktopAppShortcut" xml:space="preserve">
+    <value>Microsoft Store 桌面应用</value>
+  </data>
+  <data name="TypeProgram" xml:space="preserve">
+    <value>程序</value>
+  </data>
+  <data name="TypeUnknown" xml:space="preserve">
+    <value>没有程序可以打开的文件</value>
+  </data>
+  <data name="KeyOfProgramHint" xml:space="preserve">
+    <value>仅限打开它们的程序</value>
+    <comment>Beside the name of that program, such as Notepad, or of what it calls these files, such as Windows Batch File.</comment>
+  </data>
+  <data name="KeyWithoutProgramHint" xml:space="preserve">
+    <value>尚未为这些文件选择程序时</value>
+  </data>
+  <data name="KeyOfTypeHint" xml:space="preserve">
+    <value>无论用哪个程序打开它们</value>
+  </data>
+  <data name="KeyOfKindHint" xml:space="preserve">
+    <value>此类的所有文件</value>
+  </data>
+  <data name="LockOpensFiles" xml:space="preserve">
+    <value>这是双击所执行的操作。没有它，这类内容就无法打开，因此它保持启用。</value>
+  </data>
+  <data name="LockOpensGone" xml:space="preserve">
+    <value>这是双击所执行的操作，而本应用不会更改它。若要用其他程序打开文件，请在 Windows 中为它们选择其他程序。</value>
+  </data>
+  <data name="LockRunsPrograms" xml:space="preserve">
+    <value>它属于所有用户，并且针对可以运行的文件。谁能更改它，谁就能以任何人的身份运行任何内容，因此在此处只能查看它。</value>
+  </data>
+  <data name="OnlyForYouRunsPrograms" xml:space="preserve">
+    <value>它属于所有用户，并且针对可以运行的文件。谁能为所有用户更改它，谁就能以任何人的身份运行任何内容，因此在此处你只能为自己禁用它。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="LockOfAllUsers" xml:space="preserve">
+    <value>它属于所有用户，并且保存在本应用不会为所有用户写入的位置，因此在此处只能查看它。</value>
+  </data>
+  <data name="BlockInsteadFormat" xml:space="preserve">
+    <value>“{0}”仍可使它不出现在你的菜单中。</value>
+    <comment>{0} is the text of the button BlockForUser.</comment>
+  </data>
+  <data name="OnlyForYouOfAllUsers" xml:space="preserve">
+    <value>它属于所有用户，并且保存在本应用不会为所有用户写入的位置，因此在此处你只能为自己禁用它。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="SearchTypes" xml:space="preserve">
+    <value>同时搜索特定文件类型的菜单项</value>
+  </data>
+  <data name="ShowTypes" xml:space="preserve">
+    <value>同时显示特定文件类型的菜单项</value>
+  </data>
+  <data name="LeaveOutTypes" xml:space="preserve">
+    <value>不列出特定文件类型的菜单项</value>
+  </data>
+  <data name="NoLeftovers" xml:space="preserve">
+    <value>没有残留项</value>
+  </data>
+  <data name="NoLeftoversHint" xml:space="preserve">
+    <value>没有发现程序或库文件确定已不存在的菜单项。未检查特定文件类型的菜单项。</value>
+  </data>
+  <data name="NoLeftoversWithTypesHint" xml:space="preserve">
+    <value>没有发现程序或库文件确定已不存在的菜单项，特定文件类型的菜单项也已检查。</value>
+  </data>
+  <data name="UnknownFolder" xml:space="preserve">
+    <value>未知文件夹</value>
+  </data>
+  <data name="GoneFileFormat" xml:space="preserve">
+    <value>{0} 已不存在</value>
+  </data>
+  <data name="GoneClass" xml:space="preserve">
+    <value>它的类已不再注册</value>
+  </data>
+  <data name="GoneCommand" xml:space="preserve">
+    <value>只剩下文本，没有命令</value>
+  </data>
+  <data name="ReadingTypes" xml:space="preserve">
+    <value>正在读取文件类型…</value>
+  </data>
+  <data name="OneExtension" xml:space="preserve">
+    <value>具有某一扩展名的文件</value>
+  </data>
+  <data name="FilesWithExtensionFormat" xml:space="preserve">
+    <value>{0} 文件</value>
+  </data>
+  <data name="TypeBox.Header" xml:space="preserve">
+    <value>显示以下类型的菜单</value>
+  </data>
+  <data name="ExtensionBox.Header" xml:space="preserve">
+    <value>扩展名</value>
+  </data>
+  <data name="ExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.txt</value>
+  </data>
+  <data name="NothingOfTypeHint" xml:space="preserve">
+    <value>这类文件或文件夹只有所有文件或文件夹共有的菜单项。在此处创建的命令仅对它们显示。</value>
+  </data>
+  <data name="Dragging" xml:space="preserve">
+    <value>右键拖动</value>
+    <comment>What is done with the mouse; also the name of the menu that opens after it.</comment>
+  </data>
+  <data name="DraggingHint" xml:space="preserve">
+    <value>用右键拖动某个对象并松开后会打开一个菜单，以下是应用添加到其中的内容</value>
+  </data>
+  <data name="DraggingGroupHint" xml:space="preserve">
+    <value>用右键拖动时</value>
+  </data>
+  <data name="NothingToDragHint" xml:space="preserve">
+    <value>没有应用向此菜单添加内容。</value>
+  </data>
+  <data name="NewFiles" xml:space="preserve">
+    <value>新建</value>
+    <comment>The submenu “New” of Windows.</comment>
+  </data>
+  <data name="NewFilesHint" xml:space="preserve">
+    <value>可以通过“新建”子菜单在文件夹中或桌面上创建的内容</value>
+  </data>
+  <data name="AddNewFile" xml:space="preserve">
+    <value>添加文件类型</value>
+  </data>
+  <data name="KindNewFile" xml:space="preserve">
+    <value>新文件</value>
+  </data>
+  <data name="FieldNewFile" xml:space="preserve">
+    <value>新文件的内容</value>
+  </data>
+  <data name="AboveLine" xml:space="preserve">
+    <value>分隔线上方</value>
+  </data>
+  <data name="BelowLine" xml:space="preserve">
+    <value>分隔线下方</value>
+  </data>
+  <data name="KeepOrder" xml:space="preserve">
+    <value>保持顺序</value>
+  </data>
+  <data name="KeepOrderHint" xml:space="preserve">
+    <value>否则，Windows 每次启动时都会按扩展名排序。在保持顺序期间，不会显示新程序添加的内容，但仍会显示打包应用的菜单项。</value>
+  </data>
+  <data name="NoOrderYetHint" xml:space="preserve">
+    <value>Windows 尚未生成此子菜单。请打开它一次，然后刷新。</value>
+  </data>
+  <data name="OrderKept" xml:space="preserve">
+    <value>“新建”的顺序现在保持不变</value>
+  </data>
+  <data name="OrderLetGo" xml:space="preserve">
+    <value>“新建”重新由 Windows 排序</value>
+  </data>
+  <data name="MoveItemUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="MoveItemDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="ContentEmpty" xml:space="preserve">
+    <value>无内容</value>
+  </data>
+  <data name="ContentText" xml:space="preserve">
+    <value>一段文本</value>
+  </data>
+  <data name="ContentCopy" xml:space="preserve">
+    <value>文件的副本</value>
+  </data>
+  <data name="ContentOfApp" xml:space="preserve">
+    <value>由它的应用创建</value>
+  </data>
+  <data name="ContentFolder" xml:space="preserve">
+    <value>它是一个文件夹</value>
+  </data>
+  <data name="ExtensionTaken" xml:space="preserve">
+    <value>此扩展名已有菜单项。</value>
+  </data>
+  <data name="ProblemFileNotFound" xml:space="preserve">
+    <value>没有这样的文件。</value>
+  </data>
+  <data name="ProblemNotInKeptOrder" xml:space="preserve">
+    <value>它是在开始保持“新建”的顺序之后添加的，因此 Windows 不显示它。请先禁用再启用它，或者让 Windows 重新排序。</value>
+  </data>
+  <data name="CopyOfFormat" xml:space="preserve">
+    <value>{0} 的副本</value>
+  </data>
+  <data name="ProblemTextMissingFormat" xml:space="preserve">
+    <value>Windows 不显示它：它的名称应来自 {0}，但那里没有名称。</value>
+  </data>
+  <data name="NewFileExtensionBox.Header" xml:space="preserve">
+    <value>扩展名</value>
+  </data>
+  <data name="NewFileExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.md</value>
+  </data>
+  <data name="NewFileNameBox.Header" xml:space="preserve">
+    <value>菜单中的名称</value>
+  </data>
+  <data name="NewFileNameHint.Text" xml:space="preserve">
+    <value>Windows 也会将它显示为这类文件的类型，仅对你显示。</value>
+  </data>
+  <data name="NewFileContentBox.Header" xml:space="preserve">
+    <value>新文件的内容</value>
+  </data>
+  <data name="NewFileTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>新文件的文本</value>
+  </data>
+  <data name="NewFileCopyBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>要复制的文件</value>
+  </data>
+  <data name="BrowseFileButton.Content" xml:space="preserve">
+    <value>浏览…</value>
+  </data>
+  <data name="NewFileIconBox.Header" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="NewFileIconBox.PlaceholderText" xml:space="preserve">
+    <value>该类型的图标</value>
+  </data>
+  <data name="NewFileAboveLineBox.Content" xml:space="preserve">
+    <value>放在分隔线上方，与文件夹和快捷方式在一起</value>
+  </data>
+  <data name="ProblemNoExtension" xml:space="preserve">
+    <value>请输入扩展名，例如 .md。</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>发送到</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="SendToHint" xml:space="preserve">
+    <value>经典菜单中的“发送到”可以将文件送往的位置</value>
+  </data>
+  <data name="OpenWith" xml:space="preserve">
+    <value>打开方式</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="OpenWithHint" xml:space="preserve">
+    <value>Windows 为任何文件提供的程序，无论文件是什么类型</value>
+  </data>
+  <data name="WinX" xml:space="preserve">
+    <value>Win+X</value>
+  </data>
+  <data name="WinXHint" xml:space="preserve">
+    <value>按 Win+X 或右键单击“开始”按钮时显示的菜单</value>
+  </data>
+  <data name="AddSendTo" xml:space="preserve">
+    <value>添加位置</value>
+  </data>
+  <data name="AddOpenWith" xml:space="preserve">
+    <value>添加程序</value>
+  </data>
+  <data name="AddWinX" xml:space="preserve">
+    <value>添加菜单项</value>
+  </data>
+  <data name="DrivesInSendTo" xml:space="preserve">
+    <value>在“发送到”中显示驱动器</value>
+  </data>
+  <data name="DrivesInSendToHint" xml:space="preserve">
+    <value>可移动驱动器和网络驱动器，针对这台电脑的所有用户</value>
+  </data>
+  <data name="StoreInOpenWith" xml:space="preserve">
+    <value>提供在 Microsoft Store 中查找的选项</value>
+  </data>
+  <data name="StoreInOpenWithHint" xml:space="preserve">
+    <value>在“打开方式”的列表中，针对这台电脑的所有用户</value>
+  </data>
+  <data name="KindShortcut" xml:space="preserve">
+    <value>快捷方式</value>
+  </data>
+  <data name="KindFile" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="KindProgram" xml:space="preserve">
+    <value>程序</value>
+  </data>
+  <data name="LockTooLarge" xml:space="preserve">
+    <value>此文件过大，无法保存在历史记录中，因此本应用不会更改它。</value>
+  </data>
+  <data name="LockOnlyWithItsAppFormat" xml:space="preserve">
+    <value>它由应用 {0} 添加，而 Windows 没有针对它的开关。若要去掉它，只能卸载该应用。</value>
+    <comment>{0} is the name of the app.</comment>
+  </data>
+  <data name="LockKeptByWindows" xml:space="preserve">
+    <value>此子菜单由 Windows 自身添加，即使为空也会显示，因此任何应用都无法去掉它。其中提供的操作可以在 Windows 设置中禁用：应用 › 操作。</value>
+    <comment>Why the submenu “AI actions” has no switch. “Apps › Actions” is the page of Windows with a switch for each app.</comment>
+  </data>
+  <data name="LockUntilItsAppsAreOff" xml:space="preserve">
+    <value>此子菜单由 Windows 自身添加，但只有在安装并启用了提供操作的应用时才会显示。这些应用可以在 Windows 设置中禁用：应用 › 操作。</value>
+    <comment>The same, on a Windows that shows the submenu only while an app has actions.</comment>
+  </data>
+  <data name="MarkNoOpenWith" xml:space="preserve">
+    <value>不提供 (NoOpenWith)</value>
+  </data>
+  <data name="ProblemNotForWinX" xml:space="preserve">
+    <value>它缺少 Windows 在此菜单中显示菜单项所需的标记，因此 Windows 不显示它。将它保存一次即可添加标记。</value>
+  </data>
+  <data name="OnlyInWindows" xml:space="preserve">
+    <value>Windows 只允许在它自己的设置中更改此项：个性化 › 上下文菜单。</value>
+  </data>
+  <data name="PlaceOnlyInWindows" xml:space="preserve">
+    <value>Windows 只允许在它自己的设置中更改此项：个性化 › 上下文菜单 › 应用扩展。</value>
+    <comment>The place of commands in the modern menu.</comment>
+  </data>
+  <data name="SwitchesStay" xml:space="preserve">
+    <value>只能在 Windows 自己的设置中更改的内容保持不变：个性化 › 上下文菜单。</value>
+    <comment>Follows after a change was undone in part.</comment>
+  </data>
+  <data name="MarkSwitchedOff" xml:space="preserve">
+    <value>它在此处或 Windows 的设置中被禁用 (Enabled)。</value>
+  </data>
+  <data name="MarkOffByDefault" xml:space="preserve">
+    <value>在你启用它之前，Windows 不显示它。</value>
+  </data>
+  <data name="SameSwitchHint.Text" xml:space="preserve">
+    <value>此开关与 Windows 设置中的开关相同：个性化 › 上下文菜单。</value>
+  </data>
+  <data name="OpenMenuSettings" xml:space="preserve">
+    <value>打开 Windows 设置</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="MenuSettingsLink.Content" xml:space="preserve">
+    <value>打开 Windows 设置</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="ProblemBrokenSwitchFormat" xml:space="preserve">
+    <value>Windows 要求 {0} 中的值为数字，但其中是其他内容。在修复之前，凡是现代菜单会显示此项的地方，都会改为打开经典菜单。</value>
+    <comment>{0} is a key of the registry.</comment>
+  </data>
+  <data name="SwitchItOnce" xml:space="preserve">
+    <value>将开关切换一次，即可恢复正常。</value>
+    <comment>Follows after ProblemBrokenSwitchFormat.</comment>
+  </data>
+  <data name="PutItRightInDetails" xml:space="preserve">
+    <value>使用详细信息中的“修复”即可解决此问题。</value>
+    <comment>Follows after ProblemBrokenSwitchFormat, for what has PutRightButton in its details.</comment>
+  </data>
+  <data name="PutRightButton.Content" xml:space="preserve">
+    <value>修复</value>
+  </data>
+  <data name="PutRightFormat" xml:space="preserve">
+    <value>修复“{0}”</value>
+    <comment>What a screen reader says of PutRightButton. {0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="IsPutRightFormat" xml:space="preserve">
+    <value>已修复：“{0}”</value>
+    <comment>{0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="YourCommands" xml:space="preserve">
+    <value>你的命令</value>
+  </data>
+  <data name="PlaceProblem.Title" xml:space="preserve">
+    <value>现代菜单无法打开</value>
+  </data>
+  <data name="OwnIsPutRight" xml:space="preserve">
+    <value>已修复你的命令的位置</value>
+  </data>
+  <data name="SwitchShowExtensions" xml:space="preserve">
+    <value>显示应用扩展子菜单</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowExtensionsHint" xml:space="preserve">
+    <value>其中包含不在主菜单中的应用命令。没有它，你就看不到这些命令。</value>
+  </data>
+  <data name="SwitchShowMore" xml:space="preserve">
+    <value>显示更多选项</value>
+    <comment>The entry of the menu of Windows.</comment>
+  </data>
+  <data name="SwitchShowMoreHint" xml:space="preserve">
+    <value>它会打开经典菜单。没有它时，请在右键单击时按住 Shift。</value>
+  </data>
+  <data name="SwitchDemoteTopBar" xml:space="preserve">
+    <value>将主要操作内联排列</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchDemoteTopBarHint" xml:space="preserve">
+    <value>剪切、复制、粘贴、重命名、共享和删除在菜单中显示为文字，而不是一行图标。</value>
+  </data>
+  <data name="SwitchCloudStorageActions" xml:space="preserve">
+    <value>将云存储操作保留在单独的分区中</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchCloudStorageActionsHint" xml:space="preserve">
+    <value>适用于 OneDrive 或类似服务的文件夹。禁用此项后，这些操作会归入应用扩展。</value>
+  </data>
+  <data name="SwitchMoveProperties" xml:space="preserve">
+    <value>将“属性”移到上下文菜单底部</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenu" xml:space="preserve">
+    <value>在上下文菜单中显示“自定义菜单”</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenuHint" xml:space="preserve">
+    <value>它会打开包含这些开关的 Windows 页面。</value>
+  </data>
+  <data name="InMainMenu" xml:space="preserve">
+    <value>在主菜单中</value>
+    <comment>Where the modern menu has a command.</comment>
+  </data>
+  <data name="UnderAppExtensions" xml:space="preserve">
+    <value>在“应用扩展”下</value>
+    <comment>Where the modern menu has a command. The submenu is one of Windows.</comment>
+  </data>
+  <data name="AppExtensions" xml:space="preserve">
+    <value>“应用扩展”</value>
+    <comment>The submenu of Windows, as the place of a command in a list.</comment>
+  </data>
+  <data name="NotShownNow" xml:space="preserve">
+    <value>目前不显示</value>
+    <comment>Of a command of the modern menu, in the place of UnderAppExtensions.</comment>
+  </data>
+  <data name="OnlyInClassicMenuNow" xml:space="preserve">
+    <value>目前仅在经典菜单中</value>
+    <comment>Of a command for both menus.</comment>
+  </data>
+  <data name="NotShownNowHint" xml:space="preserve">
+    <value>它已启用，但现代菜单目前不显示它：“应用扩展”子菜单已禁用。</value>
+  </data>
+  <data name="NotShownNowAdvice" xml:space="preserve">
+    <value>请将它放入主菜单，或启用“显示应用扩展子菜单”：设置 › 调整现代菜单。</value>
+    <comment>Follows after NotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="MovesWithItFormat" xml:space="preserve">
+    <value>该应用的其他命令会随它一起移动：{0}。</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OwnNotShownNowHint" xml:space="preserve">
+    <value>现代菜单目前不显示你的命令：“应用扩展”子菜单已禁用。</value>
+  </data>
+  <data name="OwnNotShownNowAdvice" xml:space="preserve">
+    <value>请将它们放入主菜单，或启用“显示应用扩展子菜单”：设置 › 调整现代菜单。</value>
+    <comment>Follows after OwnNotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="OwnEasilyMissedHint" xml:space="preserve">
+    <value>你的命令在“应用扩展”下容易被忽略。放在主菜单中，可以少单击一次。</value>
+  </data>
+  <data name="OwnMoveTogether" xml:space="preserve">
+    <value>你的所有命令会一起移动。</value>
+  </data>
+  <data name="PlaceTitle.Text" xml:space="preserve">
+    <value>在现代菜单中的位置</value>
+  </data>
+  <data name="PlaceBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>在现代菜单中的位置</value>
+  </data>
+  <data name="FieldLeadsTo" xml:space="preserve">
+    <value>指向</value>
+  </data>
+  <data name="FieldArguments" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="FieldFileOfMenu" xml:space="preserve">
+    <value>菜单文件</value>
+  </data>
+  <data name="ShowMenuFile" xml:space="preserve">
+    <value>显示菜单文件</value>
+    <comment>Shows the shortcut or the file that makes the item.</comment>
+  </data>
+  <data name="SendToBroughtBack" xml:space="preserve">
+    <value>已还原“发送到”的默认菜单项</value>
+  </data>
+  <data name="WinXBroughtBack" xml:space="preserve">
+    <value>已还原 Win+X 的默认菜单项</value>
+  </data>
+  <data name="DrivesHidden" xml:space="preserve">
+    <value>“发送到”中不再显示驱动器</value>
+  </data>
+  <data name="DrivesShown" xml:space="preserve">
+    <value>“发送到”中重新显示驱动器</value>
+  </data>
+  <data name="StoreHidden" xml:space="preserve">
+    <value>“打开方式”不再提供 Microsoft Store</value>
+  </data>
+  <data name="StoreOffered" xml:space="preserve">
+    <value>“打开方式”重新提供 Microsoft Store</value>
+  </data>
+  <data name="HideDrivesTitle" xml:space="preserve">
+    <value>要停止在“发送到”中显示驱动器吗？</value>
+  </data>
+  <data name="ShowDrivesTitle" xml:space="preserve">
+    <value>要在“发送到”中显示驱动器吗？</value>
+  </data>
+  <data name="HideStoreTitle" xml:space="preserve">
+    <value>要停止提供在 Microsoft Store 中查找的选项吗？</value>
+  </data>
+  <data name="OfferStoreTitle" xml:space="preserve">
+    <value>要提供在 Microsoft Store 中查找的选项吗？</value>
+  </data>
+  <data name="NewGroupAtTop" xml:space="preserve">
+    <value>顶部的新组</value>
+  </data>
+  <data name="ProgramIsThere" xml:space="preserve">
+    <value>该程序已在列表中</value>
+  </data>
+  <data name="DefaultsButton.Label" xml:space="preserve">
+    <value>还原默认项</value>
+  </data>
+  <data name="ShortcutNameBox.Header" xml:space="preserve">
+    <value>菜单中的名称</value>
+  </data>
+  <data name="ShortcutFileBox.Header" xml:space="preserve">
+    <value>指向</value>
+  </data>
+  <data name="ChooseFileButton.Content" xml:space="preserve">
+    <value>选择文件…</value>
+  </data>
+  <data name="ChooseFolderButton.Content" xml:space="preserve">
+    <value>选择文件夹…</value>
+  </data>
+  <data name="ShortcutArgumentsBox.Header" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="SendToArgumentsHint.Text" xml:space="preserve">
+    <value>Windows 会将文件的路径放在这些参数之后。</value>
+  </data>
+  <data name="ShortcutIconBox.Header" xml:space="preserve">
+    <value>图标</value>
+  </data>
+  <data name="ShortcutIconBox.PlaceholderText" xml:space="preserve">
+    <value>文件的图标</value>
+  </data>
+  <data name="ShortcutAdministratorBox.Content" xml:space="preserve">
+    <value>以管理员身份运行</value>
+  </data>
+  <data name="ShortcutAdministratorHint.Text" xml:space="preserve">
+    <value>Windows 每次都会请求许可。</value>
+  </data>
+  <data name="SendToBatchFileHint.Text" xml:space="preserve">
+    <value>通过“发送到”时，名称由 Windows 自己传递。如果路径中有 &amp; 而没有空格，.bat 或 .cmd 文件收到路径后，名称的一部分会被当作命令运行。以管理员身份运行时，即使有空格也会这样。如果你在菜单中创建自己的命令，并将该文件本身作为它的程序，则每个名称都会完整传递。</value>
+  </data>
+  <data name="WinXGroupBox.Header" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="ProblemFolderUnreadableFormat" xml:space="preserve">
+    <value>无法读取存放菜单项的某个文件夹。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="ProgramIsThereHintFormat" xml:space="preserve">
+    <value>它已注册为 {0}。如果它已禁用，请启用它。</value>
+  </data>
+  <data name="AsAdministrator" xml:space="preserve">
+    <value>以管理员身份</value>
+  </data>
+  <data name="FactRights" xml:space="preserve">
+    <value>权限</value>
+  </data>
+  <data name="RunsAsAdministrator" xml:space="preserve">
+    <value>以管理员身份运行。Windows 每次都会请求许可。</value>
+  </data>
+  <data name="OneThing" xml:space="preserve">
+    <value>单个文件或文件夹</value>
+  </data>
+  <data name="OneThingHint" xml:space="preserve">
+    <value>单个文件、文件夹或驱动器的右键菜单中的全部内容，以及它们的来源</value>
+  </data>
+  <data name="DropTitle" xml:space="preserve">
+    <value>将文件、文件夹或驱动器拖放到此处</value>
+  </data>
+  <data name="DropHint" xml:space="preserve">
+    <value>无论当前打开哪个页面，都可以拖放到此窗口的任意位置。</value>
+  </data>
+  <data name="DropCaption" xml:space="preserve">
+    <value>显示它的菜单</value>
+  </data>
+  <data name="DropText.Text" xml:space="preserve">
+    <value>松开即可查看它的右键菜单中的内容</value>
+  </data>
+  <data name="ChooseThingButton.Label" xml:space="preserve">
+    <value>浏览</value>
+  </data>
+  <data name="ChooseThingButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>选择要显示其菜单的对象</value>
+  </data>
+  <data name="ChooseFileItem.Text" xml:space="preserve">
+    <value>文件…</value>
+  </data>
+  <data name="ChooseFolderItem.Text" xml:space="preserve">
+    <value>文件夹或驱动器…</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>选择文件…</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>选择文件夹或驱动器…</value>
+  </data>
+  <data name="FromProgram" xml:space="preserve">
+    <value>打开它的程序</value>
+  </data>
+  <data name="OnlyWithShift" xml:space="preserve">
+    <value>仅在按住 Shift 时</value>
+  </data>
+  <data name="PrintableFiles" xml:space="preserve">
+    <value>可以打印的文件</value>
+    <comment>Stands among kinds of files, such as TypeImage.</comment>
+  </data>
+  <data name="OnlyIfConditionHolds" xml:space="preserve">
+    <value>仅在满足其条件时</value>
+  </data>
+  <data name="ShownByAnother" xml:space="preserve">
+    <value>改为显示另一个同名的命令</value>
+  </data>
+  <data name="OfTarget" xml:space="preserve">
+    <value>快捷方式指向的内容</value>
+  </data>
+  <data name="OfTargetHint" xml:space="preserve">
+    <value>Windows 会将这些命令添加到快捷方式的菜单中</value>
+  </data>
+  <data name="ThingDecides" xml:space="preserve">
+    <value>扩展和应用会用自己的代码决定是否针对它显示，以及菜单项的文本是什么，因此其中一些可能不会出现。Windows 自己放入每个菜单的内容（例如“剪切”、“复制”和“删除”）无法禁用，也不会列出。</value>
+  </data>
+  <data name="ThingGuessed" xml:space="preserve">
+    <value>磁盘或服务器没有及时响应，因此此处仅根据名称判断。刷新即可再次询问。</value>
+  </data>
+  <data name="ThingIsDesktop" xml:space="preserve">
+    <value>这是该文件夹的菜单。桌面空白处有它自己的菜单：请参阅“桌面”。</value>
+  </data>
+  <data name="ThingLeadsToFormat" xml:space="preserve">
+    <value>该快捷方式指向 {0}</value>
+  </data>
+  <data name="ThingLeadsToGoneFormat" xml:space="preserve">
+    <value>该快捷方式指向 {0}，但找不到它。其命令根据名称判断。</value>
+  </data>
+  <data name="NothingAt" xml:space="preserve">
+    <value>那里没有任何内容</value>
+  </data>
+  <data name="NothingDropped" xml:space="preserve">
+    <value>它在磁盘上没有对应的位置</value>
+  </data>
+  <data name="NothingDroppedHint" xml:space="preserve">
+    <value>本应用显示文件、文件夹和驱动器的菜单。“此电脑”、“回收站”和库有各自的页面。</value>
+  </data>
+  <data name="FirstOfSeveralFormat" xml:space="preserve">
+    <value>这是 {0} 的菜单</value>
+  </data>
+  <data name="FirstOfSeveralHint" xml:space="preserve">
+    <value>你拖放了多个对象。选择多个对象时，Windows 会显示你单击的那个对象的菜单，其中不含只能处理单个对象的命令。</value>
+  </data>
+  <data name="LookingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正在查找</value>
+  </data>
+  <data name="Copies" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="CopiesTitle.Text" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="CopiesHint.Text" xml:space="preserve">
+    <value>将菜单中的全部内容保存在一个文件中，并在这台电脑或另一台电脑上还原</value>
+  </data>
+  <data name="MakeCopyTitle.Text" xml:space="preserve">
+    <value>创建备份</value>
+  </data>
+  <data name="MakeCopyHint.Text" xml:space="preserve">
+    <value>所有菜单中的菜单项（无论已启用还是已禁用），以及你自己的命令、“新建”、“发送到”、Win+X、“打开方式”和 7-Zip 等应用的条目。其中不包含程序本身，也不包含你的文件由哪个程序打开的设置。</value>
+  </data>
+  <data name="MakeCopyButton.Content" xml:space="preserve">
+    <value>创建备份…</value>
+  </data>
+  <data name="CompareCopyTitle.Text" xml:space="preserve">
+    <value>与备份比较</value>
+  </data>
+  <data name="CompareCopyHint.Text" xml:space="preserve">
+    <value>查看现在有哪些不同，并还原你选择的内容</value>
+  </data>
+  <data name="OpenCopyButton.Content" xml:space="preserve">
+    <value>打开备份…</value>
+  </data>
+  <data name="OpenOtherButton.Content" xml:space="preserve">
+    <value>打开其他备份…</value>
+  </data>
+  <data name="CloseCopyButton.Content" xml:space="preserve">
+    <value>关闭备份</value>
+  </data>
+  <data name="CopyFileKind" xml:space="preserve">
+    <value>菜单备份</value>
+  </data>
+  <data name="CopyFileNameFormat" xml:space="preserve">
+    <value>菜单 {0}</value>
+    <comment>The name of a file. {0} is a date.</comment>
+  </data>
+  <data name="CopyMade" xml:space="preserve">
+    <value>备份已创建</value>
+  </data>
+  <data name="CopyMadeHintFormat" xml:space="preserve">
+    <value>{0} 个菜单项，保存在 {1} 中</value>
+    <comment>{1} is a file. The forms go by {0}.</comment>
+  </data>
+  <data name="CopyLeftOutFormat" xml:space="preserve">
+    <value>以下内容无法完整读取，因此未包含在内：{0}</value>
+  </data>
+  <data name="CopyNotMade" xml:space="preserve">
+    <value>未创建备份</value>
+  </data>
+  <data name="CopyNotOpened" xml:space="preserve">
+    <value>未能打开备份</value>
+  </data>
+  <data name="CopyNotRestored" xml:space="preserve">
+    <value>未还原任何内容</value>
+  </data>
+  <data name="CopyIsNone" xml:space="preserve">
+    <value>此文件不是由本应用创建的菜单备份。</value>
+  </data>
+  <data name="CopyIsNewer" xml:space="preserve">
+    <value>此备份由本应用的较新版本创建。请更新本应用以打开它。</value>
+  </data>
+  <data name="CopyIsTooLarge" xml:space="preserve">
+    <value>此文件过大，不可能是菜单备份。</value>
+  </data>
+  <data name="CopyIsDamaged" xml:space="preserve">
+    <value>此文件已损坏：其中一部分缺失或不正确。</value>
+  </data>
+  <data name="CopyIsForeign" xml:space="preserve">
+    <value>此文件指定了不属于任何菜单的注册表项或文件，因此不会使用其中的任何内容。</value>
+  </data>
+  <data name="ReadingMenus" xml:space="preserve">
+    <value>正在读取所有菜单…</value>
+  </data>
+  <data name="ComparingMenus" xml:space="preserve">
+    <value>正在比较…</value>
+  </data>
+  <data name="CopyDetailsFormat" xml:space="preserve">
+    <value>{0} · 由版本 {1} 创建 · {2} 个菜单项与备份中相同</value>
+    <comment>{0} is the version of Windows, {1} that of the app. The forms go by {2}.</comment>
+  </data>
+  <data name="CommandsDetailsFormat" xml:space="preserve">
+    <value>{0} · 由版本 {1} 创建</value>
+    <comment>{0} is the version of Windows, {1} that of the app.</comment>
+  </data>
+  <data name="ForeignCopyBar.Title" xml:space="preserve">
+    <value>此备份不是你在这台电脑上创建的</value>
+  </data>
+  <data name="ForeignCopyBar.Message" xml:space="preserve">
+    <value>它可能包含他人的命令。选择每个菜单项之前，请先查看它启动的内容：没有为你预先选择任何菜单项。</value>
+  </data>
+  <data name="SinceTurnedOff" xml:space="preserve">
+    <value>备份后被禁用</value>
+    <comment>The head of a list: these were turned off since the copy was made. So it is with the other texts that begin with Since.</comment>
+  </data>
+  <data name="SinceTurnedOffHint" xml:space="preserve">
+    <value>还原会重新启用它们</value>
+  </data>
+  <data name="SinceTurnedOn" xml:space="preserve">
+    <value>备份后被启用</value>
+  </data>
+  <data name="SinceTurnedOnHint" xml:space="preserve">
+    <value>还原会重新禁用它们</value>
+  </data>
+  <data name="SinceChanged" xml:space="preserve">
+    <value>备份后被更改</value>
+  </data>
+  <data name="SinceChangedHint" xml:space="preserve">
+    <value>还原会恢复它们原来的内容</value>
+  </data>
+  <data name="SinceGone" xml:space="preserve">
+    <value>备份后消失</value>
+  </data>
+  <data name="SinceGoneHint" xml:space="preserve">
+    <value>还原会将它们放回</value>
+  </data>
+  <data name="SinceNotHere" xml:space="preserve">
+    <value>它们的应用不在这台电脑上</value>
+  </data>
+  <data name="SinceNotHereHint" xml:space="preserve">
+    <value>即使放回，没有该应用也不起作用</value>
+  </data>
+  <data name="SinceNoSuchSwitch" xml:space="preserve">
+    <value>无法在这台电脑上更改</value>
+  </data>
+  <data name="SinceNoSuchSwitchHint" xml:space="preserve">
+    <value>此处的 Windows 还没有这种菜单，或者只允许在它自己的设置中更改</value>
+  </data>
+  <data name="SinceNew" xml:space="preserve">
+    <value>备份后新增</value>
+  </data>
+  <data name="SinceNewHint" xml:space="preserve">
+    <value>不在备份中。请选择要禁用的菜单项；不会删除任何内容</value>
+  </data>
+  <data name="PickAllButton.Content" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="PickNoneButton.Content" xml:space="preserve">
+    <value>全不选</value>
+  </data>
+  <data name="PickedCountFormat" xml:space="preserve">
+    <value>已选 {0}/{1}</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="ShowOneByOneFormat" xml:space="preserve">
+    <value>逐项显示“{0}”</value>
+    <comment>A button of a line that stands for the same item in many places: each of these gets a line of its own. {0} is the item.</comment>
+  </data>
+  <data name="ShowInOneLineFormat" xml:space="preserve">
+    <value>将“{0}”显示为一行</value>
+    <comment>The way back from ShowOneByOneFormat.</comment>
+  </data>
+  <data name="PickBarRoot.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>对所选菜单项执行的操作</value>
+  </data>
+  <data name="PickAllBox.Content" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="PickTurnOnButton.Label" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="PickTurnOffButton.Label" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
+    <value>为所有用户禁用</value>
+  </data>
+  <data name="PickDeleteButton.Label" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="PickEndButton.Label" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="RestoreButton.Content" xml:space="preserve">
+    <value>还原…</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="RestoreTitleFormat" xml:space="preserve">
+    <value>要还原所选内容（{0}）吗？</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="RestoredFormat" xml:space="preserve">
+    <value>已从备份（{1}）还原：{0}</value>
+    <comment>{0} is how many there are, {1} a computer, or MyCommands, and a time.</comment>
+  </data>
+  <data name="PutIntoSubmenuFormat" xml:space="preserve">
+    <value>{0} 的条目已放入子菜单</value>
+  </data>
+  <data name="TakenOutOfSubmenuFormat" xml:space="preserve">
+    <value>{0} 的条目已不在子菜单中</value>
+  </data>
+  <data name="SwitchedOnFormat" xml:space="preserve">
+    <value>已启用：“{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="SwitchedOffFormat" xml:space="preserve">
+    <value>已禁用：“{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="PutIntoMainMenuFormat" xml:space="preserve">
+    <value>“{0}”在主菜单中</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="PutUnderExtensionsFormat" xml:space="preserve">
+    <value>“{0}”在“应用扩展”下</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="OwnPutIntoMainMenu" xml:space="preserve">
+    <value>你的命令在主菜单中</value>
+  </data>
+  <data name="OwnGoIntoMainMenu" xml:space="preserve">
+    <value>等 Windows 有了“应用扩展”子菜单，你的命令就会进入主菜单</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as Windows has no such submenu.</comment>
+  </data>
+  <data name="OwnToBeInMainMenu" xml:space="preserve">
+    <value>你的命令会进入主菜单</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as they are not let in, though Windows has such a submenu.</comment>
+  </data>
+  <data name="OwnTakenOutOfMainMenu" xml:space="preserve">
+    <value>你的命令已不在主菜单中</value>
+  </data>
+  <data name="OwnGoIntoMainMenuNoMore" xml:space="preserve">
+    <value>你的命令不会进入主菜单</value>
+    <comment>In the place of OwnTakenOutOfMainMenu as long as Windows has no submenu “App extensions”.</comment>
+  </data>
+  <data name="NothingDifferentTitle.Text" xml:space="preserve">
+    <value>没有不同之处</value>
+  </data>
+  <data name="NothingDifferentText.Text" xml:space="preserve">
+    <value>菜单中的全部内容都与此备份中相同。</value>
+  </data>
+  <data name="StartsTitle" xml:space="preserve">
+    <value>以下内容来自备份，从现在起可以运行</value>
+  </data>
+  <data name="StartsCommandFormat" xml:space="preserve">
+    <value>启动 {0}</value>
+  </data>
+  <data name="StartsAsAdministratorFormat" xml:space="preserve">
+    <value>以管理员身份启动：{0}</value>
+  </data>
+  <data name="StartsHiddenFormat" xml:space="preserve">
+    <value>不显示窗口。{0}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsInFolderFormat" xml:space="preserve">
+    <value>{0} · 在文件夹 {1} 中</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsClassFormat" xml:space="preserve">
+    <value>运行类 {0} 的代码</value>
+  </data>
+  <data name="StartsFileFormat" xml:space="preserve">
+    <value>本身是“发送到”中的文件：{0}</value>
+  </data>
+  <data name="MoreStepsFormat" xml:space="preserve">
+    <value>更多更改：{0}</value>
+  </data>
+  <data name="MoreStepsHint" xml:space="preserve">
+    <value>之后，历史记录中会列出全部更改。</value>
+  </data>
+  <data name="CopiedFirstMenu" xml:space="preserve">
+    <value>首先打开的菜单</value>
+  </data>
+  <data name="CopiedOrder" xml:space="preserve">
+    <value>“新建”的顺序</value>
+  </data>
+  <data name="CopiedOwnMenu" xml:space="preserve">
+    <value>你在现代菜单中的子菜单</value>
+  </data>
+  <data name="CopiedOwnMenuHint" xml:space="preserve">
+    <value>它的名称和图标</value>
+  </data>
+  <data name="CopiedClassFormat" xml:space="preserve">
+    <value>被阻止的类 {0}</value>
+  </data>
+  <data name="WasInCopyFormat" xml:space="preserve">
+    <value>在备份中：{0}</value>
+    <comment>{0} is StateOn, StateOff, ModernMenu, ClassicMenu, OrderWasKept, OrderWasNotKept or EntriesCountFormat.</comment>
+  </data>
+  <data name="ClassNamedFormat" xml:space="preserve">
+    <value>类 {0}</value>
+    <comment>{0} is the id of a class that stands behind nothing here.</comment>
+  </data>
+  <data name="NameInCopyFormat" xml:space="preserve">
+    <value>备份中的名称：{0}</value>
+    <comment>{0} is what a copy calls something that has another name here, or none. The copy may be from anybody.</comment>
+  </data>
+  <data name="InSubmenuFormat" xml:space="preserve">
+    <value>在子菜单中：{0}</value>
+    <comment>{0} is the submenu that has the command among its entries, or several of them.</comment>
+  </data>
+  <data name="OrderWasKept" xml:space="preserve">
+    <value>保持你设置的顺序</value>
+  </data>
+  <data name="OrderWasNotKept" xml:space="preserve">
+    <value>由 Windows 决定</value>
+  </data>
+  <data name="CannotPutBack" xml:space="preserve">
+    <value>它只能随它的应用一起出现</value>
+    <comment>Why something cannot be restored.</comment>
+  </data>
+  <data name="CannotWriteThere" xml:space="preserve">
+    <value>本应用不会向它所属的位置写入内容</value>
+  </data>
+  <data name="CannotKeepOrderYet" xml:space="preserve">
+    <value>请先在文件资源管理器中打开一次“新建”，然后才能还原顺序</value>
+  </data>
+  <data name="IsOffAlready" xml:space="preserve">
+    <value>已经是禁用状态</value>
+  </data>
+  <data name="CopyFromFormat" xml:space="preserve">
+    <value>{0} 的备份，{1}</value>
+    <comment>{0} is a computer, {1} a time.</comment>
+  </data>
+  <data name="PickList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>不同之处</value>
+  </data>
+  <data name="WorkingRing.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正在处理</value>
+    <comment>A screen reader says it of the ring that turns.</comment>
+  </data>
+  <data name="UpdatesTitle.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdatesHint.Text" xml:space="preserve">
+    <value>本应用会向 GitHub 查询自己的最新版本，并打开该版本的页面。它不会发送任何有关你或这台电脑的信息，也不会下载任何内容。</value>
+  </data>
+  <data name="UpdateBox.Content" xml:space="preserve">
+    <value>每次启动应用时检查</value>
+  </data>
+  <data name="AboutHint.Text" xml:space="preserve">
+    <value>© 2026 Qyperion。依据 MIT 许可证免费提供。</value>
+  </data>
+  <data name="PageLink.Content" xml:space="preserve">
+    <value>GitHub 上的项目</value>
+  </data>
+  <data name="LicenseLink.Content" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="NoticesLink.Content" xml:space="preserve">
+    <value>本应用所用他人作品的许可证</value>
+  </data>
+  <data name="UpdateAsking" xml:space="preserve">
+    <value>正在查询最新版本…</value>
+  </data>
+  <data name="UpdateNotAsked" xml:space="preserve">
+    <value>应用启动后尚未检查</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>这是最新版本</value>
+  </data>
+  <data name="UpdateNoRelease" xml:space="preserve">
+    <value>尚未发布任何版本</value>
+  </data>
+  <data name="UpdateUnknown" xml:space="preserve">
+    <value>GitHub 没有响应。请稍后重试，或查看项目页面。</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>立即检查</value>
+  </data>
+  <data name="OpenReleasePage" xml:space="preserve">
+    <value>打开该版本的页面</value>
+  </data>
+  <data name="NewerVersionHint" xml:space="preserve">
+    <value>该版本的页面介绍了新增内容，并提供相关文件。</value>
+  </data>
+  <data name="NewerVersionFormat" xml:space="preserve">
+    <value>版本 {0} 已发布</value>
+  </data>
+  <data name="AboutVersionFormat" xml:space="preserve">
+    <value>WinContextMenuEditor {0}</value>
+  </data>
+  <data name="RemovalReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正在读取菜单</value>
+  </data>
+  <data name="RemovalScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>要清除的内容</value>
+  </data>
+  <data name="RemovalHint.Text" xml:space="preserve">
+    <value>你的命令会从菜单中消失，更改的历史记录、本应用记住的菜单内容、设置、用于现代菜单的程序包以及通知区域中的图标都会被删除。没有历史记录，就无法再撤消任何更改。你在菜单中禁用或删除的内容会保持原样：如果想恢复，请先在“历史记录”中撤消。“发送到”和 Win⁠+⁠X 中的快捷方式也会保留。你在防火墙中阻止的程序仍会被阻止：请先使用“取消阻止”。</value>
+  </data>
+  <data name="RemovalCardTitle.Text" xml:space="preserve">
+    <value>清除本应用保存的内容</value>
+  </data>
+  <data name="RemovalCardHint.Text" xml:space="preserve">
+    <value>菜单中你自己的命令、更改的历史记录、设置、用于现代菜单的程序包以及通知区域中的图标；适合在不再使用本应用或想重新开始时使用</value>
+  </data>
+  <data name="RemovalButton.Content" xml:space="preserve">
+    <value>清除…</value>
+  </data>
+  <data name="UninstallTitle.Text" xml:space="preserve">
+    <value>要卸载 WinContextMenuEditor 吗？</value>
+  </data>
+  <data name="UninstallHint.Text" xml:space="preserve">
+    <value>这会删除本应用，并从你的账户中删除它用于现代菜单的程序包以及通知区域中的图标。经典菜单中你自己的命令没有本应用也能继续使用；现代菜单中的命令则要重新安装本应用后才会恢复。</value>
+  </data>
+  <data name="UninstallKeepsHint.Text" xml:space="preserve">
+    <value>你在菜单中禁用或删除的内容会保持原样。这台电脑的其他用户在其账户中保存的内容也会保留。</value>
+  </data>
+  <data name="UninstallDataBox.Content" xml:space="preserve">
+    <value>同时清除我的命令、历史记录和设置</value>
+  </data>
+  <data name="UninstallDataHint.Text" xml:space="preserve">
+    <value>没有历史记录，就无法再撤消本应用所做的任何更改。如果想恢复菜单中的任何内容，请先在本应用中撤消。你在防火墙中阻止的程序仍会被阻止：请先使用“取消阻止”。</value>
+  </data>
+  <data name="UninstallButton.Content" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="RemovalTitle" xml:space="preserve">
+    <value>要清除本应用保存的全部内容吗？</value>
+  </data>
+  <data name="RemoveData" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="DataRemoved" xml:space="preserve">
+    <value>已清除本应用保存的内容</value>
+  </data>
+  <data name="DataRemovedInstalled" xml:space="preserve">
+    <value>若要同时删除本应用，请在 Windows 设置的“应用”中卸载它。</value>
+  </data>
+  <data name="DataRemovedPortable" xml:space="preserve">
+    <value>若要同时删除本应用，请关闭它，然后删除它的文件夹。</value>
+  </data>
+  <data name="DataStays" xml:space="preserve">
+    <value>你的命令、历史记录和设置会保留</value>
+  </data>
+  <data name="DataStaysHint" xml:space="preserve">
+    <value>本应用正以管理员权限运行，在这种情况下，它不会删除你账户中的任何内容。若要同时清除这些内容，请不使用管理员权限启动本应用。</value>
+  </data>
+  <data name="DataStaysAtUninstallHint" xml:space="preserve">
+    <value>本应用是以管理员权限启动的，在这种情况下，它不会删除你账户中的任何内容。若要同时清除这些内容，请按“取消”，打开本应用并转到“设置 › 清除本应用保存的内容”。然后再卸载本应用。</value>
+    <comment>Follows after DataStays. It names CancelButton, RemovalCardTitle and SettingsTitle.</comment>
+  </data>
+  <data name="NothingInMenus" xml:space="preserve">
+    <value>菜单中没有你的命令。</value>
+  </data>
+  <data name="OtherWindowIsOpen" xml:space="preserve">
+    <value>本应用仍在另一个窗口中打开。请先关闭它。</value>
+  </data>
+  <data name="AppStays" xml:space="preserve">
+    <value>本应用仍在这台电脑上</value>
+  </data>
+  <data name="AppStaysHint" xml:space="preserve">
+    <value>卸载程序没有启动：它需要管理员权限。请按“卸载”重试。</value>
+  </data>
+  <data name="HelperUnprotected" xml:space="preserve">
+    <value>没有管理员权限的程序也可以向本应用所在的文件夹写入内容。其中某个程序可能已用自己的文件替换了 Windows 询问你的那个文件。如果本应用是用安装程序安装的，就没有这种风险。</value>
+  </data>
+  <data name="RemoveForAllUsersFormat" xml:space="preserve">
+    <value>包括为这台电脑的所有用户创建的命令：{0}。这需要管理员权限。</value>
+  </data>
+  <data name="RemovedFromMenusFormat" xml:space="preserve">
+    <value>将从菜单中删除：{0}</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>新菜单项</value>
+  </data>
+  <data name="NewsHint" xml:space="preserve">
+    <value>其他程序添加到菜单中或重新启用的内容。在你查看之前，它们会一直列在这里。</value>
+  </data>
+  <data name="NothingNew" xml:space="preserve">
+    <value>没有新内容</value>
+  </data>
+  <data name="NothingNewHint" xml:space="preserve">
+    <value>本应用每次启动时，都会将菜单与你上次看到的内容进行比较。其他程序添加的内容随后会列在这里。</value>
+  </data>
+  <data name="NothingNewIgnoredHint" xml:space="preserve">
+    <value>本应用启动时不会查找新菜单项。你可以在“设置”中启用此功能。</value>
+  </data>
+  <data name="ShowNews" xml:space="preserve">
+    <value>显示</value>
+    <comment>A button: shows the new items.</comment>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨天</value>
+    <comment>Stands in NewsSinceFormat and in DayAndTimeFormat.</comment>
+  </data>
+  <data name="ItemOnAgainFormat" xml:space="preserve">
+    <value>“{0}”已被重新启用</value>
+  </data>
+  <data name="ItemsOnAgainFormat" xml:space="preserve">
+    <value>{0} 个菜单项已被重新启用</value>
+  </data>
+  <data name="NewItemFormat" xml:space="preserve">
+    <value>菜单中新增了“{0}”</value>
+  </data>
+  <data name="NewItemsFormat" xml:space="preserve">
+    <value>菜单中新增了 {0} 个菜单项</value>
+  </data>
+  <data name="AppAddedItemFormat" xml:space="preserve">
+    <value>{0} 添加了“{1}”</value>
+    <comment>{0} is an app, {1} an item. The name of an app may be of any gender.</comment>
+  </data>
+  <data name="AppAddedItemsFormat" xml:space="preserve">
+    <value>{0} 添加了 {1} 个菜单项</value>
+    <comment>{0} is an app, whose name may be of any gender. The forms go by {1}.</comment>
+  </data>
+  <data name="TwoAppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} 和 {1} 添加了 {2} 个菜单项</value>
+    <comment>{0} and {1} are apps. The forms go by {2}.</comment>
+  </data>
+  <data name="AppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} 和其他 {1} 个应用添加了 {2} 个菜单项</value>
+    <comment>{0} is an app, {1} how many more there are, at least 2. The forms go by {2}.</comment>
+  </data>
+  <data name="NewsSinceFormat" xml:space="preserve">
+    <value>{0}（上次检查：{1}）</value>
+    <comment>{0} is a text such as AppAddedItemsFormat. {1} is when the app had looked before: “14:05”, “yesterday”, “Monday” or “24.12.2026”. It cannot be put into another case.</comment>
+  </data>
+  <data name="NamesAndMoreFormat" xml:space="preserve">
+    <value>{0}，以及其他 {1} 个</value>
+    <comment>{0} are names, {1} is how many more there are.</comment>
+  </data>
+  <data name="OnAgainSinceFormat" xml:space="preserve">
+    <value>被其他程序启用，发现时间：{0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="FirstSeenFormat" xml:space="preserve">
+    <value>首次发现：{0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="DayAndTimeFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+    <comment>{0} is Yesterday or a day of the week, {1} a time.</comment>
+  </data>
+  <data name="NewsCountFormat" xml:space="preserve">
+    <value>尚未查看的新菜单项：{0}</value>
+  </data>
+  <data name="NewItemsTitle.Text" xml:space="preserve">
+    <value>新菜单项</value>
+  </data>
+  <data name="NewItemsHint.Text" xml:space="preserve">
+    <value>本应用会记住菜单中原有的内容，并告诉你其他程序此后添加了什么。这些信息只保留在这台电脑上。</value>
+  </data>
+  <data name="NewsBox.Content" xml:space="preserve">
+    <value>每次启动应用时查找</value>
+  </data>
+  <data name="OpenApp" xml:space="preserve">
+    <value>打开</value>
+    <comment>In the menu of the icon in the notification area: opens the window.</comment>
+  </data>
+  <data name="PauseWatching" xml:space="preserve">
+    <value>暂停</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="QuitIcon" xml:space="preserve">
+    <value>退出</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="IconPaused" xml:space="preserve">
+    <value>WinContextMenuEditor 已暂停</value>
+  </data>
+  <data name="WatchIconBox.Content" xml:space="preserve">
+    <value>立即告诉我，并在通知区域显示图标</value>
+  </data>
+  <data name="WatchIconHint.Text" xml:space="preserve">
+    <value>它会在你登录时启动，并等待菜单发生变化。对于可以仅为你禁用的菜单项，通知中会有相应的按钮。</value>
+  </data>
+  <data name="NotStartedHint.Text" xml:space="preserve">
+    <value>Windows 不会在你登录时启动它：它在“启动”设置页面中已被禁用。</value>
+  </data>
+  <data name="StartupSettingsLink.Content" xml:space="preserve">
+    <value>打开 Windows 设置</value>
+  </data>
+  <data name="LeaveItOn" xml:space="preserve">
+    <value>保持启用</value>
+  </data>
+  <data name="LeaveThemOn" xml:space="preserve">
+    <value>保持启用</value>
+  </data>
+  <data name="NewsTurnedOffFormat" xml:space="preserve">
+    <value>{0} · 已为你禁用</value>
+    <comment>{0} is a text such as AppAddedItemsFormat.</comment>
+  </data>
+  <data name="SomeTurnedOffFormat" xml:space="preserve">
+    <value>{0} · 已为你禁用：{1}</value>
+    <comment>{0} are the names of all new items, {1} of those that are off.</comment>
+  </data>
+  <data name="EntriesTitleFormat" xml:space="preserve">
+    <value>{0} 的条目</value>
+    <comment>{0} is an app such as 7-Zip.</comment>
+  </data>
+  <data name="EntriesHintFormat" xml:space="preserve">
+    <value>选择 {0} 要添加的内容。这会更改 {0} 自己的设置，仅对你生效。在它的“{1}”中也能找到同样的设置。</value>
+    <comment>{0} is an app such as 7-Zip, {1} where its own settings are, in English.</comment>
+  </data>
+  <data name="EntriesCountFormat" xml:space="preserve">
+    <value>已启用 {0} 个，共 {1} 个</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="EntriesInSubmenu" xml:space="preserve">
+    <value>放入子菜单</value>
+  </data>
+  <data name="EntriesSubmenuHintFormat" xml:space="preserve">
+    <value>{1} 将它称为“{0}”。</value>
+    <comment>{0} is what the app calls the setting, in English, {1} the app.</comment>
+  </data>
+  <data name="EntriesOneCommandFormat" xml:space="preserve">
+    <value>不启用此项时，{0} 在现代菜单中只有一个命令。该命令要在 {0} 中选择，下面的开关对它不起作用。</value>
+  </data>
+  <data name="EntryGoneFormat" xml:space="preserve">
+    <value>{0} 已没有此设置，或者无法读取其中的内容。</value>
+  </data>
+  <data name="TurnOffNewBox.Content" xml:space="preserve">
+    <value>在我允许之前禁用新菜单项</value>
+  </data>
+  <data name="TurnOffNewHint.Text" xml:space="preserve">
+    <value>仅对你生效：其他用户仍可使用它们。它不会处理打包应用的菜单项、“发送到”和 Win⁠+⁠X 中的文件、“打开方式”中的程序，以及任何需要管理员权限的内容。它无法区分更改来自程序还是你自己：你用其他编辑器添加的内容也会被禁用。</value>
+  </data>
+  <data name="LookTitle.Text" xml:space="preserve">
+    <value>它添加的内容</value>
+  </data>
+  <data name="LookAsk" xml:space="preserve">
+    <value>查看它添加的内容</value>
+  </data>
+  <data name="LookAskAgain" xml:space="preserve">
+    <value>再次询问</value>
+  </data>
+  <data name="LookAsking.Text" xml:space="preserve">
+    <value>正在询问…</value>
+  </data>
+  <data name="LookHintFormat" xml:space="preserve">
+    <value>只有它自己的代码才知道。本应用会单独运行该代码，并就以下对象询问它：{0}。不会启动或更改任何内容。</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookForFormat" xml:space="preserve">
+    <value>询问的对象：{0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookNothingFormat" xml:space="preserve">
+    <value>对于以下对象，它不添加任何内容：{0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>一个小型文本文件</value>
+    <comment>The texts that begin with Sample stand at the end of LookHintFormat, LookForFormat and LookNothingFormat.</comment>
+  </data>
+  <data name="SampleFileFormat" xml:space="preserve">
+    <value>一个小型 {0} 文件</value>
+  </data>
+  <data name="SampleWithoutExtension" xml:space="preserve">
+    <value>一个没有扩展名的小型文件</value>
+  </data>
+  <data name="SampleShortcut" xml:space="preserve">
+    <value>一个指向小型文本文件的快捷方式</value>
+  </data>
+  <data name="SampleProgram" xml:space="preserve">
+    <value>本应用的程序</value>
+  </data>
+  <data name="SampleFolder" xml:space="preserve">
+    <value>一个空文件夹</value>
+  </data>
+  <data name="SampleSpace" xml:space="preserve">
+    <value>文件夹中的空白处</value>
+  </data>
+  <data name="SampleDesktop" xml:space="preserve">
+    <value>桌面空白处</value>
+  </data>
+  <data name="SampleDriveFormat" xml:space="preserve">
+    <value>驱动器 {0}</value>
+  </data>
+  <data name="SampleLibrary" xml:space="preserve">
+    <value>你的一个库</value>
+  </data>
+  <data name="SampleLibrarySpace" xml:space="preserve">
+    <value>你的一个库中的空白处</value>
+  </data>
+  <data name="LookCrashed" xml:space="preserve">
+    <value>询问时它崩溃了，因此菜单中不会有它的内容。这种情况可能偶尔发生，也可能每次都发生。</value>
+  </data>
+  <data name="LookCrashedInExplorer" xml:space="preserve">
+    <value>询问时它崩溃了。在它启用期间，文件资源管理器也会运行它的代码，因此如果窗口和任务栏短暂消失，原因可能就在这里。</value>
+  </data>
+  <data name="LookTimedOutFormat" xml:space="preserve">
+    <value>它在 {0} 秒内没有响应，已被结束。在它启用期间，菜单会为它等待这么久，甚至更久。</value>
+    <comment>{0} is always 10.</comment>
+  </data>
+  <data name="LookNotLoadedFormat" xml:space="preserve">
+    <value>Windows 无法加载它，因此它不添加任何内容。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="LookNothingThere" xml:space="preserve">
+    <value>要询问的对象已不存在。</value>
+  </data>
+  <data name="LookTimeFormat" xml:space="preserve">
+    <value>菜单每次要为它等待 {0}；首次需要加载它时，要等待 {1}。</value>
+    <comment>{0} and {1} are such as “12 ms”, “1.5 s” or UnderAMillisecond, here and in the texts after this one.</comment>
+  </data>
+  <data name="LookTimeAlwaysFormat" xml:space="preserve">
+    <value>菜单要为它等待 {0}。</value>
+  </data>
+  <data name="LookTimeOfCommandFormat" xml:space="preserve">
+    <value>它已在运行时，菜单要为它等待 {0}；需要由 Windows 启动它时，要等待 {1}，而且每次闲置一段时间后都会如此。</value>
+  </data>
+  <data name="LookTimeOffFormat" xml:space="preserve">
+    <value>它已禁用，因此目前没有菜单等待它。询问时，它用了 {0}；首次需要加载时，用了 {1}。</value>
+  </data>
+  <data name="LookTimeAlwaysOffFormat" xml:space="preserve">
+    <value>它已禁用，因此目前没有菜单等待它。询问时，它用了 {0}。</value>
+  </data>
+  <data name="LookLineDrawn" xml:space="preserve">
+    <value>一个没有文本的菜单项：它自行绘制</value>
+  </data>
+  <data name="LookLineOpensFormat" xml:space="preserve">
+    <value>{0}，子菜单</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLineGrayFormat" xml:space="preserve">
+    <value>{0}，目前无法选择</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLinesLeftOutFormat" xml:space="preserve">
+    <value>以及另外 {0} 个</value>
+  </data>
+  <data name="UnderAMillisecond" xml:space="preserve">
+    <value>&lt;1 毫秒</value>
+  </data>
+  <data name="MillisecondsFormat" xml:space="preserve">
+    <value>{0} 毫秒</value>
+  </data>
+  <data name="SecondsFormat" xml:space="preserve">
+    <value>{0} 秒</value>
+  </data>
+  <data name="LookCrashedShort" xml:space="preserve">
+    <value>崩溃</value>
+    <comment>Stands in a line of a list beside a time or in the place of one, as do the four after it.</comment>
+  </data>
+  <data name="LookTimedOutShort" xml:space="preserve">
+    <value>无响应</value>
+  </data>
+  <data name="LookNotLoadedShort" xml:space="preserve">
+    <value>未加载</value>
+  </data>
+  <data name="LookNothingShort" xml:space="preserve">
+    <value>不添加任何内容</value>
+  </data>
+  <data name="LookNothingThereShort" xml:space="preserve">
+    <value>未询问</value>
+  </data>
+  <data name="WithItsTarget" xml:space="preserve">
+    <value>包括其目标</value>
+    <comment>Of a shortcut: the time is that of what it leads to as well.</comment>
+  </data>
+  <data name="FirstTimeFormat" xml:space="preserve">
+    <value>首次 {0}</value>
+  </data>
+  <data name="SlowestShortFormat" xml:space="preserve">
+    <value>最慢：{0}</value>
+  </data>
+  <data name="Measure" xml:space="preserve">
+    <value>测量菜单等待的时间</value>
+  </data>
+  <data name="MeasureAgain" xml:space="preserve">
+    <value>重新测量</value>
+  </data>
+  <data name="StopMeasuring" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="MeasuringItemFormat" xml:space="preserve">
+    <value>正在询问第 {0} 个，共 {1} 个：{2}</value>
+    <comment>{0} and {1} are numbers, {2} is an item.</comment>
+  </data>
+  <data name="MeasureProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正在测量</value>
+  </data>
+  <data name="ModernMenuWaitsFormat" xml:space="preserve">
+    <value>现代菜单：每次 {0}，首次 {1}</value>
+  </data>
+  <data name="ClassicMenuWaitsFormat" xml:space="preserve">
+    <value>经典菜单：每次 {0}，首次 {1}</value>
+  </data>
+  <data name="NotMeasuredFormat" xml:space="preserve">
+    <value>因崩溃或无响应而未计入：{0}</value>
+  </data>
+  <data name="ThingNotThere" xml:space="preserve">
+    <value>它已不在原来的位置，因此没有进行测量。刷新会再次查找它。</value>
+  </data>
+  <data name="TargetNotThere" xml:space="preserve">
+    <value>快捷方式指向的内容不存在，因此无法询问菜单中与之相关的内容。</value>
+  </data>
+  <data name="NoneIsSlow.Text" xml:space="preserve">
+    <value>它们耗时都不长。</value>
+  </data>
+  <data name="SlowestEachTimeFormat" xml:space="preserve">
+    <value>每次最慢：{0}，{1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="SlowestFirstTimeFormat" xml:space="preserve">
+    <value>首次最慢：{0}，{1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="MeasureMeaningButton.Content" xml:space="preserve">
+    <value>这些数字的含义</value>
+  </data>
+  <data name="MeaningOfAgain.Text" xml:space="preserve">
+    <value>每次：扩展和应用的文件已经加载时，菜单等待它们的时间。大多数右键单击都是这种情况。</value>
+  </data>
+  <data name="MeaningOfFirst.Text" xml:space="preserve">
+    <value>首次：它们的文件必须先加载，然后才能响应，例如在你登录之后。现代菜单的扩展和应用大多与文件资源管理器分开运行，如果一段时间内没有菜单需要它们，Windows 就会将其结束，因此对它们来说，每次闲置之后都会重新出现“首次”。</value>
+  </data>
+  <data name="MeaningOfNow.Text" xml:space="preserve">
+    <value>这些都是在你开始测量后依次测得的：电脑繁忙时，数字会更大。Windows 自身打开菜单所需的时间，以及它放入每个菜单的内容（例如“剪切”和“复制”）所需的时间，还要另外加上。只决定是否显示命令的程序（例如“固定到快速访问”）也是如此。已禁用的内容不会让任何菜单等待，因此不计入。</value>
+  </data>
+  <data name="TurnOffAgainBox.Content" xml:space="preserve">
+    <value>重新禁用我禁用过的内容</value>
+  </data>
+  <data name="TurnOffAgainHint.Text" xml:space="preserve">
+    <value>程序更新常常会重新启用菜单项。此功能同样仅对你生效，也不会处理上面提到的那些菜单项。一天之内第三次恢复的菜单项会保持启用，并会告知你。如果你在某个程序自己的设置中启用了菜单项，请在通知中按“保持启用”。</value>
+  </data>
+  <data name="TurnOffAgain" xml:space="preserve">
+    <value>再次禁用</value>
+  </data>
+  <data name="ItemBackTitleFormat" xml:space="preserve">
+    <value>你禁用过的“{0}”又被启用了</value>
+  </data>
+  <data name="ItemsBackTitleFormat" xml:space="preserve">
+    <value>你禁用过的 {0} 个菜单项又被启用了</value>
+  </data>
+  <data name="BackHint" xml:space="preserve">
+    <value>程序更新常常会这样做。</value>
+  </data>
+  <data name="TurnOffItemAgainFormat" xml:space="preserve">
+    <value>要再次禁用“{0}”吗？</value>
+  </data>
+  <data name="TurnOffItemsAgainFormat" xml:space="preserve">
+    <value>要再次禁用 {0} 个菜单项吗？</value>
+  </data>
+  <data name="ItemOffAgainFormat" xml:space="preserve">
+    <value>已再次禁用“{0}”</value>
+  </data>
+  <data name="ItemsOffAgainFormat" xml:space="preserve">
+    <value>已再次禁用 {0} 个菜单项</value>
+  </data>
+  <data name="ItemOffAgainForUserFormat" xml:space="preserve">
+    <value>已再次为你禁用“{0}”</value>
+  </data>
+  <data name="ItemsOffAgainForUserFormat" xml:space="preserve">
+    <value>已再次为你禁用 {0} 个菜单项</value>
+  </data>
+  <data name="ItemOffAgainForAllFormat" xml:space="preserve">
+    <value>已再次为所有用户禁用“{0}”</value>
+  </data>
+  <data name="ItemsOffAgainForAllFormat" xml:space="preserve">
+    <value>已再次为所有用户禁用 {0} 个菜单项</value>
+  </data>
+  <data name="ItemsNewOrOnAgainFormat" xml:space="preserve">
+    <value>有 {0} 个菜单项是新增的或已被重新启用</value>
+  </data>
+  <data name="OtherTurnedItOn" xml:space="preserve">
+    <value>另一个程序启用了它。</value>
+  </data>
+  <data name="OtherTurnedThemOnFormat" xml:space="preserve">
+    <value>另一个程序启用了它们：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItComesBackFormat" xml:space="preserve">
+    <value>它在一天之内被启用了 {0} 次，因此现在让它保持启用。如果每次都禁用它，就会没完没了。</value>
+    <comment>{0} is at least 3.</comment>
+  </data>
+  <data name="TheyComeBackFormat" xml:space="preserve">
+    <value>因每次都会恢复而保持启用：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItMayBeYou" xml:space="preserve">
+    <value>它保持启用：可能是你自己启用了它，也可能是另一个同名的菜单项。</value>
+  </data>
+  <data name="TheyMayBeYouFormat" xml:space="preserve">
+    <value>保持启用，因为可能是你自己启用的，也可能是其他同名的菜单项：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OnAgainOftenFormat" xml:space="preserve">
+    <value>一天之内被其他程序启用了 {0} 次，上次发现时间：{1}</value>
+    <comment>{1} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case. The forms go by {0}, which is at least 3.</comment>
+  </data>
+  <data name="Suggestions" xml:space="preserve">
+    <value>建议</value>
+  </data>
+  <data name="SuggestionsTitle.Text" xml:space="preserve">
+    <value>建议</value>
+  </data>
+  <data name="SuggestionsHint.Text" xml:space="preserve">
+    <value>许多人会禁用的已知菜单项，仅列出你的菜单中有的。不会删除任何内容，你可以重新启用其中的每一项。</value>
+  </data>
+  <data name="SuggestionsReadingText.Text" xml:space="preserve">
+    <value>正在查看菜单…</value>
+  </data>
+  <data name="SuggestionsWorkingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正在读取菜单</value>
+  </data>
+  <data name="SuggestionsAgainButton.Content" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="SuggestionsOffHint.Text" xml:space="preserve">
+    <value>已经禁用的已知菜单项，无论是谁禁用的</value>
+  </data>
+  <data name="SuggestionTurnOnButton.Content" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="SuggestionShield.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>它对所有用户生效，因此 Windows 会请求管理员权限。</value>
+  </data>
+  <data name="HardlyMissed" xml:space="preserve">
+    <value>几乎没人需要的菜单项</value>
+  </data>
+  <data name="HardlyMissedHint" xml:space="preserve">
+    <value>请取消选择你确实在用的，然后禁用其余的。</value>
+  </data>
+  <data name="OnlyIfUnused" xml:space="preserve">
+    <value>仅在你不使用时禁用</value>
+  </data>
+  <data name="OnlyIfUnusedHint" xml:space="preserve">
+    <value>许多人确实在用这些菜单项。每一项下方说明了没有它时该怎么做。</value>
+  </data>
+  <data name="NothingToSuggest" xml:space="preserve">
+    <value>没有建议</value>
+  </data>
+  <data name="NothingToSuggestHint" xml:space="preserve">
+    <value>你的菜单中没有此页面建议禁用的内容。</value>
+  </data>
+  <data name="AllSuggestedOff" xml:space="preserve">
+    <value>没有可禁用的内容了</value>
+  </data>
+  <data name="AllSuggestedOffHint" xml:space="preserve">
+    <value>此页面建议你禁用的内容均已禁用。如果需要其中某一项，请在下方重新启用它。</value>
+  </data>
+  <data name="AlreadyOffFormat" xml:space="preserve">
+    <value>已经禁用：{0}</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="ShowItemsOfFormat" xml:space="preserve">
+    <value>显示“{0}”的菜单项</value>
+  </data>
+  <data name="TurnOnNamedFormat" xml:space="preserve">
+    <value>启用“{0}”</value>
+  </data>
+  <data name="TurnOffManyFormat" xml:space="preserve">
+    <value>禁用 {0} 个菜单项</value>
+  </data>
+  <data name="StaysForFormat" xml:space="preserve">
+    <value>本应用无法在所有位置禁用它。它仍会对以下对象显示：{0}。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="NameWithSubjectsFormat" xml:space="preserve">
+    <value>{0}（{1}）</value>
+    <comment>{0} is an item, {1} are places such as PlaceDrive.</comment>
+  </data>
+  <data name="PickAllOfFormat" xml:space="preserve">
+    <value>全选“{0}”中的菜单项</value>
+  </data>
+  <data name="PickNoneOfFormat" xml:space="preserve">
+    <value>取消选择“{0}”中的所有菜单项</value>
+  </data>
+  <data name="SuggestedItemsHint" xml:space="preserve">
+    <value>此建议涉及的全部菜单项。它们在菜单中的名称可能不同。</value>
+  </data>
+  <data name="SuggestedLockedHint" xml:space="preserve">
+    <value>带锁的菜单项保持不变；它们的详细信息中说明了原因。</value>
+  </data>
+  <data name="BackToSuggestionsLink.Content" xml:space="preserve">
+    <value>返回“建议”</value>
+  </data>
+  <data name="MoreIsLost" xml:space="preserve">
+    <value>这不仅会去掉菜单项</value>
+  </data>
+  <data name="TurnOffInstead" xml:space="preserve">
+    <value>若只想去掉菜单中的这一项，请禁用它，而不要阻止它。</value>
+  </data>
+  <data name="LosesSharingTab" xml:space="preserve">
+    <value>文件夹属性中的“共享”选项卡会随之消失。</value>
+  </data>
+  <data name="LosesPreviousVersionsTab" xml:space="preserve">
+    <value>文件和文件夹属性中的“以前的版本”选项卡可能会随之消失。</value>
+  </data>
+  <data name="LosesModernShare" xml:space="preserve">
+    <value>文件资源管理器中的“共享”按钮会失效。</value>
+  </data>
+  <data name="LosesPhotoViewer" xml:space="preserve">
+    <value>旧的 Windows 照片查看器需要它才能显示和打印图片。</value>
+  </data>
+  <data name="LosesPinsOfStart" xml:space="preserve">
+    <value>“开始”菜单也需要它，因此你可能无法再将任何内容固定到那里。</value>
+  </data>
+  <data name="LosesCopyPathButton" xml:space="preserve">
+    <value>文件资源管理器中的“复制路径”按钮会随之失效。</value>
+  </data>
+  <data name="LosesQuickAccess" xml:space="preserve">
+    <value>文件资源管理器将无法再将任何内容固定到“快速访问”或添加到收藏夹，也无法取消固定或从收藏夹中移除。</value>
+  </data>
+  <data name="LosesModernMenu" xml:space="preserve">
+    <value>此后，文件可能会打开经典菜单，而不是现代菜单。</value>
+  </data>
+  <data name="SuggestedAskCopilot" xml:space="preserve">
+    <value>询问 Copilot</value>
+    <comment>The texts that begin with Suggested are what Windows or the app calls the item in its menu, but for those that end with Loss.</comment>
+  </data>
+  <data name="SuggestedAskCopilotLoss" xml:space="preserve">
+    <value>你将无法再通过右键单击将文件交给 Copilot。Copilot 本身仍可使用。</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365Copilot" xml:space="preserve">
+    <value>询问 Copilot</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365CopilotLoss" xml:space="preserve">
+    <value>你将无法再通过右键单击将文档交给 Microsoft 365 Copilot。该应用本身仍可使用。</value>
+  </data>
+  <data name="SuggestedClipchamp" xml:space="preserve">
+    <value>使用 Clipchamp 进行编辑</value>
+  </data>
+  <data name="SuggestedClipchampLoss" xml:space="preserve">
+    <value>若要编辑视频，请在 Clipchamp 中打开它。</value>
+  </data>
+  <data name="SuggestedPhotosDesigner" xml:space="preserve">
+    <value>使用 Designer 创建</value>
+  </data>
+  <data name="SuggestedPhotosDesignerLoss" xml:space="preserve">
+    <value>若要使用 Designer，请打开它的网页，或在“照片”中打开图片。</value>
+  </data>
+  <data name="SuggestedPhotosErase" xml:space="preserve">
+    <value>使用照片擦除对象</value>
+  </data>
+  <data name="SuggestedPhotosEraseLoss" xml:space="preserve">
+    <value>若要去除图片中的内容，请在“照片”中打开它并选择“编辑”。</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearch" xml:space="preserve">
+    <value>使用必应进行视觉搜索</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearchLoss" xml:space="preserve">
+    <value>若要用图片搜索，请使用必应网页，或在“照片”中打开该图片。</value>
+  </data>
+  <data name="SuggestedCastToDevice" xml:space="preserve">
+    <value>播放到设备</value>
+  </data>
+  <data name="SuggestedCastToDeviceLoss" xml:space="preserve">
+    <value>若要在电视上观看影片，请使用播放器中的相应按钮。</value>
+  </data>
+  <data name="SuggestedGiveAccess" xml:space="preserve">
+    <value>授予访问权限</value>
+  </data>
+  <data name="SuggestedGiveAccessLoss" xml:space="preserve">
+    <value>若要在网络上共享文件夹，请打开它的属性并转到“共享”。</value>
+  </data>
+  <data name="SuggestedIncludeInLibrary" xml:space="preserve">
+    <value>包含到库中</value>
+  </data>
+  <data name="SuggestedIncludeInLibraryLoss" xml:space="preserve">
+    <value>若要将文件夹添加到库，请打开该库的属性。</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibility" xml:space="preserve">
+    <value>兼容性疑难解答</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibilityLoss" xml:space="preserve">
+    <value>程序属性的“兼容性”中也有针对旧程序的帮助。</value>
+  </data>
+  <data name="SuggestedPaint3D" xml:space="preserve">
+    <value>使用画图 3D 进行编辑</value>
+  </data>
+  <data name="SuggestedPaint3DLoss" xml:space="preserve">
+    <value>Microsoft 已停止提供画图 3D。如果你仍有该应用，请在其中打开图片。</value>
+  </data>
+  <data name="SuggestedSkype" xml:space="preserve">
+    <value>使用 Skype 共享</value>
+  </data>
+  <data name="SuggestedSkypeLoss" xml:space="preserve">
+    <value>没有任何损失：Microsoft 已关闭 Skype。</value>
+  </data>
+  <data name="SuggestedAmdSoftware" xml:space="preserve">
+    <value>AMD Software</value>
+  </data>
+  <data name="SuggestedAmdSoftwareLoss" xml:space="preserve">
+    <value>请从“开始”菜单或时钟旁边的图标打开 AMD Software。</value>
+  </data>
+  <data name="SuggestedNvidiaApp" xml:space="preserve">
+    <value>NVIDIA App</value>
+  </data>
+  <data name="SuggestedNvidiaAppLoss" xml:space="preserve">
+    <value>请从“开始”菜单打开 NVIDIA App。</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanel" xml:space="preserve">
+    <value>NVIDIA 控制面板</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanelLoss" xml:space="preserve">
+    <value>请从“开始”菜单打开 NVIDIA 控制面板。</value>
+  </data>
+  <data name="SuggestedIntelGraphics" xml:space="preserve">
+    <value>英特尔显卡</value>
+  </data>
+  <data name="SuggestedIntelGraphicsLoss" xml:space="preserve">
+    <value>请从“开始”菜单打开显卡设置。</value>
+  </data>
+  <data name="SuggestedWorkFolders" xml:space="preserve">
+    <value>工作文件夹</value>
+  </data>
+  <data name="SuggestedWorkFoldersLoss" xml:space="preserve">
+    <value>只有公司才有这种文件夹。家用电脑上几乎不会出现此菜单项。</value>
+  </data>
+  <data name="SuggestedEditInNotepad" xml:space="preserve">
+    <value>在记事本中编辑</value>
+  </data>
+  <data name="SuggestedEditInNotepadLoss" xml:space="preserve">
+    <value>若要将任何文件作为文本打开，请选择“打开方式”，然后选择“记事本”。</value>
+  </data>
+  <data name="SuggestedEditWithPaint" xml:space="preserve">
+    <value>使用画图编辑</value>
+  </data>
+  <data name="SuggestedEditWithPaintLoss" xml:space="preserve">
+    <value>若要在画图中打开图片，请选择“打开方式”，然后选择“画图”。</value>
+  </data>
+  <data name="SuggestedEditWithPhotos" xml:space="preserve">
+    <value>使用照片进行编辑</value>
+  </data>
+  <data name="SuggestedEditWithPhotosLoss" xml:space="preserve">
+    <value>请在“照片”中打开图片，然后选择“编辑”。</value>
+  </data>
+  <data name="SuggestedOneDrive" xml:space="preserve">
+    <value>移动到 OneDrive</value>
+  </data>
+  <data name="SuggestedOneDriveLoss" xml:space="preserve">
+    <value>若要将文件移动到 OneDrive，请将它们拖到其文件夹中。它们会像以前一样同步。</value>
+  </data>
+  <data name="SuggestedShare" xml:space="preserve">
+    <value>共享</value>
+  </data>
+  <data name="SuggestedShareLoss" xml:space="preserve">
+    <value>你将无法再从菜单将文件发送到应用或附近的电脑。文件资源管理器中的“共享”按钮仍可以这样做。</value>
+  </data>
+  <data name="SuggestedSendToMyPhone" xml:space="preserve">
+    <value>发送到我的手机</value>
+  </data>
+  <data name="SuggestedSendToMyPhoneLoss" xml:space="preserve">
+    <value>请通过“手机连接”应用将文件发送到手机。</value>
+  </data>
+  <data name="SuggestedOpenInTerminal" xml:space="preserve">
+    <value>在终端中打开</value>
+  </data>
+  <data name="SuggestedOpenInTerminalLoss" xml:space="preserve">
+    <value>你将无法再直接在文件夹中打开命令窗口。</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersions" xml:space="preserve">
+    <value>还原以前的版本</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersionsLoss" xml:space="preserve">
+    <value>文件的旧副本也可在其属性的“以前的版本”中找到。</value>
+  </data>
+  <data name="SuggestedDefender" xml:space="preserve">
+    <value>使用 Microsoft Defender 扫描...</value>
+  </data>
+  <data name="SuggestedDefenderLoss" xml:space="preserve">
+    <value>你将无法再自行检查单个文件。防护仍会继续工作。</value>
+  </data>
+  <data name="SuggestedAddToFavorites" xml:space="preserve">
+    <value>添加到收藏夹</value>
+  </data>
+  <data name="SuggestedAddToFavoritesLoss" xml:space="preserve">
+    <value>你将无法再标记文件，使其显示在文件资源管理器的“主文件夹”页面上。已标记的内容会保留。</value>
+  </data>
+  <data name="SuggestedPinToQuickAccess" xml:space="preserve">
+    <value>固定到快速访问</value>
+  </data>
+  <data name="SuggestedPinToQuickAccessLoss" xml:space="preserve">
+    <value>若要让文件夹显示在文件资源管理器左侧，请将它拖到那里。取消固定也使用同一菜单项。</value>
+  </data>
+  <data name="SuggestedPinToStart" xml:space="preserve">
+    <value>固定到“开始”屏幕</value>
+  </data>
+  <data name="SuggestedPinToStartLoss" xml:space="preserve">
+    <value>你将无法再从文件资源管理器将文件夹固定到“开始”菜单。</value>
+  </data>
+  <data name="SuggestedSpotlight" xml:space="preserve">
+    <value>浏览背景、下一个背景</value>
+  </data>
+  <data name="SuggestedSpotlightLoss" xml:space="preserve">
+    <value>当 Windows 自动更换桌面图片时，你将无法再在此处了解该图片或跳过它。</value>
+  </data>
+  <data name="SuggestedBitLocker" xml:space="preserve">
+    <value>启用 BitLocker</value>
+  </data>
+  <data name="SuggestedBitLockerLoss" xml:space="preserve">
+    <value>若要加密驱动器，请转到“设置”或“控制面板”。</value>
+  </data>
+  <data name="SuggestedPrint" xml:space="preserve">
+    <value>打印</value>
+  </data>
+  <data name="SuggestedPrintLoss" xml:space="preserve">
+    <value>请在打开该文件的程序中打印。</value>
+  </data>
+  <data name="SuggestedRotate" xml:space="preserve">
+    <value>向右旋转、向左旋转</value>
+  </data>
+  <data name="SuggestedRotateLoss" xml:space="preserve">
+    <value>请在“照片”中旋转图片。</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackground" xml:space="preserve">
+    <value>设置为桌面背景</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackgroundLoss" xml:space="preserve">
+    <value>请在“设置”的“个性化”中选择图片。</value>
+  </data>
+  <data name="SuggestedExtractAll" xml:space="preserve">
+    <value>全部解压缩...</value>
+  </data>
+  <data name="SuggestedExtractAllLoss" xml:space="preserve">
+    <value>请使用菜单中的其他程序解压缩，例如 7-Zip 或 WinRAR。</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOffline" xml:space="preserve">
+    <value>始终脱机可用</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOfflineLoss" xml:space="preserve">
+    <value>你将无法再通过菜单将服务器上的文件保留在这台电脑上。</value>
+  </data>
+  <data name="SuggestedDropbox" xml:space="preserve">
+    <value>Dropbox</value>
+  </data>
+  <data name="SuggestedDropboxLoss" xml:space="preserve">
+    <value>请在 Dropbox 应用或网页中共享和复制链接。</value>
+  </data>
+  <data name="SuggestedGoogleDrive" xml:space="preserve">
+    <value>Google 云端硬盘</value>
+  </data>
+  <data name="SuggestedGoogleDriveLoss" xml:space="preserve">
+    <value>请在 Google 云端硬盘应用或网页中复制链接，并选择要脱机保留的内容。Google 云端硬盘很快会自行恢复它的菜单项。</value>
+  </data>
+  <data name="SuggestedAcrobat" xml:space="preserve">
+    <value>转换为 Adobe PDF、在 Acrobat 中合并文件</value>
+  </data>
+  <data name="SuggestedAcrobatLoss" xml:space="preserve">
+    <value>请在 Acrobat 中创建 PDF，或通过打印来创建。</value>
+  </data>
+  <data name="SuggestedVisualStudio" xml:space="preserve">
+    <value>在 Visual Studio 中打开</value>
+  </data>
+  <data name="SuggestedVisualStudioLoss" xml:space="preserve">
+    <value>请在 Visual Studio 中打开文件夹。</value>
+  </data>
+  <data name="SuggestedGitGui" xml:space="preserve">
+    <value>Open Git GUI here</value>
+  </data>
+  <data name="SuggestedGitGuiLoss" xml:space="preserve">
+    <value>请自行启动 Git GUI，并在其中选择文件夹。</value>
+  </data>
+  <data name="SuggestedGitBash" xml:space="preserve">
+    <value>Open Git Bash here</value>
+  </data>
+  <data name="SuggestedGitBashLoss" xml:space="preserve">
+    <value>请自行启动 Git Bash，并在其中转到该文件夹。</value>
+  </data>
+  <data name="SuggestedVlc" xml:space="preserve">
+    <value>使用 VLC media player 播放、添加到 VLC media player 播放列表</value>
+  </data>
+  <data name="SuggestedVlcLoss" xml:space="preserve">
+    <value>请在 VLC 中添加文件和文件夹。双击仍可播放文件。</value>
+  </data>
+  <data name="SuggestedMediaPlayerList" xml:space="preserve">
+    <value>添加到 Windows Media Player 列表</value>
+  </data>
+  <data name="SuggestedMediaPlayerListLoss" xml:space="preserve">
+    <value>请在播放器中创建播放列表。</value>
+  </data>
+  <data name="SuggestedNewBitmap" xml:space="preserve">
+    <value>BMP 图像</value>
+  </data>
+  <data name="SuggestedNewBitmapLoss" xml:space="preserve">
+    <value>请在画图中新建空白图片。</value>
+  </data>
+  <data name="SuggestedNewRichText" xml:space="preserve">
+    <value>RTF 格式</value>
+  </data>
+  <data name="SuggestedNewRichTextLoss" xml:space="preserve">
+    <value>请在 Word 或写字板中新建此类文档。</value>
+  </data>
+  <data name="SuggestedNewZip" xml:space="preserve">
+    <value>压缩(zipped)文件夹</value>
+  </data>
+  <data name="SuggestedNewZipLoss" xml:space="preserve">
+    <value>它会创建一个空的压缩文件。若要压缩文件，请右键单击它们。</value>
+  </data>
+  <data name="SuggestedNewAccess" xml:space="preserve">
+    <value>Microsoft Access 数据库</value>
+  </data>
+  <data name="SuggestedNewAccessLoss" xml:space="preserve">
+    <value>请在 Access 中新建数据库。</value>
+  </data>
+  <data name="SuggestedNewPublisher" xml:space="preserve">
+    <value>Microsoft Publisher 文档</value>
+  </data>
+  <data name="SuggestedNewPublisherLoss" xml:space="preserve">
+    <value>请在 Publisher 中新建此类文档。</value>
+  </data>
+  <data name="SuggestedSendToMail" xml:space="preserve">
+    <value>邮件收件人</value>
+  </data>
+  <data name="SuggestedSendToMailLoss" xml:space="preserve">
+    <value>请在你的邮件程序中附加文件。</value>
+  </data>
+  <data name="SuggestedSendToFax" xml:space="preserve">
+    <value>传真收件人</value>
+  </data>
+  <data name="SuggestedSendToFaxLoss" xml:space="preserve">
+    <value>你将无法再从菜单将文件作为传真发送。</value>
+  </data>
+  <data name="SuggestedSendToDocuments" xml:space="preserve">
+    <value>文档</value>
+  </data>
+  <data name="SuggestedSendToDocumentsLoss" xml:space="preserve">
+    <value>请自行将文件复制到“文档”。</value>
+  </data>
+  <data name="SuggestedSendToBluetooth" xml:space="preserve">
+    <value>蓝牙设备</value>
+  </data>
+  <data name="SuggestedSendToBluetoothLoss" xml:space="preserve">
+    <value>请在“设置”中通过蓝牙发送文件。</value>
+  </data>
+  <data name="NamedPinToTaskbar" xml:space="preserve">
+    <value>固定到任务栏</value>
+  </data>
+  <data name="NamedActions" xml:space="preserve">
+    <value>AI 操作</value>
+  </data>
+  <data name="NamedCopyAsPath" xml:space="preserve">
+    <value>复制文件地址</value>
+  </data>
+  <data name="NamedSendTo" xml:space="preserve">
+    <value>发送到</value>
+  </data>
+  <data name="NamedNew" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="NamedOpenWith" xml:space="preserve">
+    <value>打开方式</value>
+  </data>
+  <data name="NamedOpenFileLocation" xml:space="preserve">
+    <value>打开文件所在的位置</value>
+  </data>
+  <data name="NamedNextDesktopBackground" xml:space="preserve">
+    <value>下一个桌面背景</value>
+  </data>
+  <data name="NamedShowInNavigationPane" xml:space="preserve">
+    <value>在导航窗格中显示</value>
+  </data>
+  <data name="NamedBurnToDisc" xml:space="preserve">
+    <value>刻录到光盘</value>
+  </data>
+  <data name="NamedEncrypt" xml:space="preserve">
+    <value>加密、解密</value>
+  </data>
+  <data name="NamedEnhancedStorage" xml:space="preserve">
+    <value>增强存储设备</value>
+  </data>
+  <data name="NamedMenuOfTarget" xml:space="preserve">
+    <value>快捷方式指向的内容</value>
+  </data>
+  <data name="NamedExtractDragged" xml:space="preserve">
+    <value>解压缩...</value>
+  </data>
+  <data name="NamedRemoveProperties" xml:space="preserve">
+    <value>删除属性</value>
+  </data>
+  <data name="NamedProperties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="NamedSyncCenter" xml:space="preserve">
+    <value>同步中心</value>
+  </data>
+  <data name="NamedExploreBackground" xml:space="preserve">
+    <value>浏览背景</value>
+  </data>
+  <data name="NamedNextBackground" xml:space="preserve">
+    <value>下一个背景</value>
+  </data>
+  <data name="NamedEditStickers" xml:space="preserve">
+    <value>添加或编辑贴纸</value>
+  </data>
+  <data name="NamedMount" xml:space="preserve">
+    <value>装载</value>
+    <comment>What Windows calls the item that opens a disk image as a drive.</comment>
+  </data>
+  <data name="NamedOneDriveMenu" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="NamedPowerRename" xml:space="preserve">
+    <value>PowerRename</value>
+  </data>
+  <data name="NamedFileLocksmith" xml:space="preserve">
+    <value>File Locksmith</value>
+  </data>
+  <data name="NamedImageResizer" xml:space="preserve">
+    <value>图像大小调整器</value>
+  </data>
+  <data name="NamedNewPlus" xml:space="preserve">
+    <value>新建+</value>
+  </data>
+  <data name="NamedOpenWithCode" xml:space="preserve">
+    <value>通过 Code 打开</value>
+  </data>
+  <data name="NamedRunWithGraphicsProcessor" xml:space="preserve">
+    <value>用图形处理器运行</value>
+  </data>
+  <data name="NamedRenderOpenGl" xml:space="preserve">
+    <value>在以下 GPU 上渲染 OpenGL</value>
+  </data>
+  <data name="NamedMega" xml:space="preserve">
+    <value>MEGA</value>
+  </data>
+  <data name="NamedSevenZip" xml:space="preserve">
+    <value>7-Zip</value>
+  </data>
+  <data name="NamedBandizip" xml:space="preserve">
+    <value>Bandizip</value>
+  </data>
+  <data name="NamedEditWithNotepadPlusPlus" xml:space="preserve">
+    <value>以 Notepad++ 编辑</value>
+  </data>
+  <data name="NamedConvertWithFoxit" xml:space="preserve">
+    <value>在 Foxit PDF Editor 中转换为 PDF</value>
+  </data>
+  <data name="NamedOpenInChatGpt" xml:space="preserve">
+    <value>在 ChatGPT 中打开项目</value>
+  </data>
+  <data name="NamedPlayWithVlc" xml:space="preserve">
+    <value>使用 VLC media player 播放</value>
+  </data>
+  <data name="NamedAddToVlcPlaylist" xml:space="preserve">
+    <value>添加到 VLC media player 播放列表</value>
+  </data>
+</root>

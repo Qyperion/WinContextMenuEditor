@@ -1,0 +1,78 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Changes.HistoryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:changes="using:WinContextMenuEditor.Desktop.Changes"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+        <StackPanel Padding="36,24,36,12">
+            <TextBlock x:Uid="HistoryTitle" AutomationProperties.HeadingLevel="Level1" Style="{StaticResource TitleTextBlockStyle}" />
+            <TextBlock x:Uid="HistoryHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+        </StackPanel>
+
+        <InfoBar x:Name="UnreadableBar" Grid.Row="1" Margin="36,0,36,8" Severity="Warning" />
+
+        <ScrollViewer x:Name="Scroller" Grid.Row="2" IsTabStop="False" Padding="36,0,36,24">
+            <ItemsRepeater x:Name="List" MaxWidth="1000" HorizontalAlignment="Stretch">
+                <ItemsRepeater.Layout>
+                    <StackLayout Spacing="4" />
+                </ItemsRepeater.Layout>
+                <ItemsRepeater.ItemTemplate>
+                    <DataTemplate x:DataType="changes:ChangeRow">
+                        <Expander
+                            HorizontalAlignment="Stretch"
+                            HorizontalContentAlignment="Stretch"
+                            AutomationProperties.AutomationId="{x:Bind Id}"
+                            AutomationProperties.Name="{x:Bind FullName}">
+                            <Expander.Header>
+                                <Grid Padding="0,12" ColumnDefinitions="Auto,*" ColumnSpacing="14">
+                                    <FontIcon FontSize="16" Glyph="{x:Bind Glyph}" Opacity="{x:Bind Opacity}" />
+                                    <desktop:TextWithAside Grid.Column="1">
+                                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="14">
+                                            <StackPanel VerticalAlignment="Center" Opacity="{x:Bind Opacity}">
+                                                <TextBlock Text="{x:Bind Title}" TextWrapping="Wrap" />
+                                                <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Names}" TextWrapping="Wrap" Visibility="{x:Bind HasNames}" />
+                                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Description}" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                            <FontIcon
+                                                Grid.Column="1"
+                                                FontSize="16"
+                                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                                Glyph="&#xEA18;"
+                                                ToolTipService.ToolTip="{x:Bind Scope}"
+                                                Visibility="{x:Bind NeedsAdministrator}" />
+                                        </Grid>
+                                        <Button
+                                            VerticalAlignment="Center"
+                                            AutomationProperties.HelpText="{x:Bind Scope}"
+                                            AutomationProperties.Name="{x:Bind ActionName}"
+                                            Click="OnReplayClick"
+                                            Content="{x:Bind Action}"
+                                            Tag="{x:Bind}"
+                                            Visibility="{x:Bind CanBeUndone}" />
+                                    </desktop:TextWithAside>
+                                </Grid>
+                            </Expander.Header>
+                            <changes:StepList Lines="{x:Bind Lines}" />
+                        </Expander>
+                    </DataTemplate>
+                </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+        </ScrollViewer>
+
+        <StackPanel
+            x:Name="EmptyState"
+            Grid.Row="2"
+            MaxWidth="440"
+            Margin="36"
+            VerticalAlignment="Center"
+            Spacing="8"
+            Visibility="Collapsed">
+            <FontIcon FontSize="40" Foreground="{ThemeResource TextFillColorTertiaryBrush}" Glyph="&#xE81C;" />
+            <TextBlock x:Uid="HistoryEmptyTitle" HorizontalAlignment="Center" Style="{StaticResource SubtitleTextBlockStyle}" TextAlignment="Center" />
+            <TextBlock x:Uid="HistoryEmptyHint" HorizontalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextAlignment="Center" TextWrapping="Wrap" />
+        </StackPanel>
+    </Grid>
+
+</UserControl>

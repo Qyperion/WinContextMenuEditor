@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/installer/">
+    <Project Path="installer/Menu/Menu.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Application/Application.csproj" />
+    <Project Path="src/Desktop/Desktop.csproj" />
+    <Project Path="src/Domain/Domain.csproj" />
+    <Project Path="src/Elevation/Elevation.csproj" />
+    <Project Path="src/ExplorerCommand/ExplorerCommand.csproj" />
+    <Project Path="src/Infrastructure.Windows/Infrastructure.Windows.csproj" />
+    <Project Path="src/Look/Look.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EchoArguments/EchoArguments.csproj" />
+    <Project Path="tests/IntegrationTests/IntegrationTests.csproj" />
+    <Project Path="tests/MenuCaller/MenuCaller.csproj" />
+    <Project Path="tests/UnitTests/UnitTests.csproj" />
+  </Folder>
+</Solution>

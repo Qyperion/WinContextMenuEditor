@@ -1,0 +1,342 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Commands.CommandForm"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:commands="using:WinContextMenuEditor.Desktop.Commands">
+
+    <UserControl.Resources>
+        <Style x:Key="FieldLabel" TargetType="TextBlock" BasedOn="{StaticResource BodyStrongTextBlockStyle}" />
+
+        <Style x:Key="FieldHint" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="FieldProblem" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
+            <Setter Property="AutomationProperties.LiveSetting" Value="Polite" />
+            <Setter Property="Foreground" Value="{ThemeResource SystemFillColorCriticalBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="Field" TargetType="StackPanel">
+            <Setter Property="Spacing" Value="6" />
+        </Style>
+
+        <!-- Some are whole sentences: in a narrow window the box shows them in two lines. -->
+        <Style TargetType="ComboBoxItem" BasedOn="{StaticResource DefaultComboBoxItemStyle}">
+            <Setter Property="ContentTemplate">
+                <Setter.Value>
+                    <DataTemplate x:DataType="x:String">
+                        <TextBlock Text="{x:Bind}" TextWrapping="Wrap" />
+                    </DataTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <UserControl.KeyboardAccelerators>
+        <KeyboardAccelerator Key="S" Invoked="OnSaveInvoked" Modifiers="Control" />
+        <KeyboardAccelerator Key="Escape" Invoked="OnCancelInvoked" />
+    </UserControl.KeyboardAccelerators>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <Grid Padding="28,24,36,12" ColumnDefinitions="Auto,*" ColumnSpacing="8">
+            <Button x:Uid="BackButton" Width="40" Height="40" Padding="0" VerticalAlignment="Top" Click="OnCancelClick" Style="{StaticResource SubtleButtonStyle}">
+                <FontIcon FontSize="16" Glyph="&#xE72B;" />
+            </Button>
+            <TextBlock x:Name="TitleText" Grid.Column="1" VerticalAlignment="Center" AutomationProperties.HeadingLevel="Level1" MaxLines="2" Style="{StaticResource TitleTextBlockStyle}" TextTrimming="CharacterEllipsis" TextWrapping="Wrap" />
+        </Grid>
+
+        <ScrollViewer x:Name="Scroller" Grid.Row="1" IsTabStop="False" Padding="36,0,36,24">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition MaxWidth="720" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Spacing="20">
+                    <InfoBar x:Uid="RunByCodeBar" IsClosable="False" IsOpen="True" Visibility="{x:Bind Model.IsRunByCode, Mode=OneWay}" />
+                    <InfoBar x:Uid="AdministratorByNameBar" IsClosable="False" IsOpen="True" Visibility="{x:Bind Model.IsAdministratorsByName, Mode=OneWay}" />
+                    <InfoBar x:Uid="TakenBar" IsClosable="False" IsOpen="True" Message="{x:Bind Model.TakenHint, Mode=OneWay}" Visibility="{x:Bind Model.IsTaken, Mode=OneWay}" />
+                    <InfoBar x:Name="TakenNotesBar" x:Uid="TakenNotesBar" IsClosable="False" IsOpen="True" Message="{x:Bind Model.TakenNotes, Mode=OneWay}" Severity="Warning" Visibility="{x:Bind commands:CommandForm.IsShown(Model.TakenNotes), Mode=OneWay}" />
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.HasName, Mode=OneWay}">
+                        <TextBlock x:Uid="NameLabel" Style="{StaticResource FieldLabel}" />
+                        <TextBox
+                            x:Name="NameBox"
+                            x:Uid="NameBox"
+                            AutomationProperties.HelpText="{x:Bind Model.NameError, Mode=OneWay}"
+                            Text="{x:Bind Model.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                        <TextBlock x:Name="NameProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.NameError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.NameError), Mode=OneWay}" />
+                        <TextBlock Style="{StaticResource FieldHint}" Text="{x:Bind Model.NameInMenu, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.NameInMenu), Mode=OneWay}" />
+                        <TextBlock x:Uid="NameHint" Style="{StaticResource FieldHint}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.HasProgram, Mode=OneWay}">
+                        <TextBlock x:Uid="ProgramLabel" Style="{StaticResource FieldLabel}" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <TextBox
+                                x:Name="ProgramBox"
+                                x:Uid="ProgramBox"
+                                AutomationProperties.HelpText="{x:Bind Model.ProgramError, Mode=OneWay}"
+                                LostFocus="OnProgramLostFocus"
+                                Text="{x:Bind Model.Program, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                            <DropDownButton x:Uid="BrowseProgramButton" Grid.Column="1" VerticalAlignment="Stretch">
+                                <DropDownButton.Flyout>
+                                    <MenuFlyout Placement="BottomEdgeAlignedRight">
+                                        <MenuFlyoutItem x:Uid="BrowseProgramItem" Click="OnBrowseProgramClick" />
+                                        <MenuFlyoutItem x:Uid="BrowseAppItem" Click="OnBrowseAppClick" />
+                                        <MenuFlyoutItem x:Uid="BrowseFileItem" Click="OnBrowseFileClick" />
+                                        <MenuFlyoutItem x:Uid="BrowseFolderItem" Click="OnBrowseFolderClick" />
+                                    </MenuFlyout>
+                                </DropDownButton.Flyout>
+                            </DropDownButton>
+                        </Grid>
+                        <TextBlock x:Name="ProgramProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.ProgramError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.ProgramError), Mode=OneWay}" />
+                        <TextBlock x:Name="ProgramHint" Style="{StaticResource FieldHint}" AutomationProperties.LiveSetting="Polite" Text="{x:Bind Model.ProgramHint, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.ProgramHint), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.HasProgram, Mode=OneWay}">
+                        <TextBlock x:Uid="ArgumentsLabel" Style="{StaticResource FieldLabel}" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <TextBox
+                                x:Name="ArgumentsBox"
+                                x:Uid="ArgumentsBox"
+                                AutomationProperties.HelpText="{x:Bind Model.ArgumentsError, Mode=OneWay}"
+                                GotFocus="OnArgumentsGotFocus"
+                                IsSpellCheckEnabled="False"
+                                Text="{x:Bind Model.Arguments, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                            <DropDownButton x:Uid="InsertButton" Grid.Column="1" VerticalAlignment="Stretch">
+                                <DropDownButton.Flyout>
+                                    <MenuFlyout Placement="BottomEdgeAlignedRight">
+                                        <MenuFlyoutItem x:Uid="InsertPathItem" Click="OnInsertPathClick" />
+                                        <MenuFlyoutItem x:Uid="InsertFolderItem" Click="OnInsertFolderClick" />
+                                        <MenuFlyoutItem x:Uid="InsertNameItem" Click="OnInsertNameClick" />
+                                        <MenuFlyoutItem x:Uid="InsertBaseNameItem" Click="OnInsertBaseNameClick" />
+                                        <MenuFlyoutItem x:Uid="InsertExtensionItem" Click="OnInsertExtensionClick" />
+                                    </MenuFlyout>
+                                </DropDownButton.Flyout>
+                            </DropDownButton>
+                        </Grid>
+                        <TextBlock x:Name="ArgumentsProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.ArgumentsError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.ArgumentsError), Mode=OneWay}" />
+                        <TextBlock
+                            x:Name="ArgumentsWarning"
+                            Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                            Style="{StaticResource FieldProblem}"
+                            Text="{x:Bind Model.ArgumentsWarning, Mode=OneWay}"
+                            Visibility="{x:Bind commands:CommandForm.IsShown(Model.ArgumentsWarning), Mode=OneWay}" />
+                        <TextBlock x:Uid="ArgumentsHint" Style="{StaticResource FieldHint}" />
+                        <Border
+                            Margin="0,6,0,0"
+                            Padding="12,8"
+                            Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
+                            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                            BorderThickness="1"
+                            CornerRadius="{ThemeResource ControlCornerRadius}"
+                            Visibility="{x:Bind commands:CommandForm.IsShown(Model.Preview), Mode=OneWay}">
+                            <StackPanel Spacing="2">
+                                <TextBlock x:Uid="PreviewLabel" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Model.PreviewFor, Mode=OneWay}" TextWrapping="Wrap" />
+                                <TextBlock x:Name="PreviewText" FontFamily="Consolas" IsTabStop="False" IsTextSelectionEnabled="True" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Model.Preview, Mode=OneWay}" TextWrapping="Wrap" />
+                                <StackPanel Spacing="2" Visibility="{x:Bind commands:CommandForm.IsShown(Model.ClassicPreview), Mode=OneWay}">
+                                    <TextBlock x:Uid="ClassicPreviewLabel" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                                    <TextBlock x:Name="ClassicPreviewText" FontFamily="Consolas" IsTabStop="False" IsTextSelectionEnabled="True" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Model.ClassicPreview, Mode=OneWay}" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <TextBlock Style="{StaticResource FieldHint}" Text="{x:Bind Model.StartHint, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.StartHint), Mode=OneWay}" />
+
+                    <StackPanel Visibility="{x:Bind Model.CanAskForAdministrator, Mode=OneWay}">
+                        <CheckBox x:Name="AdministratorBox" x:Uid="AdministratorBox" AutomationProperties.HelpText="{x:Bind Model.AdministratorError, Mode=OneWay}" IsChecked="{x:Bind commands:CommandForm.Checked(Model.AsAdministrator), Mode=TwoWay, BindBack=SetAsAdministrator}" />
+                        <TextBlock x:Uid="AdministratorHint" Margin="28,0,0,0" Style="{StaticResource FieldHint}" />
+                        <TextBlock x:Name="AdministratorProblem" Margin="28,6,0,0" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.AdministratorError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.AdministratorError), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}">
+                        <TextBlock x:Uid="IconLabel" Style="{StaticResource FieldLabel}" />
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                            <Border Width="32" Height="32" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1" CornerRadius="{ThemeResource ControlCornerRadius}">
+                                <Image x:Name="IconImage" Width="24" Height="24" />
+                            </Border>
+                            <TextBox
+                                x:Name="IconBox"
+                                x:Uid="IconBox"
+                                Grid.Column="1"
+                                AutomationProperties.HelpText="{x:Bind Model.IconError, Mode=OneWay}"
+                                Text="{x:Bind Model.Icon, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                            <Button x:Uid="ChooseIconButton" Grid.Column="2" VerticalAlignment="Stretch" Click="OnChooseIconClick" />
+                        </Grid>
+                        <TextBlock x:Name="IconProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.IconError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.IconError), Mode=OneWay}" />
+                        <TextBlock Style="{StaticResource FieldHint}" Text="{x:Bind Model.IconHint, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.IconHint), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.IsInModern, Mode=OneWay}">
+                        <TextBlock x:Uid="IconOnDarkLabel" Style="{StaticResource FieldLabel}" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <TextBox
+                                x:Name="IconOnDarkBox"
+                                x:Uid="IconOnDarkBox"
+                                AutomationProperties.HelpText="{x:Bind Model.IconOnDarkError, Mode=OneWay}"
+                                Text="{x:Bind Model.IconOnDark, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                TextWrapping="Wrap" />
+                            <Button x:Uid="ChooseIconOnDarkButton" Grid.Column="1" VerticalAlignment="Stretch" Click="OnChooseIconOnDarkClick" />
+                        </Grid>
+                        <TextBlock x:Name="IconOnDarkProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.IconOnDarkError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.IconOnDarkError), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Visibility="{x:Bind Model.Task.HasPlaces, Mode=OneWay}">
+                        <TextBlock x:Uid="MenusLabel" Margin="0,0,0,6" Style="{StaticResource FieldLabel}" />
+                        <CheckBox
+                            x:Name="ModernBox"
+                            x:Uid="ModernBox"
+                            AutomationProperties.HelpText="{x:Bind Model.ModernHint, Mode=OneWay}"
+                            IsChecked="{x:Bind commands:CommandForm.Checked(Model.IsInModern), Mode=TwoWay, BindBack=SetIsInModern}"
+                            IsEnabled="{x:Bind Model.CanBeInModern, Mode=OneWay}" />
+                        <TextBlock Margin="28,0,0,0" Style="{StaticResource FieldHint}" Text="{x:Bind Model.ModernHint, Mode=OneWay}" />
+                        <CheckBox x:Uid="ClassicBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.IsInClassic), Mode=TwoWay, BindBack=SetIsInClassic}" />
+                        <TextBlock x:Name="MenusProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.MenusError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.MenusError), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.HasShownFor, Mode=OneWay}">
+                        <TextBlock x:Uid="ShownForLabel" Style="{StaticResource FieldLabel}" />
+                        <TextBlock Text="{x:Bind Model.ShownFor, Mode=OneWay}" TextWrapping="Wrap" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.Task.HasPlaces, Mode=OneWay}">
+                        <TextBlock x:Uid="PlacesLabel" Style="{StaticResource FieldLabel}" />
+                        <ItemsRepeater x:Name="PlaceList" x:Uid="PlaceList" ItemsSource="{x:Bind Model.Places, Mode=OneWay}" TabFocusNavigation="Local">
+                            <ItemsRepeater.Layout>
+                                <UniformGridLayout ItemsStretch="Fill" MinItemWidth="220" MinRowSpacing="0" />
+                            </ItemsRepeater.Layout>
+                            <ItemsRepeater.ItemTemplate>
+                                <DataTemplate x:DataType="commands:PlaceChoice">
+                                    <CheckBox Checked="OnPlaceChecked" Content="{x:Bind Name}" IsChecked="{x:Bind commands:CommandForm.Checked(IsChosen), Mode=OneWay}" Tag="{x:Bind}" Unchecked="OnPlaceUnchecked" />
+                                </DataTemplate>
+                            </ItemsRepeater.ItemTemplate>
+                        </ItemsRepeater>
+                        <TextBlock x:Name="PlacesProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.PlacesError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.PlacesError), Mode=OneWay}" />
+                        <TextBlock x:Uid="PlacesOnlyInClassicHint" Style="{StaticResource FieldHint}" Visibility="{x:Bind Model.HasPlacesOnlyInClassic, Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.HasFiles, Mode=OneWay}">
+                        <!-- In the order of the kinds of filters. -->
+                        <ComboBox x:Uid="FilesBox" MinWidth="280" SelectedIndex="{x:Bind Model.FilesKind, Mode=TwoWay}">
+                            <ComboBoxItem x:Uid="FilesAll" />
+                            <ComboBoxItem x:Uid="FilesByExtension" />
+                            <ComboBoxItem x:Uid="FilesByName" />
+                        </ComboBox>
+                        <TextBox
+                            x:Name="ExtensionsBox"
+                            x:Uid="ExtensionsBox"
+                            AutomationProperties.HelpText="{x:Bind Model.FilesError, Mode=OneWay}"
+                            IsSpellCheckEnabled="False"
+                            Text="{x:Bind Model.FilesText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                            Visibility="{x:Bind Model.HasExtensions, Mode=OneWay}" />
+                        <TextBox
+                            x:Name="PatternBox"
+                            x:Uid="PatternBox"
+                            AutomationProperties.HelpText="{x:Bind Model.FilesError, Mode=OneWay}"
+                            FontFamily="Consolas"
+                            IsSpellCheckEnabled="False"
+                            Text="{x:Bind Model.FilesText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                            Visibility="{x:Bind Model.HasNamePattern, Mode=OneWay}" />
+                        <TextBlock x:Name="FilesProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.FilesError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.FilesError), Mode=OneWay}" />
+                        <TextBlock x:Uid="PatternHint" Style="{StaticResource FieldHint}" Visibility="{x:Bind Model.HasNamePattern, Mode=OneWay}" />
+                        <TextBlock x:Uid="PatternOnlyInModernHint" Foreground="{ThemeResource SystemFillColorCautionBrush}" Style="{StaticResource FieldHint}" Visibility="{x:Bind Model.HasPatternOnlyInModern, Mode=OneWay}" />
+                    </StackPanel>
+
+                    <!-- In the order of the hives. -->
+                    <StackPanel Visibility="{x:Bind Model.HasScope, Mode=OneWay}">
+                        <ComboBox x:Uid="ScopeBox" MinWidth="280" SelectedIndex="{x:Bind Model.Scope, Mode=TwoWay}">
+                            <ComboBoxItem x:Uid="ScopeBoxUser" />
+                            <ComboBoxItem x:Uid="ScopeBoxAllUsers" />
+                        </ComboBox>
+                        <!-- Said here as well: the icon is far above. -->
+                        <TextBlock Style="{StaticResource FieldHint}" Text="{x:Bind Model.IconHint, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.IconHint), Mode=OneWay}" />
+                    </StackPanel>
+
+                    <StackPanel Spacing="12" Visibility="{x:Bind Model.HasClassicOptions, Mode=OneWay}">
+                        <!-- In the order of the positions. -->
+                        <ComboBox x:Uid="PositionBox" MinWidth="280" SelectedIndex="{x:Bind Model.Position, Mode=TwoWay}">
+                            <ComboBoxItem x:Uid="PositionUsual" />
+                            <ComboBoxItem x:Uid="PositionTop" />
+                            <ComboBoxItem x:Uid="PositionBottom" />
+                        </ComboBox>
+                        <CheckBox x:Uid="ShiftBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.NeedsShift), Mode=TwoWay, BindBack=SetNeedsShift}" />
+                    </StackPanel>
+
+                    <Expander x:Name="MoreExpander" x:Uid="MoreExpander" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Visibility="{x:Bind Model.HasMore, Mode=OneWay}">
+                        <StackPanel Spacing="12">
+                            <!-- In the order of the limits. -->
+                            <ComboBox x:Name="SelectionBox" x:Uid="SelectionBox" MinWidth="280" SelectedIndex="{x:Bind Model.SelectionLimit, Mode=TwoWay}" Visibility="{x:Bind Model.HasSelectionOptions, Mode=OneWay}">
+                                <ComboBoxItem x:Uid="SelectionFifteen" />
+                                <ComboBoxItem x:Uid="SelectionOne" />
+                                <ComboBoxItem x:Uid="SelectionAny" />
+                                <ComboBoxItem x:Uid="SelectionTogether" Visibility="{x:Bind Model.HasModernOptions, Mode=OneWay}" />
+                            </ComboBox>
+                            <TextBlock
+                                x:Name="SelectionWarning"
+                                Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                                Style="{StaticResource FieldProblem}"
+                                Text="{x:Bind Model.SelectionWarning, Mode=OneWay}"
+                                Visibility="{x:Bind commands:CommandForm.IsShown(Model.SelectionWarning), Mode=OneWay}" />
+                            <TextBlock x:Uid="ManyFilesHint" AutomationProperties.LiveSetting="Polite" Style="{StaticResource FieldHint}" Visibility="{x:Bind Model.StartsForOneOfMany, Mode=OneWay}" />
+                            <StackPanel Spacing="12" Visibility="{x:Bind Model.HasOptionsForSeveral, Mode=OneWay}">
+                                <TextBlock x:Uid="TogetherHint" Style="{StaticResource FieldHint}" />
+                                <StackPanel>
+                                    <TextBox
+                                        x:Name="ArgumentsForSeveralBox"
+                                        x:Uid="ArgumentsForSeveralBox"
+                                        AutomationProperties.HelpText="{x:Bind Model.ArgumentsForSeveralError, Mode=OneWay}"
+                                        IsSpellCheckEnabled="False"
+                                        Text="{x:Bind Model.ArgumentsForSeveral, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <TextBlock x:Name="ArgumentsForSeveralProblem" Style="{StaticResource FieldProblem}" Text="{x:Bind Model.ArgumentsForSeveralError, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.ArgumentsForSeveralError), Mode=OneWay}" />
+                                    <TextBlock
+                                        x:Name="ArgumentsForSeveralWarning"
+                                        Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                                        Style="{StaticResource FieldProblem}"
+                                        Text="{x:Bind Model.ArgumentsForSeveralWarning, Mode=OneWay}"
+                                        Visibility="{x:Bind commands:CommandForm.IsShown(Model.ArgumentsForSeveralWarning), Mode=OneWay}" />
+                                </StackPanel>
+                                <StackPanel>
+                                    <TextBox x:Uid="SeparatorBox" IsSpellCheckEnabled="False" Text="{x:Bind Model.Separator, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <TextBlock x:Uid="SeparatorHint" Style="{StaticResource FieldHint}" />
+                                </StackPanel>
+                            </StackPanel>
+                            <TextBox x:Uid="WorkingFolderText" Text="{x:Bind Model.WorkingFolder, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Visibility="{x:Bind Model.HasModernOptions, Mode=OneWay}" />
+                            <!-- In the order of the windows. -->
+                            <ComboBox x:Uid="WindowBox" MinWidth="280" SelectedIndex="{x:Bind Model.Window, Mode=TwoWay}" Visibility="{x:Bind Model.HasProgram, Mode=OneWay}">
+                                <ComboBoxItem x:Uid="WindowUsual" />
+                                <ComboBoxItem x:Uid="WindowMinimized" />
+                                <ComboBoxItem x:Uid="WindowMaximized" />
+                                <ComboBoxItem x:Uid="WindowHidden" />
+                            </ComboBox>
+                            <CheckBox x:Uid="OnlyInExplorerBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.IsOnlyInExplorer), Mode=TwoWay, BindBack=SetIsOnlyInExplorer}" Visibility="{x:Bind Model.CanBeOnlyInExplorer, Mode=OneWay}" />
+                            <CheckBox x:Uid="WorkingFolderBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.KeepsWorkingFolder), Mode=TwoWay, BindBack=SetKeepsWorkingFolder}" IsEnabled="{x:Bind Model.CanKeepWorkingFolder, Mode=OneWay}" Visibility="{x:Bind Model.HasProgram, Mode=OneWay}" />
+                            <CheckBox x:Uid="NeverDefaultBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.IsNeverDefault), Mode=TwoWay, BindBack=SetIsNeverDefault}" Visibility="{x:Bind Model.HasClassicOptions, Mode=OneWay}" />
+                            <CheckBox x:Uid="ShieldBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.HasShield), Mode=TwoWay, BindBack=SetHasShield}" Visibility="{x:Bind Model.IsInClassic, Mode=OneWay}" />
+                            <StackPanel Spacing="6" Visibility="{x:Bind Model.HasCondition, Mode=OneWay}">
+                                <TextBlock x:Uid="ConditionLabel" Style="{StaticResource FieldLabel}" />
+                                <TextBlock IsTabStop="False" IsTextSelectionEnabled="True" Text="{x:Bind Model.Condition, Mode=OneWay}" TextWrapping="Wrap" />
+                                <TextBlock x:Uid="ConditionHint" Style="{StaticResource FieldHint}" />
+                                <CheckBox x:Uid="GrayBox" IsChecked="{x:Bind commands:CommandForm.Checked(Model.IsGrayWhenUnavailable), Mode=TwoWay, BindBack=SetIsGrayWhenUnavailable}" />
+                            </StackPanel>
+                            <StackPanel Spacing="6" Visibility="{x:Bind commands:CommandForm.IsShown(Model.StoredLine), Mode=OneWay}">
+                                <TextBlock x:Uid="StoredLineLabel" Style="{StaticResource FieldLabel}" />
+                                <TextBlock FontFamily="Consolas" IsTabStop="False" IsTextSelectionEnabled="True" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Model.StoredLine, Mode=OneWay}" TextWrapping="Wrap" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Expander>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Height="64" Padding="36,0" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" BorderThickness="0,1,0,0">
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal" Spacing="8">
+                <Button x:Uid="SaveButton" MinWidth="120" Click="OnSaveClick" Style="{StaticResource AccentButtonStyle}" />
+                <Button x:Uid="CancelButton" MinWidth="120" Click="OnCancelClick" />
+            </StackPanel>
+        </Border>
+    </Grid>
+
+</UserControl>

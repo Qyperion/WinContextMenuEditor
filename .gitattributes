@@ -1,0 +1,6 @@
+* text=auto
+*.cs text eol=crlf
+*.xaml text eol=crlf
+*.resw text eol=crlf
+*.manifest text eol=crlf
+*.sh text eol=lf

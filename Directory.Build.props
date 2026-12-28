@@ -1,0 +1,38 @@
+<Project>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <WindowsTargetFramework>net11.0-windows10.0.26100.0</WindowsTargetFramework>
+    <LangVersion>15.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- The only warnings-as-errors gate in the repo. -->
+    <Nullable>enable</Nullable>
+    <WarningsAsErrors>$(WarningsAsErrors);nullable</WarningsAsErrors>
+
+    <!-- The version of the app, of its package for the modern menu and of a release. -->
+    <VersionPrefix>1.0.0</VersionPrefix>
+
+    <AssemblyName>WinContextMenuEditor.$(MSBuildProjectName)</AssemblyName>
+    <RootNamespace>WinContextMenuEditor.$(MSBuildProjectName)</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Meziantou.Analyzer" PrivateAssets="all"
+                      IncludeAssets="runtime; build; native; contentfiles; analyzers" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="$(MSBuildProjectDirectory.StartsWith('$(MSBuildThisFileDirectory)src'))">
+    <!-- The app is published with Native AOT, so its libraries are checked for what that breaks. -->
+    <IsAotCompatible>true</IsAotCompatible>
+
+    <!-- Lower levels keep silent about casts to classes of Windows, such as the controls: they work in a debug build and give
+         null in a published app, unless [DynamicWindowsRuntimeCast] keeps the class. -->
+    <CsWinRTAotWarningLevel>3</CsWinRTAotWarningLevel>
+  </PropertyGroup>
+
+  <ItemGroup Condition="$(MSBuildProjectDirectory.StartsWith('$(MSBuildThisFileDirectory)src'))">
+    <InternalsVisibleTo Include="WinContextMenuEditor.UnitTests" />
+  </ItemGroup>
+
+</Project>

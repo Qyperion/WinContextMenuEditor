@@ -1,0 +1,15 @@
+﻿<ContentDialog
+    x:Class="WinContextMenuEditor.Desktop.Removal.RemovalDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    DefaultButton="Close"
+    Style="{StaticResource DefaultContentDialogStyle}">
+
+    <ScrollViewer x:Uid="RemovalScroller" Margin="-8,0,-16,0" Padding="8,0,16,0" IsTabStop="True">
+        <StackPanel MinWidth="280" Spacing="12">
+            <TextBlock x:Uid="RemovalHint" TextWrapping="Wrap" />
+            <ContentPresenter x:Name="ListPlace" />
+        </StackPanel>
+    </ScrollViewer>
+
+</ContentDialog>

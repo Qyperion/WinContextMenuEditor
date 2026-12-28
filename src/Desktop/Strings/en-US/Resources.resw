@@ -1,0 +1,4303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>en-US</value>
+    <comment>The name of the folder this file is in.</comment>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>WinContextMenuEditor</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="FilesHint" xml:space="preserve">
+    <value>What you get when you right-click a file.</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="FoldersHint" xml:space="preserve">
+    <value>What you get when you right-click a folder.</value>
+  </data>
+  <data name="FolderBackground" xml:space="preserve">
+    <value>Folder background</value>
+  </data>
+  <data name="FolderBackgroundHint" xml:space="preserve">
+    <value>What you get when you right-click the empty space inside a folder.</value>
+  </data>
+  <data name="Desktop" xml:space="preserve">
+    <value>Desktop</value>
+  </data>
+  <data name="DesktopHint" xml:space="preserve">
+    <value>What you get when you right-click the empty space on the desktop.</value>
+  </data>
+  <data name="Drives" xml:space="preserve">
+    <value>Drives</value>
+  </data>
+  <data name="DrivesHint" xml:space="preserve">
+    <value>What you get when you right-click a drive in This PC.</value>
+  </data>
+  <data name="ThisPC" xml:space="preserve">
+    <value>This PC</value>
+  </data>
+  <data name="ThisPCHint" xml:space="preserve">
+    <value>What you get when you right-click This PC on the desktop or in Explorer.</value>
+  </data>
+  <data name="RecycleBin" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="RecycleBinHint" xml:space="preserve">
+    <value>What you get when you right-click the Recycle Bin.</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>Libraries</value>
+  </data>
+  <data name="LibrariesHint" xml:space="preserve">
+    <value>What you get when you right-click a library, or the empty space inside one.</value>
+  </data>
+  <data name="ByApp" xml:space="preserve">
+    <value>By app</value>
+  </data>
+  <data name="ByAppHint" xml:space="preserve">
+    <value>Everything in the menus, grouped by the app that added it. The items of single file types are left out until you ask for them.</value>
+  </data>
+  <data name="ByAppWithTypesHint" xml:space="preserve">
+    <value>Everything in the menus, grouped by the app that added it, with the items of single file types.</value>
+  </data>
+  <data name="Leftovers" xml:space="preserve">
+    <value>Leftovers</value>
+  </data>
+  <data name="LeftoversHint" xml:space="preserve">
+    <value>Items of apps that are gone: the program or library behind them is not there any more, or an uninstaller has left nothing but their text. What may only be out of reach, as on a drive that is not connected, is not listed.</value>
+  </data>
+  <data name="LeftoversDoubleClickHint" xml:space="preserve">
+    <value>What a double-click does is never deleted.</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Search results</value>
+  </data>
+  <data name="SearchAllMenus" xml:space="preserve">
+    <value>Search all menus</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="PlaceAllFiles" xml:space="preserve">
+    <value>All files</value>
+  </data>
+  <data name="PlaceAllObjects" xml:space="preserve">
+    <value>Files and folders</value>
+  </data>
+  <data name="PlaceDirectory" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="PlaceFolder" xml:space="preserve">
+    <value>Folders, drives and system folders</value>
+  </data>
+  <data name="PlaceDirectoryBackground" xml:space="preserve">
+    <value>Folder background and desktop</value>
+  </data>
+  <data name="PlaceDesktopBackground" xml:space="preserve">
+    <value>Desktop</value>
+  </data>
+  <data name="PlaceDrive" xml:space="preserve">
+    <value>Drives</value>
+  </data>
+  <data name="PlaceLibraryFolder" xml:space="preserve">
+    <value>Libraries</value>
+  </data>
+  <data name="PlaceLibraryBackground" xml:space="preserve">
+    <value>Library background</value>
+  </data>
+  <data name="PlaceUserLibraryFolder" xml:space="preserve">
+    <value>Your own libraries</value>
+  </data>
+  <data name="ModernMenu" xml:space="preserve">
+    <value>Modern menu</value>
+  </data>
+  <data name="ModernMenuHint" xml:space="preserve">
+    <value>Opens first in Windows 11</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenu" xml:space="preserve">
+    <value>Classic menu</value>
+  </data>
+  <data name="ModernMenuReplaced" xml:space="preserve">
+    <value>The classic menu opens instead, app commands included</value>
+  </data>
+  <data name="ClassicMenuOpensFirst" xml:space="preserve">
+    <value>Opens first</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuHint" xml:space="preserve">
+    <value>Opens with “Show more options” or Shift+F10</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuShiftHint" xml:space="preserve">
+    <value>Opens with Shift + right-click</value>
+  </data>
+  <data name="ClassicMenuShiftOrMoreHint" xml:space="preserve">
+    <value>Opens with Shift + right-click or “Show more options”</value>
+    <comment>“Show more options” is an entry of the menu of Windows.</comment>
+  </data>
+  <data name="UnknownApp" xml:space="preserve">
+    <value>Unknown app</value>
+  </data>
+  <data name="StateOn" xml:space="preserve">
+    <value>On</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>Off</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateUnknown" xml:space="preserve">
+    <value>Unknown</value>
+    <comment>Whether an item is on or off.</comment>
+  </data>
+  <data name="StateUnknownHint" xml:space="preserve">
+    <value>Windows did not allow reading every place where this item could be turned off, so it may be off.</value>
+  </data>
+  <data name="KindCommand" xml:space="preserve">
+    <value>Command</value>
+  </data>
+  <data name="KindSubmenu" xml:space="preserve">
+    <value>Submenu</value>
+  </data>
+  <data name="KindExtension" xml:space="preserve">
+    <value>Extension. Its library adds the items itself, so in the menu they may be named differently.</value>
+  </data>
+  <data name="KindPackaged" xml:space="preserve">
+    <value>App command. The app sets its text itself, so in the menu it may be named differently.</value>
+  </data>
+  <data name="KindSystem" xml:space="preserve">
+    <value>Command of Windows itself</value>
+  </data>
+  <data name="ScopeUser" xml:space="preserve">
+    <value>Only you</value>
+  </data>
+  <data name="ScopeAllUsers" xml:space="preserve">
+    <value>All users of this computer</value>
+  </data>
+  <data name="ScopePackage" xml:space="preserve">
+    <value>Your account, where the app is installed</value>
+  </data>
+  <data name="MarkLegacyDisable" xml:space="preserve">
+    <value>The command is marked as disabled (LegacyDisable).</value>
+  </data>
+  <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
+    <value>Only programs may start it, so menus leave it out (ProgrammaticAccessOnly).</value>
+  </data>
+  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
+    <value>It is hidden the way Windows hides commands it has retired (HideBasedOnVelocityId).</value>
+  </data>
+  <data name="MarkCommandFlags" xml:space="preserve">
+    <value>Windows draws a separator line in its place (CommandFlags).</value>
+  </data>
+  <data name="MarkMovedAside" xml:space="preserve">
+    <value>Its key was moved to where Windows does not look (-ContextMenuHandlers).</value>
+  </data>
+  <data name="MarkClassHidden" xml:space="preserve">
+    <value>You have a key of the same name that names no class, so Windows loads nothing for you there.</value>
+  </data>
+  <data name="MarkBlocked" xml:space="preserve">
+    <value>Its class is on the list of blocked extensions (Blocked).</value>
+  </data>
+  <data name="FactKind" xml:space="preserve">
+    <value>Kind</value>
+    <comment>Beside it stands KindCommand, KindSubmenu and so on.</comment>
+  </data>
+  <data name="FactPlaces" xml:space="preserve">
+    <value>Shown for</value>
+    <comment>Beside it stand places such as PlaceDrive.</comment>
+  </data>
+  <data name="FactScope" xml:space="preserve">
+    <value>Applies to</value>
+    <comment>Beside it stands ScopeUser and so on.</comment>
+  </data>
+  <data name="FieldCommand" xml:space="preserve">
+    <value>Command</value>
+  </data>
+  <data name="FieldFile" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>Registry key</value>
+  </data>
+  <data name="FieldOtherKey" xml:space="preserve">
+    <value>Also registered in; Windows shows both as one item</value>
+  </data>
+  <data name="FieldClass" xml:space="preserve">
+    <value>Class ID (CLSID)</value>
+  </data>
+  <data name="FieldRegisteredName" xml:space="preserve">
+    <value>Registered as</value>
+  </data>
+  <data name="FieldOtherName" xml:space="preserve">
+    <value>Also called</value>
+  </data>
+  <data name="FieldPackage" xml:space="preserve">
+    <value>Package</value>
+  </data>
+  <data name="SignatureLabel.Text" xml:space="preserve">
+    <value>Signature</value>
+  </data>
+  <data name="ReadingSignature" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="NotSigned" xml:space="preserve">
+    <value>Not signed</value>
+  </data>
+  <data name="SignedByFormat" xml:space="preserve">
+    <value>Signed by {0}</value>
+  </data>
+  <data name="SignedByStore" xml:space="preserve">
+    <value>Signed by the Microsoft Store</value>
+  </data>
+  <data name="SignedByNobody" xml:space="preserve">
+    <value>Signed, without a name</value>
+  </data>
+  <data name="SignedAsFormat" xml:space="preserve">
+    <value>Signed as “{0}”, but Windows cannot tell whether that is true</value>
+  </data>
+  <data name="SignatureInvalid" xml:space="preserve">
+    <value>The signature is not valid: the file was changed after it was signed, or Windows does not trust whoever signed it</value>
+  </data>
+  <data name="OpenRegistryEditor" xml:space="preserve">
+    <value>Open in Registry Editor</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export as .reg…</value>
+  </data>
+  <data name="ShowFile" xml:space="preserve">
+    <value>Open file location</value>
+  </data>
+  <data name="FileProperties" xml:space="preserve">
+    <value>File properties</value>
+  </data>
+  <data name="OpenPackageFolder" xml:space="preserve">
+    <value>Open package folder</value>
+  </data>
+  <data name="AppSettings" xml:space="preserve">
+    <value>App settings</value>
+  </data>
+  <data name="InstalledApps" xml:space="preserve">
+    <value>Installed apps</value>
+  </data>
+  <data name="StorePage" xml:space="preserve">
+    <value>Microsoft Store page</value>
+  </data>
+  <data name="WebSearch" xml:space="preserve">
+    <value>Search the web</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copy</value>
+    <comment>Opens a list of what can be put on the clipboard.</comment>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copied</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="NothingFoundHint" xml:space="preserve">
+    <value>Try fewer or shorter words. The search looks at names, apps, commands, file paths, registry keys, class IDs and packages.</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
+  <data name="AllHidden" xml:space="preserve">
+    <value>Everything here is turned off</value>
+  </data>
+  <data name="AllHiddenHint" xml:space="preserve">
+    <value>Turned-off items are hidden at the moment.</value>
+  </data>
+  <data name="ShowTurnedOff" xml:space="preserve">
+    <value>Show turned-off items</value>
+  </data>
+  <data name="NothingHere" xml:space="preserve">
+    <value>Nothing here</value>
+  </data>
+  <data name="NothingHereHint" xml:space="preserve">
+    <value>No app and no part of Windows adds anything to this menu.</value>
+  </data>
+  <data name="ReadingFailed" xml:space="preserve">
+    <value>The menus could not be read</value>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>That did not work</value>
+  </data>
+  <data name="KeyGone" xml:space="preserve">
+    <value>The registry key is gone. Refresh the list to see what is there now.</value>
+  </data>
+  <data name="UnfitFile" xml:space="preserve">
+    <value>The app cannot change this file: it is too large or damaged, or it leads to another place.</value>
+  </data>
+  <data name="SharedTemplate" xml:space="preserve">
+    <value>An app has set a file for all users that Windows copies here, whatever text there is for you. Choose “A copy of a file” instead, with a file of your own.</value>
+  </data>
+  <data name="ClipboardInUse" xml:space="preserve">
+    <value>Another program is using the clipboard. Try again.</value>
+  </data>
+  <data name="SettingsNotSaved" xml:space="preserve">
+    <value>The settings could not be saved</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>Exported</value>
+  </data>
+  <data name="RegistrationFile" xml:space="preserve">
+    <value>Registration file</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Show in folder</value>
+  </data>
+  <data name="SaveListButton.Label" xml:space="preserve">
+    <value>Save list</value>
+  </data>
+  <data name="SaveShownItem.Text" xml:space="preserve">
+    <value>What this page shows…</value>
+  </data>
+  <data name="SaveAllItem.Text" xml:space="preserve">
+    <value>Everything in all menus…</value>
+  </data>
+  <data name="AllMenus" xml:space="preserve">
+    <value>All menus</value>
+  </data>
+  <data name="TableFile" xml:space="preserve">
+    <value>Table for Excel</value>
+  </data>
+  <data name="WebPageFile" xml:space="preserve">
+    <value>Web page</value>
+  </data>
+  <data name="SavingList" xml:space="preserve">
+    <value>Saving the list</value>
+  </data>
+  <data name="ListSaved" xml:space="preserve">
+    <value>The list is saved</value>
+  </data>
+  <data name="ListSavedHintFormat" xml:space="preserve">
+    <value>{0}. It has paths of this computer in it, which may tell your user name: look through it before you send it to somebody.</value>
+  </data>
+  <data name="ListNoteFormat" xml:space="preserve">
+    <value>Items: {0} · {1} · {2} · WinContextMenuEditor {3}</value>
+    <comment>{1} is a time, {2} the version of Windows, {3} that of the app.</comment>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColumnApp" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="ColumnPublisher" xml:space="preserve">
+    <value>Publisher</value>
+  </data>
+  <data name="ColumnMenu" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="ColumnState" xml:space="preserve">
+    <value>On or off</value>
+  </data>
+  <data name="ColumnReason" xml:space="preserve">
+    <value>Why it is off</value>
+  </data>
+  <data name="ColumnStarts" xml:space="preserve">
+    <value>Command or file</value>
+  </data>
+  <data name="ColumnRegisteredName" xml:space="preserve">
+    <value>Registered name</value>
+  </data>
+  <data name="ColumnRegistered" xml:space="preserve">
+    <value>Registry key, package or menu file</value>
+  </data>
+  <data name="ColumnProblems" xml:space="preserve">
+    <value>Problems</value>
+  </data>
+  <data name="MarkFileHidden" xml:space="preserve">
+    <value>Its file is hidden.</value>
+  </data>
+  <data name="MarkFileRenamed" xml:space="preserve">
+    <value>The name of its file ends with .off, so Windows passes it over.</value>
+  </data>
+  <data name="ItemNameFormat" xml:space="preserve">
+    <value>{0}, {1}, {2}</value>
+    <comment>A screen reader says it. {0} is the name of an item, {1} is StateOn, StateOff or StateUnknown, {2} its app and where it is shown.</comment>
+  </data>
+  <data name="MoreTypesFormat" xml:space="preserve">
+    <value>{0}, more file types: {1}</value>
+    <comment>{0} are types of files, {1} is how many more there are.</comment>
+  </data>
+  <data name="FoundFormat" xml:space="preserve">
+    <value>Items found: {0}</value>
+  </data>
+  <data name="HiddenCountFormat" xml:space="preserve">
+    <value>Show hidden items that are turned off: {0}</value>
+  </data>
+  <data name="CopyFieldFormat" xml:space="preserve">
+    <value>Copy: {0}</value>
+    <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
+  </data>
+  <data name="GoneFormat" xml:space="preserve">
+    <value>{0} is no longer there.</value>
+  </data>
+  <data name="SetForUserFormat" xml:space="preserve">
+    <value>Set only for you, in {0}</value>
+  </data>
+  <data name="SetForAllUsersFormat" xml:space="preserve">
+    <value>Set for all users, in {0}</value>
+  </data>
+  <data name="ProblemKeyUnreadableFormat" xml:space="preserve">
+    <value>Windows did not allow reading the registry key {0}.</value>
+  </data>
+  <data name="ProblemNoClassIdFormat" xml:space="preserve">
+    <value>The registration in {0} does not say which class to load, so it adds nothing to the menu.</value>
+  </data>
+  <data name="ProblemClassNotRegisteredFormat" xml:space="preserve">
+    <value>The class {0} behind this item is not registered. Its app may have been uninstalled.</value>
+  </data>
+  <data name="ProblemFileMissingFormat" xml:space="preserve">
+    <value>The file {0} is missing. Its app may have been uninstalled.</value>
+  </data>
+  <data name="ProblemFileOutOfReachFormat" xml:space="preserve">
+    <value>The file {0} was not found. It may be on a drive or a server that is not connected, or where you may not look.</value>
+  </data>
+  <data name="ProblemClassOutOfReachFormat" xml:space="preserve">
+    <value>The class {0} behind this item was not found where classes are registered. It may belong to an app that Windows tells nothing about at the moment.</value>
+  </data>
+  <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
+    <value>Only 32-bit programs show this item, in their windows for opening and saving files. Explorer does not: the class {0} is not registered for it.</value>
+  </data>
+  <data name="ProblemNoActionFormat" xml:space="preserve">
+    <value>The command starts nothing: {0} names no program, class or submenu.</value>
+  </data>
+  <data name="ProblemPackageUnreadableFormat" xml:space="preserve">
+    <value>An app package could not be read. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Search all menus</value>
+  </data>
+  <data name="MenusHeader.Content" xml:space="preserve">
+    <value>Right-click menus of</value>
+  </data>
+  <data name="HideTurnedOffButton.Label" xml:space="preserve">
+    <value>Hide turned off</value>
+  </data>
+  <data name="CompactButton.Label" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="SelectButton.Label" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="DeleteAllButton.Label" xml:space="preserve">
+    <value>Delete all</value>
+  </data>
+  <data name="RefreshButton.Label" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="GapBar.Title" xml:space="preserve">
+    <value>Some of the menus could not be read</value>
+  </data>
+  <data name="GapBar.Message" xml:space="preserve">
+    <value>Items may be missing from the lists.</value>
+  </data>
+  <data name="ReadingText.Text" xml:space="preserve">
+    <value>Reading the menus…</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Close (Esc)</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Close details</value>
+  </data>
+  <data name="DetailsPane.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>App theme</value>
+  </data>
+  <data name="ThemeHint.Text" xml:space="preserve">
+    <value>Colors of this window</value>
+  </data>
+  <data name="ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>App theme</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Use system setting</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="LanguageTitle.Text" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LanguageHint.Text" xml:space="preserve">
+    <value>Of this window and of the notifications</value>
+  </data>
+  <data name="LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LanguageOfWindows" xml:space="preserve">
+    <value>As Windows</value>
+    <comment>A choice in the list of languages.</comment>
+  </data>
+  <data name="LanguageWaitsText.Text" xml:space="preserve">
+    <value>It takes effect the next time the app starts.</value>
+  </data>
+  <data name="RestartAppButton.Content" xml:space="preserve">
+    <value>Restart the app</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="NeedsAdministrator" xml:space="preserve">
+    <value>For all users. Changing it needs administrator rights.</value>
+  </data>
+  <data name="SwitchIsForYou" xml:space="preserve">
+    <value>It belongs to all users, but the switch is only for you.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="ShareIsInBothMenus" xml:space="preserve">
+    <value>The switch works for both menus at once. The “Share” button in Explorer stays.</value>
+    <comment>Beside the switch of the item “Share”, which the modern and the classic menu both have. The button is the one at the top of a window of Explorer.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>Turn on</value>
+  </data>
+  <data name="TurnOffForAllUsers" xml:space="preserve">
+    <value>Turn off for all users</value>
+  </data>
+  <data name="Block" xml:space="preserve">
+    <value>Block</value>
+  </data>
+  <data name="BlockForUser" xml:space="preserve">
+    <value>Block in all menus for you</value>
+  </data>
+  <data name="BlockForAllUsers" xml:space="preserve">
+    <value>Block in all menus for all users</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="TurnAllOff" xml:space="preserve">
+    <value>Turn all off</value>
+  </data>
+  <data name="TurnAllOn" xml:space="preserve">
+    <value>Turn all on</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>Do it again</value>
+  </data>
+  <data name="RestartExplorer" xml:space="preserve">
+    <value>Restart Explorer</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="ChangeForUser" xml:space="preserve">
+    <value>This is what changes in the registry and in the files of the menus. It applies only to you, and can be undone.</value>
+  </data>
+  <data name="ChangeForAllUsers" xml:space="preserve">
+    <value>This is what changes in the registry. It applies to all users of this computer, and can be undone.</value>
+  </data>
+  <data name="ChangeForAllInPart" xml:space="preserve">
+    <value>This is what changes in the registry and in the files of the menus. Some of it applies to all users of this computer, the rest only to you. It can be undone.</value>
+  </data>
+  <data name="SeveralForUser" xml:space="preserve">
+    <value>This applies only to you, and can be undone.</value>
+  </data>
+  <data name="SeveralForAllUsers" xml:space="preserve">
+    <value>This applies to all users of this computer, and can be undone.</value>
+  </data>
+  <data name="SeveralForAllInPart" xml:space="preserve">
+    <value>Some of this applies to all users of this computer, the rest only to you. It can be undone.</value>
+  </data>
+  <data name="PermissionOnce" xml:space="preserve">
+    <value>Windows will ask for permission. It asks once: until you close this window, further changes need no other answer.</value>
+  </data>
+  <data name="OtherItemsChange" xml:space="preserve">
+    <value>Other items change too</value>
+  </data>
+  <data name="GoOnAnyway" xml:space="preserve">
+    <value>Go on anyway</value>
+  </data>
+  <data name="ConflictTitle" xml:space="preserve">
+    <value>Something else has changed this since</value>
+  </data>
+  <data name="ConflictHint" xml:space="preserve">
+    <value>These keys no longer hold what this app wrote. Going on replaces what they hold now; the history keeps that too.</value>
+  </data>
+  <data name="RestartExplorerTitle" xml:space="preserve">
+    <value>Restart Explorer?</value>
+  </data>
+  <data name="RestartExplorerHint" xml:space="preserve">
+    <value>The taskbar and the desktop disappear for a moment, and open Explorer windows close. Other programs keep running.</value>
+  </data>
+  <data name="ExplorerRestarted" xml:space="preserve">
+    <value>Explorer was restarted</value>
+  </data>
+  <data name="AfterExplorerRestart" xml:space="preserve">
+    <value>You will see it once Explorer is restarted.</value>
+  </data>
+  <data name="ClassicAfterExplorerRestart" xml:space="preserve">
+    <value>The modern menu shows it at once, the classic one after Explorer is restarted.</value>
+  </data>
+  <data name="ClassicMenuFirst" xml:space="preserve">
+    <value>The classic menu opens first</value>
+  </data>
+  <data name="ModernMenuFirst" xml:space="preserve">
+    <value>The modern menu opens first</value>
+  </data>
+  <data name="ChangeUndone" xml:space="preserve">
+    <value>Undone</value>
+  </data>
+  <data name="ChangeStays" xml:space="preserve">
+    <value>Cannot be undone: the old value kept the modern menu from opening</value>
+    <comment>Stands in the history in the place of ChangeUndone, for what has IsPutRightFormat or OwnIsPutRight as its title.</comment>
+  </data>
+  <data name="ChangeUnfinished" xml:space="preserve">
+    <value>Not finished: undo it to be sure that everything is as before</value>
+  </data>
+  <data name="KeyIsMoved" xml:space="preserve">
+    <value>A key is moved</value>
+  </data>
+  <data name="KeyIsAdded" xml:space="preserve">
+    <value>A key is added</value>
+  </data>
+  <data name="KeyIsRemoved" xml:space="preserve">
+    <value>A key is removed</value>
+  </data>
+  <data name="DefaultValue" xml:space="preserve">
+    <value>(Default)</value>
+  </data>
+  <data name="EmptyValue" xml:space="preserve">
+    <value>empty</value>
+  </data>
+  <data name="NothingToChange" xml:space="preserve">
+    <value>Nothing to change</value>
+  </data>
+  <data name="NothingToChangeHint" xml:space="preserve">
+    <value>It is that way already. The list shows what is there now.</value>
+  </data>
+  <data name="NothingChanged" xml:space="preserve">
+    <value>Nothing was changed</value>
+  </data>
+  <data name="RightsDeclined" xml:space="preserve">
+    <value>You did not allow the change that needs administrator rights.</value>
+  </data>
+  <data name="NoAdministratorRights" xml:space="preserve">
+    <value>This account has no administrator rights.</value>
+  </data>
+  <data name="HelperRefused" xml:space="preserve">
+    <value>The part of the app that writes for all users does not change this key.</value>
+  </data>
+  <data name="HelperUnavailable" xml:space="preserve">
+    <value>The part of the app that writes for all users could not be started.</value>
+  </data>
+  <data name="HelperTooMuch" xml:space="preserve">
+    <value>This is more than can be changed at once. Pick fewer items.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Windows did not allow it. Security software or a policy may protect this key.</value>
+  </data>
+  <data name="ChangeIncomplete" xml:space="preserve">
+    <value>The change stopped halfway</value>
+  </data>
+  <data name="ChangeIncompleteHint" xml:space="preserve">
+    <value>A part of it could not be taken back. Undo it in the history to put everything back.</value>
+  </data>
+  <data name="TurnOffItemFormat" xml:space="preserve">
+    <value>Turn off “{0}”?</value>
+  </data>
+  <data name="TurnOffForAllItemFormat" xml:space="preserve">
+    <value>Turn off “{0}” for all users?</value>
+  </data>
+  <data name="TurnOnItemFormat" xml:space="preserve">
+    <value>Turn on “{0}”?</value>
+  </data>
+  <data name="BlockItemFormat" xml:space="preserve">
+    <value>Block “{0}” for you?</value>
+  </data>
+  <data name="BlockForAllItemFormat" xml:space="preserve">
+    <value>Block “{0}” for all users?</value>
+  </data>
+  <data name="DeleteItemFormat" xml:space="preserve">
+    <value>Delete “{0}”?</value>
+  </data>
+  <data name="TurnOffAppFormat" xml:space="preserve">
+    <value>Turn off {1} item of {0}?|Turn off {1} items of {0}?</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOnAppFormat" xml:space="preserve">
+    <value>Turn on {1} item of {0}?|Turn on {1} items of {0}?</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOffSeveralFormat" xml:space="preserve">
+    <value>Turn off {0} item?|Turn off {0} items?</value>
+  </data>
+  <data name="TurnOffForAllSeveralFormat" xml:space="preserve">
+    <value>Turn off {0} item for all users?|Turn off {0} items for all users?</value>
+  </data>
+  <data name="TurnOnSeveralFormat" xml:space="preserve">
+    <value>Turn on {0} item?|Turn on {0} items?</value>
+  </data>
+  <data name="DeleteSeveralFormat" xml:space="preserve">
+    <value>Delete {0} item?|Delete {0} items?</value>
+  </data>
+  <data name="TurnedOffFormat" xml:space="preserve">
+    <value>“{0}” is turned off</value>
+  </data>
+  <data name="TurnedOffForUserFormat" xml:space="preserve">
+    <value>“{0}” is turned off for you</value>
+  </data>
+  <data name="TurnedOffForAllFormat" xml:space="preserve">
+    <value>“{0}” is turned off for all users</value>
+  </data>
+  <data name="TurnedOnFormat" xml:space="preserve">
+    <value>“{0}” is turned on</value>
+  </data>
+  <data name="BlockedFormat" xml:space="preserve">
+    <value>“{0}” is blocked for you</value>
+  </data>
+  <data name="BlockedForAllFormat" xml:space="preserve">
+    <value>“{0}” is blocked for all users</value>
+  </data>
+  <data name="DeletedFormat" xml:space="preserve">
+    <value>“{0}” is deleted</value>
+  </data>
+  <data name="AppTurnedOffFormat" xml:space="preserve">
+    <value>{1} item of {0} is turned off|{1} items of {0} are turned off</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForUserFormat" xml:space="preserve">
+    <value>{1} item of {0} is turned off for you|{1} items of {0} are turned off for you</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForAllFormat" xml:space="preserve">
+    <value>{1} item of {0} is turned off for all users|{1} items of {0} are turned off for all users</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOnFormat" xml:space="preserve">
+    <value>{1} item of {0} is turned on|{1} items of {0} are turned on</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="SeveralTurnedOffFormat" xml:space="preserve">
+    <value>{0} item is turned off|{0} items are turned off</value>
+  </data>
+  <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
+    <value>{0} item is turned off for you|{0} items are turned off for you</value>
+  </data>
+  <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
+    <value>{0} item is turned off for all users|{0} items are turned off for all users</value>
+  </data>
+  <data name="SeveralTurnedOnFormat" xml:space="preserve">
+    <value>{0} item is turned on|{0} items are turned on</value>
+  </data>
+  <data name="SeveralDeletedFormat" xml:space="preserve">
+    <value>{0} item is deleted|{0} items are deleted</value>
+  </data>
+  <data name="StayAsTheyAreFormat" xml:space="preserve">
+    <value>This cannot be done to all of them. These stay as they are ({0}): {1}.</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="DoubleClickWouldChange" xml:space="preserve">
+    <value>A double-click would do something else afterwards, and this app never changes what one does.</value>
+  </data>
+  <data name="DoubleClickStays" xml:space="preserve">
+    <value>What a double-click does is not changed here. To open files with something else, choose another program for them in Windows.</value>
+  </data>
+  <data name="CameBackFormat" xml:space="preserve">
+    <value>What is behind these is there again, so they stay ({0}): {1}.</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="SeveralOfNameFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>{0} is the name that several items have, {1} how many there are.</comment>
+  </data>
+  <data name="WhatChangesFormat" xml:space="preserve">
+    <value>What changes in the registry and the files of the menus ({0})</value>
+    <comment>{0} is how many changes there are.</comment>
+  </data>
+  <data name="UndoneFormat" xml:space="preserve">
+    <value>Undone: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="UndoChangeFormat" xml:space="preserve">
+    <value>Undo: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="RedoChangeFormat" xml:space="preserve">
+    <value>Do it again: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="ActsInFormat" xml:space="preserve">
+    <value>One item, on several pages: {0}.</value>
+    <comment>{0} are pages such as Files and Folders.</comment>
+  </data>
+  <data name="SharedClassFormat" xml:space="preserve">
+    <value>They use the same class, and Windows turns off the class as a whole: {0}.</value>
+  </data>
+  <data name="LeavesOutFormat" xml:space="preserve">
+    <value>They disappear from the classic menu with it, since Windows stops there at the first packaged item that is turned off: {0}.</value>
+  </data>
+  <data name="LeftOutFormat" xml:space="preserve">
+    <value>It is on, but the classic menu leaves it out ({0}). Windows stops there at “{1}”, which is turned off.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case. {1} is an item.</comment>
+  </data>
+  <data name="AffectedItemFormat" xml:space="preserve">
+    <value>“{0}” ({1} · {2})</value>
+    <comment>{0} is an item, {1} its app, {2} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ValueFormat" xml:space="preserve">
+    <value>Value “{0}”</value>
+  </data>
+  <data name="ValueAddedFormat" xml:space="preserve">
+    <value>Added: {0}</value>
+  </data>
+  <data name="ValueRemovedFormat" xml:space="preserve">
+    <value>Removed: {0}</value>
+  </data>
+  <data name="BeforeAfterFormat" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="MovedToFormat" xml:space="preserve">
+    <value>→ {0}</value>
+  </data>
+  <data name="KeySizeFormat" xml:space="preserve">
+    <value>Values: {0}, keys inside: {1}</value>
+  </data>
+  <data name="QuotedFormat" xml:space="preserve">
+    <value>“{0}”</value>
+  </data>
+  <data name="ConflictFormat" xml:space="preserve">
+    <value>Changed by something else: {0}. Refresh the list and try again.</value>
+    <comment>{0} is a registry key or a file.</comment>
+  </data>
+  <data name="HistoryUnreadableFormat" xml:space="preserve">
+    <value>Records that could not be read: {0}</value>
+  </data>
+  <data name="HistoryTitle.Text" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="HistoryHint.Text" xml:space="preserve">
+    <value>Everything this app has changed. Changes can be undone in any order.</value>
+  </data>
+  <data name="HistoryEmptyTitle.Text" xml:space="preserve">
+    <value>Nothing changed yet</value>
+  </data>
+  <data name="HistoryEmptyHint.Text" xml:space="preserve">
+    <value>What you turn off, turn on or delete is listed here.</value>
+  </data>
+  <data name="FirstMenuTitle.Text" xml:space="preserve">
+    <value>Menu that opens first</value>
+  </data>
+  <data name="FirstMenuHint.Text" xml:space="preserve">
+    <value>What a right-click opens in Explorer and on the desktop. Only for you.</value>
+  </data>
+  <data name="StartAllBackHint.Text" xml:space="preserve">
+    <value>StartAllBack opens the classic menu. To get the modern one, turn off “Classic context menus” in the settings of StartAllBack.</value>
+  </data>
+  <data name="ArrangeTitle.Text" xml:space="preserve">
+    <value>Arrange the modern menu</value>
+  </data>
+  <data name="ArrangeSection.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Arrange the modern menu</value>
+  </data>
+  <data name="ArrangeHint.Text" xml:space="preserve">
+    <value>The same switches as in the settings of Windows: Personalization › Context menu. Only for you.</value>
+  </data>
+  <data name="ArrangeNotSeen.Text" xml:space="preserve">
+    <value>A right-click opens the classic menu now, so you see nothing of this until the modern one opens first again.</value>
+  </data>
+  <data name="FirstMenuBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Menu that opens first</value>
+  </data>
+  <data name="FirstMenuModern.Content" xml:space="preserve">
+    <value>Modern menu</value>
+  </data>
+  <data name="FirstMenuClassic.Content" xml:space="preserve">
+    <value>Classic menu</value>
+  </data>
+  <data name="RestartTitle.Text" xml:space="preserve">
+    <value>Restart Explorer</value>
+  </data>
+  <data name="RestartHint.Text" xml:space="preserve">
+    <value>Most changes show without it. The menu that opens first, blocked items, the app commands of the modern menu, the entries of Bandizip and the two switches for all users under Send to and Open with need it.</value>
+  </data>
+  <data name="RestartArrangedHint.Text" xml:space="preserve">
+    <value>Most changes show without it. The classic menu in the place of the modern one, blocked items and commands of apps in the classic menu, the entries of Bandizip and the two switches for all users under Send to and Open with need it.</value>
+    <comment>In the place of RestartHint where Windows has the menu that can be arranged.</comment>
+  </data>
+  <data name="RestartButton.Content" xml:space="preserve">
+    <value>Restart…</value>
+  </data>
+  <data name="TurnAllOffButton.Content" xml:space="preserve">
+    <value>Turn all off</value>
+  </data>
+  <data name="TurnAllOnButton.Content" xml:space="preserve">
+    <value>Turn all on</value>
+  </data>
+  <data name="DetailsSwitch.OnContent" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="DetailsSwitch.OffContent" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="ChangeSteps.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>What changes</value>
+  </data>
+  <data name="MyCommands" xml:space="preserve">
+    <value>My commands</value>
+  </data>
+  <data name="MyCommandsHint" xml:space="preserve">
+    <value>What you made with this app. Each command is listed once, wherever it is shown.</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Duplicate…</value>
+  </data>
+  <data name="SaveCommand" xml:space="preserve">
+    <value>Save to a file…</value>
+  </data>
+  <data name="CommandSavedFormat" xml:space="preserve">
+    <value>“{0}” is saved to a file</value>
+  </data>
+  <data name="CommandSavedHint" xml:space="preserve">
+    <value>On another computer, open it with New › From a file. The name of your computer is not in it; paths and arguments are.</value>
+  </data>
+  <data name="CopyOfNameFormat" xml:space="preserve">
+    <value>{0} (copy)</value>
+  </data>
+  <data name="CommandsFromFormat" xml:space="preserve">
+    <value>Commands saved on {0}</value>
+    <comment>{0} is a time.</comment>
+  </data>
+  <data name="NotInMenus" xml:space="preserve">
+    <value>Not in your menus</value>
+  </data>
+  <data name="NotInMenusHint" xml:space="preserve">
+    <value>Restoring adds them</value>
+  </data>
+  <data name="ReadyMadeCommands" xml:space="preserve">
+    <value>Ready-made commands</value>
+  </data>
+  <data name="AddReadyMadeCommand" xml:space="preserve">
+    <value>Add a ready-made command</value>
+  </data>
+  <data name="NothingOwn" xml:space="preserve">
+    <value>No commands of yours yet</value>
+  </data>
+  <data name="NothingOwnHint" xml:space="preserve">
+    <value>A command starts a program for what you right-click. Make your own, or take one of the ready-made commands.</value>
+  </data>
+  <data name="NewCommand" xml:space="preserve">
+    <value>New command</value>
+  </data>
+  <data name="NewSubmenu" xml:space="preserve">
+    <value>New submenu</value>
+  </data>
+  <data name="AddToModernMenu" xml:space="preserve">
+    <value>Add to the modern menu…</value>
+  </data>
+  <data name="EditInModernMenu" xml:space="preserve">
+    <value>Edit in the modern menu</value>
+  </data>
+  <data name="TakenTitle" xml:space="preserve">
+    <value>Add to the modern menu</value>
+  </data>
+  <data name="TakenHint" xml:space="preserve">
+    <value>The command in the classic menu stays as it is. The copy does not follow its app: when the app changes the command or is removed, the copy stays until you change or delete it.</value>
+  </data>
+  <data name="TakenSubmenuHint" xml:space="preserve">
+    <value>Its entries come with it, and you can change them once it is added. The submenu in the classic menu stays as it is. The copy does not follow its app: when the app changes the submenu or is removed, the copy stays until you change or delete it.</value>
+  </data>
+  <data name="TakenBar.Title" xml:space="preserve">
+    <value>A copy for the modern menu</value>
+  </data>
+  <data name="TakenNotesBar.Title" xml:space="preserve">
+    <value>Not quite like the original</value>
+  </data>
+  <data name="TakenConditionUntoldFormat" xml:space="preserve">
+    <value>The classic menu shows it only where this is true: {0}. The modern menu cannot check that and shows it for everything chosen below.</value>
+  </data>
+  <data name="TakenConditionOfCode" xml:space="preserve">
+    <value>In the classic menu the app itself decides when it is shown. The modern menu always shows it.</value>
+  </data>
+  <data name="TakenNeedsShift" xml:space="preserve">
+    <value>The classic menu shows it only while Shift is held down. The modern menu always shows it.</value>
+  </data>
+  <data name="TakenKindOfFolder" xml:space="preserve">
+    <value>It is meant for one kind of folders, such as those with pictures. The modern menu shows it for all folders.</value>
+  </data>
+  <data name="TakenExtensionsOfNow" xml:space="preserve">
+    <value>It is for the file types that have it in the classic menu today. A type that gets it later is not added by itself.</value>
+  </data>
+  <data name="TakenExtensionsUntold" xml:space="preserve">
+    <value>It is meant for files that cannot be told by their extension. Enter the extensions you want it for.</value>
+  </data>
+  <data name="TakenEntriesLeftOutFormat" xml:space="preserve">
+    <value>Left out, because these cannot be added: {0}.</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="TakenEntriesWithConditionFormat" xml:space="preserve">
+    <value>The classic menu shows these entries only where their condition is true: {0}. The modern menu cannot check that and always shows them.</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="NotTakenRunByCode" xml:space="preserve">
+    <value>This command cannot be added there: the app does it with code of its own and names no program to start.</value>
+  </data>
+  <data name="NotTakenSentToApp" xml:space="preserve">
+    <value>This command cannot be added there: Windows sends it to the running app instead of starting a program.</value>
+  </data>
+  <data name="NotTakenNoProgram" xml:space="preserve">
+    <value>This command cannot be added there: it names no program to start.</value>
+  </data>
+  <data name="NotTakenProgramMissing" xml:space="preserve">
+    <value>This command cannot be added there: its program is gone.</value>
+  </data>
+  <data name="NotTakenNeedsItem" xml:space="preserve">
+    <value>This command cannot be added there: its program needs more than a path, and the modern menu has nothing else to give.</value>
+  </data>
+  <data name="NotTakenPlace" xml:space="preserve">
+    <value>This command cannot be added there: the modern menu has no commands of apps for this place.</value>
+  </data>
+  <data name="NotTakenNothingInside" xml:space="preserve">
+    <value>This submenu cannot be added there: none of its entries names a program to start.</value>
+  </data>
+  <data name="ChooseClassicCommand" xml:space="preserve">
+    <value>Add a command of the classic menu</value>
+  </data>
+  <data name="ChooseClassicCommandHint" xml:space="preserve">
+    <value>The commands of the classic menu that start a program. You can change one before it is added, and the original stays as it is.</value>
+  </data>
+  <data name="CommandsOfTypesHint" xml:space="preserve">
+    <value>For a command of one file type, go to File types and add it from there.</value>
+  </data>
+  <data name="CommandsOfClassicMenu" xml:space="preserve">
+    <value>Commands of the classic menu</value>
+  </data>
+  <data name="NothingToTake" xml:space="preserve">
+    <value>Nothing to add</value>
+  </data>
+  <data name="NothingToTakeHint" xml:space="preserve">
+    <value>No command of the classic menu can be added, or all that can are in the modern menu already.</value>
+  </data>
+  <data name="EditSettings" xml:space="preserve">
+    <value>Edit…</value>
+  </data>
+  <data name="EditEntries" xml:space="preserve">
+    <value>Edit what is in it…</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit…</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>Move</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Discard</value>
+  </data>
+  <data name="DiscardTitle" xml:space="preserve">
+    <value>Discard what you entered?</value>
+  </data>
+  <data name="DiscardHint" xml:space="preserve">
+    <value>It has not been saved yet.</value>
+  </data>
+  <data name="Separator" xml:space="preserve">
+    <value>Separator</value>
+    <comment>A line between the items of a menu.</comment>
+  </data>
+  <data name="CommandOfWindows" xml:space="preserve">
+    <value>Command of Windows or of an app’s own code</value>
+  </data>
+  <data name="ChooseCommandOfWindows" xml:space="preserve">
+    <value>Add a command of Windows</value>
+  </data>
+  <data name="NotInThisWindows" xml:space="preserve">
+    <value>This version of Windows does not have it.</value>
+  </data>
+  <data name="AddSeparator" xml:space="preserve">
+    <value>Add a separator?</value>
+  </data>
+  <data name="DeleteSeparator" xml:space="preserve">
+    <value>Delete the separator?</value>
+  </data>
+  <data name="MoveSeparator" xml:space="preserve">
+    <value>Move the separator?</value>
+  </data>
+  <data name="SeparatorAdded" xml:space="preserve">
+    <value>A separator is added</value>
+  </data>
+  <data name="SeparatorDeleted" xml:space="preserve">
+    <value>A separator is deleted</value>
+  </data>
+  <data name="SeparatorMoved" xml:space="preserve">
+    <value>A separator is moved</value>
+  </data>
+  <data name="FieldCondition" xml:space="preserve">
+    <value>Shown only when</value>
+  </data>
+  <data name="ProblemNameMissing" xml:space="preserve">
+    <value>Enter a name.</value>
+  </data>
+  <data name="ProblemNameIsReference" xml:space="preserve">
+    <value>A name cannot start with @: Windows would take it for a place to look a name up in.</value>
+  </data>
+  <data name="ProblemProgramMissing" xml:space="preserve">
+    <value>Choose what to start.</value>
+  </data>
+  <data name="ProblemProgramNotFound" xml:space="preserve">
+    <value>There is no such program, file or folder. Check the path, or use Browse. Arguments have a field of their own.</value>
+  </data>
+  <data name="ProblemProgramIsDocument" xml:space="preserve">
+    <value>This file is no program, and without an extension Windows does not know what opens it. Choose a program such as Notepad here, and put the file into the arguments.</value>
+  </data>
+  <data name="ProblemNotForAdministrator" xml:space="preserve">
+    <value>Windows starts only programs as administrator, not a link, a document, a folder or a .com file. Clear this, or choose the program that opens it and put it into the arguments.</value>
+  </data>
+  <data name="ProblemShortcutToBatchFile" xml:space="preserve">
+    <value>This shortcut leads to a .bat or .cmd file. Choose that file itself, so that no part of a file’s name can run as a command.</value>
+  </data>
+  <data name="ProblemArgumentsUnused" xml:space="preserve">
+    <value>Only a program gets arguments. A link, a document or a folder is just opened, so leave this empty.</value>
+  </data>
+  <data name="ProblemQuotationNotClosed" xml:space="preserve">
+    <value>A quotation mark is opened and not closed. To pass on a quotation mark itself, write \".</value>
+  </data>
+  <data name="ProblemPathNotQuoted" xml:space="preserve">
+    <value>Put it in quotation marks, as in "%V". Without them a path or a name with spaces reaches the program in pieces.</value>
+  </data>
+  <data name="ProblemPromptNotUnderstood" xml:space="preserve">
+    <value>The app cannot tell how the Command Prompt will read this line. Try the command before you rely on it: a part of a name with &amp; or % in it may run as a command.</value>
+  </data>
+  <data name="ProblemFolderNotMarked" xml:space="preserve">
+    <value>The Command Prompt puts the path of a folder in the place of %CD%. Write it in quotation marks, as in "%CD%": without them a part of a name with &amp; in it runs as a command. For start and cmd the quotation marks are not enough.</value>
+  </data>
+  <data name="ProblemSecondPrompt" xml:space="preserve">
+    <value>Another Command Prompt reads this line, or a part of it, once more. It may take away quotation marks, and a part of a name with &amp; or % in it may run as a command. The same line in a .bat file is no safer. The safe way is without start, cmd and for /f: choose the program or the .bat file that gets the name as the program of this command.</value>
+  </data>
+  <data name="ProblemRoomForOnePath" xml:space="preserve">
+    <value>When several files are selected, the Command Prompt gets the paths of all where it takes one only, and may start the second file. Write other arguments for several under More options, or let the command start once for each file.</value>
+  </data>
+  <data name="ProblemMarksTakenAlong" xml:space="preserve">
+    <value>The app puts a path or a name into quotation marks, so that it stays whole, and here they are taken along: echo writes them, set keeps them, if compares them, and in a .bat file %1 has them, while %~1 does not.</value>
+  </data>
+  <data name="ProblemItemOfBackground" xml:space="preserve">
+    <value>%I does not work in the empty space of a folder or the desktop, where no item is clicked. Use "%V" there.</value>
+  </data>
+  <data name="ProblemIconNotFound" xml:space="preserve">
+    <value>There is no such file. An icon is a file, with a comma and the number of the icon after it when it has several.</value>
+  </data>
+  <data name="ProblemPlaceMissing" xml:space="preserve">
+    <value>Choose at least one place.</value>
+  </data>
+  <data name="ReadyMadeGroupOpenHere" xml:space="preserve">
+    <value>Open here</value>
+  </data>
+  <data name="ReadyMadeGroupFilesAndFolders" xml:space="preserve">
+    <value>Files and folders</value>
+  </data>
+  <data name="ReadyMadeGroupPrograms" xml:space="preserve">
+    <value>Programs and libraries</value>
+  </data>
+  <data name="ReadyMadeGroupExplorer" xml:space="preserve">
+    <value>Explorer</value>
+  </data>
+  <data name="ReadyMadeGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="EditTitleFormat" xml:space="preserve">
+    <value>Edit “{0}”</value>
+  </data>
+  <data name="AddItemFormat" xml:space="preserve">
+    <value>Add “{0}”</value>
+  </data>
+  <data name="EditItemFormat" xml:space="preserve">
+    <value>Save “{0}”?</value>
+  </data>
+  <data name="MoveItemFormat" xml:space="preserve">
+    <value>Move “{0}”?</value>
+  </data>
+  <data name="AddedFormat" xml:space="preserve">
+    <value>“{0}” is added</value>
+  </data>
+  <data name="EditedFormat" xml:space="preserve">
+    <value>“{0}” is changed</value>
+  </data>
+  <data name="MovedFormat" xml:space="preserve">
+    <value>“{0}” is moved</value>
+  </data>
+  <data name="DeleteEntryFormat" xml:space="preserve">
+    <value>Delete “{0}”</value>
+  </data>
+  <data name="MoveUpFormat" xml:space="preserve">
+    <value>Move “{0}” up (Alt+Up)</value>
+  </data>
+  <data name="MoveDownFormat" xml:space="preserve">
+    <value>Move “{0}” down (Alt+Down)</value>
+  </data>
+  <data name="NameInMenuFormat" xml:space="preserve">
+    <value>In the menu: {0}</value>
+    <comment>{0} is the name as the menu shows it.</comment>
+  </data>
+  <data name="NamedValueFormat" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="ShownForFormat" xml:space="preserve">
+    <value>For: {0}</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ShownForAsAdministratorFormat" xml:space="preserve">
+    <value>For: {0}. Runs as administrator.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ProblemNameTooLongFormat" xml:space="preserve">
+    <value>The name is too long. Windows leaves out a command whose name has more than {0} characters.</value>
+    <comment>{0} is always 79.</comment>
+  </data>
+  <data name="TooManyEntriesFormat" xml:space="preserve">
+    <value>Windows shows only {1} commands and submenus in “{0}”, together with those in the submenus inside it. There are {2}, so the last ones are left out.</value>
+    <comment>{0} is a submenu, {1} always 16, {2} how many there are.</comment>
+  </data>
+  <data name="NewButton.Label" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="NewCommandItem.Text" xml:space="preserve">
+    <value>Command…</value>
+  </data>
+  <data name="NewSubmenuItem.Text" xml:space="preserve">
+    <value>Submenu…</value>
+  </data>
+  <data name="NewReadyMadeItem.Text" xml:space="preserve">
+    <value>Ready-made command…</value>
+  </data>
+  <data name="NewFromClassicItem.Text" xml:space="preserve">
+    <value>From the classic menu…</value>
+  </data>
+  <data name="NewFromFileItem.Text" xml:space="preserve">
+    <value>From a file…</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Back (Esc)</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="RunByCodeBar.Title" xml:space="preserve">
+    <value>An app’s own code runs this command</value>
+  </data>
+  <data name="RunByCodeBar.Message" xml:space="preserve">
+    <value>So there is no program to change here, only how the command is shown.</value>
+  </data>
+  <data name="AdministratorByNameBar.Title" xml:space="preserve">
+    <value>It runs as administrator</value>
+  </data>
+  <data name="AdministratorByNameBar.Message" xml:space="preserve">
+    <value>Windows does that for every command whose key is named “runas”.</value>
+  </data>
+  <data name="NameLabel.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NameBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NameBox.PlaceholderText" xml:space="preserve">
+    <value>Open in my editor</value>
+    <comment>An example of a name.</comment>
+  </data>
+  <data name="NameHint.Text" xml:space="preserve">
+    <value>Put &amp; before a letter to choose the command with that key. To show an ampersand, write &amp;&amp;.</value>
+  </data>
+  <data name="ProgramLabel.Text" xml:space="preserve">
+    <value>Program, link, file or folder</value>
+  </data>
+  <data name="ProgramBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Program, link, file or folder</value>
+  </data>
+  <data name="ProgramBox.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="BrowseProgramButton.Content" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="BrowseProgramButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Browse for what to start</value>
+  </data>
+  <data name="BrowseProgramItem.Text" xml:space="preserve">
+    <value>A program or a script…</value>
+  </data>
+  <data name="BrowseAppItem.Text" xml:space="preserve">
+    <value>An installed app…</value>
+  </data>
+  <data name="BrowseFileItem.Text" xml:space="preserve">
+    <value>A file to open…</value>
+  </data>
+  <data name="BrowseFolderItem.Text" xml:space="preserve">
+    <value>A folder to open…</value>
+  </data>
+  <data name="ArgumentsLabel.Text" xml:space="preserve">
+    <value>Arguments</value>
+  </data>
+  <data name="ArgumentsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Arguments</value>
+  </data>
+  <data name="InsertButton.Content" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="InsertButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Insert a path or a name into the arguments</value>
+  </data>
+  <data name="InsertPathItem.Text" xml:space="preserve">
+    <value>What was right-clicked (%V)</value>
+  </data>
+  <data name="InsertFolderItem.Text" xml:space="preserve">
+    <value>The folder it is in (%W)</value>
+  </data>
+  <data name="InsertNameItem.Text" xml:space="preserve">
+    <value>Its name (%FileName%)</value>
+  </data>
+  <data name="InsertBaseNameItem.Text" xml:space="preserve">
+    <value>Its name without the extension (%BaseName%)</value>
+  </data>
+  <data name="InsertExtensionItem.Text" xml:space="preserve">
+    <value>Its extension (%Extension%)</value>
+  </data>
+  <data name="PreviewLabel.Text" xml:space="preserve">
+    <value>What the program gets</value>
+  </data>
+  <data name="ClassicPreviewLabel.Text" xml:space="preserve">
+    <value>In the classic menu, which gets the same path written another way</value>
+  </data>
+  <data name="PreviewForFormat" xml:space="preserve">
+    <value>For {0}</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
+  <data name="PreviewForSeveralFormat" xml:space="preserve">
+    <value>For {0} and {1} together</value>
+    <comment>{0} and {1} are names of files.</comment>
+  </data>
+  <data name="PreviewNothing" xml:space="preserve">
+    <value>Nothing</value>
+  </data>
+  <data name="StartedByPowerShell" xml:space="preserve">
+    <value>In the classic menu PowerShell starts it, since Windows alone cannot do that there. Its window shows for a moment, and the program opens after it. In the modern menu there is no such window.</value>
+  </data>
+  <data name="ArgumentsHint.Text" xml:space="preserve">
+    <value>"%V" stands for the path of what was right-clicked; in the empty space of a folder, for that folder. Insert has more, such as the name of the file. When several files are selected, the program starts once for each of them, unless you choose something else under More options. %NAME% is an environment variable.</value>
+  </data>
+  <data name="AdministratorBox.Content" xml:space="preserve">
+    <value>Run as administrator</value>
+  </data>
+  <data name="AdministratorHint.Text" xml:space="preserve">
+    <value>Windows asks for permission each time. In the classic menu it is PowerShell that asks for it: its window shows for a moment, and the program opens after it. In the modern menu there is no such window.</value>
+  </data>
+  <data name="IconLabel.Text" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="IconBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="IconBox.PlaceholderText" xml:space="preserve">
+    <value>No icon</value>
+  </data>
+  <data name="ChooseIconButton.Content" xml:space="preserve">
+    <value>Choose…</value>
+  </data>
+  <data name="ChooseIconButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Choose an icon</value>
+  </data>
+  <data name="ShownForLabel.Text" xml:space="preserve">
+    <value>Shown for</value>
+  </data>
+  <data name="PlacesLabel.Text" xml:space="preserve">
+    <value>Show it when you right-click</value>
+  </data>
+  <data name="PlaceList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Show it when you right-click</value>
+  </data>
+  <data name="ScopeBox.Header" xml:space="preserve">
+    <value>Who gets it</value>
+  </data>
+  <data name="ScopeBoxUser.Content" xml:space="preserve">
+    <value>Only you</value>
+  </data>
+  <data name="ScopeBoxAllUsers.Content" xml:space="preserve">
+    <value>All users of this computer (needs administrator rights)</value>
+  </data>
+  <data name="PositionBox.Header" xml:space="preserve">
+    <value>Place in the classic menu</value>
+  </data>
+  <data name="PositionUsual.Content" xml:space="preserve">
+    <value>Usual</value>
+    <comment>Of the places in the menu.</comment>
+  </data>
+  <data name="PositionTop.Content" xml:space="preserve">
+    <value>At the top</value>
+  </data>
+  <data name="PositionBottom.Content" xml:space="preserve">
+    <value>At the bottom</value>
+  </data>
+  <data name="ShiftBox.Content" xml:space="preserve">
+    <value>Show it only while Shift is held down (classic menu)</value>
+  </data>
+  <data name="MoreExpander.Header" xml:space="preserve">
+    <value>More options</value>
+  </data>
+  <data name="SelectionBox.Header" xml:space="preserve">
+    <value>When several files or folders are selected</value>
+  </data>
+  <data name="SelectionFifteen.Content" xml:space="preserve">
+    <value>Show it for up to 15</value>
+  </data>
+  <data name="SelectionOne.Content" xml:space="preserve">
+    <value>Show it only for one</value>
+  </data>
+  <data name="SelectionAny.Content" xml:space="preserve">
+    <value>Show it for any number</value>
+  </data>
+  <data name="OnlyInExplorerBox.Content" xml:space="preserve">
+    <value>Show it only in Explorer windows, not on the desktop</value>
+  </data>
+  <data name="WorkingFolderBox.Content" xml:space="preserve">
+    <value>Do not start the program in the folder that is open</value>
+  </data>
+  <data name="NeverDefaultBox.Content" xml:space="preserve">
+    <value>Never run it on a double-click</value>
+  </data>
+  <data name="ShieldBox.Content" xml:space="preserve">
+    <value>Put the administrator shield on the icon</value>
+  </data>
+  <data name="ConditionLabel.Text" xml:space="preserve">
+    <value>Condition</value>
+  </data>
+  <data name="ConditionHint.Text" xml:space="preserve">
+    <value>Windows shows the command only when this is true. The condition cannot be changed here.</value>
+  </data>
+  <data name="GrayBox.Content" xml:space="preserve">
+    <value>Show it gray when the condition is not met</value>
+  </data>
+  <data name="StoredLineLabel.Text" xml:space="preserve">
+    <value>What Windows is told to start</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="SubmenuHint" xml:space="preserve">
+    <value>In the order of the menu. Every change here is made at once.</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Edit the submenu itself</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Edit the submenu itself</value>
+  </data>
+  <data name="SubmenuSettingsText.Text" xml:space="preserve">
+    <value>Edit submenu</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Add an entry</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Add an entry</value>
+  </data>
+  <data name="AddEntryText.Text" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AddCommandItem.Text" xml:space="preserve">
+    <value>Command…</value>
+  </data>
+  <data name="AddReadyMadeItem.Text" xml:space="preserve">
+    <value>Ready-made command…</value>
+  </data>
+  <data name="AddStoreCommandItem.Text" xml:space="preserve">
+    <value>Command of Windows…</value>
+  </data>
+  <data name="AddSubmenuItem.Text" xml:space="preserve">
+    <value>Submenu…</value>
+  </data>
+  <data name="AddSeparatorItem.Text" xml:space="preserve">
+    <value>Separator</value>
+  </data>
+  <data name="LimitBar.Title" xml:space="preserve">
+    <value>Too many entries</value>
+  </data>
+  <data name="ListOfWindowsBar.Title" xml:space="preserve">
+    <value>This submenu lists commands of Windows by name</value>
+  </data>
+  <data name="ListOfWindowsBar.Message" xml:space="preserve">
+    <value>You can add commands of Windows and separators, change their order and delete them. Other commands do not fit into such a submenu.</value>
+  </data>
+  <data name="ItemList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Items of the menus</value>
+  </data>
+  <data name="EntryList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Entries of the submenu</value>
+  </data>
+  <data name="SubmenuEmptyTitle.Text" xml:space="preserve">
+    <value>The submenu is empty</value>
+  </data>
+  <data name="SubmenuEmptyHint.Text" xml:space="preserve">
+    <value>Use Add to put commands, separators and other submenus into it.</value>
+  </data>
+  <data name="CommandsOfWindowsHint" xml:space="preserve">
+    <value>Windows keeps these for its own menus and windows. Some work only for certain files or places, and stay gray elsewhere.</value>
+  </data>
+  <data name="ChoiceFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterCommands" xml:space="preserve">
+    <value>Filter the commands</value>
+  </data>
+  <data name="CommandsOfWindows" xml:space="preserve">
+    <value>Commands of Windows</value>
+  </data>
+  <data name="Choose" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="ChooseApp" xml:space="preserve">
+    <value>Choose an app</value>
+  </data>
+  <data name="ChooseAppHint" xml:space="preserve">
+    <value>What the Start menu has. An app of the Store gets what was right-clicked only where the list says so. The others are just opened.</value>
+  </data>
+  <data name="FilterApps" xml:space="preserve">
+    <value>Filter the apps</value>
+  </data>
+  <data name="AppOfTheStore" xml:space="preserve">
+    <value>App of the Store, or a link; it is just opened</value>
+  </data>
+  <data name="StoreAppWithFile" xml:space="preserve">
+    <value>App of the Store; it gets what was right-clicked</value>
+  </data>
+  <data name="StoreAppOnlyOpens" xml:space="preserve">
+    <value>This is just opened: it does not get the file or folder that was right-clicked.</value>
+    <comment>Under the field for the program.</comment>
+  </data>
+  <data name="IconOnlyForYou" xml:space="preserve">
+    <value>The icon of this app can only be shown to you. To have one for all users, choose another.</value>
+    <comment>Below the icon of a command for all users, when an app of the Store was chosen.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHere" xml:space="preserve">
+    <value>Open Terminal here</value>
+    <comment>The texts that begin with ReadyMade are the names of commands in the menus, but for those that end with Hint. What was added keeps its name when the user chooses another language. At most 79 characters.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHereHint" xml:space="preserve">
+    <value>Opens Windows Terminal in this folder.</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministrator" xml:space="preserve">
+    <value>Open Terminal here as administrator</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
+    <value>Opens Windows Terminal in this folder with administrator rights.</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
+    <value>Open Command Prompt here</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereHint" xml:space="preserve">
+    <value>Opens the Command Prompt in this folder.</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministrator" xml:space="preserve">
+    <value>Open Command Prompt here as administrator</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministratorHint" xml:space="preserve">
+    <value>Opens the Command Prompt in this folder with administrator rights.</value>
+  </data>
+  <data name="ReadyMadePowerShellHere" xml:space="preserve">
+    <value>Open PowerShell here</value>
+  </data>
+  <data name="ReadyMadePowerShellHereHint" xml:space="preserve">
+    <value>Opens Windows PowerShell in this folder.</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministrator" xml:space="preserve">
+    <value>Open PowerShell here as administrator</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministratorHint" xml:space="preserve">
+    <value>Opens Windows PowerShell in this folder with administrator rights.</value>
+  </data>
+  <data name="ReadyMadeCopyPath" xml:space="preserve">
+    <value>Copy path without quotation marks</value>
+  </data>
+  <data name="ReadyMadeCopyPathHint" xml:space="preserve">
+    <value>Copies the full path as plain text. Windows’ own “Copy as path” puts quotation marks around it.</value>
+  </data>
+  <data name="ReadyMadeCopyName" xml:space="preserve">
+    <value>Copy name</value>
+  </data>
+  <data name="ReadyMadeCopyNameHint" xml:space="preserve">
+    <value>Copies the name of the file or folder, without the path.</value>
+  </data>
+  <data name="ReadyMadeCopyText" xml:space="preserve">
+    <value>Copy the text of the file</value>
+  </data>
+  <data name="ReadyMadeCopyTextHint" xml:space="preserve">
+    <value>Copies everything in a text file without opening it.</value>
+  </data>
+  <data name="ReadyMadeCopyListing" xml:space="preserve">
+    <value>Copy list of files</value>
+  </data>
+  <data name="ReadyMadeCopyListingHint" xml:space="preserve">
+    <value>Copies the names of all files and folders in this folder, one on each line.</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepad" xml:space="preserve">
+    <value>Open in Notepad</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadHint" xml:space="preserve">
+    <value>Opens any file as text, whatever its type.</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministrator" xml:space="preserve">
+    <value>Open in Notepad as administrator</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministratorHint" xml:space="preserve">
+    <value>For text files that only administrators can save, such as the hosts file.</value>
+  </data>
+  <data name="ReadyMadeCopyTo" xml:space="preserve">
+    <value>Copy to</value>
+  </data>
+  <data name="ReadyMadeCopyToHint" xml:space="preserve">
+    <value>Windows’ own submenu to copy files and folders to a folder you choose. Its text comes from Windows.</value>
+  </data>
+  <data name="ReadyMadeMoveTo" xml:space="preserve">
+    <value>Move to</value>
+  </data>
+  <data name="ReadyMadeMoveToHint" xml:space="preserve">
+    <value>Windows’ own submenu to move files and folders to a folder you choose. Its text comes from Windows.</value>
+  </data>
+  <data name="ReadyMadeNewWindow" xml:space="preserve">
+    <value>Open in a new window</value>
+  </data>
+  <data name="ReadyMadeNewWindowHint" xml:space="preserve">
+    <value>Opens the folder in a window of its own, not in a tab.</value>
+  </data>
+  <data name="ReadyMadeFileHash" xml:space="preserve">
+    <value>File hash</value>
+  </data>
+  <data name="ReadyMadeFileHashHint" xml:space="preserve">
+    <value>A submenu that works out the checksum of the file as SHA-256, SHA-1, MD5 or SHA-512, to compare it with the one its maker published.</value>
+  </data>
+  <data name="ReadyMadeFileHashSha256" xml:space="preserve">
+    <value>SHA-256</value>
+  </data>
+  <data name="ReadyMadeFileHashSha1" xml:space="preserve">
+    <value>SHA-1</value>
+  </data>
+  <data name="ReadyMadeFileHashMd5" xml:space="preserve">
+    <value>MD5</value>
+  </data>
+  <data name="ReadyMadeFileHashSha512" xml:space="preserve">
+    <value>SHA-512</value>
+  </data>
+  <data name="ReadyMadeAttributes" xml:space="preserve">
+    <value>Attributes</value>
+  </data>
+  <data name="ReadyMadeAttributesHint" xml:space="preserve">
+    <value>A submenu to hide files and folders or show them again, and to protect files from changes or lift that.</value>
+  </data>
+  <data name="ReadyMadeAttributesHide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="ReadyMadeAttributesShow" xml:space="preserve">
+    <value>Stop hiding</value>
+  </data>
+  <data name="ReadyMadeAttributesProtect" xml:space="preserve">
+    <value>Make read-only</value>
+  </data>
+  <data name="ReadyMadeAttributesUnprotect" xml:space="preserve">
+    <value>Make writable</value>
+  </data>
+  <data name="ReadyMadeRunWithArguments" xml:space="preserve">
+    <value>Run with arguments</value>
+  </data>
+  <data name="ReadyMadeRunWithArgumentsHint" xml:space="preserve">
+    <value>Asks for the arguments first, then starts the program with them.</value>
+  </data>
+  <data name="ReadyMadeFirewall" xml:space="preserve">
+    <value>Internet access</value>
+  </data>
+  <data name="ReadyMadeFirewallHint" xml:space="preserve">
+    <value>A submenu to block a program in the firewall of Windows, and to lift that again. Rules made elsewhere stay as they are.</value>
+  </data>
+  <data name="ReadyMadeFirewallBlock" xml:space="preserve">
+    <value>Block</value>
+  </data>
+  <data name="ReadyMadeFirewallAllow" xml:space="preserve">
+    <value>Stop blocking</value>
+  </data>
+  <data name="ReadyMadeLibrary" xml:space="preserve">
+    <value>Register library</value>
+  </data>
+  <data name="ReadyMadeLibraryHint" xml:space="preserve">
+    <value>A submenu for .dll and .ocx files that an old program needs to have registered.</value>
+  </data>
+  <data name="ReadyMadeLibraryRegister" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ReadyMadeLibraryUnregister" xml:space="preserve">
+    <value>Unregister</value>
+  </data>
+  <data name="ReadyMadeHiddenFiles" xml:space="preserve">
+    <value>Show hidden files</value>
+  </data>
+  <data name="ReadyMadeHiddenFilesHint" xml:space="preserve">
+    <value>Windows’ own switch: shows hidden files and folders in Explorer, or hides them again. Its text comes from Windows.</value>
+  </data>
+  <data name="ReadyMadeFileExtensions" xml:space="preserve">
+    <value>Show file name extensions</value>
+  </data>
+  <data name="ReadyMadeFileExtensionsHint" xml:space="preserve">
+    <value>Windows’ own switch: shows endings such as .txt in Explorer, or hides them again. Its text comes from Windows.</value>
+  </data>
+  <data name="ReadyMadeEmptyBin" xml:space="preserve">
+    <value>Empty the Recycle Bin</value>
+  </data>
+  <data name="ReadyMadeEmptyBinHint" xml:space="preserve">
+    <value>Windows’ own command. It asks before it deletes anything, if you have not turned that off. Its text comes from Windows.</value>
+  </data>
+  <data name="ReadyMadeRefreshIcons" xml:space="preserve">
+    <value>Refresh icons</value>
+  </data>
+  <data name="ReadyMadeRefreshIconsHint" xml:space="preserve">
+    <value>Has Windows draw the icons of files anew when they are blank or out of date.</value>
+  </data>
+  <data name="ReadyMadeRestartExplorer" xml:space="preserve">
+    <value>Restart Explorer</value>
+  </data>
+  <data name="ReadyMadeRestartExplorerHint" xml:space="preserve">
+    <value>Closes Explorer with all its windows and starts it again. The taskbar disappears for a moment.</value>
+  </data>
+  <data name="ReadyMadeScreenshot" xml:space="preserve">
+    <value>Take a screenshot</value>
+  </data>
+  <data name="ReadyMadeScreenshotHint" xml:space="preserve">
+    <value>Lets you pick a part of the screen, as Windows key + Shift + S does.</value>
+  </data>
+  <data name="ReadyMadeWindowsTools" xml:space="preserve">
+    <value>Windows tools</value>
+  </data>
+  <data name="ReadyMadeWindowsToolsHint" xml:space="preserve">
+    <value>A submenu with Task Manager, Settings, Control Panel, Device Manager, Registry Editor and other tools.</value>
+  </data>
+  <data name="ReadyMadeTaskManager" xml:space="preserve">
+    <value>Task Manager</value>
+  </data>
+  <data name="ReadyMadeWindowsSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="ReadyMadeInstalledApps" xml:space="preserve">
+    <value>Installed apps</value>
+  </data>
+  <data name="ReadyMadeControlPanel" xml:space="preserve">
+    <value>Control Panel</value>
+  </data>
+  <data name="ReadyMadeDeviceManager" xml:space="preserve">
+    <value>Device Manager</value>
+  </data>
+  <data name="ReadyMadeDiskManagement" xml:space="preserve">
+    <value>Disk Management</value>
+  </data>
+  <data name="ReadyMadeNetworkConnections" xml:space="preserve">
+    <value>Network connections</value>
+  </data>
+  <data name="ReadyMadeHostsFile" xml:space="preserve">
+    <value>Edit the hosts file</value>
+  </data>
+  <data name="ReadyMadeFlushDns" xml:space="preserve">
+    <value>Forget DNS addresses</value>
+  </data>
+  <data name="ReadyMadeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ReadyMadeEventViewer" xml:space="preserve">
+    <value>Event Viewer</value>
+  </data>
+  <data name="ReadyMadeSystemInformation" xml:space="preserve">
+    <value>System Information</value>
+  </data>
+  <data name="ReadyMadeRegistryEditor" xml:space="preserve">
+    <value>Registry Editor</value>
+  </data>
+  <data name="ReadyMadeEnvironmentVariables" xml:space="preserve">
+    <value>Environment variables</value>
+  </data>
+  <data name="ReadyMadePower" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="ReadyMadePowerHint" xml:space="preserve">
+    <value>A submenu to lock the computer, sign out, sleep, restart or shut down. Programs with unsaved work can still ask you.</value>
+  </data>
+  <data name="ReadyMadePowerLock" xml:space="preserve">
+    <value>Lock</value>
+  </data>
+  <data name="ReadyMadePowerSignOut" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="ReadyMadePowerSleep" xml:space="preserve">
+    <value>Sleep</value>
+  </data>
+  <data name="ReadyMadePowerHibernate" xml:space="preserve">
+    <value>Hibernate</value>
+  </data>
+  <data name="ReadyMadePowerRestart" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="ReadyMadePowerRecovery" xml:space="preserve">
+    <value>Restart to recovery options</value>
+  </data>
+  <data name="ReadyMadePowerShutDown" xml:space="preserve">
+    <value>Shut down</value>
+  </data>
+  <data name="ReadyMadePowerPlan" xml:space="preserve">
+    <value>Power plan</value>
+  </data>
+  <data name="ReadyMadePowerPlanHint" xml:space="preserve">
+    <value>A submenu to change between the power plans of Windows. A computer that does not have one of them stays as it is.</value>
+  </data>
+  <data name="ReadyMadePowerPlanSaver" xml:space="preserve">
+    <value>Power saver</value>
+  </data>
+  <data name="ReadyMadePowerPlanBalanced" xml:space="preserve">
+    <value>Balanced</value>
+  </data>
+  <data name="ReadyMadePowerPlanPerformance" xml:space="preserve">
+    <value>High performance</value>
+  </data>
+  <data name="ReadyMadeCommandsHint" xml:space="preserve">
+    <value>One press adds a command, only for you. You can edit or delete it later like any other.</value>
+  </data>
+  <data name="AddReadyMadeCommandHint" xml:space="preserve">
+    <value>One press puts it into the submenu. You can edit or delete it later like any other.</value>
+  </data>
+  <data name="MadeByYou" xml:space="preserve">
+    <value>Made by you</value>
+  </data>
+  <data name="BothMenus" xml:space="preserve">
+    <value>Both menus</value>
+  </data>
+  <data name="BothMenusHint" xml:space="preserve">
+    <value>Made for the modern menu and the classic one</value>
+  </data>
+  <data name="ModernMenuReplacedForOwn" xml:space="preserve">
+    <value>The classic menu opens instead, without these</value>
+  </data>
+  <data name="MarkTurnedOff" xml:space="preserve">
+    <value>You turned it off in this app.</value>
+  </data>
+  <data name="ProblemNotInModernMenu" xml:space="preserve">
+    <value>Windows does not show it: this app is not in the modern menu. Let it in under Settings.</value>
+  </data>
+  <data name="ProblemMenuMissing" xml:space="preserve">
+    <value>Choose at least one menu.</value>
+  </data>
+  <data name="ProblemPlaceNotInModernMenu" xml:space="preserve">
+    <value>The modern menu has no commands of apps for these places. Choose files, folders, their background, the desktop or drives as well.</value>
+  </data>
+  <data name="ProblemItemOfModernMenu" xml:space="preserve">
+    <value>%I does not work in the modern menu. Use "%V" for the path.</value>
+  </data>
+  <data name="ProblemExtensionMissing" xml:space="preserve">
+    <value>Enter at least one extension, such as .jpg.</value>
+  </data>
+  <data name="ProblemExtensionInvalid" xml:space="preserve">
+    <value>An extension has one dot at its start, and no spaces or signs such as * or ? in it.</value>
+  </data>
+  <data name="ProblemPatternInvalid" xml:space="preserve">
+    <value>This is no regular expression.</value>
+  </data>
+  <data name="OnlyInClassicMenu" xml:space="preserve">
+    <value>Only for the classic menu</value>
+  </data>
+  <data name="MenuPackageNotIncluded" xml:space="preserve">
+    <value>This copy of the app has no part for the modern menu.</value>
+  </data>
+  <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
+    <value>Windows takes commands of an app without a signature only in developer mode, and that is off.</value>
+  </data>
+  <data name="MenuPackageRegistered" xml:space="preserve">
+    <value>Windows shows your commands there. One is shown by itself, several share a submenu.</value>
+  </data>
+  <data name="MenuPackageNotRegistered" xml:space="preserve">
+    <value>Windows does not show your commands there yet. The app asks before it lets them in.</value>
+  </data>
+  <data name="RegisterPackageTitle" xml:space="preserve">
+    <value>Let your commands into the modern menu?</value>
+  </data>
+  <data name="RegisterPackageHint" xml:space="preserve">
+    <value>Windows shows commands there only for an app it has a package of. This app will register a small one, named “WinContextMenuEditor (modern menu)”, only for you and without administrator rights. It holds a library that Windows runs in a process of its own, and stays when you move or delete the app. You can take it out again under Settings.</value>
+  </data>
+  <data name="RegisterPackageMainMenu" xml:space="preserve">
+    <value>Where Windows has the submenu “App extensions”, your commands go into the main menu instead.</value>
+    <comment>Follows after RegisterPackageHint.</comment>
+  </data>
+  <data name="RegisterPackageExtensions" xml:space="preserve">
+    <value>Where Windows has the submenu “App extensions”, your commands will be there: only the settings of Windows can put them into the main menu.</value>
+    <comment>Follows after RegisterPackageHint, in the place of RegisterPackageMainMenu.</comment>
+  </data>
+  <data name="RegisterPackage" xml:space="preserve">
+    <value>Let them in</value>
+  </data>
+  <data name="RemovePackageTitle" xml:space="preserve">
+    <value>Take your commands out of the modern menu?</value>
+  </data>
+  <data name="RemovePackageHint" xml:space="preserve">
+    <value>Windows forgets the package “WinContextMenuEditor (modern menu)”. Your commands stay in this app, and in the classic menu. Those for the modern menu are back there as soon as you let them in again.</value>
+  </data>
+  <data name="RemovePackage" xml:space="preserve">
+    <value>Take them out</value>
+  </data>
+  <data name="PackageRemoved" xml:space="preserve">
+    <value>Your commands are out of the modern menu</value>
+  </data>
+  <data name="PackageFailed" xml:space="preserve">
+    <value>Windows did not do it</value>
+  </data>
+  <data name="PackageNotDone" xml:space="preserve">
+    <value>Not done yet</value>
+  </data>
+  <data name="PackageNotDoneHint" xml:space="preserve">
+    <value>Windows is not done with the package of this app yet. It may take a few minutes.</value>
+  </data>
+  <data name="PackageNotRenewed" xml:space="preserve">
+    <value>The part of the app for the modern menu could not be renewed</value>
+  </data>
+  <data name="PackageNotRenewedHint" xml:space="preserve">
+    <value>Your commands work there as before. The app tries again each time it starts.</value>
+    <comment>Follows after PackageNotRenewed.</comment>
+  </data>
+  <data name="PackageNotRenewedLostHint" xml:space="preserve">
+    <value>Your commands are not to be seen there now. The app tries again each time it starts. You can also let them in yourself: Settings › Your commands in the modern menu.</value>
+    <comment>Follows after PackageNotRenewed when the commands are not in the menu any more. It names SettingsTitle and PackageTitle.</comment>
+  </data>
+  <data name="PackageLetIn" xml:space="preserve">
+    <value>Your commands are let in</value>
+    <comment>Of the modern menu. A text follows that says why they are not to be seen there yet.</comment>
+  </data>
+  <data name="OwnInModernMenu" xml:space="preserve">
+    <value>Your commands are in the modern menu</value>
+  </data>
+  <data name="OwnUnderExtensions" xml:space="preserve">
+    <value>Your commands are under “App extensions”</value>
+    <comment>The submenu is one of Windows.</comment>
+  </data>
+  <data name="OpenDeveloperSettings" xml:space="preserve">
+    <value>Developer settings</value>
+  </data>
+  <data name="ModernMenuItselfHint" xml:space="preserve">
+    <value>When more than one of your commands fits what you right-click, they share this submenu, in this order. The entries of submenus come one by one, since the modern menu opens no submenu within another.</value>
+  </data>
+  <data name="SubmenuInModernMenuHint" xml:space="preserve">
+    <value>The modern menu leaves out separators and commands of Windows, and lists the entries of inner submenus one by one.</value>
+  </data>
+  <data name="ModernMenuButton.Label" xml:space="preserve">
+    <value>Order in the modern menu</value>
+  </data>
+  <data name="IconOnDarkLabel.Text" xml:space="preserve">
+    <value>Icon for the dark theme</value>
+  </data>
+  <data name="IconOnDarkBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Icon for the dark theme</value>
+  </data>
+  <data name="IconOnDarkBox.PlaceholderText" xml:space="preserve">
+    <value>The same. Only the modern menu can have another.</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.Content" xml:space="preserve">
+    <value>Choose…</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Choose an icon for the dark theme</value>
+  </data>
+  <data name="MenusLabel.Text" xml:space="preserve">
+    <value>Menus</value>
+  </data>
+  <data name="ModernBox.Content" xml:space="preserve">
+    <value>Modern menu</value>
+  </data>
+  <data name="ClassicBox.Content" xml:space="preserve">
+    <value>Classic menu</value>
+  </data>
+  <data name="FilesBox.Header" xml:space="preserve">
+    <value>Which files</value>
+  </data>
+  <data name="FilesAll.Content" xml:space="preserve">
+    <value>All files</value>
+  </data>
+  <data name="FilesByExtension.Content" xml:space="preserve">
+    <value>Files with these extensions</value>
+  </data>
+  <data name="FilesByName.Content" xml:space="preserve">
+    <value>Files whose names match an expression</value>
+  </data>
+  <data name="ExtensionsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Extensions</value>
+  </data>
+  <data name="ExtensionsBox.PlaceholderText" xml:space="preserve">
+    <value>.jpg, .png</value>
+  </data>
+  <data name="PatternBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Regular expression</value>
+  </data>
+  <data name="PatternBox.PlaceholderText" xml:space="preserve">
+    <value>^IMG_\d+</value>
+  </data>
+  <data name="PatternHint.Text" xml:space="preserve">
+    <value>A regular expression that is looked for in the name with its extension. Capital letters make no difference.</value>
+  </data>
+  <data name="PatternOnlyInModernHint.Text" xml:space="preserve">
+    <value>The classic menu knows no such expressions. There the command is shown for all files.</value>
+  </data>
+  <data name="SelectionTogether.Content" xml:space="preserve">
+    <value>Show it for any number, and start it once with all of them (modern menu)</value>
+  </data>
+  <data name="TogetherHint.Text" xml:space="preserve">
+    <value>Windows limits the length of what a program is started with. When not all paths fit in, it starts once more for the rest: a .bat or .cmd file, or the Command Prompt, after some 7,500 characters, any other program after 32,000.</value>
+  </data>
+  <data name="ManyFilesHint.Text" xml:space="preserve">
+    <value>When more than 100 files or folders are selected, the classic menu starts it for one of them only: that is a limit of Windows. The modern menu does all of them.</value>
+  </data>
+  <data name="WorkingFolderText.Header" xml:space="preserve">
+    <value>Folder to start in (modern menu)</value>
+  </data>
+  <data name="WorkingFolderText.PlaceholderText" xml:space="preserve">
+    <value>The folder that is open</value>
+  </data>
+  <data name="WindowBox.Header" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="WindowUsual.Content" xml:space="preserve">
+    <value>As the program opens it</value>
+    <comment>Of the window of a program, as are the three after it.</comment>
+  </data>
+  <data name="WindowMinimized.Content" xml:space="preserve">
+    <value>Minimized</value>
+  </data>
+  <data name="WindowMaximized.Content" xml:space="preserve">
+    <value>Maximized</value>
+  </data>
+  <data name="WindowHidden.Content" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.Header" xml:space="preserve">
+    <value>Arguments for several (modern menu)</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.PlaceholderText" xml:space="preserve">
+    <value>The same as for one</value>
+  </data>
+  <data name="SeparatorBox.Header" xml:space="preserve">
+    <value>Between the paths (modern menu)</value>
+    <comment>What is put between the paths of several files.</comment>
+  </data>
+  <data name="SeparatorBox.PlaceholderText" xml:space="preserve">
+    <value>Each path is an argument of its own</value>
+  </data>
+  <data name="SeparatorHint.Text" xml:space="preserve">
+    <value>Such as ; or , when the program wants all paths in one argument. A name, such as %BaseName%, is that of the first file.</value>
+  </data>
+  <data name="ReadyMadeMenusBox.Header" xml:space="preserve">
+    <value>Add them to</value>
+  </data>
+  <data name="ReadyMadeInBoth.Content" xml:space="preserve">
+    <value>Both menus</value>
+  </data>
+  <data name="ReadyMadeInModern.Content" xml:space="preserve">
+    <value>Modern menu</value>
+  </data>
+  <data name="ReadyMadeInClassic.Content" xml:space="preserve">
+    <value>Classic menu</value>
+  </data>
+  <data name="PackageTitle.Text" xml:space="preserve">
+    <value>Your commands in the modern menu</value>
+  </data>
+  <data name="ClassicMenuOpensInstead" xml:space="preserve">
+    <value>On this computer the classic menu opens instead of the modern one. Commands only for the modern menu are not in it.</value>
+  </data>
+  <data name="PlacesOnlyInClassicHint.Text" xml:space="preserve">
+    <value>For This PC, the Recycle Bin and libraries only the classic menu has commands of your own.</value>
+  </data>
+  <data name="KeyIsLocked" xml:space="preserve">
+    <value>A key is locked</value>
+  </data>
+  <data name="KeyIsLockedHint" xml:space="preserve">
+    <value>Nobody can change its values, not even Windows.</value>
+  </data>
+  <data name="KeyIsUnlocked" xml:space="preserve">
+    <value>A key is unlocked</value>
+  </data>
+  <data name="KeyIsUnlockedHint" xml:space="preserve">
+    <value>Windows may change its values again.</value>
+  </data>
+  <data name="FileIsRenamed" xml:space="preserve">
+    <value>A file gets another name</value>
+  </data>
+  <data name="FileIsAdded" xml:space="preserve">
+    <value>A file is added</value>
+  </data>
+  <data name="FileIsRemoved" xml:space="preserve">
+    <value>A file is removed</value>
+  </data>
+  <data name="FileIsChanged" xml:space="preserve">
+    <value>A file is changed</value>
+  </data>
+  <data name="FileIsHidden" xml:space="preserve">
+    <value>A file is hidden</value>
+  </data>
+  <data name="FileIsShown" xml:space="preserve">
+    <value>A file is shown again</value>
+  </data>
+  <data name="GroupIsAdded" xml:space="preserve">
+    <value>A group is added</value>
+  </data>
+  <data name="GroupIsRemoved" xml:space="preserve">
+    <value>An empty group is removed</value>
+  </data>
+  <data name="FileSizeFormat" xml:space="preserve">
+    <value>{0:N0} byte|{0:N0} bytes</value>
+  </data>
+  <data name="FileTypes" xml:space="preserve">
+    <value>File types</value>
+  </data>
+  <data name="FileTypesHint" xml:space="preserve">
+    <value>What files of one type have in the menus besides the items of all files</value>
+  </data>
+  <data name="FileTypesHintOfFolders" xml:space="preserve">
+    <value>What such folders have in the classic menu besides the items of all folders</value>
+  </data>
+  <data name="FileTypesGroupHint" xml:space="preserve">
+    <value>In the classic menu of one type of files</value>
+  </data>
+  <data name="TypeText" xml:space="preserve">
+    <value>Text files</value>
+  </data>
+  <data name="TypeDocument" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="TypeImage" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="TypeVideo" xml:space="preserve">
+    <value>Videos</value>
+  </data>
+  <data name="TypeAudio" xml:space="preserve">
+    <value>Audio files</value>
+  </data>
+  <data name="TypeCompressed" xml:space="preserve">
+    <value>Archives</value>
+  </data>
+  <data name="TypeSystem" xml:space="preserve">
+    <value>System files</value>
+  </data>
+  <data name="TypeFolderDocument" xml:space="preserve">
+    <value>Folders with documents</value>
+  </data>
+  <data name="TypeFolderImage" xml:space="preserve">
+    <value>Folders with pictures</value>
+  </data>
+  <data name="TypeFolderVideo" xml:space="preserve">
+    <value>Folders with videos</value>
+  </data>
+  <data name="TypeFolderAudio" xml:space="preserve">
+    <value>Folders with music</value>
+  </data>
+  <data name="TypeShortcut" xml:space="preserve">
+    <value>Shortcuts</value>
+  </data>
+  <data name="TypeAppShortcut" xml:space="preserve">
+    <value>Apps from the Store</value>
+  </data>
+  <data name="TypeDesktopAppShortcut" xml:space="preserve">
+    <value>Desktop apps from the Store</value>
+  </data>
+  <data name="TypeProgram" xml:space="preserve">
+    <value>Programs</value>
+  </data>
+  <data name="TypeUnknown" xml:space="preserve">
+    <value>Files no program opens</value>
+  </data>
+  <data name="KeyOfProgramHint" xml:space="preserve">
+    <value>Only with the program that opens them</value>
+    <comment>Beside the name of that program, such as Notepad, or of what it calls these files, such as Windows Batch File.</comment>
+  </data>
+  <data name="KeyWithoutProgramHint" xml:space="preserve">
+    <value>As long as no program is chosen for these files</value>
+  </data>
+  <data name="KeyOfTypeHint" xml:space="preserve">
+    <value>Whichever program opens them</value>
+  </data>
+  <data name="KeyOfKindHint" xml:space="preserve">
+    <value>All files of this kind</value>
+  </data>
+  <data name="LockOpensFiles" xml:space="preserve">
+    <value>This is what a double-click does. Without it nothing of this kind would open, so it stays on.</value>
+  </data>
+  <data name="LockOpensGone" xml:space="preserve">
+    <value>This is what a double-click does, and this app does not change that. To open files with something else, choose another program for them in Windows.</value>
+  </data>
+  <data name="LockRunsPrograms" xml:space="preserve">
+    <value>This belongs to all users and to files that run. Whoever could change it could run anything as anybody, so it can only be looked at here.</value>
+  </data>
+  <data name="OnlyForYouRunsPrograms" xml:space="preserve">
+    <value>This belongs to all users and to files that run. Whoever could change it for them could run anything as anybody, so all you can do here is turn it off for yourself.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="LockOfAllUsers" xml:space="preserve">
+    <value>This belongs to all users and is kept where this app writes nothing for them, so it can only be looked at here.</value>
+  </data>
+  <data name="BlockInsteadFormat" xml:space="preserve">
+    <value>“{0}” still keeps it out of your menus.</value>
+    <comment>{0} is the text of the button BlockForUser.</comment>
+  </data>
+  <data name="OnlyForYouOfAllUsers" xml:space="preserve">
+    <value>This belongs to all users and is kept where this app writes nothing for them, so all you can do here is turn it off for yourself.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="SearchTypes" xml:space="preserve">
+    <value>Search the items of single file types too</value>
+  </data>
+  <data name="ShowTypes" xml:space="preserve">
+    <value>Show the items of single file types too</value>
+  </data>
+  <data name="LeaveOutTypes" xml:space="preserve">
+    <value>Leave out the items of single file types</value>
+  </data>
+  <data name="NoLeftovers" xml:space="preserve">
+    <value>No leftovers</value>
+  </data>
+  <data name="NoLeftoversHint" xml:space="preserve">
+    <value>No item was found whose program or library is certainly gone. The items of single file types were not looked at.</value>
+  </data>
+  <data name="NoLeftoversWithTypesHint" xml:space="preserve">
+    <value>No item was found whose program or library is certainly gone, those of single file types included.</value>
+  </data>
+  <data name="UnknownFolder" xml:space="preserve">
+    <value>Unknown folder</value>
+  </data>
+  <data name="GoneFileFormat" xml:space="preserve">
+    <value>{0} is gone</value>
+  </data>
+  <data name="GoneClass" xml:space="preserve">
+    <value>Its class is not registered any more</value>
+  </data>
+  <data name="GoneCommand" xml:space="preserve">
+    <value>Only its text is left, and no command</value>
+  </data>
+  <data name="ReadingTypes" xml:space="preserve">
+    <value>Reading the types of files…</value>
+  </data>
+  <data name="OneExtension" xml:space="preserve">
+    <value>Files with one extension</value>
+  </data>
+  <data name="FilesWithExtensionFormat" xml:space="preserve">
+    <value>{0} files</value>
+  </data>
+  <data name="TypeBox.Header" xml:space="preserve">
+    <value>Show the menu of</value>
+  </data>
+  <data name="ExtensionBox.Header" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="ExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.txt</value>
+  </data>
+  <data name="NothingOfTypeHint" xml:space="preserve">
+    <value>Such files or folders have only the items of all of them. A command made here is shown for these alone.</value>
+  </data>
+  <data name="Dragging" xml:space="preserve">
+    <value>Right-button drag</value>
+    <comment>What is done with the mouse; also the name of the menu that opens after it.</comment>
+  </data>
+  <data name="DraggingHint" xml:space="preserve">
+    <value>What apps add to the menu that opens when you drag something with the right button and drop it</value>
+  </data>
+  <data name="DraggingGroupHint" xml:space="preserve">
+    <value>When you drag with the right button</value>
+  </data>
+  <data name="NothingToDragHint" xml:space="preserve">
+    <value>No app has added anything to this menu.</value>
+  </data>
+  <data name="NewFiles" xml:space="preserve">
+    <value>New</value>
+    <comment>The submenu “New” of Windows.</comment>
+  </data>
+  <data name="NewFilesHint" xml:space="preserve">
+    <value>What the submenu “New” makes in a folder or on the desktop</value>
+  </data>
+  <data name="AddNewFile" xml:space="preserve">
+    <value>Add a type of file</value>
+  </data>
+  <data name="KindNewFile" xml:space="preserve">
+    <value>New file</value>
+  </data>
+  <data name="FieldNewFile" xml:space="preserve">
+    <value>A new file has in it</value>
+  </data>
+  <data name="AboveLine" xml:space="preserve">
+    <value>Above the line</value>
+  </data>
+  <data name="BelowLine" xml:space="preserve">
+    <value>Below the line</value>
+  </data>
+  <data name="KeepOrder" xml:space="preserve">
+    <value>Keep the order</value>
+  </data>
+  <data name="KeepOrderHint" xml:space="preserve">
+    <value>Otherwise Windows sorts by extension each time it starts. While the order is kept, what new programs add is not shown. Items of packaged apps are shown all the same.</value>
+  </data>
+  <data name="NoOrderYetHint" xml:space="preserve">
+    <value>Windows has not made this submenu yet. Open it once, then refresh.</value>
+  </data>
+  <data name="OrderKept" xml:space="preserve">
+    <value>The order of “New” is kept</value>
+  </data>
+  <data name="OrderLetGo" xml:space="preserve">
+    <value>Windows sorts “New” again</value>
+  </data>
+  <data name="MoveItemUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="MoveItemDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="ContentEmpty" xml:space="preserve">
+    <value>Nothing</value>
+  </data>
+  <data name="ContentText" xml:space="preserve">
+    <value>A text</value>
+  </data>
+  <data name="ContentCopy" xml:space="preserve">
+    <value>A copy of a file</value>
+  </data>
+  <data name="ContentOfApp" xml:space="preserve">
+    <value>Made by its app</value>
+  </data>
+  <data name="ContentFolder" xml:space="preserve">
+    <value>It is a folder</value>
+  </data>
+  <data name="ExtensionTaken" xml:space="preserve">
+    <value>There is an item for this extension already.</value>
+  </data>
+  <data name="ProblemFileNotFound" xml:space="preserve">
+    <value>There is no such file.</value>
+  </data>
+  <data name="ProblemNotInKeptOrder" xml:space="preserve">
+    <value>It was added after the order of “New” was kept, so Windows does not show it. Turn it off and on, or let Windows sort again.</value>
+  </data>
+  <data name="CopyOfFormat" xml:space="preserve">
+    <value>A copy of {0}</value>
+  </data>
+  <data name="ProblemTextMissingFormat" xml:space="preserve">
+    <value>Windows does not show it: its name should come from {0}, and there is none.</value>
+  </data>
+  <data name="NewFileExtensionBox.Header" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="NewFileExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.md</value>
+  </data>
+  <data name="NewFileNameBox.Header" xml:space="preserve">
+    <value>Name in the menu</value>
+  </data>
+  <data name="NewFileNameHint.Text" xml:space="preserve">
+    <value>Windows also shows it as the type of such files, for you alone.</value>
+  </data>
+  <data name="NewFileContentBox.Header" xml:space="preserve">
+    <value>A new file has in it</value>
+  </data>
+  <data name="NewFileTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Text of a new file</value>
+  </data>
+  <data name="NewFileCopyBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>File to copy</value>
+  </data>
+  <data name="BrowseFileButton.Content" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="NewFileIconBox.Header" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="NewFileIconBox.PlaceholderText" xml:space="preserve">
+    <value>The icon of the type</value>
+  </data>
+  <data name="NewFileAboveLineBox.Content" xml:space="preserve">
+    <value>Above the line, beside folders and shortcuts</value>
+  </data>
+  <data name="ProblemNoExtension" xml:space="preserve">
+    <value>Enter an extension, such as .md.</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>Send to</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="SendToHint" xml:space="preserve">
+    <value>Where “Send to” in the classic menu can take files</value>
+  </data>
+  <data name="OpenWith" xml:space="preserve">
+    <value>Open with</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="OpenWithHint" xml:space="preserve">
+    <value>Programs Windows offers for any file, whatever its type</value>
+  </data>
+  <data name="WinX" xml:space="preserve">
+    <value>Win+X</value>
+  </data>
+  <data name="WinXHint" xml:space="preserve">
+    <value>The menu of Win+X and of a right-click on the Start button</value>
+  </data>
+  <data name="AddSendTo" xml:space="preserve">
+    <value>Add a place</value>
+  </data>
+  <data name="AddOpenWith" xml:space="preserve">
+    <value>Add a program</value>
+  </data>
+  <data name="AddWinX" xml:space="preserve">
+    <value>Add an item</value>
+  </data>
+  <data name="DrivesInSendTo" xml:space="preserve">
+    <value>Show drives in “Send to”</value>
+  </data>
+  <data name="DrivesInSendToHint" xml:space="preserve">
+    <value>Removable drives and network drives, for all users of this computer</value>
+  </data>
+  <data name="StoreInOpenWith" xml:space="preserve">
+    <value>Offer to look in the Store</value>
+  </data>
+  <data name="StoreInOpenWithHint" xml:space="preserve">
+    <value>In the list of “Open with”, for all users of this computer</value>
+  </data>
+  <data name="KindShortcut" xml:space="preserve">
+    <value>Shortcut</value>
+  </data>
+  <data name="KindFile" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="KindProgram" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="LockTooLarge" xml:space="preserve">
+    <value>This file is too large to be kept in the history, so the app does not change it.</value>
+  </data>
+  <data name="LockOnlyWithItsAppFormat" xml:space="preserve">
+    <value>The app {0} adds this, and Windows has no switch for it. The only way to be rid of it is to uninstall the app.</value>
+    <comment>{0} is the name of the app.</comment>
+  </data>
+  <data name="LockKeptByWindows" xml:space="preserve">
+    <value>Windows itself puts this submenu there and keeps it even when it is empty, so no app can take it away. What it offers can be turned off in the settings of Windows: Apps › Actions.</value>
+    <comment>Why the submenu “AI actions” has no switch. “Apps › Actions” is the page of Windows with a switch for each app.</comment>
+  </data>
+  <data name="LockUntilItsAppsAreOff" xml:space="preserve">
+    <value>Windows itself puts this submenu there, but only while an app with actions is installed and turned on. You can turn these apps off in the settings of Windows: Apps › Actions.</value>
+    <comment>The same, on a Windows that shows the submenu only while an app has actions.</comment>
+  </data>
+  <data name="MarkNoOpenWith" xml:space="preserve">
+    <value>Not offered (NoOpenWith)</value>
+  </data>
+  <data name="ProblemNotForWinX" xml:space="preserve">
+    <value>It lacks the mark by which Windows takes an item for this menu, so Windows does not show it. Save it once to give it one.</value>
+  </data>
+  <data name="OnlyInWindows" xml:space="preserve">
+    <value>Windows lets only its own settings change this: Personalization › Context menu.</value>
+  </data>
+  <data name="PlaceOnlyInWindows" xml:space="preserve">
+    <value>Windows lets only its own settings change this: Personalization › Context menu › App extensions.</value>
+    <comment>The place of commands in the modern menu.</comment>
+  </data>
+  <data name="SwitchesStay" xml:space="preserve">
+    <value>What Windows lets only its own settings change stays as it is: Personalization › Context menu.</value>
+    <comment>Follows after a change was undone in part.</comment>
+  </data>
+  <data name="MarkSwitchedOff" xml:space="preserve">
+    <value>It was turned off here or in the settings of Windows (Enabled).</value>
+  </data>
+  <data name="MarkOffByDefault" xml:space="preserve">
+    <value>Windows leaves it out until you turn it on.</value>
+  </data>
+  <data name="SameSwitchHint.Text" xml:space="preserve">
+    <value>This is the same switch as in the settings of Windows: Personalization › Context menu.</value>
+  </data>
+  <data name="OpenMenuSettings" xml:space="preserve">
+    <value>Open the settings of Windows</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="MenuSettingsLink.Content" xml:space="preserve">
+    <value>Open the settings of Windows</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="ProblemBrokenSwitchFormat" xml:space="preserve">
+    <value>Windows expects a number in {0} and finds something else. As long as that is so, the classic menu opens in the place of the modern one, wherever that would show this.</value>
+    <comment>{0} is a key of the registry.</comment>
+  </data>
+  <data name="SwitchItOnce" xml:space="preserve">
+    <value>Switch it once, and it is right again.</value>
+    <comment>Follows after ProblemBrokenSwitchFormat.</comment>
+  </data>
+  <data name="PutItRightInDetails" xml:space="preserve">
+    <value>“Put it right” in the details mends that.</value>
+    <comment>Follows after ProblemBrokenSwitchFormat, for what has PutRightButton in its details.</comment>
+  </data>
+  <data name="PutRightButton.Content" xml:space="preserve">
+    <value>Put it right</value>
+  </data>
+  <data name="PutRightFormat" xml:space="preserve">
+    <value>Put “{0}” right</value>
+    <comment>What a screen reader says of PutRightButton. {0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="IsPutRightFormat" xml:space="preserve">
+    <value>Put right: “{0}”</value>
+    <comment>{0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="YourCommands" xml:space="preserve">
+    <value>Your commands</value>
+  </data>
+  <data name="PlaceProblem.Title" xml:space="preserve">
+    <value>The modern menu cannot open</value>
+  </data>
+  <data name="OwnIsPutRight" xml:space="preserve">
+    <value>The place of your commands is put right</value>
+  </data>
+  <data name="SwitchShowExtensions" xml:space="preserve">
+    <value>Show app extensions submenu</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowExtensionsHint" xml:space="preserve">
+    <value>It has the commands of apps that are not in the main menu. Without it you do not see them.</value>
+  </data>
+  <data name="SwitchShowMore" xml:space="preserve">
+    <value>Show more options</value>
+    <comment>The entry of the menu of Windows.</comment>
+  </data>
+  <data name="SwitchShowMoreHint" xml:space="preserve">
+    <value>It opens the classic menu. Without it, hold down Shift while you right-click.</value>
+  </data>
+  <data name="SwitchDemoteTopBar" xml:space="preserve">
+    <value>Arrange primary actions inline</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchDemoteTopBarHint" xml:space="preserve">
+    <value>Cut, copy, paste, rename, share and delete as text in the menu, not as a row of icons.</value>
+  </data>
+  <data name="SwitchCloudStorageActions" xml:space="preserve">
+    <value>Keep cloud storage actions in their own section</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchCloudStorageActionsHint" xml:space="preserve">
+    <value>In a folder of OneDrive or a service like it. When this is off, they are among the app extensions.</value>
+  </data>
+  <data name="SwitchMoveProperties" xml:space="preserve">
+    <value>Move Properties to the bottom of the context menu</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenu" xml:space="preserve">
+    <value>Show “Customize menu” on the context menu</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenuHint" xml:space="preserve">
+    <value>It opens the page of Windows with these switches.</value>
+  </data>
+  <data name="InMainMenu" xml:space="preserve">
+    <value>In the main menu</value>
+    <comment>Where the modern menu has a command.</comment>
+  </data>
+  <data name="UnderAppExtensions" xml:space="preserve">
+    <value>Under “App extensions”</value>
+    <comment>Where the modern menu has a command. The submenu is one of Windows.</comment>
+  </data>
+  <data name="AppExtensions" xml:space="preserve">
+    <value>“App extensions”</value>
+    <comment>The submenu of Windows, as the place of a command in a list.</comment>
+  </data>
+  <data name="NotShownNow" xml:space="preserve">
+    <value>Not shown now</value>
+    <comment>Of a command of the modern menu, in the place of UnderAppExtensions.</comment>
+  </data>
+  <data name="OnlyInClassicMenuNow" xml:space="preserve">
+    <value>Only in the classic menu now</value>
+    <comment>Of a command for both menus.</comment>
+  </data>
+  <data name="NotShownNowHint" xml:space="preserve">
+    <value>It is on, but the modern menu does not show it now: the submenu “App extensions” is switched off.</value>
+  </data>
+  <data name="NotShownNowAdvice" xml:space="preserve">
+    <value>Put it into the main menu, or turn on “Show app extensions submenu”: Settings › Arrange the modern menu.</value>
+    <comment>Follows after NotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="MovesWithItFormat" xml:space="preserve">
+    <value>The other commands of the app move with it: {0}.</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OwnNotShownNowHint" xml:space="preserve">
+    <value>The modern menu does not show your commands now: the submenu “App extensions” is switched off.</value>
+  </data>
+  <data name="OwnNotShownNowAdvice" xml:space="preserve">
+    <value>Put them into the main menu, or turn on “Show app extensions submenu”: Settings › Arrange the modern menu.</value>
+    <comment>Follows after OwnNotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="OwnEasilyMissedHint" xml:space="preserve">
+    <value>Under “App extensions” your commands are easy to miss. In the main menu they are one click closer.</value>
+  </data>
+  <data name="OwnMoveTogether" xml:space="preserve">
+    <value>All of your commands move together.</value>
+  </data>
+  <data name="PlaceTitle.Text" xml:space="preserve">
+    <value>Place in the modern menu</value>
+  </data>
+  <data name="PlaceBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Place in the modern menu</value>
+  </data>
+  <data name="FieldLeadsTo" xml:space="preserve">
+    <value>Leads to</value>
+  </data>
+  <data name="FieldArguments" xml:space="preserve">
+    <value>Arguments</value>
+  </data>
+  <data name="FieldFileOfMenu" xml:space="preserve">
+    <value>File of the menu</value>
+  </data>
+  <data name="ShowMenuFile" xml:space="preserve">
+    <value>Show the file of the menu</value>
+    <comment>Shows the shortcut or the file that makes the item.</comment>
+  </data>
+  <data name="SendToBroughtBack" xml:space="preserve">
+    <value>The default items of “Send to” are back</value>
+  </data>
+  <data name="WinXBroughtBack" xml:space="preserve">
+    <value>The default items of Win+X are back</value>
+  </data>
+  <data name="DrivesHidden" xml:space="preserve">
+    <value>Drives are left out of “Send to”</value>
+  </data>
+  <data name="DrivesShown" xml:space="preserve">
+    <value>Drives are in “Send to” again</value>
+  </data>
+  <data name="StoreHidden" xml:space="preserve">
+    <value>“Open with” no longer offers the Store</value>
+  </data>
+  <data name="StoreOffered" xml:space="preserve">
+    <value>“Open with” offers the Store again</value>
+  </data>
+  <data name="HideDrivesTitle" xml:space="preserve">
+    <value>Leave drives out of “Send to”?</value>
+  </data>
+  <data name="ShowDrivesTitle" xml:space="preserve">
+    <value>Show drives in “Send to”?</value>
+  </data>
+  <data name="HideStoreTitle" xml:space="preserve">
+    <value>No longer offer to look in the Store?</value>
+  </data>
+  <data name="OfferStoreTitle" xml:space="preserve">
+    <value>Offer to look in the Store?</value>
+  </data>
+  <data name="NewGroupAtTop" xml:space="preserve">
+    <value>A new group at the top</value>
+  </data>
+  <data name="ProgramIsThere" xml:space="preserve">
+    <value>The program is in the list already</value>
+  </data>
+  <data name="DefaultsButton.Label" xml:space="preserve">
+    <value>Restore defaults</value>
+  </data>
+  <data name="ShortcutNameBox.Header" xml:space="preserve">
+    <value>Name in the menu</value>
+  </data>
+  <data name="ShortcutFileBox.Header" xml:space="preserve">
+    <value>Leads to</value>
+  </data>
+  <data name="ChooseFileButton.Content" xml:space="preserve">
+    <value>Choose a file…</value>
+  </data>
+  <data name="ChooseFolderButton.Content" xml:space="preserve">
+    <value>Choose a folder…</value>
+  </data>
+  <data name="ShortcutArgumentsBox.Header" xml:space="preserve">
+    <value>Arguments</value>
+  </data>
+  <data name="SendToArgumentsHint.Text" xml:space="preserve">
+    <value>Windows puts the paths of the files after them.</value>
+  </data>
+  <data name="ShortcutIconBox.Header" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="ShortcutIconBox.PlaceholderText" xml:space="preserve">
+    <value>The icon of the file</value>
+  </data>
+  <data name="ShortcutAdministratorBox.Content" xml:space="preserve">
+    <value>Run as administrator</value>
+  </data>
+  <data name="ShortcutAdministratorHint.Text" xml:space="preserve">
+    <value>Windows asks for permission each time.</value>
+  </data>
+  <data name="SendToBatchFileHint.Text" xml:space="preserve">
+    <value>From “Send to” Windows itself hands the names over. When a path has &amp; in it and no space, a .bat or .cmd file gets it so that a part of the name runs as a command. As administrator that happens with a space as well. A command of your own in the menu hands every name over whole when the file itself is its program.</value>
+  </data>
+  <data name="WinXGroupBox.Header" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="ProblemFolderUnreadableFormat" xml:space="preserve">
+    <value>A folder with the items of a menu could not be read. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="ProgramIsThereHintFormat" xml:space="preserve">
+    <value>It is registered as {0}. Turn it on if it is off.</value>
+  </data>
+  <data name="AsAdministrator" xml:space="preserve">
+    <value>As administrator</value>
+  </data>
+  <data name="FactRights" xml:space="preserve">
+    <value>Rights</value>
+  </data>
+  <data name="RunsAsAdministrator" xml:space="preserve">
+    <value>Runs as administrator. Windows asks for permission each time.</value>
+  </data>
+  <data name="OneThing" xml:space="preserve">
+    <value>One file or folder</value>
+  </data>
+  <data name="OneThingHint" xml:space="preserve">
+    <value>Everything in the right-click menu of a single file, folder or drive, and where it comes from</value>
+  </data>
+  <data name="DropTitle" xml:space="preserve">
+    <value>Drop a file, a folder or a drive here</value>
+  </data>
+  <data name="DropHint" xml:space="preserve">
+    <value>You can drop it anywhere on this window, whatever page is open.</value>
+  </data>
+  <data name="DropCaption" xml:space="preserve">
+    <value>Show its menu</value>
+  </data>
+  <data name="DropText.Text" xml:space="preserve">
+    <value>Drop it to see what is in its right-click menu</value>
+  </data>
+  <data name="ChooseThingButton.Label" xml:space="preserve">
+    <value>Choose</value>
+  </data>
+  <data name="ChooseThingButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Choose what to show the menu of</value>
+  </data>
+  <data name="ChooseFileItem.Text" xml:space="preserve">
+    <value>File…</value>
+  </data>
+  <data name="ChooseFolderItem.Text" xml:space="preserve">
+    <value>Folder or drive…</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>Choose a file…</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>Choose a folder or drive…</value>
+  </data>
+  <data name="FromProgram" xml:space="preserve">
+    <value>The program that opens it</value>
+  </data>
+  <data name="OnlyWithShift" xml:space="preserve">
+    <value>only with Shift</value>
+  </data>
+  <data name="PrintableFiles" xml:space="preserve">
+    <value>Files that can be printed</value>
+    <comment>Stands among kinds of files, such as TypeImage.</comment>
+  </data>
+  <data name="OnlyIfConditionHolds" xml:space="preserve">
+    <value>only if its condition holds</value>
+  </data>
+  <data name="ShownByAnother" xml:space="preserve">
+    <value>another command of the same name is shown instead</value>
+  </data>
+  <data name="OfTarget" xml:space="preserve">
+    <value>What the shortcut leads to</value>
+  </data>
+  <data name="OfTargetHint" xml:space="preserve">
+    <value>Windows adds these commands to the menu of the shortcut</value>
+  </data>
+  <data name="ThingDecides" xml:space="preserve">
+    <value>Extensions and apps decide by their own code whether they show up for it and what their items say, so some of these may not appear. What Windows itself puts into every menu, such as Cut, Copy and Delete, cannot be turned off and is not listed.</value>
+  </data>
+  <data name="ThingGuessed" xml:space="preserve">
+    <value>The disk or the server did not answer in time, so this goes by the name alone. Refresh to ask again.</value>
+  </data>
+  <data name="ThingIsDesktop" xml:space="preserve">
+    <value>This is the menu of the folder. The empty space of the desktop has a menu of its own: see Desktop.</value>
+  </data>
+  <data name="ThingLeadsToFormat" xml:space="preserve">
+    <value>The shortcut leads to {0}</value>
+  </data>
+  <data name="ThingLeadsToGoneFormat" xml:space="preserve">
+    <value>The shortcut leads to {0}, which was not found. Its commands go by the name.</value>
+  </data>
+  <data name="NothingAt" xml:space="preserve">
+    <value>There is nothing there</value>
+  </data>
+  <data name="NothingDropped" xml:space="preserve">
+    <value>This has no place on a disk</value>
+  </data>
+  <data name="NothingDroppedHint" xml:space="preserve">
+    <value>The app shows the menus of files, folders and drives. This PC, the Recycle Bin and libraries have pages of their own.</value>
+  </data>
+  <data name="FirstOfSeveralFormat" xml:space="preserve">
+    <value>This is the menu of {0}</value>
+  </data>
+  <data name="FirstOfSeveralHint" xml:space="preserve">
+    <value>You dropped several things. For a selection Windows shows the menu of the one you click, without the commands that take a single item only.</value>
+  </data>
+  <data name="LookingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Looking</value>
+  </data>
+  <data name="Copies" xml:space="preserve">
+    <value>Copies</value>
+  </data>
+  <data name="CopiesTitle.Text" xml:space="preserve">
+    <value>Copies</value>
+  </data>
+  <data name="CopiesHint.Text" xml:space="preserve">
+    <value>Keep everything in your menus in one file, and bring it back here or on another computer</value>
+  </data>
+  <data name="MakeCopyTitle.Text" xml:space="preserve">
+    <value>Make a copy</value>
+  </data>
+  <data name="MakeCopyHint.Text" xml:space="preserve">
+    <value>The items of all menus, on or off, with your own commands, New, Send to, Win+X, Open with and the entries of apps such as 7-Zip. Programs are not in it, nor what opens your files.</value>
+  </data>
+  <data name="MakeCopyButton.Content" xml:space="preserve">
+    <value>Make a copy…</value>
+  </data>
+  <data name="CompareCopyTitle.Text" xml:space="preserve">
+    <value>Compare with a copy</value>
+  </data>
+  <data name="CompareCopyHint.Text" xml:space="preserve">
+    <value>See what is different now, and restore what you pick</value>
+  </data>
+  <data name="OpenCopyButton.Content" xml:space="preserve">
+    <value>Open a copy…</value>
+  </data>
+  <data name="OpenOtherButton.Content" xml:space="preserve">
+    <value>Open another…</value>
+  </data>
+  <data name="CloseCopyButton.Content" xml:space="preserve">
+    <value>Close the copy</value>
+  </data>
+  <data name="CopyFileKind" xml:space="preserve">
+    <value>Copy of the menus</value>
+  </data>
+  <data name="CopyFileNameFormat" xml:space="preserve">
+    <value>Menus {0}</value>
+    <comment>The name of a file. {0} is a date.</comment>
+  </data>
+  <data name="CopyMade" xml:space="preserve">
+    <value>The copy is made</value>
+  </data>
+  <data name="CopyMadeHintFormat" xml:space="preserve">
+    <value>{0} item in {1}|{0} items in {1}</value>
+    <comment>{1} is a file. The forms go by {0}.</comment>
+  </data>
+  <data name="CopyLeftOutFormat" xml:space="preserve">
+    <value>These could not be read whole and are not in it: {0}</value>
+  </data>
+  <data name="CopyNotMade" xml:space="preserve">
+    <value>No copy was made</value>
+  </data>
+  <data name="CopyNotOpened" xml:space="preserve">
+    <value>The copy was not opened</value>
+  </data>
+  <data name="CopyNotRestored" xml:space="preserve">
+    <value>Nothing was restored</value>
+  </data>
+  <data name="CopyIsNone" xml:space="preserve">
+    <value>This file is not a copy of the menus made by this app.</value>
+  </data>
+  <data name="CopyIsNewer" xml:space="preserve">
+    <value>A newer version of this app made this copy. Update the app to open it.</value>
+  </data>
+  <data name="CopyIsTooLarge" xml:space="preserve">
+    <value>The file is too large to be a copy of the menus.</value>
+  </data>
+  <data name="CopyIsDamaged" xml:space="preserve">
+    <value>The file is damaged: a part of it is missing or is not what it should be.</value>
+  </data>
+  <data name="CopyIsForeign" xml:space="preserve">
+    <value>The file names registry keys or files that belong to no menu, so nothing of it is used.</value>
+  </data>
+  <data name="ReadingMenus" xml:space="preserve">
+    <value>Reading all menus…</value>
+  </data>
+  <data name="ComparingMenus" xml:space="preserve">
+    <value>Comparing…</value>
+  </data>
+  <data name="CopyDetailsFormat" xml:space="preserve">
+    <value>{0} · made by version {1} · {2} item is as it was|{0} · made by version {1} · {2} items are as they were</value>
+    <comment>{0} is the version of Windows, {1} that of the app. The forms go by {2}.</comment>
+  </data>
+  <data name="CommandsDetailsFormat" xml:space="preserve">
+    <value>{0} · made by version {1}</value>
+    <comment>{0} is the version of Windows, {1} that of the app.</comment>
+  </data>
+  <data name="ForeignCopyBar.Title" xml:space="preserve">
+    <value>You did not make this copy on this computer</value>
+  </data>
+  <data name="ForeignCopyBar.Message" xml:space="preserve">
+    <value>It may bring commands of somebody else. Look at what each item starts before you pick it: nothing is picked for you.</value>
+  </data>
+  <data name="SinceTurnedOff" xml:space="preserve">
+    <value>Turned off since</value>
+    <comment>The head of a list: these were turned off since the copy was made. So it is with the other texts that begin with Since.</comment>
+  </data>
+  <data name="SinceTurnedOffHint" xml:space="preserve">
+    <value>Restoring turns them on again</value>
+  </data>
+  <data name="SinceTurnedOn" xml:space="preserve">
+    <value>Turned on since</value>
+  </data>
+  <data name="SinceTurnedOnHint" xml:space="preserve">
+    <value>Restoring turns them off again</value>
+  </data>
+  <data name="SinceChanged" xml:space="preserve">
+    <value>Changed since</value>
+  </data>
+  <data name="SinceChangedHint" xml:space="preserve">
+    <value>Restoring brings back what they were</value>
+  </data>
+  <data name="SinceGone" xml:space="preserve">
+    <value>Gone since</value>
+  </data>
+  <data name="SinceGoneHint" xml:space="preserve">
+    <value>Restoring puts them back</value>
+  </data>
+  <data name="SinceNotHere" xml:space="preserve">
+    <value>Their app is not on this computer</value>
+  </data>
+  <data name="SinceNotHereHint" xml:space="preserve">
+    <value>Put back, they do nothing without it</value>
+  </data>
+  <data name="SinceNoSuchSwitch" xml:space="preserve">
+    <value>Cannot be changed on this computer</value>
+  </data>
+  <data name="SinceNoSuchSwitchHint" xml:space="preserve">
+    <value>Windows has no such menu here yet, or lets only its own settings change it</value>
+  </data>
+  <data name="SinceNew" xml:space="preserve">
+    <value>New since</value>
+  </data>
+  <data name="SinceNewHint" xml:space="preserve">
+    <value>Not in the copy. Pick those you want to turn off; nothing is deleted</value>
+  </data>
+  <data name="PickAllButton.Content" xml:space="preserve">
+    <value>Pick all</value>
+  </data>
+  <data name="PickNoneButton.Content" xml:space="preserve">
+    <value>Pick none</value>
+  </data>
+  <data name="PickedCountFormat" xml:space="preserve">
+    <value>{0} of {1} picked</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="ShowOneByOneFormat" xml:space="preserve">
+    <value>Show “{0}” one by one</value>
+    <comment>A button of a line that stands for the same item in many places: each of these gets a line of its own. {0} is the item.</comment>
+  </data>
+  <data name="ShowInOneLineFormat" xml:space="preserve">
+    <value>Show “{0}” in one line</value>
+    <comment>The way back from ShowOneByOneFormat.</comment>
+  </data>
+  <data name="PickBarRoot.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>What to do with the picked items</value>
+  </data>
+  <data name="PickAllBox.Content" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="PickTurnOnButton.Label" xml:space="preserve">
+    <value>Turn on</value>
+  </data>
+  <data name="PickTurnOffButton.Label" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+  <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
+    <value>Turn off for all users</value>
+  </data>
+  <data name="PickDeleteButton.Label" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="PickEndButton.Label" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="RestoreButton.Content" xml:space="preserve">
+    <value>Restore…</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="RestoreTitleFormat" xml:space="preserve">
+    <value>Restore what you picked ({0})?</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="RestoredFormat" xml:space="preserve">
+    <value>Restored from the copy of {1}: {0}</value>
+    <comment>{0} is how many there are, {1} a computer, or MyCommands, and a time.</comment>
+  </data>
+  <data name="PutIntoSubmenuFormat" xml:space="preserve">
+    <value>The entries of {0} are in a submenu</value>
+  </data>
+  <data name="TakenOutOfSubmenuFormat" xml:space="preserve">
+    <value>The entries of {0} are no longer in a submenu</value>
+  </data>
+  <data name="SwitchedOnFormat" xml:space="preserve">
+    <value>Turned on: “{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="SwitchedOffFormat" xml:space="preserve">
+    <value>Turned off: “{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="PutIntoMainMenuFormat" xml:space="preserve">
+    <value>“{0}” is in the main menu</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="PutUnderExtensionsFormat" xml:space="preserve">
+    <value>“{0}” is under “App extensions”</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="OwnPutIntoMainMenu" xml:space="preserve">
+    <value>Your commands are in the main menu</value>
+  </data>
+  <data name="OwnGoIntoMainMenu" xml:space="preserve">
+    <value>Your commands go into the main menu once Windows has the submenu “App extensions”</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as Windows has no such submenu.</comment>
+  </data>
+  <data name="OwnToBeInMainMenu" xml:space="preserve">
+    <value>Your commands go into the main menu</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as they are not let in, though Windows has such a submenu.</comment>
+  </data>
+  <data name="OwnTakenOutOfMainMenu" xml:space="preserve">
+    <value>Your commands are no longer in the main menu</value>
+  </data>
+  <data name="OwnGoIntoMainMenuNoMore" xml:space="preserve">
+    <value>Your commands will not go into the main menu</value>
+    <comment>In the place of OwnTakenOutOfMainMenu as long as Windows has no submenu “App extensions”.</comment>
+  </data>
+  <data name="NothingDifferentTitle.Text" xml:space="preserve">
+    <value>Nothing is different</value>
+  </data>
+  <data name="NothingDifferentText.Text" xml:space="preserve">
+    <value>Everything in the menus is as it is in this copy.</value>
+  </data>
+  <data name="StartsTitle" xml:space="preserve">
+    <value>These come from the copy and can run from now on</value>
+  </data>
+  <data name="StartsCommandFormat" xml:space="preserve">
+    <value>Starts {0}</value>
+  </data>
+  <data name="StartsAsAdministratorFormat" xml:space="preserve">
+    <value>Starts as administrator: {0}</value>
+  </data>
+  <data name="StartsHiddenFormat" xml:space="preserve">
+    <value>Shows no window. {0}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsInFolderFormat" xml:space="preserve">
+    <value>{0} · In the folder {1}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsClassFormat" xml:space="preserve">
+    <value>Runs the code of the class {0}</value>
+  </data>
+  <data name="StartsFileFormat" xml:space="preserve">
+    <value>Is a file in “Send to” itself: {0}</value>
+  </data>
+  <data name="MoreStepsFormat" xml:space="preserve">
+    <value>More changes: {0}</value>
+  </data>
+  <data name="MoreStepsHint" xml:space="preserve">
+    <value>All of them are listed in the history afterwards.</value>
+  </data>
+  <data name="CopiedFirstMenu" xml:space="preserve">
+    <value>The menu that opens first</value>
+  </data>
+  <data name="CopiedOrder" xml:space="preserve">
+    <value>The order of “New”</value>
+  </data>
+  <data name="CopiedOwnMenu" xml:space="preserve">
+    <value>Your submenu in the modern menu</value>
+  </data>
+  <data name="CopiedOwnMenuHint" xml:space="preserve">
+    <value>Its name and icon</value>
+  </data>
+  <data name="CopiedClassFormat" xml:space="preserve">
+    <value>Blocked class {0}</value>
+  </data>
+  <data name="WasInCopyFormat" xml:space="preserve">
+    <value>In the copy: {0}</value>
+    <comment>{0} is StateOn, StateOff, ModernMenu, ClassicMenu, OrderWasKept, OrderWasNotKept or EntriesCountFormat.</comment>
+  </data>
+  <data name="ClassNamedFormat" xml:space="preserve">
+    <value>Class {0}</value>
+    <comment>{0} is the id of a class that stands behind nothing here.</comment>
+  </data>
+  <data name="NameInCopyFormat" xml:space="preserve">
+    <value>Name in the copy: {0}</value>
+    <comment>{0} is what a copy calls something that has another name here, or none. The copy may be from anybody.</comment>
+  </data>
+  <data name="InSubmenuFormat" xml:space="preserve">
+    <value>In the submenu: {0}</value>
+    <comment>{0} is the submenu that has the command among its entries, or several of them.</comment>
+  </data>
+  <data name="OrderWasKept" xml:space="preserve">
+    <value>kept as you set it</value>
+  </data>
+  <data name="OrderWasNotKept" xml:space="preserve">
+    <value>left to Windows</value>
+  </data>
+  <data name="CannotPutBack" xml:space="preserve">
+    <value>It comes with its app only</value>
+    <comment>Why something cannot be restored.</comment>
+  </data>
+  <data name="CannotWriteThere" xml:space="preserve">
+    <value>The app does not write to the place it belongs to</value>
+  </data>
+  <data name="CannotKeepOrderYet" xml:space="preserve">
+    <value>Open New once in Explorer, then the order can be restored</value>
+  </data>
+  <data name="IsOffAlready" xml:space="preserve">
+    <value>Off already</value>
+  </data>
+  <data name="CopyFromFormat" xml:space="preserve">
+    <value>Copy of {0}, {1}</value>
+    <comment>{0} is a computer, {1} a time.</comment>
+  </data>
+  <data name="PickList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>What is different</value>
+  </data>
+  <data name="WorkingRing.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>At work</value>
+    <comment>A screen reader says it of the ring that turns.</comment>
+  </data>
+  <data name="UpdatesTitle.Text" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="UpdatesHint.Text" xml:space="preserve">
+    <value>The app asks GitHub for its newest release and opens the page of it. It sends nothing about you or this computer, and downloads nothing.</value>
+  </data>
+  <data name="UpdateBox.Content" xml:space="preserve">
+    <value>Check each time the app starts</value>
+  </data>
+  <data name="AboutHint.Text" xml:space="preserve">
+    <value>© 2026 Qyperion. Free under the MIT License.</value>
+  </data>
+  <data name="PageLink.Content" xml:space="preserve">
+    <value>The project on GitHub</value>
+  </data>
+  <data name="LicenseLink.Content" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="NoticesLink.Content" xml:space="preserve">
+    <value>Licenses of others whose work is in the app</value>
+  </data>
+  <data name="UpdateAsking" xml:space="preserve">
+    <value>Asking for the newest version…</value>
+  </data>
+  <data name="UpdateNotAsked" xml:space="preserve">
+    <value>Not checked since the app started</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>This is the newest version</value>
+  </data>
+  <data name="UpdateNoRelease" xml:space="preserve">
+    <value>Nothing has been released yet</value>
+  </data>
+  <data name="UpdateUnknown" xml:space="preserve">
+    <value>GitHub did not answer. Try again later, or look at the page of the project.</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Check now</value>
+  </data>
+  <data name="OpenReleasePage" xml:space="preserve">
+    <value>Open its page</value>
+  </data>
+  <data name="NewerVersionHint" xml:space="preserve">
+    <value>Its page tells what is new and has the files.</value>
+  </data>
+  <data name="NewerVersionFormat" xml:space="preserve">
+    <value>Version {0} is out</value>
+  </data>
+  <data name="AboutVersionFormat" xml:space="preserve">
+    <value>WinContextMenuEditor {0}</value>
+  </data>
+  <data name="RemovalReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Reading the menus</value>
+  </data>
+  <data name="RemovalScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>What is removed</value>
+  </data>
+  <data name="RemovalHint.Text" xml:space="preserve">
+    <value>Your commands leave the menus, and the history of changes, what the app remembers of the menus, the settings, the package for the modern menu and the icon in the notification area are deleted. Without the history nothing can be undone any more. What you turned off or deleted in the menus stays that way: undo it under History first if you want it back. Shortcuts in Send to and Win⁠+⁠X stay too. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
+  </data>
+  <data name="RemovalCardTitle.Text" xml:space="preserve">
+    <value>Remove what the app keeps</value>
+  </data>
+  <data name="RemovalCardHint.Text" xml:space="preserve">
+    <value>Your commands in the menus, the history of changes, the settings, the package for the modern menu and the icon in the notification area, before you part with the app or to start anew</value>
+  </data>
+  <data name="RemovalButton.Content" xml:space="preserve">
+    <value>Remove…</value>
+  </data>
+  <data name="UninstallTitle.Text" xml:space="preserve">
+    <value>Uninstall WinContextMenuEditor?</value>
+  </data>
+  <data name="UninstallHint.Text" xml:space="preserve">
+    <value>This removes the app, and from your account its package for the modern menu and its icon in the notification area. Your commands in the classic menu go on working without it; those in the modern menu come back only with the app.</value>
+  </data>
+  <data name="UninstallKeepsHint.Text" xml:space="preserve">
+    <value>What you turned off or deleted in the menus stays that way. What other users of this computer keep in their accounts stays there too.</value>
+  </data>
+  <data name="UninstallDataBox.Content" xml:space="preserve">
+    <value>Also remove my commands, the history and the settings</value>
+  </data>
+  <data name="UninstallDataHint.Text" xml:space="preserve">
+    <value>Without the history nothing the app changed can be undone any more. To have anything back in the menus, undo it in the app first. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
+  </data>
+  <data name="UninstallButton.Content" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="RemovalTitle" xml:space="preserve">
+    <value>Remove everything the app keeps?</value>
+  </data>
+  <data name="RemoveData" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="DataRemoved" xml:space="preserve">
+    <value>What the app kept is removed</value>
+  </data>
+  <data name="DataRemovedInstalled" xml:space="preserve">
+    <value>To remove the app as well, uninstall it in the settings of Windows, under Apps.</value>
+  </data>
+  <data name="DataRemovedPortable" xml:space="preserve">
+    <value>To remove the app as well, close it and delete its folder.</value>
+  </data>
+  <data name="DataStays" xml:space="preserve">
+    <value>Your commands, the history and the settings stay</value>
+  </data>
+  <data name="DataStaysHint" xml:space="preserve">
+    <value>The app runs with administrator rights, and with them it deletes nothing in your account. To remove these as well, start it without administrator rights.</value>
+  </data>
+  <data name="DataStaysAtUninstallHint" xml:space="preserve">
+    <value>The app was started with administrator rights, and with them it deletes nothing in your account. To remove these as well, press Cancel, open the app and go to Settings › Remove what the app keeps. Then uninstall the app.</value>
+    <comment>Follows after DataStays. It names CancelButton, RemovalCardTitle and SettingsTitle.</comment>
+  </data>
+  <data name="NothingInMenus" xml:space="preserve">
+    <value>There are no commands of yours in the menus.</value>
+  </data>
+  <data name="OtherWindowIsOpen" xml:space="preserve">
+    <value>The app is still open in another window. Close it first.</value>
+  </data>
+  <data name="AppStays" xml:space="preserve">
+    <value>The app is still here</value>
+  </data>
+  <data name="AppStaysHint" xml:space="preserve">
+    <value>The uninstaller did not start: it needs administrator rights. Press Uninstall to try again.</value>
+  </data>
+  <data name="HelperUnprotected" xml:space="preserve">
+    <value>The app lies in a folder that programs without these rights can write to. One of them could have put its own file in the place of the one Windows asks about. An installed app is safe from that.</value>
+  </data>
+  <data name="RemoveForAllUsersFormat" xml:space="preserve">
+    <value>Also those made for all users of this computer: {0}. This takes administrator rights.</value>
+  </data>
+  <data name="RemovedFromMenusFormat" xml:space="preserve">
+    <value>Deleted from the menus: {0}</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>New items</value>
+  </data>
+  <data name="NewsHint" xml:space="preserve">
+    <value>What other programs have added to the menus or turned on again. It is listed until you have looked at it.</value>
+  </data>
+  <data name="NothingNew" xml:space="preserve">
+    <value>Nothing new</value>
+  </data>
+  <data name="NothingNewHint" xml:space="preserve">
+    <value>Each time the app starts it compares the menus with what you saw last. What other programs have added is then listed here.</value>
+  </data>
+  <data name="NothingNewIgnoredHint" xml:space="preserve">
+    <value>The app does not look for new items when it starts. You can turn that on under Settings.</value>
+  </data>
+  <data name="ShowNews" xml:space="preserve">
+    <value>Show</value>
+    <comment>A button: shows the new items.</comment>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>yesterday</value>
+    <comment>Stands in NewsSinceFormat and in DayAndTimeFormat.</comment>
+  </data>
+  <data name="ItemOnAgainFormat" xml:space="preserve">
+    <value>“{0}” was turned on again</value>
+  </data>
+  <data name="ItemsOnAgainFormat" xml:space="preserve">
+    <value>{0} item was turned on again|{0} items were turned on again</value>
+  </data>
+  <data name="NewItemFormat" xml:space="preserve">
+    <value>“{0}” is new in the menus</value>
+  </data>
+  <data name="NewItemsFormat" xml:space="preserve">
+    <value>{0} item is new in the menus|{0} items are new in the menus</value>
+  </data>
+  <data name="AppAddedItemFormat" xml:space="preserve">
+    <value>{0} added “{1}”</value>
+    <comment>{0} is an app, {1} an item. The name of an app may be of any gender.</comment>
+  </data>
+  <data name="AppAddedItemsFormat" xml:space="preserve">
+    <value>{0} added {1} item|{0} added {1} items</value>
+    <comment>{0} is an app, whose name may be of any gender. The forms go by {1}.</comment>
+  </data>
+  <data name="TwoAppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} and {1} added {2} item|{0} and {1} added {2} items</value>
+    <comment>{0} and {1} are apps. The forms go by {2}.</comment>
+  </data>
+  <data name="AppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} and {1} other apps added {2} item|{0} and {1} other apps added {2} items</value>
+    <comment>{0} is an app, {1} how many more there are, at least 2. The forms go by {2}.</comment>
+  </data>
+  <data name="NewsSinceFormat" xml:space="preserve">
+    <value>{0} since {1}</value>
+    <comment>{0} is a text such as AppAddedItemsFormat. {1} is when the app had looked before: “14:05”, “yesterday”, “Monday” or “24.12.2026”. It cannot be put into another case.</comment>
+  </data>
+  <data name="NamesAndMoreFormat" xml:space="preserve">
+    <value>{0} and {1} more</value>
+    <comment>{0} are names, {1} is how many more there are.</comment>
+  </data>
+  <data name="OnAgainSinceFormat" xml:space="preserve">
+    <value>turned on by another program, seen {0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="FirstSeenFormat" xml:space="preserve">
+    <value>first seen {0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="DayAndTimeFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+    <comment>{0} is Yesterday or a day of the week, {1} a time.</comment>
+  </data>
+  <data name="NewsCountFormat" xml:space="preserve">
+    <value>New items, not looked at yet: {0}</value>
+  </data>
+  <data name="NewItemsTitle.Text" xml:space="preserve">
+    <value>New items</value>
+  </data>
+  <data name="NewItemsHint.Text" xml:space="preserve">
+    <value>The app remembers what was in the menus and tells you what other programs have added since. It stays on this computer.</value>
+  </data>
+  <data name="NewsBox.Content" xml:space="preserve">
+    <value>Look each time the app starts</value>
+  </data>
+  <data name="OpenApp" xml:space="preserve">
+    <value>Open</value>
+    <comment>In the menu of the icon in the notification area: opens the window.</comment>
+  </data>
+  <data name="PauseWatching" xml:space="preserve">
+    <value>Pause</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="QuitIcon" xml:space="preserve">
+    <value>Quit</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="IconPaused" xml:space="preserve">
+    <value>WinContextMenuEditor is paused</value>
+  </data>
+  <data name="WatchIconBox.Content" xml:space="preserve">
+    <value>Tell me at once, with an icon in the notification area</value>
+  </data>
+  <data name="WatchIconHint.Text" xml:space="preserve">
+    <value>It starts when you sign in and waits until something changes in the menus. What can be turned off for you alone has a button for it in the notification.</value>
+  </data>
+  <data name="NotStartedHint.Text" xml:space="preserve">
+    <value>Windows does not start it when you sign in: it is turned off under Startup apps.</value>
+  </data>
+  <data name="StartupSettingsLink.Content" xml:space="preserve">
+    <value>Open the settings of Windows</value>
+  </data>
+  <data name="LeaveItOn" xml:space="preserve">
+    <value>Leave it on</value>
+  </data>
+  <data name="LeaveThemOn" xml:space="preserve">
+    <value>Leave them on</value>
+  </data>
+  <data name="NewsTurnedOffFormat" xml:space="preserve">
+    <value>{0} · turned off for you</value>
+    <comment>{0} is a text such as AppAddedItemsFormat.</comment>
+  </data>
+  <data name="SomeTurnedOffFormat" xml:space="preserve">
+    <value>{0} · turned off for you: {1}</value>
+    <comment>{0} are the names of all new items, {1} of those that are off.</comment>
+  </data>
+  <data name="EntriesTitleFormat" xml:space="preserve">
+    <value>Entries of {0}</value>
+    <comment>{0} is an app such as 7-Zip.</comment>
+  </data>
+  <data name="EntriesHintFormat" xml:space="preserve">
+    <value>Choose what {0} adds. This changes the settings of {0} itself, for you only. You find the same under “{1}”.</value>
+    <comment>{0} is an app such as 7-Zip, {1} where its own settings are, in English.</comment>
+  </data>
+  <data name="EntriesCountFormat" xml:space="preserve">
+    <value>On: {0} of {1}</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="EntriesInSubmenu" xml:space="preserve">
+    <value>In a submenu</value>
+  </data>
+  <data name="EntriesSubmenuHintFormat" xml:space="preserve">
+    <value>{1} calls it “{0}”.</value>
+    <comment>{0} is what the app calls the setting, in English, {1} the app.</comment>
+  </data>
+  <data name="EntriesOneCommandFormat" xml:space="preserve">
+    <value>Without it, {0} has one command in the modern menu. You choose it in {0} itself: the switches below make no difference there.</value>
+  </data>
+  <data name="EntryGoneFormat" xml:space="preserve">
+    <value>{0} no longer has this setting, or what it holds cannot be read.</value>
+  </data>
+  <data name="TurnOffNewBox.Content" xml:space="preserve">
+    <value>Turn new items off until I allow them</value>
+  </data>
+  <data name="TurnOffNewHint.Text" xml:space="preserve">
+    <value>Only for you: other users keep them. It leaves alone items of packaged apps, files in Send to and Win⁠+⁠X, programs under Open with, and whatever needs administrator rights. It makes no difference between a program and you: what you add with another editor is turned off as well.</value>
+  </data>
+  <data name="LookTitle.Text" xml:space="preserve">
+    <value>What it adds</value>
+  </data>
+  <data name="LookAsk" xml:space="preserve">
+    <value>See what it adds</value>
+  </data>
+  <data name="LookAskAgain" xml:space="preserve">
+    <value>Ask again</value>
+  </data>
+  <data name="LookAsking.Text" xml:space="preserve">
+    <value>Asking…</value>
+  </data>
+  <data name="LookHintFormat" xml:space="preserve">
+    <value>Only its own code knows. That runs apart from this app and is asked about: {0}. Nothing is started or changed.</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookForFormat" xml:space="preserve">
+    <value>Asked about: {0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookNothingFormat" xml:space="preserve">
+    <value>It adds nothing for: {0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>a small text file</value>
+    <comment>The texts that begin with Sample stand at the end of LookHintFormat, LookForFormat and LookNothingFormat.</comment>
+  </data>
+  <data name="SampleFileFormat" xml:space="preserve">
+    <value>a small {0} file</value>
+  </data>
+  <data name="SampleWithoutExtension" xml:space="preserve">
+    <value>a small file without an extension</value>
+  </data>
+  <data name="SampleShortcut" xml:space="preserve">
+    <value>a shortcut to a small text file</value>
+  </data>
+  <data name="SampleProgram" xml:space="preserve">
+    <value>the program of this app</value>
+  </data>
+  <data name="SampleFolder" xml:space="preserve">
+    <value>an empty folder</value>
+  </data>
+  <data name="SampleSpace" xml:space="preserve">
+    <value>the empty space in a folder</value>
+  </data>
+  <data name="SampleDesktop" xml:space="preserve">
+    <value>the empty space on the desktop</value>
+  </data>
+  <data name="SampleDriveFormat" xml:space="preserve">
+    <value>the drive {0}</value>
+  </data>
+  <data name="SampleLibrary" xml:space="preserve">
+    <value>one of your libraries</value>
+  </data>
+  <data name="SampleLibrarySpace" xml:space="preserve">
+    <value>the empty space in one of your libraries</value>
+  </data>
+  <data name="LookCrashed" xml:space="preserve">
+    <value>It crashed when it was asked, so the menu does without it. That may be so now and then, or always.</value>
+  </data>
+  <data name="LookCrashedInExplorer" xml:space="preserve">
+    <value>It crashed when it was asked. While it is on, Explorer runs its code too, so when windows and the taskbar disappear for a moment, this may be why.</value>
+  </data>
+  <data name="LookTimedOutFormat" xml:space="preserve">
+    <value>It did not answer within {0} seconds and was ended. While it is on, the menu waits for it that long, or longer.</value>
+    <comment>{0} is always 10.</comment>
+  </data>
+  <data name="LookNotLoadedFormat" xml:space="preserve">
+    <value>Windows could not load it, so it adds nothing. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="LookNothingThere" xml:space="preserve">
+    <value>What it was to be asked about is not there any more.</value>
+  </data>
+  <data name="LookTimeFormat" xml:space="preserve">
+    <value>The menu waits {0} for it each time, and {1} the first time, when it has to be loaded.</value>
+    <comment>{0} and {1} are such as “12 ms”, “1.5 s” or UnderAMillisecond, here and in the texts after this one.</comment>
+  </data>
+  <data name="LookTimeAlwaysFormat" xml:space="preserve">
+    <value>The menu waits {0} for it.</value>
+  </data>
+  <data name="LookTimeOfCommandFormat" xml:space="preserve">
+    <value>The menu waits {0} for it when it runs already, and {1} when Windows has to start it, which happens anew after a pause.</value>
+  </data>
+  <data name="LookTimeOffFormat" xml:space="preserve">
+    <value>It is off, so no menu waits for it now. When it was asked, it took {0}, and {1} the first time, when it had to be loaded.</value>
+  </data>
+  <data name="LookTimeAlwaysOffFormat" xml:space="preserve">
+    <value>It is off, so no menu waits for it now. When it was asked, it took {0}.</value>
+  </data>
+  <data name="LookLineDrawn" xml:space="preserve">
+    <value>An item without a text: it draws itself</value>
+  </data>
+  <data name="LookLineOpensFormat" xml:space="preserve">
+    <value>{0}, a submenu</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLineGrayFormat" xml:space="preserve">
+    <value>{0}, cannot be chosen now</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLinesLeftOutFormat" xml:space="preserve">
+    <value>and {0} more</value>
+  </data>
+  <data name="UnderAMillisecond" xml:space="preserve">
+    <value>under 1 ms</value>
+  </data>
+  <data name="MillisecondsFormat" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="SecondsFormat" xml:space="preserve">
+    <value>{0} s</value>
+  </data>
+  <data name="LookCrashedShort" xml:space="preserve">
+    <value>crashed</value>
+    <comment>Stands in a line of a list beside a time or in the place of one, as do the four after it.</comment>
+  </data>
+  <data name="LookTimedOutShort" xml:space="preserve">
+    <value>no answer</value>
+  </data>
+  <data name="LookNotLoadedShort" xml:space="preserve">
+    <value>not loaded</value>
+  </data>
+  <data name="LookNothingShort" xml:space="preserve">
+    <value>adds nothing</value>
+  </data>
+  <data name="LookNothingThereShort" xml:space="preserve">
+    <value>not asked</value>
+  </data>
+  <data name="WithItsTarget" xml:space="preserve">
+    <value>with its target</value>
+    <comment>Of a shortcut: the time is that of what it leads to as well.</comment>
+  </data>
+  <data name="FirstTimeFormat" xml:space="preserve">
+    <value>first time {0}</value>
+  </data>
+  <data name="SlowestShortFormat" xml:space="preserve">
+    <value>slowest: {0}</value>
+  </data>
+  <data name="Measure" xml:space="preserve">
+    <value>Measure how long the menu waits</value>
+  </data>
+  <data name="MeasureAgain" xml:space="preserve">
+    <value>Measure again</value>
+  </data>
+  <data name="StopMeasuring" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="MeasuringItemFormat" xml:space="preserve">
+    <value>Asking {0} of {1}: {2}</value>
+    <comment>{0} and {1} are numbers, {2} is an item.</comment>
+  </data>
+  <data name="MeasureProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Measuring</value>
+  </data>
+  <data name="ModernMenuWaitsFormat" xml:space="preserve">
+    <value>Modern menu: {0} each time, {1} the first time</value>
+  </data>
+  <data name="ClassicMenuWaitsFormat" xml:space="preserve">
+    <value>Classic menu: {0} each time, {1} the first time</value>
+  </data>
+  <data name="NotMeasuredFormat" xml:space="preserve">
+    <value>Not counted, since they crashed or did not answer: {0}</value>
+  </data>
+  <data name="ThingNotThere" xml:space="preserve">
+    <value>It is not where it was, so nothing was measured. Refresh looks for it again.</value>
+  </data>
+  <data name="TargetNotThere" xml:space="preserve">
+    <value>What the shortcut leads to is not there, so what is in the menu for that could not be asked.</value>
+  </data>
+  <data name="NoneIsSlow.Text" xml:space="preserve">
+    <value>None of them takes long.</value>
+  </data>
+  <data name="SlowestEachTimeFormat" xml:space="preserve">
+    <value>Slowest each time: {0}, {1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="SlowestFirstTimeFormat" xml:space="preserve">
+    <value>Slowest the first time: {0}, {1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="MeasureMeaningButton.Content" xml:space="preserve">
+    <value>What the numbers mean</value>
+  </data>
+  <data name="MeaningOfAgain.Text" xml:space="preserve">
+    <value>Each time: how long the menu waits for extensions and apps when their files are loaded already. That is what most right-clicks are like.</value>
+  </data>
+  <data name="MeaningOfFirst.Text" xml:space="preserve">
+    <value>The first time: their files have to be loaded before they can answer, as after you sign in. Those of the modern menu mostly run apart from Explorer, and Windows ends them when no menu has needed them for a while, so for them it comes back after every pause.</value>
+  </data>
+  <data name="MeaningOfNow.Text" xml:space="preserve">
+    <value>All of it was measured one after another when you pressed Measure: a busy computer makes the numbers higher. What Windows itself needs to open a menu, and what it puts into every one, such as Cut and Copy, comes on top. So does a program that only decides whether a command is shown, such as Pin to Quick access. What is turned off keeps no menu waiting and is not counted.</value>
+  </data>
+  <data name="TurnOffAgainBox.Content" xml:space="preserve">
+    <value>Turn off again what I had turned off</value>
+  </data>
+  <data name="TurnOffAgainHint.Text" xml:space="preserve">
+    <value>Updates of programs often turn items on again. This too is only for you, and leaves the same items alone. An item that comes back for the third time within a day is left on, and you are told. If you turn one on in the settings of its own program, press “Leave it on” in the notification.</value>
+  </data>
+  <data name="TurnOffAgain" xml:space="preserve">
+    <value>Turn off again</value>
+  </data>
+  <data name="ItemBackTitleFormat" xml:space="preserve">
+    <value>“{0}” is on again, though you had turned it off</value>
+  </data>
+  <data name="ItemsBackTitleFormat" xml:space="preserve">
+    <value>{0} item is on again, though you had turned it off|{0} items are on again, though you had turned them off</value>
+  </data>
+  <data name="BackHint" xml:space="preserve">
+    <value>Updates of programs often do that.</value>
+  </data>
+  <data name="TurnOffItemAgainFormat" xml:space="preserve">
+    <value>Turn off “{0}” again?</value>
+  </data>
+  <data name="TurnOffItemsAgainFormat" xml:space="preserve">
+    <value>Turn off {0} item again?|Turn off {0} items again?</value>
+  </data>
+  <data name="ItemOffAgainFormat" xml:space="preserve">
+    <value>“{0}” is turned off again</value>
+  </data>
+  <data name="ItemsOffAgainFormat" xml:space="preserve">
+    <value>{0} item is turned off again|{0} items are turned off again</value>
+  </data>
+  <data name="ItemOffAgainForUserFormat" xml:space="preserve">
+    <value>“{0}” is turned off again for you</value>
+  </data>
+  <data name="ItemsOffAgainForUserFormat" xml:space="preserve">
+    <value>{0} item is turned off again for you|{0} items are turned off again for you</value>
+  </data>
+  <data name="ItemOffAgainForAllFormat" xml:space="preserve">
+    <value>“{0}” is turned off again for all users</value>
+  </data>
+  <data name="ItemsOffAgainForAllFormat" xml:space="preserve">
+    <value>{0} item is turned off again for all users|{0} items are turned off again for all users</value>
+  </data>
+  <data name="ItemsNewOrOnAgainFormat" xml:space="preserve">
+    <value>{0} item is new or on again|{0} items are new or on again</value>
+  </data>
+  <data name="OtherTurnedItOn" xml:space="preserve">
+    <value>Another program had turned it on.</value>
+  </data>
+  <data name="OtherTurnedThemOnFormat" xml:space="preserve">
+    <value>Another program had turned them on: {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItComesBackFormat" xml:space="preserve">
+    <value>It was turned on {0} time within a day, so it is left on now. Turning it off each time would never end.|It was turned on {0} times within a day, so it is left on now. Turning it off each time would never end.</value>
+    <comment>{0} is at least 3.</comment>
+  </data>
+  <data name="TheyComeBackFormat" xml:space="preserve">
+    <value>Left on, since they come back each time: {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItMayBeYou" xml:space="preserve">
+    <value>It is left on: it may have been you who turned it on, or it may be another item of that name.</value>
+  </data>
+  <data name="TheyMayBeYouFormat" xml:space="preserve">
+    <value>Left on, since it may have been you, or they may be others of that name: {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OnAgainOftenFormat" xml:space="preserve">
+    <value>turned on {0} time within a day by another program, last seen {1}|turned on {0} times within a day by another program, last seen {1}</value>
+    <comment>{1} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case. The forms go by {0}, which is at least 3.</comment>
+  </data>
+  <data name="Suggestions" xml:space="preserve">
+    <value>Suggestions</value>
+  </data>
+  <data name="SuggestionsTitle.Text" xml:space="preserve">
+    <value>Suggestions</value>
+  </data>
+  <data name="SuggestionsHint.Text" xml:space="preserve">
+    <value>Known items that many people turn off, as far as they are in your menus. Nothing is deleted, and you can turn each of them on again.</value>
+  </data>
+  <data name="SuggestionsReadingText.Text" xml:space="preserve">
+    <value>Looking through the menus…</value>
+  </data>
+  <data name="SuggestionsWorkingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Reading the menus</value>
+  </data>
+  <data name="SuggestionsAgainButton.Content" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="SuggestionsOffHint.Text" xml:space="preserve">
+    <value>Known items that are off already, whoever turned them off</value>
+  </data>
+  <data name="SuggestionTurnOnButton.Content" xml:space="preserve">
+    <value>Turn on</value>
+  </data>
+  <data name="SuggestionShield.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>It applies to all users, so Windows asks for administrator rights.</value>
+  </data>
+  <data name="HardlyMissed" xml:space="preserve">
+    <value>Hardly anyone misses these</value>
+  </data>
+  <data name="HardlyMissedHint" xml:space="preserve">
+    <value>Leave out what you do use, and turn off the rest.</value>
+  </data>
+  <data name="OnlyIfUnused" xml:space="preserve">
+    <value>Only if you do not use them</value>
+  </data>
+  <data name="OnlyIfUnusedHint" xml:space="preserve">
+    <value>Many people do use these. Below each is what you would do without it.</value>
+  </data>
+  <data name="NothingToSuggest" xml:space="preserve">
+    <value>Nothing to suggest</value>
+  </data>
+  <data name="NothingToSuggestHint" xml:space="preserve">
+    <value>There is nothing in your menus that this page would suggest to turn off.</value>
+  </data>
+  <data name="AllSuggestedOff" xml:space="preserve">
+    <value>Nothing left to turn off</value>
+  </data>
+  <data name="AllSuggestedOffHint" xml:space="preserve">
+    <value>All that this page would suggest to you is off. If you miss some of it, turn it on again below.</value>
+  </data>
+  <data name="AlreadyOffFormat" xml:space="preserve">
+    <value>Already off: {0}</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="ShowItemsOfFormat" xml:space="preserve">
+    <value>Show the items of “{0}”</value>
+  </data>
+  <data name="TurnOnNamedFormat" xml:space="preserve">
+    <value>Turn on “{0}”</value>
+  </data>
+  <data name="TurnOffManyFormat" xml:space="preserve">
+    <value>Turn off {0} item|Turn off {0} items</value>
+  </data>
+  <data name="StaysForFormat" xml:space="preserve">
+    <value>This app cannot turn it off everywhere. It stays for: {0}.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="NameWithSubjectsFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>{0} is an item, {1} are places such as PlaceDrive.</comment>
+  </data>
+  <data name="PickAllOfFormat" xml:space="preserve">
+    <value>Pick all of “{0}”</value>
+  </data>
+  <data name="PickNoneOfFormat" xml:space="preserve">
+    <value>Pick none of “{0}”</value>
+  </data>
+  <data name="SuggestedItemsHint" xml:space="preserve">
+    <value>All that this suggestion is about. In the menu the items may be called something else.</value>
+  </data>
+  <data name="SuggestedLockedHint" xml:space="preserve">
+    <value>Those with a lock stay as they are; their details say why.</value>
+  </data>
+  <data name="BackToSuggestionsLink.Content" xml:space="preserve">
+    <value>Back to Suggestions</value>
+  </data>
+  <data name="MoreIsLost" xml:space="preserve">
+    <value>This takes away more than items of the menus</value>
+  </data>
+  <data name="TurnOffInstead" xml:space="preserve">
+    <value>To lose only the item in the menu, turn it off instead of blocking it.</value>
+  </data>
+  <data name="LosesSharingTab" xml:space="preserve">
+    <value>The tab “Sharing” in the properties of folders goes with it.</value>
+  </data>
+  <data name="LosesPreviousVersionsTab" xml:space="preserve">
+    <value>The tab “Previous Versions” in the properties of files and folders may go with it.</value>
+  </data>
+  <data name="LosesModernShare" xml:space="preserve">
+    <value>The “Share” button in Explorer stops working.</value>
+  </data>
+  <data name="LosesPhotoViewer" xml:space="preserve">
+    <value>The old Photo Viewer of Windows needs it to show and to print pictures.</value>
+  </data>
+  <data name="LosesPinsOfStart" xml:space="preserve">
+    <value>Start needs it too, so you may not be able to pin anything there any more.</value>
+  </data>
+  <data name="LosesCopyPathButton" xml:space="preserve">
+    <value>The button “Copy path” in Explorer stops working with it.</value>
+  </data>
+  <data name="LosesQuickAccess" xml:space="preserve">
+    <value>Explorer can no longer pin anything to Quick access, mark favorites or take either of them away.</value>
+  </data>
+  <data name="LosesModernMenu" xml:space="preserve">
+    <value>Files may open the classic menu instead of the modern one from then on.</value>
+  </data>
+  <data name="SuggestedAskCopilot" xml:space="preserve">
+    <value>Ask Copilot</value>
+    <comment>The texts that begin with Suggested are what Windows or the app calls the item in its menu, but for those that end with Loss.</comment>
+  </data>
+  <data name="SuggestedAskCopilotLoss" xml:space="preserve">
+    <value>You can no longer hand a file to Copilot with a right-click. Copilot itself still works.</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365Copilot" xml:space="preserve">
+    <value>Ask Copilot</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365CopilotLoss" xml:space="preserve">
+    <value>You can no longer hand a document to Microsoft 365 Copilot with a right-click. The app itself still works.</value>
+  </data>
+  <data name="SuggestedClipchamp" xml:space="preserve">
+    <value>Edit with Clipchamp</value>
+  </data>
+  <data name="SuggestedClipchampLoss" xml:space="preserve">
+    <value>To edit a video, open it from inside Clipchamp.</value>
+  </data>
+  <data name="SuggestedPhotosDesigner" xml:space="preserve">
+    <value>Create with Designer</value>
+  </data>
+  <data name="SuggestedPhotosDesignerLoss" xml:space="preserve">
+    <value>To use Designer, open its page on the web or the picture in Photos.</value>
+  </data>
+  <data name="SuggestedPhotosErase" xml:space="preserve">
+    <value>Erase objects with Photos</value>
+  </data>
+  <data name="SuggestedPhotosEraseLoss" xml:space="preserve">
+    <value>To remove something from a picture, open it in Photos and choose Edit.</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearch" xml:space="preserve">
+    <value>Visual Search with Bing</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearchLoss" xml:space="preserve">
+    <value>To search with a picture, use the page of Bing or open the picture in Photos.</value>
+  </data>
+  <data name="SuggestedCastToDevice" xml:space="preserve">
+    <value>Cast to Device</value>
+  </data>
+  <data name="SuggestedCastToDeviceLoss" xml:space="preserve">
+    <value>To see a film on the TV, use the button for it in the player.</value>
+  </data>
+  <data name="SuggestedGiveAccess" xml:space="preserve">
+    <value>Give access to</value>
+  </data>
+  <data name="SuggestedGiveAccessLoss" xml:space="preserve">
+    <value>To share a folder on your network, open its properties and go to Sharing.</value>
+  </data>
+  <data name="SuggestedIncludeInLibrary" xml:space="preserve">
+    <value>Include in library</value>
+  </data>
+  <data name="SuggestedIncludeInLibraryLoss" xml:space="preserve">
+    <value>To add a folder to a library, open the properties of the library.</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibility" xml:space="preserve">
+    <value>Troubleshoot compatibility</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibilityLoss" xml:space="preserve">
+    <value>The help for old programs is also in the properties of a program, under Compatibility.</value>
+  </data>
+  <data name="SuggestedPaint3D" xml:space="preserve">
+    <value>Edit with Paint 3D</value>
+  </data>
+  <data name="SuggestedPaint3DLoss" xml:space="preserve">
+    <value>Microsoft has stopped Paint 3D. If you still have it, open the picture from inside it.</value>
+  </data>
+  <data name="SuggestedSkype" xml:space="preserve">
+    <value>Share with Skype</value>
+  </data>
+  <data name="SuggestedSkypeLoss" xml:space="preserve">
+    <value>Nothing is lost: Microsoft has closed Skype.</value>
+  </data>
+  <data name="SuggestedAmdSoftware" xml:space="preserve">
+    <value>AMD Software</value>
+  </data>
+  <data name="SuggestedAmdSoftwareLoss" xml:space="preserve">
+    <value>Open AMD Software from Start or from its icon near the clock.</value>
+  </data>
+  <data name="SuggestedNvidiaApp" xml:space="preserve">
+    <value>NVIDIA App</value>
+  </data>
+  <data name="SuggestedNvidiaAppLoss" xml:space="preserve">
+    <value>Open the NVIDIA App from Start.</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanel" xml:space="preserve">
+    <value>NVIDIA Control Panel</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanelLoss" xml:space="preserve">
+    <value>Open the NVIDIA Control Panel from Start.</value>
+  </data>
+  <data name="SuggestedIntelGraphics" xml:space="preserve">
+    <value>Intel Graphics</value>
+  </data>
+  <data name="SuggestedIntelGraphicsLoss" xml:space="preserve">
+    <value>Open the settings of the graphics from Start.</value>
+  </data>
+  <data name="SuggestedWorkFolders" xml:space="preserve">
+    <value>Work Folders</value>
+  </data>
+  <data name="SuggestedWorkFoldersLoss" xml:space="preserve">
+    <value>Only companies have such folders. At home the item hardly ever shows up.</value>
+  </data>
+  <data name="SuggestedEditInNotepad" xml:space="preserve">
+    <value>Edit in Notepad</value>
+  </data>
+  <data name="SuggestedEditInNotepadLoss" xml:space="preserve">
+    <value>To open any file as text, choose Open with, then Notepad.</value>
+  </data>
+  <data name="SuggestedEditWithPaint" xml:space="preserve">
+    <value>Edit with Paint</value>
+  </data>
+  <data name="SuggestedEditWithPaintLoss" xml:space="preserve">
+    <value>To open a picture in Paint, choose Open with, then Paint.</value>
+  </data>
+  <data name="SuggestedEditWithPhotos" xml:space="preserve">
+    <value>Edit with Photos</value>
+  </data>
+  <data name="SuggestedEditWithPhotosLoss" xml:space="preserve">
+    <value>Open the picture in Photos and choose Edit there.</value>
+  </data>
+  <data name="SuggestedOneDrive" xml:space="preserve">
+    <value>Move to OneDrive</value>
+  </data>
+  <data name="SuggestedOneDriveLoss" xml:space="preserve">
+    <value>To move files into OneDrive, drag them into its folder. They are synced as before.</value>
+  </data>
+  <data name="SuggestedShare" xml:space="preserve">
+    <value>Share</value>
+  </data>
+  <data name="SuggestedShareLoss" xml:space="preserve">
+    <value>You can no longer send a file to an app or to a computer nearby from the menu. The “Share” button in Explorer still does that.</value>
+  </data>
+  <data name="SuggestedSendToMyPhone" xml:space="preserve">
+    <value>Send to My Phone</value>
+  </data>
+  <data name="SuggestedSendToMyPhoneLoss" xml:space="preserve">
+    <value>Send files to your phone from the Phone Link app.</value>
+  </data>
+  <data name="SuggestedOpenInTerminal" xml:space="preserve">
+    <value>Open in Terminal</value>
+  </data>
+  <data name="SuggestedOpenInTerminalLoss" xml:space="preserve">
+    <value>You can no longer open a command window right in a folder.</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersions" xml:space="preserve">
+    <value>Restore previous versions</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersionsLoss" xml:space="preserve">
+    <value>Older copies of a file are also in its properties, under Previous Versions.</value>
+  </data>
+  <data name="SuggestedDefender" xml:space="preserve">
+    <value>Scan with Microsoft Defender...</value>
+  </data>
+  <data name="SuggestedDefenderLoss" xml:space="preserve">
+    <value>You can no longer check a single file yourself. The protection goes on working.</value>
+  </data>
+  <data name="SuggestedAddToFavorites" xml:space="preserve">
+    <value>Add to Favorites</value>
+  </data>
+  <data name="SuggestedAddToFavoritesLoss" xml:space="preserve">
+    <value>You can no longer mark a file so that it stands on the Home page of Explorer. What is marked stays.</value>
+  </data>
+  <data name="SuggestedPinToQuickAccess" xml:space="preserve">
+    <value>Pin to Quick access</value>
+  </data>
+  <data name="SuggestedPinToQuickAccessLoss" xml:space="preserve">
+    <value>To keep a folder at the left of Explorer, drag it there. The same item also unpins it.</value>
+  </data>
+  <data name="SuggestedPinToStart" xml:space="preserve">
+    <value>Pin to Start</value>
+  </data>
+  <data name="SuggestedPinToStartLoss" xml:space="preserve">
+    <value>You can no longer put a folder on Start from Explorer.</value>
+  </data>
+  <data name="SuggestedSpotlight" xml:space="preserve">
+    <value>Explore background, Next background</value>
+  </data>
+  <data name="SuggestedSpotlightLoss" xml:space="preserve">
+    <value>When Windows changes the picture on the desktop, you can no longer read about it or skip it here.</value>
+  </data>
+  <data name="SuggestedBitLocker" xml:space="preserve">
+    <value>Turn on BitLocker</value>
+  </data>
+  <data name="SuggestedBitLockerLoss" xml:space="preserve">
+    <value>To encrypt a drive, go to Settings or to the Control Panel.</value>
+  </data>
+  <data name="SuggestedPrint" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="SuggestedPrintLoss" xml:space="preserve">
+    <value>Print from the program that opens the file.</value>
+  </data>
+  <data name="SuggestedRotate" xml:space="preserve">
+    <value>Rotate right, Rotate left</value>
+  </data>
+  <data name="SuggestedRotateLoss" xml:space="preserve">
+    <value>Turn a picture in Photos.</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackground" xml:space="preserve">
+    <value>Set as desktop background</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackgroundLoss" xml:space="preserve">
+    <value>Choose the picture in Settings, under Personalization.</value>
+  </data>
+  <data name="SuggestedExtractAll" xml:space="preserve">
+    <value>Extract All...</value>
+  </data>
+  <data name="SuggestedExtractAllLoss" xml:space="preserve">
+    <value>Unpack with the other program that is in your menu for it, such as 7-Zip or WinRAR.</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOffline" xml:space="preserve">
+    <value>Always available offline</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOfflineLoss" xml:space="preserve">
+    <value>You can no longer keep files of a server on this computer from the menu.</value>
+  </data>
+  <data name="SuggestedDropbox" xml:space="preserve">
+    <value>Dropbox</value>
+  </data>
+  <data name="SuggestedDropboxLoss" xml:space="preserve">
+    <value>Share and copy links in the Dropbox app or on the web.</value>
+  </data>
+  <data name="SuggestedGoogleDrive" xml:space="preserve">
+    <value>Google Drive</value>
+  </data>
+  <data name="SuggestedGoogleDriveLoss" xml:space="preserve">
+    <value>Copy links and choose what stays offline in the Drive app or on the web. Drive soon puts its items back by itself.</value>
+  </data>
+  <data name="SuggestedAcrobat" xml:space="preserve">
+    <value>Convert to Adobe PDF, Combine files in Acrobat</value>
+  </data>
+  <data name="SuggestedAcrobatLoss" xml:space="preserve">
+    <value>Make PDFs from inside Acrobat, or by printing.</value>
+  </data>
+  <data name="SuggestedVisualStudio" xml:space="preserve">
+    <value>Open with Visual Studio</value>
+  </data>
+  <data name="SuggestedVisualStudioLoss" xml:space="preserve">
+    <value>Open the folder from inside Visual Studio.</value>
+  </data>
+  <data name="SuggestedGitGui" xml:space="preserve">
+    <value>Open Git GUI here</value>
+  </data>
+  <data name="SuggestedGitGuiLoss" xml:space="preserve">
+    <value>Start Git GUI yourself and choose the folder there.</value>
+  </data>
+  <data name="SuggestedGitBash" xml:space="preserve">
+    <value>Open Git Bash here</value>
+  </data>
+  <data name="SuggestedGitBashLoss" xml:space="preserve">
+    <value>Start Git Bash yourself and go to the folder there.</value>
+  </data>
+  <data name="SuggestedVlc" xml:space="preserve">
+    <value>Play with VLC media player, Add to VLC media player's Playlist</value>
+  </data>
+  <data name="SuggestedVlcLoss" xml:space="preserve">
+    <value>Add files and folders inside VLC. A double-click still plays a file.</value>
+  </data>
+  <data name="SuggestedMediaPlayerList" xml:space="preserve">
+    <value>Add to Windows Media Player list</value>
+  </data>
+  <data name="SuggestedMediaPlayerListLoss" xml:space="preserve">
+    <value>Make your lists inside the player.</value>
+  </data>
+  <data name="SuggestedNewBitmap" xml:space="preserve">
+    <value>Bitmap image</value>
+  </data>
+  <data name="SuggestedNewBitmapLoss" xml:space="preserve">
+    <value>Start an empty picture in Paint.</value>
+  </data>
+  <data name="SuggestedNewRichText" xml:space="preserve">
+    <value>Rich Text Document</value>
+  </data>
+  <data name="SuggestedNewRichTextLoss" xml:space="preserve">
+    <value>Start such a text in Word or in WordPad.</value>
+  </data>
+  <data name="SuggestedNewZip" xml:space="preserve">
+    <value>Compressed (zipped) Folder</value>
+  </data>
+  <data name="SuggestedNewZipLoss" xml:space="preserve">
+    <value>This makes an empty archive. To pack files, right-click them.</value>
+  </data>
+  <data name="SuggestedNewAccess" xml:space="preserve">
+    <value>Microsoft Access Database</value>
+  </data>
+  <data name="SuggestedNewAccessLoss" xml:space="preserve">
+    <value>Start a database in Access.</value>
+  </data>
+  <data name="SuggestedNewPublisher" xml:space="preserve">
+    <value>Microsoft Publisher Document</value>
+  </data>
+  <data name="SuggestedNewPublisherLoss" xml:space="preserve">
+    <value>Start such a document in Publisher.</value>
+  </data>
+  <data name="SuggestedSendToMail" xml:space="preserve">
+    <value>Mail recipient</value>
+  </data>
+  <data name="SuggestedSendToMailLoss" xml:space="preserve">
+    <value>Attach the file in your mail program.</value>
+  </data>
+  <data name="SuggestedSendToFax" xml:space="preserve">
+    <value>Fax recipient</value>
+  </data>
+  <data name="SuggestedSendToFaxLoss" xml:space="preserve">
+    <value>You can no longer send a file as a fax from the menu.</value>
+  </data>
+  <data name="SuggestedSendToDocuments" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="SuggestedSendToDocumentsLoss" xml:space="preserve">
+    <value>Copy the file into Documents yourself.</value>
+  </data>
+  <data name="SuggestedSendToBluetooth" xml:space="preserve">
+    <value>Bluetooth device</value>
+  </data>
+  <data name="SuggestedSendToBluetoothLoss" xml:space="preserve">
+    <value>Send files over Bluetooth from Settings.</value>
+  </data>
+  <data name="NamedPinToTaskbar" xml:space="preserve">
+    <value>Pin to taskbar</value>
+  </data>
+  <data name="NamedActions" xml:space="preserve">
+    <value>AI actions</value>
+  </data>
+  <data name="NamedCopyAsPath" xml:space="preserve">
+    <value>Copy as path</value>
+  </data>
+  <data name="NamedSendTo" xml:space="preserve">
+    <value>Send to</value>
+  </data>
+  <data name="NamedNew" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="NamedOpenWith" xml:space="preserve">
+    <value>Open with</value>
+  </data>
+  <data name="NamedOpenFileLocation" xml:space="preserve">
+    <value>Open file location</value>
+  </data>
+  <data name="NamedNextDesktopBackground" xml:space="preserve">
+    <value>Next desktop background</value>
+  </data>
+  <data name="NamedShowInNavigationPane" xml:space="preserve">
+    <value>Show in navigation pane</value>
+  </data>
+  <data name="NamedBurnToDisc" xml:space="preserve">
+    <value>Burn to disc</value>
+  </data>
+  <data name="NamedEncrypt" xml:space="preserve">
+    <value>Encrypt, Decrypt</value>
+  </data>
+  <data name="NamedEnhancedStorage" xml:space="preserve">
+    <value>Enhanced Storage Device</value>
+  </data>
+  <data name="NamedMenuOfTarget" xml:space="preserve">
+    <value>What the shortcut leads to</value>
+  </data>
+  <data name="NamedExtractDragged" xml:space="preserve">
+    <value>Extract...</value>
+  </data>
+  <data name="NamedRemoveProperties" xml:space="preserve">
+    <value>Remove properties</value>
+  </data>
+  <data name="NamedProperties" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="NamedSyncCenter" xml:space="preserve">
+    <value>Sync Center</value>
+  </data>
+  <data name="NamedExploreBackground" xml:space="preserve">
+    <value>Explore background</value>
+  </data>
+  <data name="NamedNextBackground" xml:space="preserve">
+    <value>Next background</value>
+  </data>
+  <data name="NamedEditStickers" xml:space="preserve">
+    <value>Add or edit stickers</value>
+  </data>
+  <data name="NamedMount" xml:space="preserve">
+    <value>Mount</value>
+    <comment>What Windows calls the item that opens a disk image as a drive.</comment>
+  </data>
+  <data name="NamedOneDriveMenu" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="NamedPowerRename" xml:space="preserve">
+    <value>PowerRename</value>
+  </data>
+  <data name="NamedFileLocksmith" xml:space="preserve">
+    <value>File Locksmith</value>
+  </data>
+  <data name="NamedImageResizer" xml:space="preserve">
+    <value>Image Resizer</value>
+  </data>
+  <data name="NamedNewPlus" xml:space="preserve">
+    <value>New+</value>
+  </data>
+  <data name="NamedOpenWithCode" xml:space="preserve">
+    <value>Open with Code</value>
+  </data>
+  <data name="NamedRunWithGraphicsProcessor" xml:space="preserve">
+    <value>Run with graphics processor</value>
+  </data>
+  <data name="NamedRenderOpenGl" xml:space="preserve">
+    <value>Render OpenGL on</value>
+  </data>
+  <data name="NamedMega" xml:space="preserve">
+    <value>MEGA</value>
+  </data>
+  <data name="NamedSevenZip" xml:space="preserve">
+    <value>7-Zip</value>
+  </data>
+  <data name="NamedBandizip" xml:space="preserve">
+    <value>Bandizip</value>
+  </data>
+  <data name="NamedEditWithNotepadPlusPlus" xml:space="preserve">
+    <value>Edit with Notepad++</value>
+  </data>
+  <data name="NamedConvertWithFoxit" xml:space="preserve">
+    <value>Convert to PDF in Foxit PDF Editor</value>
+  </data>
+  <data name="NamedOpenInChatGpt" xml:space="preserve">
+    <value>Open project in ChatGPT</value>
+  </data>
+  <data name="NamedPlayWithVlc" xml:space="preserve">
+    <value>Play with VLC media player</value>
+  </data>
+  <data name="NamedAddToVlcPlaylist" xml:space="preserve">
+    <value>Add to VLC media player's Playlist</value>
+  </data>
+</root>

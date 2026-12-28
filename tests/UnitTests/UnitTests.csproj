@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AwesomeAssertions" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Application\Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The window cannot be referenced from here. These parts of it know nothing of WinUI. -->
+    <Compile Include="..\..\src\Desktop\Changes\WaitingSwitches.cs" Link="Desktop\WaitingSwitches.cs" />
+    <Compile Include="..\..\src\Desktop\Commands\ArgumentsText.cs" Link="Desktop\ArgumentsText.cs" />
+    <Compile Include="..\..\src\Desktop\Commands\ChosenStart.cs" Link="Desktop\ChosenStart.cs" />
+    <Compile Include="..\..\src\Desktop\Commands\TypedProgram.cs" Link="Desktop\TypedProgram.cs" />
+    <Compile Include="..\..\src\Desktop\Items\EntryRow.cs" Link="Desktop\EntryRow.cs" />
+    <Compile Include="..\..\src\Desktop\Items\SwitchRow.cs" Link="Desktop\SwitchRow.cs" />
+    <Compile Include="..\..\src\Desktop\ObservableObject.cs" Link="Desktop\ObservableObject.cs" />
+    <Compile Include="..\..\src\Desktop\Plural.cs" Link="Desktop\Plural.cs" />
+    <Compile Include="..\..\src\Desktop\ShownLines.cs" Link="Desktop\ShownLines.cs" />
+    <Compile Include="..\..\src\Desktop\UserPreferences.cs" Link="Desktop\UserPreferences.cs" />
+    <Compile Include="..\..\src\Desktop\Items\CompactRoom.cs" Link="Desktop\CompactRoom.cs" />
+    <Compile Include="..\..\src\Desktop\Items\HeaderRoom.cs" Link="Desktop\HeaderRoom.cs" />
+    <Compile Include="..\..\src\Desktop\Items\NextLine.cs" Link="Desktop\NextLine.cs" />
+  </ItemGroup>
+
+</Project>

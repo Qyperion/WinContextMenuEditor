@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Opens the modern menu the way Explorer does, but with the library of the app in this process and with a key of the tests in the
+       place of HKEY_CURRENT_USER, and the menus of Windows itself with one in the place of HKEY_CLASSES_ROOT. That holds for a whole
+       process, so the tests cannot do it in their own. -->
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Infrastructure.Windows\Infrastructure.Windows.csproj" />
+  </ItemGroup>
+
+</Project>

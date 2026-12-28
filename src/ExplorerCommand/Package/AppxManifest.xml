@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Windows shows commands in its modern menu only for a package. This one holds nothing but the library, so it works wherever the app
+     lies, and without it. The publish puts in the version of the app. -->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
+  xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
+  xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5"
+  xmlns:desktop10="http://schemas.microsoft.com/appx/manifest/desktop/windows10/10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap10 com desktop4 desktop5 desktop10 rescap">
+
+  <Identity Name="WinContextMenuEditor" Publisher="CN=WinContextMenuEditor" Version="0.0.0.0" ProcessorArchitecture="x64" />
+
+  <Properties>
+    <!-- So that it is not taken for the app itself in the installed apps of Windows, which go by the name of the application below. The menu
+         has its name from the library. -->
+    <DisplayName>WinContextMenuEditor (modern menu)</DisplayName>
+    <PublisherDisplayName>Qyperion</PublisherDisplayName>
+    <Logo>Logo.png</Logo>
+  </Properties>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.22000.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+
+  <Applications>
+    <!-- Windows wants the name of a program here, and nobody starts it. Only a signed package has one: installer/Menu. -->
+    <Application Id="Menu" Executable="Menu.exe" uap10:TrustLevel="mediumIL" uap10:RuntimeBehavior="win32App">
+      <uap:VisualElements
+        AppListEntry="none"
+        DisplayName="WinContextMenuEditor (modern menu)"
+        Description="Your commands in the context menu"
+        BackgroundColor="transparent"
+        Square150x150Logo="Logo.png"
+        Square44x44Logo="Logo.png" />
+      <Extensions>
+        <com:Extension Category="windows.comServer">
+          <com:ComServer>
+            <!-- A process of its own: whatever happens in the library, Explorer goes on. -->
+            <com:SurrogateServer DisplayName="WinContextMenuEditor">
+              <com:Class Id="2F3C5B1E-6B0D-4E0C-9D5A-7A1C64B0E8D2" Path="WinContextMenuEditor.ExplorerCommand.dll" ThreadingModel="STA" />
+            </com:SurrogateServer>
+          </com:ComServer>
+        </com:Extension>
+        <desktop4:Extension Category="windows.fileExplorerContextMenus">
+          <desktop4:FileExplorerContextMenus>
+            <!-- Windows goes through the commands of all packages by these ids, and stops at one that is turned off: a digit comes
+                 before the letters of the others. -->
+            <desktop5:ItemType Type="*">
+              <desktop5:Verb Id="0WinContextMenuEditor" Clsid="2F3C5B1E-6B0D-4E0C-9D5A-7A1C64B0E8D2" />
+            </desktop5:ItemType>
+            <desktop5:ItemType Type="Directory">
+              <desktop5:Verb Id="0WinContextMenuEditor" Clsid="2F3C5B1E-6B0D-4E0C-9D5A-7A1C64B0E8D2" />
+            </desktop5:ItemType>
+            <!-- The desktop too. With an entry of its own it would show the commands twice. -->
+            <desktop5:ItemType Type="Directory\Background">
+              <desktop5:Verb Id="0WinContextMenuEditor" Clsid="2F3C5B1E-6B0D-4E0C-9D5A-7A1C64B0E8D2" />
+            </desktop5:ItemType>
+            <desktop10:ItemType Type="Drive">
+              <desktop10:Verb Id="0WinContextMenuEditor" Clsid="2F3C5B1E-6B0D-4E0C-9D5A-7A1C64B0E8D2" />
+            </desktop10:ItemType>
+          </desktop4:FileExplorerContextMenus>
+        </desktop4:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+</Package>

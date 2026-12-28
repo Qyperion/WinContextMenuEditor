@@ -1,0 +1,25 @@
+﻿<UserControl
+    x:Class="WinContextMenuEditor.Desktop.News.OnAgainBar"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop">
+
+    <Grid
+        Padding="16,10,16,10"
+        Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+        BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+        BorderThickness="1"
+        CornerRadius="{ThemeResource ControlCornerRadius}">
+        <desktop:TextWithAside>
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="14">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Name="TitleText" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" />
+                    <TextBlock x:Name="NamesText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                </StackPanel>
+                <FontIcon x:Name="Shield" Grid.Column="1" FontSize="16" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Glyph="&#xEA18;" />
+            </Grid>
+            <Button x:Name="TurnOffButton" VerticalAlignment="Center" Click="OnClick" />
+        </desktop:TextWithAside>
+    </Grid>
+
+</UserControl>

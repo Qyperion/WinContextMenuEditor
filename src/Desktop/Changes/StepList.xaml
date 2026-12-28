@@ -1,0 +1,37 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Changes.StepList"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:changes="using:WinContextMenuEditor.Desktop.Changes"
+    IsTabStop="False">
+
+    <!-- It makes no more lines than there is room for: a change of many items has hundreds. -->
+    <ItemsRepeater ItemsSource="{x:Bind Lines}">
+        <ItemsRepeater.Layout>
+            <StackLayout Spacing="8" />
+        </ItemsRepeater.Layout>
+        <ItemsRepeater.ItemTemplate>
+            <DataTemplate x:DataType="changes:StepLine">
+                <Border
+                    Padding="12,8"
+                    Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
+                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                    BorderThickness="1"
+                    CornerRadius="{ThemeResource ControlCornerRadius}">
+                    <StackPanel Spacing="2">
+                        <TextBlock Text="{x:Bind Text}" TextWrapping="Wrap" />
+                        <TextBlock
+                            Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                            IsTabStop="False"
+                            IsTextSelectionEnabled="True"
+                            Style="{StaticResource CaptionTextBlockStyle}"
+                            Text="{x:Bind Place}"
+                            Visibility="{x:Bind HasPlace}" />
+                        <TextBlock IsTabStop="False" IsTextSelectionEnabled="True" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Detail}" Visibility="{x:Bind HasDetail}" />
+                    </StackPanel>
+                </Border>
+            </DataTemplate>
+        </ItemsRepeater.ItemTemplate>
+    </ItemsRepeater>
+
+</UserControl>

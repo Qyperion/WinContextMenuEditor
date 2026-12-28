@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+    <OutputType>WinExe</OutputType>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- It lies beside the window and starts where no .NET is installed, as the window does. -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishAot>true</PublishAot>
+    <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- The Task Manager shows it. -->
+    <AssemblyTitle>WinContextMenuEditor: asks what others add to the menus</AssemblyTitle>
+    <Product>WinContextMenuEditor</Product>
+    <Company>Qyperion</Company>
+    <Copyright>Copyright © 2026 Qyperion</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure.Windows\Infrastructure.Windows.csproj" />
+  </ItemGroup>
+
+</Project>

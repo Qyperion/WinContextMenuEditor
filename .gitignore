@@ -1,0 +1,28 @@
+# Build results
+**/bin/
+**/obj/
+/artifacts/
+TestResults/
+*.binlog
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+**/Properties/launchSettings.json
+
+# Certificates and packages
+*.pfx
+*.msix
+
+# Internal plans, agent setup and the clones of other editors stay local
+/.plans/
+/.claude/
+/.codegraph/
+/.mcp.json
+/AGENTS.md
+/CLAUDE.md
+/CLAUDE.local.md
+/references/

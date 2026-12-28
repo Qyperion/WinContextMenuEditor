@@ -1,0 +1,4303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>ja-JP</value>
+    <comment>The name of the folder this file is in.</comment>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>WinContextMenuEditor</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FilesHint" xml:space="preserve">
+    <value>ファイルを右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="FoldersHint" xml:space="preserve">
+    <value>フォルダーを右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="FolderBackground" xml:space="preserve">
+    <value>フォルダーの背景</value>
+  </data>
+  <data name="FolderBackgroundHint" xml:space="preserve">
+    <value>フォルダー内の何もない場所を右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="Desktop" xml:space="preserve">
+    <value>デスクトップ</value>
+  </data>
+  <data name="DesktopHint" xml:space="preserve">
+    <value>デスクトップの何もない場所を右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="Drives" xml:space="preserve">
+    <value>ドライブ</value>
+  </data>
+  <data name="DrivesHint" xml:space="preserve">
+    <value>PC にあるドライブを右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="ThisPC" xml:space="preserve">
+    <value>PC</value>
+  </data>
+  <data name="ThisPCHint" xml:space="preserve">
+    <value>デスクトップまたはエクスプローラーの PC を右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="RecycleBin" xml:space="preserve">
+    <value>ごみ箱</value>
+  </data>
+  <data name="RecycleBinHint" xml:space="preserve">
+    <value>ごみ箱を右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="LibrariesHint" xml:space="preserve">
+    <value>ライブラリ、またはライブラリ内の何もない場所を右クリックすると表示されるメニューです。</value>
+  </data>
+  <data name="ByApp" xml:space="preserve">
+    <value>アプリ別</value>
+  </data>
+  <data name="ByAppHint" xml:space="preserve">
+    <value>メニューにあるすべての項目を、追加したアプリごとにまとめたものです。特定の種類のファイル専用の項目は、表示するように選ぶまで含まれません。</value>
+  </data>
+  <data name="ByAppWithTypesHint" xml:space="preserve">
+    <value>メニューにあるすべての項目を、特定の種類のファイル専用の項目も含めて、追加したアプリごとにまとめたものです。</value>
+  </data>
+  <data name="Leftovers" xml:space="preserve">
+    <value>残った項目</value>
+  </data>
+  <data name="LeftoversHint" xml:space="preserve">
+    <value>なくなったアプリの項目です。元のプログラムやライブラリがもう存在しないか、アンインストーラーが表示名だけを残しています。接続されていないドライブにあるなど、一時的に参照できないだけの可能性があるものは表示されません。</value>
+  </data>
+  <data name="LeftoversDoubleClickHint" xml:space="preserve">
+    <value>ダブルクリックの動作が削除されることはありません。</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>検索結果</value>
+  </data>
+  <data name="SearchAllMenus" xml:space="preserve">
+    <value>すべてのメニューを検索</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="PlaceAllFiles" xml:space="preserve">
+    <value>すべてのファイル</value>
+  </data>
+  <data name="PlaceAllObjects" xml:space="preserve">
+    <value>ファイルとフォルダー</value>
+  </data>
+  <data name="PlaceDirectory" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="PlaceFolder" xml:space="preserve">
+    <value>フォルダー、ドライブ、システム フォルダー</value>
+  </data>
+  <data name="PlaceDirectoryBackground" xml:space="preserve">
+    <value>フォルダーの背景とデスクトップ</value>
+  </data>
+  <data name="PlaceDesktopBackground" xml:space="preserve">
+    <value>デスクトップ</value>
+  </data>
+  <data name="PlaceDrive" xml:space="preserve">
+    <value>ドライブ</value>
+  </data>
+  <data name="PlaceLibraryFolder" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="PlaceLibraryBackground" xml:space="preserve">
+    <value>ライブラリの背景</value>
+  </data>
+  <data name="PlaceUserLibraryFolder" xml:space="preserve">
+    <value>自分で作成したライブラリ</value>
+  </data>
+  <data name="ModernMenu" xml:space="preserve">
+    <value>モダン メニュー</value>
+  </data>
+  <data name="ModernMenuHint" xml:space="preserve">
+    <value>Windows 11 で最初に開くメニュー</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenu" xml:space="preserve">
+    <value>クラシック メニュー</value>
+  </data>
+  <data name="ModernMenuReplaced" xml:space="preserve">
+    <value>代わりに、アプリのコマンドも含めてクラシック メニューが開きます</value>
+  </data>
+  <data name="ClassicMenuOpensFirst" xml:space="preserve">
+    <value>最初に開くメニュー</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuHint" xml:space="preserve">
+    <value>「その他のオプションを確認」または Shift+F10 で開きます</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuShiftHint" xml:space="preserve">
+    <value>Shift キーを押しながら右クリックすると開きます</value>
+  </data>
+  <data name="ClassicMenuShiftOrMoreHint" xml:space="preserve">
+    <value>Shift キーを押しながら右クリックするか、「その他のオプションを確認」で開きます</value>
+    <comment>“Show more options” is an entry of the menu of Windows.</comment>
+  </data>
+  <data name="UnknownApp" xml:space="preserve">
+    <value>不明なアプリ</value>
+  </data>
+  <data name="StateOn" xml:space="preserve">
+    <value>オン</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>オフ</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateUnknown" xml:space="preserve">
+    <value>不明</value>
+    <comment>Whether an item is on or off.</comment>
+  </data>
+  <data name="StateUnknownHint" xml:space="preserve">
+    <value>この項目をオフにできる場所の一部を、Windows の制限により読み取れませんでした。オフになっている可能性があります。</value>
+  </data>
+  <data name="KindCommand" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="KindSubmenu" xml:space="preserve">
+    <value>サブメニュー</value>
+  </data>
+  <data name="KindExtension" xml:space="preserve">
+    <value>拡張機能。ライブラリが自分で項目を追加するため、メニューでは別の名前で表示されることがあります。</value>
+  </data>
+  <data name="KindPackaged" xml:space="preserve">
+    <value>アプリのコマンド。アプリが自分で表示名を設定するため、メニューでは別の名前で表示されることがあります。</value>
+  </data>
+  <data name="KindSystem" xml:space="preserve">
+    <value>Windows 自体のコマンド</value>
+  </data>
+  <data name="ScopeUser" xml:space="preserve">
+    <value>現在のユーザーのみ</value>
+  </data>
+  <data name="ScopeAllUsers" xml:space="preserve">
+    <value>このコンピューターのすべてのユーザー</value>
+  </data>
+  <data name="ScopePackage" xml:space="preserve">
+    <value>アプリがインストールされている現在のユーザーのアカウント</value>
+  </data>
+  <data name="MarkLegacyDisable" xml:space="preserve">
+    <value>コマンドに無効の印が付いています（LegacyDisable）。</value>
+  </data>
+  <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
+    <value>プログラムからのみ実行できるコマンドのため、メニューには表示されません（ProgrammaticAccessOnly）。</value>
+  </data>
+  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
+    <value>Windows が廃止したコマンドを隠すときと同じ方法で、非表示になっています（HideBasedOnVelocityId）。</value>
+  </data>
+  <data name="MarkCommandFlags" xml:space="preserve">
+    <value>Windows はこのコマンドの場所に区切り線を表示します（CommandFlags）。</value>
+  </data>
+  <data name="MarkMovedAside" xml:space="preserve">
+    <value>キーが、Windows の参照しない場所に移動されています（-ContextMenuHandlers）。</value>
+  </data>
+  <data name="MarkClassHidden" xml:space="preserve">
+    <value>現在のユーザーに、クラスを指定していない同じ名前のキーがあります。そのため、このユーザーに対しては何も読み込まれません。</value>
+  </data>
+  <data name="MarkBlocked" xml:space="preserve">
+    <value>クラスが、ブロックされた拡張機能の一覧にあります（Blocked）。</value>
+  </data>
+  <data name="FactKind" xml:space="preserve">
+    <value>種類</value>
+    <comment>Beside it stands KindCommand, KindSubmenu and so on.</comment>
+  </data>
+  <data name="FactPlaces" xml:space="preserve">
+    <value>表示対象</value>
+    <comment>Beside it stand places such as PlaceDrive.</comment>
+  </data>
+  <data name="FactScope" xml:space="preserve">
+    <value>適用対象</value>
+    <comment>Beside it stands ScopeUser and so on.</comment>
+  </data>
+  <data name="FieldCommand" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="FieldFile" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>レジストリ キー</value>
+  </data>
+  <data name="FieldOtherKey" xml:space="preserve">
+    <value>ほかの登録場所（Windows は両方を 1 つの項目として表示します）</value>
+  </data>
+  <data name="FieldClass" xml:space="preserve">
+    <value>クラス ID（CLSID）</value>
+  </data>
+  <data name="FieldRegisteredName" xml:space="preserve">
+    <value>登録名</value>
+  </data>
+  <data name="FieldOtherName" xml:space="preserve">
+    <value>別名</value>
+  </data>
+  <data name="FieldPackage" xml:space="preserve">
+    <value>パッケージ</value>
+  </data>
+  <data name="SignatureLabel.Text" xml:space="preserve">
+    <value>署名</value>
+  </data>
+  <data name="ReadingSignature" xml:space="preserve">
+    <value>確認しています…</value>
+  </data>
+  <data name="NotSigned" xml:space="preserve">
+    <value>署名なし</value>
+  </data>
+  <data name="SignedByFormat" xml:space="preserve">
+    <value>署名者：{0}</value>
+  </data>
+  <data name="SignedByStore" xml:space="preserve">
+    <value>Microsoft Store による署名</value>
+  </data>
+  <data name="SignedByNobody" xml:space="preserve">
+    <value>署名あり（名前なし）</value>
+  </data>
+  <data name="SignedAsFormat" xml:space="preserve">
+    <value>「{0}」として署名されていますが、本当かどうかを Windows は確認できません</value>
+  </data>
+  <data name="SignatureInvalid" xml:space="preserve">
+    <value>署名が有効ではありません。署名後にファイルが変更されたか、署名者が Windows に信頼されていません</value>
+  </data>
+  <data name="OpenRegistryEditor" xml:space="preserve">
+    <value>レジストリ エディターで開く</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>.reg としてエクスポート…</value>
+  </data>
+  <data name="ShowFile" xml:space="preserve">
+    <value>ファイルの場所を開く</value>
+  </data>
+  <data name="FileProperties" xml:space="preserve">
+    <value>ファイルのプロパティ</value>
+  </data>
+  <data name="OpenPackageFolder" xml:space="preserve">
+    <value>パッケージのフォルダーを開く</value>
+  </data>
+  <data name="AppSettings" xml:space="preserve">
+    <value>アプリの設定</value>
+  </data>
+  <data name="InstalledApps" xml:space="preserve">
+    <value>インストールされているアプリ</value>
+  </data>
+  <data name="StorePage" xml:space="preserve">
+    <value>Microsoft Store のページ</value>
+  </data>
+  <data name="WebSearch" xml:space="preserve">
+    <value>Web で検索</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+    <comment>Opens a list of what can be put on the clipboard.</comment>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>コピーしました</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>何も見つかりませんでした</value>
+  </data>
+  <data name="NothingFoundHint" xml:space="preserve">
+    <value>検索する語句を減らすか、短くしてみてください。名前、アプリ、コマンド、ファイルのパス、レジストリ キー、クラス ID、パッケージが検索されます。</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>検索をクリア</value>
+  </data>
+  <data name="AllHidden" xml:space="preserve">
+    <value>ここにある項目はすべてオフです</value>
+  </data>
+  <data name="AllHiddenHint" xml:space="preserve">
+    <value>オフの項目は現在、非表示になっています。</value>
+  </data>
+  <data name="ShowTurnedOff" xml:space="preserve">
+    <value>オフの項目を表示</value>
+  </data>
+  <data name="NothingHere" xml:space="preserve">
+    <value>項目はありません</value>
+  </data>
+  <data name="NothingHereHint" xml:space="preserve">
+    <value>このメニューに項目を追加しているアプリや Windows の機能はありません。</value>
+  </data>
+  <data name="ReadingFailed" xml:space="preserve">
+    <value>メニューを読み取れませんでした</value>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>操作を完了できませんでした</value>
+  </data>
+  <data name="KeyGone" xml:space="preserve">
+    <value>レジストリ キーがなくなっています。一覧を更新して、現在の内容を確認してください。</value>
+  </data>
+  <data name="UnfitFile" xml:space="preserve">
+    <value>このファイルはアプリで変更できません。大きすぎるか、破損しているか、別の場所へのリンクになっています。</value>
+  </data>
+  <data name="SharedTemplate" xml:space="preserve">
+    <value>あるアプリが、すべてのユーザー向けにファイルを設定しています。自分用のテキストがあっても、Windows はそのファイルをここにコピーします。代わりに「ファイルのコピー」を選択し、自分のファイルを指定してください。</value>
+  </data>
+  <data name="ClipboardInUse" xml:space="preserve">
+    <value>別のプログラムがクリップボードを使用しています。もう一度試してください。</value>
+  </data>
+  <data name="SettingsNotSaved" xml:space="preserve">
+    <value>設定を保存できませんでした</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>エクスポートしました</value>
+  </data>
+  <data name="RegistrationFile" xml:space="preserve">
+    <value>登録ファイル</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>フォルダーに表示</value>
+  </data>
+  <data name="SaveListButton.Label" xml:space="preserve">
+    <value>一覧を保存</value>
+  </data>
+  <data name="SaveShownItem.Text" xml:space="preserve">
+    <value>このページに表示されている項目…</value>
+  </data>
+  <data name="SaveAllItem.Text" xml:space="preserve">
+    <value>すべてのメニューの全項目…</value>
+  </data>
+  <data name="AllMenus" xml:space="preserve">
+    <value>すべてのメニュー</value>
+  </data>
+  <data name="TableFile" xml:space="preserve">
+    <value>Excel 用の表</value>
+  </data>
+  <data name="WebPageFile" xml:space="preserve">
+    <value>Web ページ</value>
+  </data>
+  <data name="SavingList" xml:space="preserve">
+    <value>一覧を保存しています</value>
+  </data>
+  <data name="ListSaved" xml:space="preserve">
+    <value>一覧を保存しました</value>
+  </data>
+  <data name="ListSavedHintFormat" xml:space="preserve">
+    <value>{0}。このコンピューターのパスが含まれているため、ユーザー名がわかることがあります。ほかの人に送る前に内容を確認してください。</value>
+  </data>
+  <data name="ListNoteFormat" xml:space="preserve">
+    <value>項目：{0} · {1} · {2} · WinContextMenuEditor {3}</value>
+    <comment>{1} is a time, {2} the version of Windows, {3} that of the app.</comment>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="ColumnApp" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="ColumnPublisher" xml:space="preserve">
+    <value>発行元</value>
+  </data>
+  <data name="ColumnMenu" xml:space="preserve">
+    <value>メニュー</value>
+  </data>
+  <data name="ColumnState" xml:space="preserve">
+    <value>オン/オフ</value>
+  </data>
+  <data name="ColumnReason" xml:space="preserve">
+    <value>オフの理由</value>
+  </data>
+  <data name="ColumnStarts" xml:space="preserve">
+    <value>コマンドまたはファイル</value>
+  </data>
+  <data name="ColumnRegisteredName" xml:space="preserve">
+    <value>登録名</value>
+  </data>
+  <data name="ColumnRegistered" xml:space="preserve">
+    <value>レジストリ キー、パッケージ、またはメニューのファイル</value>
+  </data>
+  <data name="ColumnProblems" xml:space="preserve">
+    <value>問題</value>
+  </data>
+  <data name="MarkFileHidden" xml:space="preserve">
+    <value>ファイルが隠しファイルになっています。</value>
+  </data>
+  <data name="MarkFileRenamed" xml:space="preserve">
+    <value>ファイル名の末尾が .off のため、Windows はこのファイルを無視します。</value>
+  </data>
+  <data name="ItemNameFormat" xml:space="preserve">
+    <value>{0}、{1}、{2}</value>
+    <comment>A screen reader says it. {0} is the name of an item, {1} is StateOn, StateOff or StateUnknown, {2} its app and where it is shown.</comment>
+  </data>
+  <data name="MoreTypesFormat" xml:space="preserve">
+    <value>{0}、ほかのファイルの種類：{1}</value>
+    <comment>{0} are types of files, {1} is how many more there are.</comment>
+  </data>
+  <data name="FoundFormat" xml:space="preserve">
+    <value>見つかった項目：{0}</value>
+  </data>
+  <data name="HiddenCountFormat" xml:space="preserve">
+    <value>非表示になっているオフの項目を表示：{0}</value>
+  </data>
+  <data name="CopyFieldFormat" xml:space="preserve">
+    <value>コピー：{0}</value>
+    <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
+  </data>
+  <data name="GoneFormat" xml:space="preserve">
+    <value>{0} はもう存在しません。</value>
+  </data>
+  <data name="SetForUserFormat" xml:space="preserve">
+    <value>現在のユーザーのみの設定（{0}）</value>
+  </data>
+  <data name="SetForAllUsersFormat" xml:space="preserve">
+    <value>すべてのユーザーの設定（{0}）</value>
+  </data>
+  <data name="ProblemKeyUnreadableFormat" xml:space="preserve">
+    <value>Windows の制限により、レジストリ キー {0} を読み取れませんでした。</value>
+  </data>
+  <data name="ProblemNoClassIdFormat" xml:space="preserve">
+    <value>{0} の登録に読み込むクラスの指定がないため、メニューには何も追加されません。</value>
+  </data>
+  <data name="ProblemClassNotRegisteredFormat" xml:space="preserve">
+    <value>この項目の元になるクラス {0} が登録されていません。アプリがアンインストールされた可能性があります。</value>
+  </data>
+  <data name="ProblemFileMissingFormat" xml:space="preserve">
+    <value>ファイル {0} がありません。アプリがアンインストールされた可能性があります。</value>
+  </data>
+  <data name="ProblemFileOutOfReachFormat" xml:space="preserve">
+    <value>ファイル {0} が見つかりませんでした。接続されていないドライブやサーバー、またはアクセスが許可されていない場所にある可能性があります。</value>
+  </data>
+  <data name="ProblemClassOutOfReachFormat" xml:space="preserve">
+    <value>この項目の元になるクラス {0} が、クラスの登録場所に見つかりませんでした。Windows が現在情報を提供していないアプリのものである可能性があります。</value>
+  </data>
+  <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
+    <value>この項目は、32 ビット プログラムの「開く」と「保存」の画面にのみ表示されます。クラス {0} がエクスプローラー用に登録されていないため、エクスプローラーには表示されません。</value>
+  </data>
+  <data name="ProblemNoActionFormat" xml:space="preserve">
+    <value>このコマンドは何も起動しません。{0} にプログラム、クラス、サブメニューのどれも指定されていません。</value>
+  </data>
+  <data name="ProblemPackageUnreadableFormat" xml:space="preserve">
+    <value>アプリ パッケージを読み取れませんでした。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>すべてのメニューを検索</value>
+  </data>
+  <data name="MenusHeader.Content" xml:space="preserve">
+    <value>右クリック メニュー</value>
+  </data>
+  <data name="HideTurnedOffButton.Label" xml:space="preserve">
+    <value>オフの項目を非表示</value>
+  </data>
+  <data name="CompactButton.Label" xml:space="preserve">
+    <value>コンパクト</value>
+  </data>
+  <data name="SelectButton.Label" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="DeleteAllButton.Label" xml:space="preserve">
+    <value>すべて削除</value>
+  </data>
+  <data name="RefreshButton.Label" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="GapBar.Title" xml:space="preserve">
+    <value>一部のメニューを読み取れませんでした</value>
+  </data>
+  <data name="GapBar.Message" xml:space="preserve">
+    <value>一覧に表示されていない項目がある可能性があります。</value>
+  </data>
+  <data name="ReadingText.Text" xml:space="preserve">
+    <value>メニューを読み取っています…</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>閉じる（Esc）</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>詳細を閉じる</value>
+  </data>
+  <data name="DetailsPane.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>アプリのテーマ</value>
+  </data>
+  <data name="ThemeHint.Text" xml:space="preserve">
+    <value>このウィンドウの色</value>
+  </data>
+  <data name="ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>アプリのテーマ</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>システム設定を使用する</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="LanguageTitle.Text" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="LanguageHint.Text" xml:space="preserve">
+    <value>このウィンドウと通知の言語</value>
+  </data>
+  <data name="LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="LanguageOfWindows" xml:space="preserve">
+    <value>Windows と同じ</value>
+    <comment>A choice in the list of languages.</comment>
+  </data>
+  <data name="LanguageWaitsText.Text" xml:space="preserve">
+    <value>次回アプリを起動したときに反映されます。</value>
+  </data>
+  <data name="RestartAppButton.Content" xml:space="preserve">
+    <value>アプリを再起動</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>履歴</value>
+  </data>
+  <data name="NeedsAdministrator" xml:space="preserve">
+    <value>すべてのユーザーに適用されます。変更するには管理者権限が必要です。</value>
+  </data>
+  <data name="SwitchIsForYou" xml:space="preserve">
+    <value>すべてのユーザー向けの項目ですが、このスイッチは現在のユーザーにのみ適用されます。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="ShareIsInBothMenus" xml:space="preserve">
+    <value>このスイッチは両方のメニューに同時に適用されます。エクスプローラーの「共有」ボタンは残ります。</value>
+    <comment>Beside the switch of the item “Share”, which the modern and the classic menu both have. The button is the one at the top of a window of Explorer.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>オフにする</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>オンにする</value>
+  </data>
+  <data name="TurnOffForAllUsers" xml:space="preserve">
+    <value>すべてのユーザーでオフにする</value>
+  </data>
+  <data name="Block" xml:space="preserve">
+    <value>ブロック</value>
+  </data>
+  <data name="BlockForUser" xml:space="preserve">
+    <value>全メニューでブロック（現在のユーザー）</value>
+  </data>
+  <data name="BlockForAllUsers" xml:space="preserve">
+    <value>全メニューでブロック（すべてのユーザー）</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="TurnAllOff" xml:space="preserve">
+    <value>すべてオフにする</value>
+  </data>
+  <data name="TurnAllOn" xml:space="preserve">
+    <value>すべてオンにする</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>やり直す</value>
+  </data>
+  <data name="RestartExplorer" xml:space="preserve">
+    <value>エクスプローラーを再起動</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>再起動</value>
+  </data>
+  <data name="ChangeForUser" xml:space="preserve">
+    <value>レジストリとメニューのファイルに加えられる変更は次のとおりです。現在のユーザーにのみ適用され、元に戻すことができます。</value>
+  </data>
+  <data name="ChangeForAllUsers" xml:space="preserve">
+    <value>レジストリに加えられる変更は次のとおりです。このコンピューターのすべてのユーザーに適用され、元に戻すことができます。</value>
+  </data>
+  <data name="ChangeForAllInPart" xml:space="preserve">
+    <value>レジストリとメニューのファイルに加えられる変更は次のとおりです。一部はこのコンピューターのすべてのユーザーに、残りは現在のユーザーにのみ適用されます。元に戻すことができます。</value>
+  </data>
+  <data name="SeveralForUser" xml:space="preserve">
+    <value>現在のユーザーにのみ適用され、元に戻すことができます。</value>
+  </data>
+  <data name="SeveralForAllUsers" xml:space="preserve">
+    <value>このコンピューターのすべてのユーザーに適用され、元に戻すことができます。</value>
+  </data>
+  <data name="SeveralForAllInPart" xml:space="preserve">
+    <value>一部はこのコンピューターのすべてのユーザーに、残りは現在のユーザーにのみ適用されます。元に戻すことができます。</value>
+  </data>
+  <data name="PermissionOnce" xml:space="preserve">
+    <value>Windows が許可を求めます。許可を求められるのは一度だけで、このウィンドウを閉じるまで、以降の変更に許可は必要ありません。</value>
+  </data>
+  <data name="OtherItemsChange" xml:space="preserve">
+    <value>ほかの項目も変更されます</value>
+  </data>
+  <data name="GoOnAnyway" xml:space="preserve">
+    <value>それでも続行</value>
+  </data>
+  <data name="ConflictTitle" xml:space="preserve">
+    <value>その後、このアプリ以外によって変更されています</value>
+  </data>
+  <data name="ConflictHint" xml:space="preserve">
+    <value>これらのキーの内容は、このアプリが書き込んだものではなくなっています。続行すると現在の内容が置き換えられますが、その内容も履歴に残ります。</value>
+  </data>
+  <data name="RestartExplorerTitle" xml:space="preserve">
+    <value>エクスプローラーを再起動しますか？</value>
+  </data>
+  <data name="RestartExplorerHint" xml:space="preserve">
+    <value>タスク バーとデスクトップが一瞬消え、開いているエクスプローラーのウィンドウが閉じます。ほかのプログラムは動作し続けます。</value>
+  </data>
+  <data name="ExplorerRestarted" xml:space="preserve">
+    <value>エクスプローラーを再起動しました</value>
+  </data>
+  <data name="AfterExplorerRestart" xml:space="preserve">
+    <value>エクスプローラーを再起動すると反映されます。</value>
+  </data>
+  <data name="ClassicAfterExplorerRestart" xml:space="preserve">
+    <value>モダン メニューにはすぐに、クラシック メニューにはエクスプローラーの再起動後に反映されます。</value>
+  </data>
+  <data name="ClassicMenuFirst" xml:space="preserve">
+    <value>クラシック メニューが最初に開きます</value>
+  </data>
+  <data name="ModernMenuFirst" xml:space="preserve">
+    <value>モダン メニューが最初に開きます</value>
+  </data>
+  <data name="ChangeUndone" xml:space="preserve">
+    <value>元に戻しました</value>
+  </data>
+  <data name="ChangeStays" xml:space="preserve">
+    <value>元に戻せません。以前の値では、モダン メニューを開けませんでした</value>
+    <comment>Stands in the history in the place of ChangeUndone, for what has IsPutRightFormat or OwnIsPutRight as its title.</comment>
+  </data>
+  <data name="ChangeUnfinished" xml:space="preserve">
+    <value>完了していません。すべてを確実に以前の状態にするには、元に戻してください</value>
+  </data>
+  <data name="KeyIsMoved" xml:space="preserve">
+    <value>キーの移動</value>
+  </data>
+  <data name="KeyIsAdded" xml:space="preserve">
+    <value>キーの追加</value>
+  </data>
+  <data name="KeyIsRemoved" xml:space="preserve">
+    <value>キーの削除</value>
+  </data>
+  <data name="DefaultValue" xml:space="preserve">
+    <value>(既定)</value>
+  </data>
+  <data name="EmptyValue" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="NothingToChange" xml:space="preserve">
+    <value>変更するものはありません</value>
+  </data>
+  <data name="NothingToChangeHint" xml:space="preserve">
+    <value>既にその状態になっています。一覧には現在の内容が表示されています。</value>
+  </data>
+  <data name="NothingChanged" xml:space="preserve">
+    <value>何も変更されませんでした</value>
+  </data>
+  <data name="RightsDeclined" xml:space="preserve">
+    <value>管理者権限が必要な変更が許可されませんでした。</value>
+  </data>
+  <data name="NoAdministratorRights" xml:space="preserve">
+    <value>このアカウントには管理者権限がありません。</value>
+  </data>
+  <data name="HelperRefused" xml:space="preserve">
+    <value>このキーは、すべてのユーザー向けの変更を行うアプリの機能の対象外です。</value>
+  </data>
+  <data name="HelperUnavailable" xml:space="preserve">
+    <value>すべてのユーザー向けの変更を行うアプリの機能を開始できませんでした。</value>
+  </data>
+  <data name="HelperTooMuch" xml:space="preserve">
+    <value>一度に変更できる数を超えています。選択する項目を減らしてください。</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Windows によって許可されませんでした。セキュリティ ソフトウェアまたはポリシーがこのキーを保護している可能性があります。</value>
+  </data>
+  <data name="ChangeIncomplete" xml:space="preserve">
+    <value>変更が途中で停止しました</value>
+  </data>
+  <data name="ChangeIncompleteHint" xml:space="preserve">
+    <value>一部を元に戻せませんでした。すべてを元の状態にするには、履歴でこの変更を元に戻してください。</value>
+  </data>
+  <data name="TurnOffItemFormat" xml:space="preserve">
+    <value>「{0}」をオフにしますか？</value>
+  </data>
+  <data name="TurnOffForAllItemFormat" xml:space="preserve">
+    <value>「{0}」をすべてのユーザーに対してオフにしますか？</value>
+  </data>
+  <data name="TurnOnItemFormat" xml:space="preserve">
+    <value>「{0}」をオンにしますか？</value>
+  </data>
+  <data name="BlockItemFormat" xml:space="preserve">
+    <value>「{0}」を現在のユーザーに対してブロックしますか？</value>
+  </data>
+  <data name="BlockForAllItemFormat" xml:space="preserve">
+    <value>「{0}」をすべてのユーザーに対してブロックしますか？</value>
+  </data>
+  <data name="DeleteItemFormat" xml:space="preserve">
+    <value>「{0}」を削除しますか？</value>
+  </data>
+  <data name="TurnOffAppFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目をオフにしますか？</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOnAppFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目をオンにしますか？</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOffSeveralFormat" xml:space="preserve">
+    <value>{0} 個の項目をオフにしますか？</value>
+  </data>
+  <data name="TurnOffForAllSeveralFormat" xml:space="preserve">
+    <value>{0} 個の項目をすべてのユーザーに対してオフにしますか？</value>
+  </data>
+  <data name="TurnOnSeveralFormat" xml:space="preserve">
+    <value>{0} 個の項目をオンにしますか？</value>
+  </data>
+  <data name="DeleteSeveralFormat" xml:space="preserve">
+    <value>{0} 個の項目を削除しますか？</value>
+  </data>
+  <data name="TurnedOffFormat" xml:space="preserve">
+    <value>「{0}」をオフにしました</value>
+  </data>
+  <data name="TurnedOffForUserFormat" xml:space="preserve">
+    <value>「{0}」を現在のユーザーに対してオフにしました</value>
+  </data>
+  <data name="TurnedOffForAllFormat" xml:space="preserve">
+    <value>「{0}」をすべてのユーザーに対してオフにしました</value>
+  </data>
+  <data name="TurnedOnFormat" xml:space="preserve">
+    <value>「{0}」をオンにしました</value>
+  </data>
+  <data name="BlockedFormat" xml:space="preserve">
+    <value>「{0}」を現在のユーザーに対してブロックしました</value>
+  </data>
+  <data name="BlockedForAllFormat" xml:space="preserve">
+    <value>「{0}」をすべてのユーザーに対してブロックしました</value>
+  </data>
+  <data name="DeletedFormat" xml:space="preserve">
+    <value>「{0}」を削除しました</value>
+  </data>
+  <data name="AppTurnedOffFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目をオフにしました</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForUserFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目を現在のユーザーに対してオフにしました</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForAllFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目をすべてのユーザーに対してオフにしました</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOnFormat" xml:space="preserve">
+    <value>{0} の {1} 個の項目をオンにしました</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="SeveralTurnedOffFormat" xml:space="preserve">
+    <value>{0} 個の項目をオフにしました</value>
+  </data>
+  <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
+    <value>{0} 個の項目を現在のユーザーに対してオフにしました</value>
+  </data>
+  <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
+    <value>{0} 個の項目をすべてのユーザーに対してオフにしました</value>
+  </data>
+  <data name="SeveralTurnedOnFormat" xml:space="preserve">
+    <value>{0} 個の項目をオンにしました</value>
+  </data>
+  <data name="SeveralDeletedFormat" xml:space="preserve">
+    <value>{0} 個の項目を削除しました</value>
+  </data>
+  <data name="StayAsTheyAreFormat" xml:space="preserve">
+    <value>一部の項目にはこの操作を行えません。次の項目は現在の状態のままです（{0}）：{1}。</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="DoubleClickWouldChange" xml:space="preserve">
+    <value>これを行うとダブルクリックの動作が変わってしまいます。このアプリがダブルクリックの動作を変更することはありません。</value>
+  </data>
+  <data name="DoubleClickStays" xml:space="preserve">
+    <value>ダブルクリックの動作はここでは変更されません。ほかのプログラムで開くようにするには、Windows でそのファイルの既定のアプリを変更してください。</value>
+  </data>
+  <data name="CameBackFormat" xml:space="preserve">
+    <value>元になるプログラムやライブラリが再び見つかったため、次の項目はそのまま残ります（{0}）：{1}。</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="SeveralOfNameFormat" xml:space="preserve">
+    <value>{0}（{1}）</value>
+    <comment>{0} is the name that several items have, {1} how many there are.</comment>
+  </data>
+  <data name="WhatChangesFormat" xml:space="preserve">
+    <value>レジストリとメニューのファイルに加えられる変更（{0}）</value>
+    <comment>{0} is how many changes there are.</comment>
+  </data>
+  <data name="UndoneFormat" xml:space="preserve">
+    <value>元に戻しました：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="UndoChangeFormat" xml:space="preserve">
+    <value>元に戻す：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="RedoChangeFormat" xml:space="preserve">
+    <value>やり直す：{0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="ActsInFormat" xml:space="preserve">
+    <value>1 つの項目が複数のページにあります：{0}。</value>
+    <comment>{0} are pages such as Files and Folders.</comment>
+  </data>
+  <data name="SharedClassFormat" xml:space="preserve">
+    <value>次の項目は同じクラスを使っていて、Windows はクラスをまとめてオフにします：{0}。</value>
+  </data>
+  <data name="LeavesOutFormat" xml:space="preserve">
+    <value>Windows は、オフになっているアプリのコマンドが最初に見つかったところで処理を止めるため、次の項目も一緒にクラシック メニューから消えます：{0}。</value>
+  </data>
+  <data name="LeftOutFormat" xml:space="preserve">
+    <value>オンになっていますが、クラシック メニューには表示されません（{0}）。Windows の処理が、オフになっている「{1}」で止まるためです。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case. {1} is an item.</comment>
+  </data>
+  <data name="AffectedItemFormat" xml:space="preserve">
+    <value>「{0}」（{1} · {2}）</value>
+    <comment>{0} is an item, {1} its app, {2} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ValueFormat" xml:space="preserve">
+    <value>値「{0}」</value>
+  </data>
+  <data name="ValueAddedFormat" xml:space="preserve">
+    <value>追加：{0}</value>
+  </data>
+  <data name="ValueRemovedFormat" xml:space="preserve">
+    <value>削除：{0}</value>
+  </data>
+  <data name="BeforeAfterFormat" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="MovedToFormat" xml:space="preserve">
+    <value>→ {0}</value>
+  </data>
+  <data name="KeySizeFormat" xml:space="preserve">
+    <value>値：{0}、サブキー：{1}</value>
+  </data>
+  <data name="QuotedFormat" xml:space="preserve">
+    <value>「{0}」</value>
+  </data>
+  <data name="ConflictFormat" xml:space="preserve">
+    <value>このアプリ以外によって変更されています：{0}。一覧を更新して、もう一度試してください。</value>
+    <comment>{0} is a registry key or a file.</comment>
+  </data>
+  <data name="HistoryUnreadableFormat" xml:space="preserve">
+    <value>読み取れなかった記録：{0}</value>
+  </data>
+  <data name="HistoryTitle.Text" xml:space="preserve">
+    <value>履歴</value>
+  </data>
+  <data name="HistoryHint.Text" xml:space="preserve">
+    <value>このアプリが行ったすべての変更です。どの順番でも元に戻すことができます。</value>
+  </data>
+  <data name="HistoryEmptyTitle.Text" xml:space="preserve">
+    <value>まだ何も変更していません</value>
+  </data>
+  <data name="HistoryEmptyHint.Text" xml:space="preserve">
+    <value>オフ、オン、削除の操作がここに表示されます。</value>
+  </data>
+  <data name="FirstMenuTitle.Text" xml:space="preserve">
+    <value>最初に開くメニュー</value>
+  </data>
+  <data name="FirstMenuHint.Text" xml:space="preserve">
+    <value>エクスプローラーとデスクトップで右クリックしたときに開くメニューです。現在のユーザーにのみ適用されます。</value>
+  </data>
+  <data name="StartAllBackHint.Text" xml:space="preserve">
+    <value>StartAllBack がクラシック メニューを開いています。モダン メニューを開くには、StartAllBack の設定で「Classic context menus」をオフにしてください。</value>
+  </data>
+  <data name="ArrangeTitle.Text" xml:space="preserve">
+    <value>モダン メニューのカスタマイズ</value>
+  </data>
+  <data name="ArrangeSection.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>モダン メニューのカスタマイズ</value>
+  </data>
+  <data name="ArrangeHint.Text" xml:space="preserve">
+    <value>Windows の設定の「個人用設定 › コンテキスト メニュー」にあるスイッチと同じです。現在のユーザーにのみ適用されます。</value>
+  </data>
+  <data name="ArrangeNotSeen.Text" xml:space="preserve">
+    <value>現在は右クリックするとクラシック メニューが開くため、再びモダン メニューが最初に開くようになるまで、ここでの変更は見えません。</value>
+  </data>
+  <data name="FirstMenuBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>最初に開くメニュー</value>
+  </data>
+  <data name="FirstMenuModern.Content" xml:space="preserve">
+    <value>モダン メニュー</value>
+  </data>
+  <data name="FirstMenuClassic.Content" xml:space="preserve">
+    <value>クラシック メニュー</value>
+  </data>
+  <data name="RestartTitle.Text" xml:space="preserve">
+    <value>エクスプローラーの再起動</value>
+  </data>
+  <data name="RestartHint.Text" xml:space="preserve">
+    <value>ほとんどの変更は再起動しなくても反映されます。再起動が必要なのは、最初に開くメニュー、ブロックした項目、モダン メニューのアプリのコマンド、Bandizip の項目、「送る」と「プログラムから開く」にあるすべてのユーザー向けの 2 つのスイッチです。</value>
+  </data>
+  <data name="RestartArrangedHint.Text" xml:space="preserve">
+    <value>ほとんどの変更は再起動しなくても反映されます。再起動が必要なのは、モダン メニューの代わりにクラシック メニューを開く設定、ブロックした項目、クラシック メニューのアプリのコマンド、Bandizip の項目、「送る」と「プログラムから開く」にあるすべてのユーザー向けの 2 つのスイッチです。</value>
+    <comment>In the place of RestartHint where Windows has the menu that can be arranged.</comment>
+  </data>
+  <data name="RestartButton.Content" xml:space="preserve">
+    <value>再起動…</value>
+  </data>
+  <data name="TurnAllOffButton.Content" xml:space="preserve">
+    <value>すべてオフにする</value>
+  </data>
+  <data name="TurnAllOnButton.Content" xml:space="preserve">
+    <value>すべてオンにする</value>
+  </data>
+  <data name="DetailsSwitch.OnContent" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="DetailsSwitch.OffContent" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="ChangeSteps.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>変更の内容</value>
+  </data>
+  <data name="MyCommands" xml:space="preserve">
+    <value>自分のコマンド</value>
+  </data>
+  <data name="MyCommandsHint" xml:space="preserve">
+    <value>このアプリで作成したコマンドです。複数の場所に表示されるコマンドも、ここには 1 回だけ表示されます。</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>複製…</value>
+  </data>
+  <data name="SaveCommand" xml:space="preserve">
+    <value>ファイルに保存…</value>
+  </data>
+  <data name="CommandSavedFormat" xml:space="preserve">
+    <value>「{0}」をファイルに保存しました</value>
+  </data>
+  <data name="CommandSavedHint" xml:space="preserve">
+    <value>別のコンピューターでは「新規作成 › ファイルから」で開きます。このコンピューターの名前は含まれませんが、パスと引数は含まれます。</value>
+  </data>
+  <data name="CopyOfNameFormat" xml:space="preserve">
+    <value>{0} - コピー</value>
+  </data>
+  <data name="CommandsFromFormat" xml:space="preserve">
+    <value>{0} に保存されたコマンド</value>
+    <comment>{0} is a time.</comment>
+  </data>
+  <data name="NotInMenus" xml:space="preserve">
+    <value>メニューにないコマンド</value>
+  </data>
+  <data name="NotInMenusHint" xml:space="preserve">
+    <value>復元すると追加されます</value>
+  </data>
+  <data name="ReadyMadeCommands" xml:space="preserve">
+    <value>プリセット コマンド</value>
+  </data>
+  <data name="AddReadyMadeCommand" xml:space="preserve">
+    <value>プリセット コマンドを追加</value>
+  </data>
+  <data name="NothingOwn" xml:space="preserve">
+    <value>自分のコマンドはまだありません</value>
+  </data>
+  <data name="NothingOwnHint" xml:space="preserve">
+    <value>コマンドは、右クリックしたものに対してプログラムを起動します。自分で作成するか、プリセット コマンドから選択してください。</value>
+  </data>
+  <data name="NewCommand" xml:space="preserve">
+    <value>新しいコマンド</value>
+  </data>
+  <data name="NewSubmenu" xml:space="preserve">
+    <value>新しいサブメニュー</value>
+  </data>
+  <data name="AddToModernMenu" xml:space="preserve">
+    <value>モダン メニューに追加…</value>
+  </data>
+  <data name="EditInModernMenu" xml:space="preserve">
+    <value>モダン メニューで編集</value>
+  </data>
+  <data name="TakenTitle" xml:space="preserve">
+    <value>モダン メニューに追加</value>
+  </data>
+  <data name="TakenHint" xml:space="preserve">
+    <value>クラシック メニューのコマンドはそのまま残ります。コピーは元のアプリに連動しません。アプリがコマンドを変更したり、アプリが削除されたりしても、コピーは自分で変更または削除するまでそのまま残ります。</value>
+  </data>
+  <data name="TakenSubmenuHint" xml:space="preserve">
+    <value>中の項目も一緒に追加され、追加後に変更できます。クラシック メニューのサブメニューはそのまま残ります。コピーは元のアプリに連動しません。アプリがサブメニューを変更したり、アプリが削除されたりしても、コピーは自分で変更または削除するまでそのまま残ります。</value>
+  </data>
+  <data name="TakenBar.Title" xml:space="preserve">
+    <value>モダン メニュー用のコピー</value>
+  </data>
+  <data name="TakenNotesBar.Title" xml:space="preserve">
+    <value>元のコマンドと異なる点</value>
+  </data>
+  <data name="TakenConditionUntoldFormat" xml:space="preserve">
+    <value>クラシック メニューでは、次の条件を満たす場合にのみ表示されます：{0}。モダン メニューではこの条件を確認できないため、下で選択したすべての対象に表示されます。</value>
+  </data>
+  <data name="TakenConditionOfCode" xml:space="preserve">
+    <value>クラシック メニューでは、表示するかどうかをアプリ自体が判断します。モダン メニューでは常に表示されます。</value>
+  </data>
+  <data name="TakenNeedsShift" xml:space="preserve">
+    <value>クラシック メニューでは、Shift キーを押している間だけ表示されます。モダン メニューでは常に表示されます。</value>
+  </data>
+  <data name="TakenKindOfFolder" xml:space="preserve">
+    <value>画像のフォルダーなど、特定の種類のフォルダー向けのコマンドです。モダン メニューではすべてのフォルダーに表示されます。</value>
+  </data>
+  <data name="TakenExtensionsOfNow" xml:space="preserve">
+    <value>現在クラシック メニューにこのコマンドがあるファイルの種類が対象です。後から増えた種類は自動的には追加されません。</value>
+  </data>
+  <data name="TakenExtensionsUntold" xml:space="preserve">
+    <value>拡張子では区別できないファイル向けのコマンドです。対象にする拡張子を入力してください。</value>
+  </data>
+  <data name="TakenEntriesLeftOutFormat" xml:space="preserve">
+    <value>次の項目は追加できないため、含まれていません：{0}。</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="TakenEntriesWithConditionFormat" xml:space="preserve">
+    <value>クラシック メニューでは、次の項目はそれぞれの条件を満たす場合にのみ表示されます：{0}。モダン メニューではこの条件を確認できないため、常に表示されます。</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="NotTakenRunByCode" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。アプリ独自のコードで実行され、起動するプログラムが指定されていません。</value>
+  </data>
+  <data name="NotTakenSentToApp" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。Windows はプログラムを起動せず、実行中のアプリにコマンドを送ります。</value>
+  </data>
+  <data name="NotTakenNoProgram" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。起動するプログラムが指定されていません。</value>
+  </data>
+  <data name="NotTakenProgramMissing" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。プログラムがなくなっています。</value>
+  </data>
+  <data name="NotTakenNeedsItem" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。プログラムにはパス以外の情報も必要ですが、モダン メニューから渡せるのはパスだけです。</value>
+  </data>
+  <data name="NotTakenPlace" xml:space="preserve">
+    <value>このコマンドはモダン メニューに追加できません。この場所では、モダン メニューにアプリのコマンドは表示されません。</value>
+  </data>
+  <data name="NotTakenNothingInside" xml:space="preserve">
+    <value>このサブメニューはモダン メニューに追加できません。起動するプログラムが指定された項目が 1 つもありません。</value>
+  </data>
+  <data name="ChooseClassicCommand" xml:space="preserve">
+    <value>クラシック メニューのコマンドを追加</value>
+  </data>
+  <data name="ChooseClassicCommandHint" xml:space="preserve">
+    <value>クラシック メニューにある、プログラムを起動するコマンドです。追加する前に変更でき、元のコマンドはそのまま残ります。</value>
+  </data>
+  <data name="CommandsOfTypesHint" xml:space="preserve">
+    <value>特定の種類のファイル専用のコマンドは、「ファイルの種類」のページから追加してください。</value>
+  </data>
+  <data name="CommandsOfClassicMenu" xml:space="preserve">
+    <value>クラシック メニューのコマンド</value>
+  </data>
+  <data name="NothingToTake" xml:space="preserve">
+    <value>追加できるコマンドはありません</value>
+  </data>
+  <data name="NothingToTakeHint" xml:space="preserve">
+    <value>モダン メニューに追加できるコマンドがクラシック メニューにないか、追加できるものはすべて既にモダン メニューにあります。</value>
+  </data>
+  <data name="EditSettings" xml:space="preserve">
+    <value>編集…</value>
+  </data>
+  <data name="EditEntries" xml:space="preserve">
+    <value>中の項目を編集…</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集…</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>移動</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>破棄</value>
+  </data>
+  <data name="DiscardTitle" xml:space="preserve">
+    <value>入力した内容を破棄しますか？</value>
+  </data>
+  <data name="DiscardHint" xml:space="preserve">
+    <value>まだ保存されていません。</value>
+  </data>
+  <data name="Separator" xml:space="preserve">
+    <value>区切り線</value>
+    <comment>A line between the items of a menu.</comment>
+  </data>
+  <data name="CommandOfWindows" xml:space="preserve">
+    <value>Windows のコマンド、またはアプリ自体のコードで動くコマンド</value>
+  </data>
+  <data name="ChooseCommandOfWindows" xml:space="preserve">
+    <value>Windows のコマンドを追加</value>
+  </data>
+  <data name="NotInThisWindows" xml:space="preserve">
+    <value>このバージョンの Windows にはありません。</value>
+  </data>
+  <data name="AddSeparator" xml:space="preserve">
+    <value>区切り線を追加しますか？</value>
+  </data>
+  <data name="DeleteSeparator" xml:space="preserve">
+    <value>区切り線を削除しますか？</value>
+  </data>
+  <data name="MoveSeparator" xml:space="preserve">
+    <value>区切り線を移動しますか？</value>
+  </data>
+  <data name="SeparatorAdded" xml:space="preserve">
+    <value>区切り線を追加しました</value>
+  </data>
+  <data name="SeparatorDeleted" xml:space="preserve">
+    <value>区切り線を削除しました</value>
+  </data>
+  <data name="SeparatorMoved" xml:space="preserve">
+    <value>区切り線を移動しました</value>
+  </data>
+  <data name="FieldCondition" xml:space="preserve">
+    <value>表示条件</value>
+  </data>
+  <data name="ProblemNameMissing" xml:space="preserve">
+    <value>名前を入力してください。</value>
+  </data>
+  <data name="ProblemNameIsReference" xml:space="preserve">
+    <value>名前を @ で始めることはできません。Windows は @ で始まる名前を、名前の参照先とみなします。</value>
+  </data>
+  <data name="ProblemProgramMissing" xml:space="preserve">
+    <value>起動するものを選択してください。</value>
+  </data>
+  <data name="ProblemProgramNotFound" xml:space="preserve">
+    <value>そのようなプログラム、ファイル、フォルダーはありません。パスを確認するか、「参照」を使用してください。引数は専用の欄に入力します。</value>
+  </data>
+  <data name="ProblemProgramIsDocument" xml:space="preserve">
+    <value>このファイルはプログラムではなく、拡張子もないため、Windows は何で開くかを判断できません。ここではメモ帳などのプログラムを選択し、ファイルは引数に指定してください。</value>
+  </data>
+  <data name="ProblemNotForAdministrator" xml:space="preserve">
+    <value>管理者として実行できるのはプログラムだけです。リンク、ドキュメント、フォルダー、.com ファイルは実行できません。このチェックを外すか、それを開くプログラムを選択して引数に指定してください。</value>
+  </data>
+  <data name="ProblemShortcutToBatchFile" xml:space="preserve">
+    <value>このショートカットのリンク先は .bat または .cmd ファイルです。ファイル名の一部がコマンドとして実行されないように、そのファイル自体を選択してください。</value>
+  </data>
+  <data name="ProblemArgumentsUnused" xml:space="preserve">
+    <value>引数を受け取るのはプログラムだけです。リンク、ドキュメント、フォルダーは単に開かれるため、ここは空のままにしてください。</value>
+  </data>
+  <data name="ProblemQuotationNotClosed" xml:space="preserve">
+    <value>引用符が閉じられていません。引用符そのものを渡すには、\" と入力してください。</value>
+  </data>
+  <data name="ProblemPathNotQuoted" xml:space="preserve">
+    <value>"%V" のように引用符で囲んでください。引用符がないと、スペースを含むパスや名前が分割されてプログラムに渡されます。</value>
+  </data>
+  <data name="ProblemPromptNotUnderstood" xml:space="preserve">
+    <value>コマンド プロンプトがこの行をどう解釈するかを、アプリは判断できません。使う前にコマンドを試してください。&amp; や % を含む名前の一部が、コマンドとして実行されることがあります。</value>
+  </data>
+  <data name="ProblemFolderNotMarked" xml:space="preserve">
+    <value>コマンド プロンプトは、%CD% をフォルダーのパスに置き換えます。"%CD%" のように引用符で囲んでください。引用符がないと、&amp; を含む名前の一部がコマンドとして実行されます。start と cmd では、引用符だけでは不十分です。</value>
+  </data>
+  <data name="ProblemSecondPrompt" xml:space="preserve">
+    <value>別のコマンド プロンプトが、この行またはその一部をもう一度解釈します。引用符が取り除かれ、&amp; や % を含む名前の一部がコマンドとして実行されることがあります。同じ行を .bat ファイルに書いても安全にはなりません。安全なのは、start、cmd、for /f を使わない方法です。名前を受け取るプログラムまたは .bat ファイルを、このコマンドのプログラムとして選択してください。</value>
+  </data>
+  <data name="ProblemRoomForOnePath" xml:space="preserve">
+    <value>複数のファイルを選択すると、パスを 1 つだけ受け取るはずの場所で、コマンド プロンプトがすべてのパスを受け取り、2 番目のファイルを起動することがあります。「その他のオプション」で複数のファイル用の引数を別に入力するか、ファイルごとに 1 回ずつコマンドを起動するようにしてください。</value>
+  </data>
+  <data name="ProblemMarksTakenAlong" xml:space="preserve">
+    <value>アプリは、パスや名前が分割されないように引用符で囲みますが、ここではその引用符も文字として扱われます。echo は引用符も表示し、set は引用符も保存し、if は引用符も含めて比較します。.bat ファイルでは、%1 には引用符が含まれ、%~1 には含まれません。</value>
+  </data>
+  <data name="ProblemItemOfBackground" xml:space="preserve">
+    <value>フォルダーやデスクトップの何もない場所では、クリックされた項目がないため、%I は使えません。代わりに "%V" を使用してください。</value>
+  </data>
+  <data name="ProblemIconNotFound" xml:space="preserve">
+    <value>そのようなファイルはありません。アイコンはファイルで指定します。ファイルに複数のアイコンがある場合は、コンマとアイコンの番号を後に付けます。</value>
+  </data>
+  <data name="ProblemPlaceMissing" xml:space="preserve">
+    <value>表示する場所を 1 つ以上選択してください。</value>
+  </data>
+  <data name="ReadyMadeGroupOpenHere" xml:space="preserve">
+    <value>ここで開く</value>
+  </data>
+  <data name="ReadyMadeGroupFilesAndFolders" xml:space="preserve">
+    <value>ファイルとフォルダー</value>
+  </data>
+  <data name="ReadyMadeGroupPrograms" xml:space="preserve">
+    <value>プログラムとライブラリ</value>
+  </data>
+  <data name="ReadyMadeGroupExplorer" xml:space="preserve">
+    <value>エクスプローラー</value>
+  </data>
+  <data name="ReadyMadeGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="EditTitleFormat" xml:space="preserve">
+    <value>「{0}」を編集</value>
+  </data>
+  <data name="AddItemFormat" xml:space="preserve">
+    <value>「{0}」を追加</value>
+  </data>
+  <data name="EditItemFormat" xml:space="preserve">
+    <value>「{0}」を保存しますか？</value>
+  </data>
+  <data name="MoveItemFormat" xml:space="preserve">
+    <value>「{0}」を移動しますか？</value>
+  </data>
+  <data name="AddedFormat" xml:space="preserve">
+    <value>「{0}」を追加しました</value>
+  </data>
+  <data name="EditedFormat" xml:space="preserve">
+    <value>「{0}」を変更しました</value>
+  </data>
+  <data name="MovedFormat" xml:space="preserve">
+    <value>「{0}」を移動しました</value>
+  </data>
+  <data name="DeleteEntryFormat" xml:space="preserve">
+    <value>「{0}」を削除</value>
+  </data>
+  <data name="MoveUpFormat" xml:space="preserve">
+    <value>「{0}」を上へ移動（Alt+↑）</value>
+  </data>
+  <data name="MoveDownFormat" xml:space="preserve">
+    <value>「{0}」を下へ移動（Alt+↓）</value>
+  </data>
+  <data name="NameInMenuFormat" xml:space="preserve">
+    <value>メニューでの表示：{0}</value>
+    <comment>{0} is the name as the menu shows it.</comment>
+  </data>
+  <data name="NamedValueFormat" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="ShownForFormat" xml:space="preserve">
+    <value>対象：{0}</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ShownForAsAdministratorFormat" xml:space="preserve">
+    <value>対象：{0}。管理者として実行します。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ProblemNameTooLongFormat" xml:space="preserve">
+    <value>名前が長すぎます。名前が {0} 文字を超えるコマンドは、Windows で表示されません。</value>
+    <comment>{0} is always 79.</comment>
+  </data>
+  <data name="TooManyEntriesFormat" xml:space="preserve">
+    <value>Windows が「{0}」に表示するコマンドとサブメニューは、その中のサブメニューにあるものも含めて {1} 個までです。現在は {2} 個あるため、最後のほうの項目は表示されません。</value>
+    <comment>{0} is a submenu, {1} always 16, {2} how many there are.</comment>
+  </data>
+  <data name="NewButton.Label" xml:space="preserve">
+    <value>新規作成</value>
+  </data>
+  <data name="NewCommandItem.Text" xml:space="preserve">
+    <value>コマンド…</value>
+  </data>
+  <data name="NewSubmenuItem.Text" xml:space="preserve">
+    <value>サブメニュー…</value>
+  </data>
+  <data name="NewReadyMadeItem.Text" xml:space="preserve">
+    <value>プリセット コマンド…</value>
+  </data>
+  <data name="NewFromClassicItem.Text" xml:space="preserve">
+    <value>クラシック メニューから…</value>
+  </data>
+  <data name="NewFromFileItem.Text" xml:space="preserve">
+    <value>ファイルから…</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>戻る（Esc）</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="RunByCodeBar.Title" xml:space="preserve">
+    <value>このコマンドはアプリ自体のコードで実行されます</value>
+  </data>
+  <data name="RunByCodeBar.Message" xml:space="preserve">
+    <value>そのため、ここで変更できるプログラムはなく、表示方法だけを変更できます。</value>
+  </data>
+  <data name="AdministratorByNameBar.Title" xml:space="preserve">
+    <value>管理者として実行されます</value>
+  </data>
+  <data name="AdministratorByNameBar.Message" xml:space="preserve">
+    <value>キーの名前が「runas」のコマンドは、Windows がすべて管理者として実行します。</value>
+  </data>
+  <data name="NameLabel.Text" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="NameBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="NameBox.PlaceholderText" xml:space="preserve">
+    <value>いつものエディターで開く</value>
+    <comment>An example of a name.</comment>
+  </data>
+  <data name="NameHint.Text" xml:space="preserve">
+    <value>文字の前に &amp; を付けると、そのキーでコマンドを選択できます。&amp; 自体を表示するには、&amp;&amp; と入力します。</value>
+  </data>
+  <data name="ProgramLabel.Text" xml:space="preserve">
+    <value>プログラム、リンク、ファイル、またはフォルダー</value>
+  </data>
+  <data name="ProgramBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>プログラム、リンク、ファイル、またはフォルダー</value>
+  </data>
+  <data name="ProgramBox.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="BrowseProgramButton.Content" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="BrowseProgramButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>起動するものを参照</value>
+  </data>
+  <data name="BrowseProgramItem.Text" xml:space="preserve">
+    <value>プログラムまたはスクリプト…</value>
+  </data>
+  <data name="BrowseAppItem.Text" xml:space="preserve">
+    <value>インストール済みのアプリ…</value>
+  </data>
+  <data name="BrowseFileItem.Text" xml:space="preserve">
+    <value>開くファイル…</value>
+  </data>
+  <data name="BrowseFolderItem.Text" xml:space="preserve">
+    <value>開くフォルダー…</value>
+  </data>
+  <data name="ArgumentsLabel.Text" xml:space="preserve">
+    <value>引数</value>
+  </data>
+  <data name="ArgumentsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>引数</value>
+  </data>
+  <data name="InsertButton.Content" xml:space="preserve">
+    <value>挿入</value>
+  </data>
+  <data name="InsertButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>引数にパスまたは名前を挿入</value>
+  </data>
+  <data name="InsertPathItem.Text" xml:space="preserve">
+    <value>右クリックしたもの（%V）</value>
+  </data>
+  <data name="InsertFolderItem.Text" xml:space="preserve">
+    <value>それがあるフォルダー（%W）</value>
+  </data>
+  <data name="InsertNameItem.Text" xml:space="preserve">
+    <value>名前（%FileName%）</value>
+  </data>
+  <data name="InsertBaseNameItem.Text" xml:space="preserve">
+    <value>拡張子を除いた名前（%BaseName%）</value>
+  </data>
+  <data name="InsertExtensionItem.Text" xml:space="preserve">
+    <value>拡張子（%Extension%）</value>
+  </data>
+  <data name="PreviewLabel.Text" xml:space="preserve">
+    <value>プログラムに渡される内容</value>
+  </data>
+  <data name="ClassicPreviewLabel.Text" xml:space="preserve">
+    <value>クラシック メニューの場合（同じパスが別の書き方で渡されます）</value>
+  </data>
+  <data name="PreviewForFormat" xml:space="preserve">
+    <value>{0} の場合</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
+  <data name="PreviewForSeveralFormat" xml:space="preserve">
+    <value>{0} と {1} をまとめて選択した場合</value>
+    <comment>{0} and {1} are names of files.</comment>
+  </data>
+  <data name="PreviewNothing" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="StartedByPowerShell" xml:space="preserve">
+    <value>クラシック メニューでは、Windows だけではこれを起動できないため、PowerShell を使って起動します。PowerShell のウィンドウが一瞬表示され、その後にプログラムが開きます。モダン メニューでは、このウィンドウは表示されません。</value>
+  </data>
+  <data name="ArgumentsHint.Text" xml:space="preserve">
+    <value>"%V" は右クリックした対象のパスを表し、フォルダーの何もない場所ではそのフォルダーを表します。「挿入」では、ファイル名などほかの値も選択できます。複数のファイルを選択した場合、「その他のオプション」で変更しない限り、プログラムはファイルごとに 1 回ずつ起動します。%NAME% は環境変数です。</value>
+  </data>
+  <data name="AdministratorBox.Content" xml:space="preserve">
+    <value>管理者として実行</value>
+  </data>
+  <data name="AdministratorHint.Text" xml:space="preserve">
+    <value>毎回 Windows が許可を求めます。クラシック メニューでは PowerShell が許可を求めるため、そのウィンドウが一瞬表示され、その後にプログラムが開きます。モダン メニューでは、このウィンドウは表示されません。</value>
+  </data>
+  <data name="IconLabel.Text" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="IconBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="IconBox.PlaceholderText" xml:space="preserve">
+    <value>アイコンなし</value>
+  </data>
+  <data name="ChooseIconButton.Content" xml:space="preserve">
+    <value>選択…</value>
+  </data>
+  <data name="ChooseIconButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>アイコンを選択</value>
+  </data>
+  <data name="ShownForLabel.Text" xml:space="preserve">
+    <value>表示対象</value>
+  </data>
+  <data name="PlacesLabel.Text" xml:space="preserve">
+    <value>次の対象を右クリックしたときに表示する</value>
+  </data>
+  <data name="PlaceList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>次の対象を右クリックしたときに表示する</value>
+  </data>
+  <data name="ScopeBox.Header" xml:space="preserve">
+    <value>対象ユーザー</value>
+  </data>
+  <data name="ScopeBoxUser.Content" xml:space="preserve">
+    <value>現在のユーザーのみ</value>
+  </data>
+  <data name="ScopeBoxAllUsers.Content" xml:space="preserve">
+    <value>このコンピューターのすべてのユーザー（管理者権限が必要）</value>
+  </data>
+  <data name="PositionBox.Header" xml:space="preserve">
+    <value>クラシック メニューでの位置</value>
+  </data>
+  <data name="PositionUsual.Content" xml:space="preserve">
+    <value>通常の位置</value>
+    <comment>Of the places in the menu.</comment>
+  </data>
+  <data name="PositionTop.Content" xml:space="preserve">
+    <value>一番上</value>
+  </data>
+  <data name="PositionBottom.Content" xml:space="preserve">
+    <value>一番下</value>
+  </data>
+  <data name="ShiftBox.Content" xml:space="preserve">
+    <value>Shift キーを押している間だけ表示する（クラシック メニュー）</value>
+  </data>
+  <data name="MoreExpander.Header" xml:space="preserve">
+    <value>その他のオプション</value>
+  </data>
+  <data name="SelectionBox.Header" xml:space="preserve">
+    <value>複数のファイルやフォルダーを選択したとき</value>
+  </data>
+  <data name="SelectionFifteen.Content" xml:space="preserve">
+    <value>15 個以下のときに表示する</value>
+  </data>
+  <data name="SelectionOne.Content" xml:space="preserve">
+    <value>1 個のときだけ表示する</value>
+  </data>
+  <data name="SelectionAny.Content" xml:space="preserve">
+    <value>個数に関係なく表示する</value>
+  </data>
+  <data name="OnlyInExplorerBox.Content" xml:space="preserve">
+    <value>エクスプローラーのウィンドウにのみ表示し、デスクトップには表示しない</value>
+  </data>
+  <data name="WorkingFolderBox.Content" xml:space="preserve">
+    <value>開いているフォルダーを作業フォルダーにしない</value>
+  </data>
+  <data name="NeverDefaultBox.Content" xml:space="preserve">
+    <value>ダブルクリックでは実行しない</value>
+  </data>
+  <data name="ShieldBox.Content" xml:space="preserve">
+    <value>アイコンに管理者のシールドを付ける</value>
+  </data>
+  <data name="ConditionLabel.Text" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="ConditionHint.Text" xml:space="preserve">
+    <value>Windows は、この条件を満たす場合にのみコマンドを表示します。条件はここでは変更できません。</value>
+  </data>
+  <data name="GrayBox.Content" xml:space="preserve">
+    <value>条件を満たさないときは淡色で表示する</value>
+  </data>
+  <data name="StoredLineLabel.Text" xml:space="preserve">
+    <value>Windows が実行する内容</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="SubmenuHint" xml:space="preserve">
+    <value>メニューに表示される順に並んでいます。ここでの変更はすぐに反映されます。</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>サブメニュー自体を編集</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>サブメニュー自体を編集</value>
+  </data>
+  <data name="SubmenuSettingsText.Text" xml:space="preserve">
+    <value>サブメニューを編集</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>項目を追加</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>項目を追加</value>
+  </data>
+  <data name="AddEntryText.Text" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="AddCommandItem.Text" xml:space="preserve">
+    <value>コマンド…</value>
+  </data>
+  <data name="AddReadyMadeItem.Text" xml:space="preserve">
+    <value>プリセット コマンド…</value>
+  </data>
+  <data name="AddStoreCommandItem.Text" xml:space="preserve">
+    <value>Windows のコマンド…</value>
+  </data>
+  <data name="AddSubmenuItem.Text" xml:space="preserve">
+    <value>サブメニュー…</value>
+  </data>
+  <data name="AddSeparatorItem.Text" xml:space="preserve">
+    <value>区切り線</value>
+  </data>
+  <data name="LimitBar.Title" xml:space="preserve">
+    <value>項目が多すぎます</value>
+  </data>
+  <data name="ListOfWindowsBar.Title" xml:space="preserve">
+    <value>このサブメニューは、Windows のコマンドを名前で並べたものです</value>
+  </data>
+  <data name="ListOfWindowsBar.Message" xml:space="preserve">
+    <value>Windows のコマンドと区切り線の追加、並べ替え、削除ができます。ほかのコマンドは、このようなサブメニューには追加できません。</value>
+  </data>
+  <data name="ItemList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>メニューの項目</value>
+  </data>
+  <data name="EntryList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>サブメニューの項目</value>
+  </data>
+  <data name="SubmenuEmptyTitle.Text" xml:space="preserve">
+    <value>サブメニューは空です</value>
+  </data>
+  <data name="SubmenuEmptyHint.Text" xml:space="preserve">
+    <value>「追加」を使って、コマンド、区切り線、ほかのサブメニューを入れてください。</value>
+  </data>
+  <data name="CommandsOfWindowsHint" xml:space="preserve">
+    <value>Windows 自体のメニューやウィンドウのためのコマンドです。特定のファイルや場所でのみ機能し、それ以外では淡色表示になるものもあります。</value>
+  </data>
+  <data name="ChoiceFilterBox.PlaceholderText" xml:space="preserve">
+    <value>フィルター</value>
+  </data>
+  <data name="FilterCommands" xml:space="preserve">
+    <value>コマンドを絞り込む</value>
+  </data>
+  <data name="CommandsOfWindows" xml:space="preserve">
+    <value>Windows のコマンド</value>
+  </data>
+  <data name="Choose" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="ChooseApp" xml:space="preserve">
+    <value>アプリの選択</value>
+  </data>
+  <data name="ChooseAppHint" xml:space="preserve">
+    <value>スタート メニューにあるアプリです。Microsoft Store のアプリに右クリックしたものが渡されるのは、一覧にその記載がある場合だけです。それ以外のアプリは、単に開かれます。</value>
+  </data>
+  <data name="FilterApps" xml:space="preserve">
+    <value>アプリを絞り込む</value>
+  </data>
+  <data name="AppOfTheStore" xml:space="preserve">
+    <value>Microsoft Store のアプリまたはリンク（開くだけです）</value>
+  </data>
+  <data name="StoreAppWithFile" xml:space="preserve">
+    <value>Microsoft Store のアプリ（右クリックしたものが渡されます）</value>
+  </data>
+  <data name="StoreAppOnlyOpens" xml:space="preserve">
+    <value>開くだけです。右クリックしたファイルやフォルダーは渡されません。</value>
+    <comment>Under the field for the program.</comment>
+  </data>
+  <data name="IconOnlyForYou" xml:space="preserve">
+    <value>このアプリのアイコンは、現在のユーザーにしか表示できません。すべてのユーザーにアイコンを表示するには、別のアイコンを選択してください。</value>
+    <comment>Below the icon of a command for all users, when an app of the Store was chosen.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHere" xml:space="preserve">
+    <value>ここでターミナルを開く</value>
+    <comment>The texts that begin with ReadyMade are the names of commands in the menus, but for those that end with Hint. What was added keeps its name when the user chooses another language. At most 79 characters.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHereHint" xml:space="preserve">
+    <value>このフォルダーで Windows ターミナルを開きます。</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministrator" xml:space="preserve">
+    <value>ここでターミナルを開く（管理者）</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
+    <value>このフォルダーで Windows ターミナルを管理者権限で開きます。</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
+    <value>ここでコマンド プロンプトを開く</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereHint" xml:space="preserve">
+    <value>このフォルダーでコマンド プロンプトを開きます。</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministrator" xml:space="preserve">
+    <value>ここでコマンド プロンプトを開く（管理者）</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministratorHint" xml:space="preserve">
+    <value>このフォルダーでコマンド プロンプトを管理者権限で開きます。</value>
+  </data>
+  <data name="ReadyMadePowerShellHere" xml:space="preserve">
+    <value>ここで PowerShell を開く</value>
+  </data>
+  <data name="ReadyMadePowerShellHereHint" xml:space="preserve">
+    <value>このフォルダーで Windows PowerShell を開きます。</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministrator" xml:space="preserve">
+    <value>ここで PowerShell を開く（管理者）</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministratorHint" xml:space="preserve">
+    <value>このフォルダーで Windows PowerShell を管理者権限で開きます。</value>
+  </data>
+  <data name="ReadyMadeCopyPath" xml:space="preserve">
+    <value>引用符なしでパスをコピー</value>
+  </data>
+  <data name="ReadyMadeCopyPathHint" xml:space="preserve">
+    <value>完全なパスをテキストとしてコピーします。Windows の「パスのコピー」では、パスが引用符で囲まれます。</value>
+  </data>
+  <data name="ReadyMadeCopyName" xml:space="preserve">
+    <value>名前をコピー</value>
+  </data>
+  <data name="ReadyMadeCopyNameHint" xml:space="preserve">
+    <value>ファイルまたはフォルダーの名前を、パスを付けずにコピーします。</value>
+  </data>
+  <data name="ReadyMadeCopyText" xml:space="preserve">
+    <value>ファイルのテキストをコピー</value>
+  </data>
+  <data name="ReadyMadeCopyTextHint" xml:space="preserve">
+    <value>テキスト ファイルの内容を、ファイルを開かずにすべてコピーします。</value>
+  </data>
+  <data name="ReadyMadeCopyListing" xml:space="preserve">
+    <value>ファイルの一覧をコピー</value>
+  </data>
+  <data name="ReadyMadeCopyListingHint" xml:space="preserve">
+    <value>このフォルダーにあるすべてのファイルとフォルダーの名前を、1 行に 1 つずつコピーします。</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepad" xml:space="preserve">
+    <value>メモ帳で開く</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadHint" xml:space="preserve">
+    <value>種類に関係なく、どのファイルもテキストとして開きます。</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministrator" xml:space="preserve">
+    <value>メモ帳で開く（管理者）</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministratorHint" xml:space="preserve">
+    <value>hosts ファイルなど、管理者だけが保存できるテキスト ファイル用です。</value>
+  </data>
+  <data name="ReadyMadeCopyTo" xml:space="preserve">
+    <value>コピー先</value>
+  </data>
+  <data name="ReadyMadeCopyToHint" xml:space="preserve">
+    <value>選択したフォルダーにファイルやフォルダーをコピーする、Windows のサブメニューです。表示名は Windows によるものです。</value>
+  </data>
+  <data name="ReadyMadeMoveTo" xml:space="preserve">
+    <value>移動先</value>
+  </data>
+  <data name="ReadyMadeMoveToHint" xml:space="preserve">
+    <value>選択したフォルダーにファイルやフォルダーを移動する、Windows のサブメニューです。表示名は Windows によるものです。</value>
+  </data>
+  <data name="ReadyMadeNewWindow" xml:space="preserve">
+    <value>新しいウィンドウで開く</value>
+  </data>
+  <data name="ReadyMadeNewWindowHint" xml:space="preserve">
+    <value>フォルダーをタブではなく、別のウィンドウで開きます。</value>
+  </data>
+  <data name="ReadyMadeFileHash" xml:space="preserve">
+    <value>ファイルのハッシュ</value>
+  </data>
+  <data name="ReadyMadeFileHashHint" xml:space="preserve">
+    <value>ファイルのチェックサムを SHA-256、SHA-1、MD5、SHA-512 で計算するサブメニューです。作成元が公開している値と比べることができます。</value>
+  </data>
+  <data name="ReadyMadeFileHashSha256" xml:space="preserve">
+    <value>SHA-256</value>
+  </data>
+  <data name="ReadyMadeFileHashSha1" xml:space="preserve">
+    <value>SHA-1</value>
+  </data>
+  <data name="ReadyMadeFileHashMd5" xml:space="preserve">
+    <value>MD5</value>
+  </data>
+  <data name="ReadyMadeFileHashSha512" xml:space="preserve">
+    <value>SHA-512</value>
+  </data>
+  <data name="ReadyMadeAttributes" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="ReadyMadeAttributesHint" xml:space="preserve">
+    <value>ファイルやフォルダーを隠したり再び表示したり、ファイルを変更から保護したりその保護を解除したりするサブメニューです。</value>
+  </data>
+  <data name="ReadyMadeAttributesHide" xml:space="preserve">
+    <value>隠しファイルにする</value>
+  </data>
+  <data name="ReadyMadeAttributesShow" xml:space="preserve">
+    <value>隠しファイルを解除</value>
+  </data>
+  <data name="ReadyMadeAttributesProtect" xml:space="preserve">
+    <value>読み取り専用にする</value>
+  </data>
+  <data name="ReadyMadeAttributesUnprotect" xml:space="preserve">
+    <value>書き込み可能にする</value>
+  </data>
+  <data name="ReadyMadeRunWithArguments" xml:space="preserve">
+    <value>引数を指定して実行</value>
+  </data>
+  <data name="ReadyMadeRunWithArgumentsHint" xml:space="preserve">
+    <value>最初に引数の入力を求め、その引数でプログラムを起動します。</value>
+  </data>
+  <data name="ReadyMadeFirewall" xml:space="preserve">
+    <value>インターネット アクセス</value>
+  </data>
+  <data name="ReadyMadeFirewallHint" xml:space="preserve">
+    <value>Windows のファイアウォールでプログラムをブロックしたり、そのブロックを解除したりするサブメニューです。ほかの場所で作成した規則はそのまま残ります。</value>
+  </data>
+  <data name="ReadyMadeFirewallBlock" xml:space="preserve">
+    <value>ブロック</value>
+  </data>
+  <data name="ReadyMadeFirewallAllow" xml:space="preserve">
+    <value>ブロックを解除</value>
+  </data>
+  <data name="ReadyMadeLibrary" xml:space="preserve">
+    <value>ライブラリの登録</value>
+  </data>
+  <data name="ReadyMadeLibraryHint" xml:space="preserve">
+    <value>古いプログラムが登録を必要とする .dll ファイルや .ocx ファイル用のサブメニューです。</value>
+  </data>
+  <data name="ReadyMadeLibraryRegister" xml:space="preserve">
+    <value>登録</value>
+  </data>
+  <data name="ReadyMadeLibraryUnregister" xml:space="preserve">
+    <value>登録解除</value>
+  </data>
+  <data name="ReadyMadeHiddenFiles" xml:space="preserve">
+    <value>隠しファイルを表示</value>
+  </data>
+  <data name="ReadyMadeHiddenFilesHint" xml:space="preserve">
+    <value>エクスプローラーで隠しファイルや隠しフォルダーの表示と非表示を切り替える、Windows のスイッチです。表示名は Windows によるものです。</value>
+  </data>
+  <data name="ReadyMadeFileExtensions" xml:space="preserve">
+    <value>ファイル名拡張子を表示</value>
+  </data>
+  <data name="ReadyMadeFileExtensionsHint" xml:space="preserve">
+    <value>エクスプローラーで .txt などの拡張子の表示と非表示を切り替える、Windows のスイッチです。表示名は Windows によるものです。</value>
+  </data>
+  <data name="ReadyMadeEmptyBin" xml:space="preserve">
+    <value>ごみ箱を空にする</value>
+  </data>
+  <data name="ReadyMadeEmptyBinHint" xml:space="preserve">
+    <value>Windows のコマンドです。確認をオフにしていなければ、削除する前に確認されます。表示名は Windows によるものです。</value>
+  </data>
+  <data name="ReadyMadeRefreshIcons" xml:space="preserve">
+    <value>アイコンを更新</value>
+  </data>
+  <data name="ReadyMadeRefreshIconsHint" xml:space="preserve">
+    <value>ファイルのアイコンが空白になったり古いままになったりしたときに、Windows に描画し直させます。</value>
+  </data>
+  <data name="ReadyMadeRestartExplorer" xml:space="preserve">
+    <value>エクスプローラーを再起動</value>
+  </data>
+  <data name="ReadyMadeRestartExplorerHint" xml:space="preserve">
+    <value>エクスプローラーとそのすべてのウィンドウを閉じて、再び起動します。タスク バーが一瞬消えます。</value>
+  </data>
+  <data name="ReadyMadeScreenshot" xml:space="preserve">
+    <value>スクリーンショットを撮る</value>
+  </data>
+  <data name="ReadyMadeScreenshotHint" xml:space="preserve">
+    <value>Windows キー + Shift + S と同じように、画面の一部を選択できます。</value>
+  </data>
+  <data name="ReadyMadeWindowsTools" xml:space="preserve">
+    <value>Windows ツール</value>
+  </data>
+  <data name="ReadyMadeWindowsToolsHint" xml:space="preserve">
+    <value>タスク マネージャー、設定、コントロール パネル、デバイス マネージャー、レジストリ エディターなどのツールを集めたサブメニューです。</value>
+  </data>
+  <data name="ReadyMadeTaskManager" xml:space="preserve">
+    <value>タスク マネージャー</value>
+  </data>
+  <data name="ReadyMadeWindowsSettings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="ReadyMadeInstalledApps" xml:space="preserve">
+    <value>インストールされているアプリ</value>
+  </data>
+  <data name="ReadyMadeControlPanel" xml:space="preserve">
+    <value>コントロール パネル</value>
+  </data>
+  <data name="ReadyMadeDeviceManager" xml:space="preserve">
+    <value>デバイス マネージャー</value>
+  </data>
+  <data name="ReadyMadeDiskManagement" xml:space="preserve">
+    <value>ディスクの管理</value>
+  </data>
+  <data name="ReadyMadeNetworkConnections" xml:space="preserve">
+    <value>ネットワーク接続</value>
+  </data>
+  <data name="ReadyMadeHostsFile" xml:space="preserve">
+    <value>hosts ファイルを編集</value>
+  </data>
+  <data name="ReadyMadeFlushDns" xml:space="preserve">
+    <value>DNS キャッシュを消去</value>
+  </data>
+  <data name="ReadyMadeServices" xml:space="preserve">
+    <value>サービス</value>
+  </data>
+  <data name="ReadyMadeEventViewer" xml:space="preserve">
+    <value>イベント ビューアー</value>
+  </data>
+  <data name="ReadyMadeSystemInformation" xml:space="preserve">
+    <value>システム情報</value>
+  </data>
+  <data name="ReadyMadeRegistryEditor" xml:space="preserve">
+    <value>レジストリ エディター</value>
+  </data>
+  <data name="ReadyMadeEnvironmentVariables" xml:space="preserve">
+    <value>環境変数</value>
+  </data>
+  <data name="ReadyMadePower" xml:space="preserve">
+    <value>電源</value>
+  </data>
+  <data name="ReadyMadePowerHint" xml:space="preserve">
+    <value>コンピューターのロック、サインアウト、スリープ、再起動、シャットダウンを行うサブメニューです。保存していない作業があるプログラムから確認されることがあります。</value>
+  </data>
+  <data name="ReadyMadePowerLock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="ReadyMadePowerSignOut" xml:space="preserve">
+    <value>サインアウト</value>
+  </data>
+  <data name="ReadyMadePowerSleep" xml:space="preserve">
+    <value>スリープ</value>
+  </data>
+  <data name="ReadyMadePowerHibernate" xml:space="preserve">
+    <value>休止状態</value>
+  </data>
+  <data name="ReadyMadePowerRestart" xml:space="preserve">
+    <value>再起動</value>
+  </data>
+  <data name="ReadyMadePowerRecovery" xml:space="preserve">
+    <value>再起動して回復オプションを開く</value>
+  </data>
+  <data name="ReadyMadePowerShutDown" xml:space="preserve">
+    <value>シャットダウン</value>
+  </data>
+  <data name="ReadyMadePowerPlan" xml:space="preserve">
+    <value>電源プラン</value>
+  </data>
+  <data name="ReadyMadePowerPlanHint" xml:space="preserve">
+    <value>Windows の電源プランを切り替えるサブメニューです。選択したプランがないコンピューターでは、何も変わりません。</value>
+  </data>
+  <data name="ReadyMadePowerPlanSaver" xml:space="preserve">
+    <value>省電力</value>
+  </data>
+  <data name="ReadyMadePowerPlanBalanced" xml:space="preserve">
+    <value>バランス</value>
+  </data>
+  <data name="ReadyMadePowerPlanPerformance" xml:space="preserve">
+    <value>高パフォーマンス</value>
+  </data>
+  <data name="ReadyMadeCommandsHint" xml:space="preserve">
+    <value>1 回押すだけで、現在のユーザー専用のコマンドとして追加されます。ほかのコマンドと同じように、後で編集または削除できます。</value>
+  </data>
+  <data name="AddReadyMadeCommandHint" xml:space="preserve">
+    <value>1 回押すだけでサブメニューに追加されます。ほかの項目と同じように、後で編集または削除できます。</value>
+  </data>
+  <data name="MadeByYou" xml:space="preserve">
+    <value>自分で作成</value>
+  </data>
+  <data name="BothMenus" xml:space="preserve">
+    <value>両方のメニュー</value>
+  </data>
+  <data name="BothMenusHint" xml:space="preserve">
+    <value>モダン メニューとクラシック メニューの両方向けに作成</value>
+  </data>
+  <data name="ModernMenuReplacedForOwn" xml:space="preserve">
+    <value>代わりにクラシック メニューが開くため、これらは表示されません</value>
+  </data>
+  <data name="MarkTurnedOff" xml:space="preserve">
+    <value>このアプリでオフにしました。</value>
+  </data>
+  <data name="ProblemNotInModernMenu" xml:space="preserve">
+    <value>Windows では表示されません。このアプリがモダン メニューに登録されていません。「設定」で登録してください。</value>
+  </data>
+  <data name="ProblemMenuMissing" xml:space="preserve">
+    <value>メニューを 1 つ以上選択してください。</value>
+  </data>
+  <data name="ProblemPlaceNotInModernMenu" xml:space="preserve">
+    <value>これらの場所では、モダン メニューにアプリのコマンドは表示されません。ファイル、フォルダー、フォルダーの背景、デスクトップ、ドライブのいずれかも選択してください。</value>
+  </data>
+  <data name="ProblemItemOfModernMenu" xml:space="preserve">
+    <value>%I はモダン メニューでは使えません。パスには "%V" を使用してください。</value>
+  </data>
+  <data name="ProblemExtensionMissing" xml:space="preserve">
+    <value>.jpg のような拡張子を 1 つ以上入力してください。</value>
+  </data>
+  <data name="ProblemExtensionInvalid" xml:space="preserve">
+    <value>拡張子は先頭にドットを 1 つ付けます。スペースや * や ? などの記号は使えません。</value>
+  </data>
+  <data name="ProblemPatternInvalid" xml:space="preserve">
+    <value>正規表現として正しくありません。</value>
+  </data>
+  <data name="OnlyInClassicMenu" xml:space="preserve">
+    <value>クラシック メニューのみ</value>
+  </data>
+  <data name="MenuPackageNotIncluded" xml:space="preserve">
+    <value>このアプリには、モダン メニュー用の部分が含まれていません。</value>
+  </data>
+  <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
+    <value>署名のないアプリのコマンドを Windows が受け入れるのは、開発者モードがオンのときだけです。現在はオフになっています。</value>
+  </data>
+  <data name="MenuPackageRegistered" xml:space="preserve">
+    <value>自分のコマンドは、モダン メニューに表示されます。1 つだけの場合はそのまま表示され、複数ある場合は 1 つのサブメニューにまとめられます。</value>
+  </data>
+  <data name="MenuPackageNotRegistered" xml:space="preserve">
+    <value>自分のコマンドは、まだモダン メニューに表示されません。登録する前に、確認のメッセージが表示されます。</value>
+  </data>
+  <data name="RegisterPackageTitle" xml:space="preserve">
+    <value>自分のコマンドをモダン メニューに登録しますか？</value>
+  </data>
+  <data name="RegisterPackageHint" xml:space="preserve">
+    <value>モダン メニューに表示されるのは、Windows にパッケージが登録されているアプリのコマンドだけです。このアプリは「WinContextMenuEditor (modern menu)」という小さなパッケージを、現在のユーザーに対してのみ、管理者権限なしで登録します。パッケージには、Windows が専用のプロセスで実行するライブラリが含まれています。アプリを移動または削除しても、パッケージは残ります。登録は「設定」で解除できます。</value>
+  </data>
+  <data name="RegisterPackageMainMenu" xml:space="preserve">
+    <value>Windows に「アプリ拡張機能」サブメニューがある場合、自分のコマンドはそこではなくメイン メニューに入ります。</value>
+    <comment>Follows after RegisterPackageHint.</comment>
+  </data>
+  <data name="RegisterPackageExtensions" xml:space="preserve">
+    <value>Windows に「アプリ拡張機能」サブメニューがある場合、自分のコマンドはそこに入ります。メイン メニューに移すには、Windows の設定を使う必要があります。</value>
+    <comment>Follows after RegisterPackageHint, in the place of RegisterPackageMainMenu.</comment>
+  </data>
+  <data name="RegisterPackage" xml:space="preserve">
+    <value>登録する</value>
+  </data>
+  <data name="RemovePackageTitle" xml:space="preserve">
+    <value>自分のコマンドのモダン メニューへの登録を解除しますか？</value>
+  </data>
+  <data name="RemovePackageHint" xml:space="preserve">
+    <value>「WinContextMenuEditor (modern menu)」パッケージの登録が Windows から削除されます。自分のコマンドは、このアプリとクラシック メニューに残ります。モダン メニュー用のコマンドは、もう一度登録するとすぐに元どおり表示されます。</value>
+  </data>
+  <data name="RemovePackage" xml:space="preserve">
+    <value>登録を解除</value>
+  </data>
+  <data name="PackageRemoved" xml:space="preserve">
+    <value>自分のコマンドのモダン メニューへの登録を解除しました</value>
+  </data>
+  <data name="PackageFailed" xml:space="preserve">
+    <value>Windows で処理を完了できませんでした</value>
+  </data>
+  <data name="PackageNotDone" xml:space="preserve">
+    <value>まだ完了していません</value>
+  </data>
+  <data name="PackageNotDoneHint" xml:space="preserve">
+    <value>Windows は、このアプリのパッケージをまだ処理しています。数分かかることがあります。</value>
+  </data>
+  <data name="PackageNotRenewed" xml:space="preserve">
+    <value>アプリのモダン メニュー用の部分を更新できませんでした</value>
+  </data>
+  <data name="PackageNotRenewedHint" xml:space="preserve">
+    <value>自分のコマンドは、モダン メニューで以前と同じように使えます。アプリは起動するたびに更新を再試行します。</value>
+    <comment>Follows after PackageNotRenewed.</comment>
+  </data>
+  <data name="PackageNotRenewedLostHint" xml:space="preserve">
+    <value>自分のコマンドは現在、モダン メニューに表示されません。アプリは起動するたびに更新を再試行します。自分で登録することもできます：設定 › モダン メニューの自分のコマンド。</value>
+    <comment>Follows after PackageNotRenewed when the commands are not in the menu any more. It names SettingsTitle and PackageTitle.</comment>
+  </data>
+  <data name="PackageLetIn" xml:space="preserve">
+    <value>自分のコマンドを登録しました</value>
+    <comment>Of the modern menu. A text follows that says why they are not to be seen there yet.</comment>
+  </data>
+  <data name="OwnInModernMenu" xml:space="preserve">
+    <value>自分のコマンドはモダン メニューにあります</value>
+  </data>
+  <data name="OwnUnderExtensions" xml:space="preserve">
+    <value>自分のコマンドは「アプリ拡張機能」にあります</value>
+    <comment>The submenu is one of Windows.</comment>
+  </data>
+  <data name="OpenDeveloperSettings" xml:space="preserve">
+    <value>開発者向け設定</value>
+  </data>
+  <data name="ModernMenuItselfHint" xml:space="preserve">
+    <value>右クリックしたものに使える自分のコマンドが複数あると、この順序で 1 つのサブメニューにまとめられます。モダン メニューではサブメニューの中にサブメニューを開けないため、サブメニューの項目は 1 つずつ並びます。</value>
+  </data>
+  <data name="SubmenuInModernMenuHint" xml:space="preserve">
+    <value>モダン メニューでは、区切り線と Windows のコマンドは表示されず、内側のサブメニューの項目は 1 つずつ並びます。</value>
+  </data>
+  <data name="ModernMenuButton.Label" xml:space="preserve">
+    <value>モダン メニューでの順序</value>
+  </data>
+  <data name="IconOnDarkLabel.Text" xml:space="preserve">
+    <value>ダーク テーマ用のアイコン</value>
+  </data>
+  <data name="IconOnDarkBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ダーク テーマ用のアイコン</value>
+  </data>
+  <data name="IconOnDarkBox.PlaceholderText" xml:space="preserve">
+    <value>同じアイコン。別のアイコンを使えるのはモダン メニューだけです。</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.Content" xml:space="preserve">
+    <value>選択…</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>ダーク テーマ用のアイコンを選択</value>
+  </data>
+  <data name="MenusLabel.Text" xml:space="preserve">
+    <value>メニュー</value>
+  </data>
+  <data name="ModernBox.Content" xml:space="preserve">
+    <value>モダン メニュー</value>
+  </data>
+  <data name="ClassicBox.Content" xml:space="preserve">
+    <value>クラシック メニュー</value>
+  </data>
+  <data name="FilesBox.Header" xml:space="preserve">
+    <value>対象のファイル</value>
+  </data>
+  <data name="FilesAll.Content" xml:space="preserve">
+    <value>すべてのファイル</value>
+  </data>
+  <data name="FilesByExtension.Content" xml:space="preserve">
+    <value>次の拡張子のファイル</value>
+  </data>
+  <data name="FilesByName.Content" xml:space="preserve">
+    <value>名前が正規表現に一致するファイル</value>
+  </data>
+  <data name="ExtensionsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>拡張子</value>
+  </data>
+  <data name="ExtensionsBox.PlaceholderText" xml:space="preserve">
+    <value>.jpg, .png</value>
+  </data>
+  <data name="PatternBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>正規表現</value>
+  </data>
+  <data name="PatternBox.PlaceholderText" xml:space="preserve">
+    <value>^IMG_\d+</value>
+  </data>
+  <data name="PatternHint.Text" xml:space="preserve">
+    <value>拡張子を含む名前の中で検索する正規表現です。大文字と小文字は区別されません。</value>
+  </data>
+  <data name="PatternOnlyInModernHint.Text" xml:space="preserve">
+    <value>クラシック メニューでは正規表現を使えないため、コマンドはすべてのファイルに表示されます。</value>
+  </data>
+  <data name="SelectionTogether.Content" xml:space="preserve">
+    <value>個数に関係なく表示し、すべてをまとめて 1 回だけ起動する（モダン メニュー）</value>
+  </data>
+  <data name="TogetherHint.Text" xml:space="preserve">
+    <value>Windows では、プログラムの起動に使う文字列の長さが制限されています。すべてのパスが収まらない場合は、残りのパスのためにもう一度起動します。.bat ファイル、.cmd ファイル、コマンド プロンプトでは約 7,500 文字、ほかのプログラムでは 32,000 文字が上限です。</value>
+  </data>
+  <data name="ManyFilesHint.Text" xml:space="preserve">
+    <value>100 個を超えるファイルやフォルダーを選択すると、クラシック メニューではそのうちの 1 つに対してだけ起動します。これは Windows の制限です。モダン メニューでは、すべてに対して起動します。</value>
+  </data>
+  <data name="WorkingFolderText.Header" xml:space="preserve">
+    <value>作業フォルダー（モダン メニュー）</value>
+  </data>
+  <data name="WorkingFolderText.PlaceholderText" xml:space="preserve">
+    <value>開いているフォルダー</value>
+  </data>
+  <data name="WindowBox.Header" xml:space="preserve">
+    <value>ウィンドウ</value>
+  </data>
+  <data name="WindowUsual.Content" xml:space="preserve">
+    <value>プログラムの既定の状態</value>
+    <comment>Of the window of a program, as are the three after it.</comment>
+  </data>
+  <data name="WindowMinimized.Content" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="WindowMaximized.Content" xml:space="preserve">
+    <value>最大化</value>
+  </data>
+  <data name="WindowHidden.Content" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.Header" xml:space="preserve">
+    <value>複数の場合の引数（モダン メニュー）</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.PlaceholderText" xml:space="preserve">
+    <value>1 個の場合と同じ</value>
+  </data>
+  <data name="SeparatorBox.Header" xml:space="preserve">
+    <value>パスの間に入れる文字（モダン メニュー）</value>
+    <comment>What is put between the paths of several files.</comment>
+  </data>
+  <data name="SeparatorBox.PlaceholderText" xml:space="preserve">
+    <value>各パスを別々の引数として渡す</value>
+  </data>
+  <data name="SeparatorHint.Text" xml:space="preserve">
+    <value>プログラムがすべてのパスを 1 つの引数で受け取る場合は、; や , などを入力します。%BaseName% などの名前は、最初のファイルのものになります。</value>
+  </data>
+  <data name="ReadyMadeMenusBox.Header" xml:space="preserve">
+    <value>追加先</value>
+  </data>
+  <data name="ReadyMadeInBoth.Content" xml:space="preserve">
+    <value>両方のメニュー</value>
+  </data>
+  <data name="ReadyMadeInModern.Content" xml:space="preserve">
+    <value>モダン メニュー</value>
+  </data>
+  <data name="ReadyMadeInClassic.Content" xml:space="preserve">
+    <value>クラシック メニュー</value>
+  </data>
+  <data name="PackageTitle.Text" xml:space="preserve">
+    <value>モダン メニューの自分のコマンド</value>
+  </data>
+  <data name="ClassicMenuOpensInstead" xml:space="preserve">
+    <value>このコンピューターでは、モダン メニューの代わりにクラシック メニューが開きます。モダン メニューのみのコマンドは、そこには表示されません。</value>
+  </data>
+  <data name="PlacesOnlyInClassicHint.Text" xml:space="preserve">
+    <value>PC、ごみ箱、ライブラリで自分のコマンドを表示できるのは、クラシック メニューだけです。</value>
+  </data>
+  <data name="KeyIsLocked" xml:space="preserve">
+    <value>キーのロック</value>
+  </data>
+  <data name="KeyIsLockedHint" xml:space="preserve">
+    <value>Windows も含めて、誰もこのキーの値を変更できなくなります。</value>
+  </data>
+  <data name="KeyIsUnlocked" xml:space="preserve">
+    <value>キーのロック解除</value>
+  </data>
+  <data name="KeyIsUnlockedHint" xml:space="preserve">
+    <value>Windows がこのキーの値を再び変更できるようになります。</value>
+  </data>
+  <data name="FileIsRenamed" xml:space="preserve">
+    <value>ファイル名の変更</value>
+  </data>
+  <data name="FileIsAdded" xml:space="preserve">
+    <value>ファイルの追加</value>
+  </data>
+  <data name="FileIsRemoved" xml:space="preserve">
+    <value>ファイルの削除</value>
+  </data>
+  <data name="FileIsChanged" xml:space="preserve">
+    <value>ファイルの変更</value>
+  </data>
+  <data name="FileIsHidden" xml:space="preserve">
+    <value>隠しファイルに設定</value>
+  </data>
+  <data name="FileIsShown" xml:space="preserve">
+    <value>隠しファイルの設定を解除</value>
+  </data>
+  <data name="GroupIsAdded" xml:space="preserve">
+    <value>グループの追加</value>
+  </data>
+  <data name="GroupIsRemoved" xml:space="preserve">
+    <value>空のグループの削除</value>
+  </data>
+  <data name="FileSizeFormat" xml:space="preserve">
+    <value>{0:N0} バイト</value>
+  </data>
+  <data name="FileTypes" xml:space="preserve">
+    <value>ファイルの種類</value>
+  </data>
+  <data name="FileTypesHint" xml:space="preserve">
+    <value>特定の種類のファイルで、すべてのファイルに共通の項目のほかにメニューに表示されるもの</value>
+  </data>
+  <data name="FileTypesHintOfFolders" xml:space="preserve">
+    <value>このようなフォルダーで、すべてのフォルダーに共通の項目のほかにクラシック メニューに表示されるもの</value>
+  </data>
+  <data name="FileTypesGroupHint" xml:space="preserve">
+    <value>特定の種類のファイルのクラシック メニュー</value>
+  </data>
+  <data name="TypeText" xml:space="preserve">
+    <value>テキスト ファイル</value>
+  </data>
+  <data name="TypeDocument" xml:space="preserve">
+    <value>ドキュメント</value>
+  </data>
+  <data name="TypeImage" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="TypeVideo" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="TypeAudio" xml:space="preserve">
+    <value>オーディオ ファイル</value>
+  </data>
+  <data name="TypeCompressed" xml:space="preserve">
+    <value>圧縮ファイル</value>
+  </data>
+  <data name="TypeSystem" xml:space="preserve">
+    <value>システム ファイル</value>
+  </data>
+  <data name="TypeFolderDocument" xml:space="preserve">
+    <value>ドキュメントのフォルダー</value>
+  </data>
+  <data name="TypeFolderImage" xml:space="preserve">
+    <value>画像のフォルダー</value>
+  </data>
+  <data name="TypeFolderVideo" xml:space="preserve">
+    <value>ビデオのフォルダー</value>
+  </data>
+  <data name="TypeFolderAudio" xml:space="preserve">
+    <value>音楽のフォルダー</value>
+  </data>
+  <data name="TypeShortcut" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="TypeAppShortcut" xml:space="preserve">
+    <value>Microsoft Store のアプリ</value>
+  </data>
+  <data name="TypeDesktopAppShortcut" xml:space="preserve">
+    <value>Microsoft Store のデスクトップ アプリ</value>
+  </data>
+  <data name="TypeProgram" xml:space="preserve">
+    <value>プログラム</value>
+  </data>
+  <data name="TypeUnknown" xml:space="preserve">
+    <value>開くプログラムがないファイル</value>
+  </data>
+  <data name="KeyOfProgramHint" xml:space="preserve">
+    <value>これらを開くプログラムの場合のみ</value>
+    <comment>Beside the name of that program, such as Notepad, or of what it calls these files, such as Windows Batch File.</comment>
+  </data>
+  <data name="KeyWithoutProgramHint" xml:space="preserve">
+    <value>これらのファイルを開くプログラムが選択されていない間</value>
+  </data>
+  <data name="KeyOfTypeHint" xml:space="preserve">
+    <value>どのプログラムで開く場合も</value>
+  </data>
+  <data name="KeyOfKindHint" xml:space="preserve">
+    <value>この種類のすべてのファイル</value>
+  </data>
+  <data name="LockOpensFiles" xml:space="preserve">
+    <value>これはダブルクリックの動作です。これがないと、この種類のファイルはどれも開けなくなるため、オンのままになります。</value>
+  </data>
+  <data name="LockOpensGone" xml:space="preserve">
+    <value>これはダブルクリックの動作で、このアプリでは変更しません。ほかのプログラムで開くようにするには、Windows でそのファイルの既定のアプリを変更してください。</value>
+  </data>
+  <data name="LockRunsPrograms" xml:space="preserve">
+    <value>これはすべてのユーザー向けの項目で、実行されるファイルに関するものです。これを変更できる人は、どのユーザーとしても何でも実行できてしまうため、ここでは表示のみとなります。</value>
+  </data>
+  <data name="OnlyForYouRunsPrograms" xml:space="preserve">
+    <value>これはすべてのユーザー向けの項目で、実行されるファイルに関するものです。すべてのユーザーに対して変更できる人は、どのユーザーとしても何でも実行できてしまうため、ここでできるのは、現在のユーザーに対してオフにすることだけです。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="LockOfAllUsers" xml:space="preserve">
+    <value>これはすべてのユーザー向けの項目です。このアプリがすべてのユーザー向けに書き込むことのない場所にあるため、ここでは表示のみとなります。</value>
+  </data>
+  <data name="BlockInsteadFormat" xml:space="preserve">
+    <value>「{0}」を使えば、自分のメニューに表示されないようにできます。</value>
+    <comment>{0} is the text of the button BlockForUser.</comment>
+  </data>
+  <data name="OnlyForYouOfAllUsers" xml:space="preserve">
+    <value>これはすべてのユーザー向けの項目です。このアプリがすべてのユーザー向けに書き込むことのない場所にあるため、ここでできるのは、現在のユーザーに対してオフにすることだけです。</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="SearchTypes" xml:space="preserve">
+    <value>特定の種類のファイル専用の項目も検索</value>
+  </data>
+  <data name="ShowTypes" xml:space="preserve">
+    <value>特定の種類のファイル専用の項目も表示</value>
+  </data>
+  <data name="LeaveOutTypes" xml:space="preserve">
+    <value>特定の種類のファイル専用の項目を除外</value>
+  </data>
+  <data name="NoLeftovers" xml:space="preserve">
+    <value>残った項目はありません</value>
+  </data>
+  <data name="NoLeftoversHint" xml:space="preserve">
+    <value>プログラムやライブラリが確実になくなっている項目は見つかりませんでした。特定の種類のファイル専用の項目は調べていません。</value>
+  </data>
+  <data name="NoLeftoversWithTypesHint" xml:space="preserve">
+    <value>特定の種類のファイル専用の項目も含めて、プログラムやライブラリが確実になくなっている項目は見つかりませんでした。</value>
+  </data>
+  <data name="UnknownFolder" xml:space="preserve">
+    <value>不明なフォルダー</value>
+  </data>
+  <data name="GoneFileFormat" xml:space="preserve">
+    <value>{0} がなくなっています</value>
+  </data>
+  <data name="GoneClass" xml:space="preserve">
+    <value>クラスの登録がなくなっています</value>
+  </data>
+  <data name="GoneCommand" xml:space="preserve">
+    <value>表示名だけが残っていて、コマンドがありません</value>
+  </data>
+  <data name="ReadingTypes" xml:space="preserve">
+    <value>ファイルの種類を読み取っています…</value>
+  </data>
+  <data name="OneExtension" xml:space="preserve">
+    <value>特定の拡張子のファイル</value>
+  </data>
+  <data name="FilesWithExtensionFormat" xml:space="preserve">
+    <value>{0} ファイル</value>
+  </data>
+  <data name="TypeBox.Header" xml:space="preserve">
+    <value>メニューを表示する種類</value>
+  </data>
+  <data name="ExtensionBox.Header" xml:space="preserve">
+    <value>拡張子</value>
+  </data>
+  <data name="ExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.txt</value>
+  </data>
+  <data name="NothingOfTypeHint" xml:space="preserve">
+    <value>このようなファイルやフォルダーには、すべてに共通の項目だけが表示されます。ここで作成したコマンドは、このファイルやフォルダーだけに表示されます。</value>
+  </data>
+  <data name="Dragging" xml:space="preserve">
+    <value>右ドラッグ</value>
+    <comment>What is done with the mouse; also the name of the menu that opens after it.</comment>
+  </data>
+  <data name="DraggingHint" xml:space="preserve">
+    <value>マウスの右ボタンでドラッグしてドロップすると開くメニューに、アプリが追加した項目</value>
+  </data>
+  <data name="DraggingGroupHint" xml:space="preserve">
+    <value>マウスの右ボタンでドラッグしたとき</value>
+  </data>
+  <data name="NothingToDragHint" xml:space="preserve">
+    <value>このメニューに項目を追加したアプリはありません。</value>
+  </data>
+  <data name="NewFiles" xml:space="preserve">
+    <value>新規作成</value>
+    <comment>The submenu “New” of Windows.</comment>
+  </data>
+  <data name="NewFilesHint" xml:space="preserve">
+    <value>フォルダーやデスクトップで「新規作成」サブメニューから作成できるもの</value>
+  </data>
+  <data name="AddNewFile" xml:space="preserve">
+    <value>ファイルの種類を追加</value>
+  </data>
+  <data name="KindNewFile" xml:space="preserve">
+    <value>新しいファイル</value>
+  </data>
+  <data name="FieldNewFile" xml:space="preserve">
+    <value>新しいファイルの内容</value>
+  </data>
+  <data name="AboveLine" xml:space="preserve">
+    <value>区切り線の上</value>
+  </data>
+  <data name="BelowLine" xml:space="preserve">
+    <value>区切り線の下</value>
+  </data>
+  <data name="KeepOrder" xml:space="preserve">
+    <value>順序を維持</value>
+  </data>
+  <data name="KeepOrderHint" xml:space="preserve">
+    <value>オフにすると、Windows は起動するたびに拡張子順に並べ替えます。順序を維持している間、新しいプログラムが追加した項目は表示されません。パッケージ化されたアプリの項目は、維持している間も表示されます。</value>
+  </data>
+  <data name="NoOrderYetHint" xml:space="preserve">
+    <value>Windows はこのサブメニューをまだ作成していません。一度開いてから、更新してください。</value>
+  </data>
+  <data name="OrderKept" xml:space="preserve">
+    <value>「新規作成」の順序を維持します</value>
+  </data>
+  <data name="OrderLetGo" xml:space="preserve">
+    <value>「新規作成」は再び Windows が並べ替えます</value>
+  </data>
+  <data name="MoveItemUp" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="MoveItemDown" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="ContentEmpty" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="ContentText" xml:space="preserve">
+    <value>テキスト</value>
+  </data>
+  <data name="ContentCopy" xml:space="preserve">
+    <value>ファイルのコピー</value>
+  </data>
+  <data name="ContentOfApp" xml:space="preserve">
+    <value>アプリが作成する内容</value>
+  </data>
+  <data name="ContentFolder" xml:space="preserve">
+    <value>フォルダーです</value>
+  </data>
+  <data name="ExtensionTaken" xml:space="preserve">
+    <value>この拡張子の項目は既にあります。</value>
+  </data>
+  <data name="ProblemFileNotFound" xml:space="preserve">
+    <value>そのようなファイルはありません。</value>
+  </data>
+  <data name="ProblemNotInKeptOrder" xml:space="preserve">
+    <value>「新規作成」の順序を維持するようにした後に追加されたため、Windows では表示されません。いったんオフにしてからオンにするか、再び Windows に並べ替えさせてください。</value>
+  </data>
+  <data name="CopyOfFormat" xml:space="preserve">
+    <value>{0} のコピー</value>
+  </data>
+  <data name="ProblemTextMissingFormat" xml:space="preserve">
+    <value>Windows では表示されません。表示名は {0} から取得されるはずですが、見つかりません。</value>
+  </data>
+  <data name="NewFileExtensionBox.Header" xml:space="preserve">
+    <value>拡張子</value>
+  </data>
+  <data name="NewFileExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.md</value>
+  </data>
+  <data name="NewFileNameBox.Header" xml:space="preserve">
+    <value>メニューでの名前</value>
+  </data>
+  <data name="NewFileNameHint.Text" xml:space="preserve">
+    <value>Windows では、現在のユーザーに対してのみ、このファイルの種類の名前としても表示されます。</value>
+  </data>
+  <data name="NewFileContentBox.Header" xml:space="preserve">
+    <value>新しいファイルの内容</value>
+  </data>
+  <data name="NewFileTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>新しいファイルのテキスト</value>
+  </data>
+  <data name="NewFileCopyBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>コピーするファイル</value>
+  </data>
+  <data name="BrowseFileButton.Content" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="NewFileIconBox.Header" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="NewFileIconBox.PlaceholderText" xml:space="preserve">
+    <value>ファイルの種類のアイコン</value>
+  </data>
+  <data name="NewFileAboveLineBox.Content" xml:space="preserve">
+    <value>フォルダーやショートカットと並べて区切り線の上に表示する</value>
+  </data>
+  <data name="ProblemNoExtension" xml:space="preserve">
+    <value>.md のような拡張子を入力してください。</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>送る</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="SendToHint" xml:space="preserve">
+    <value>クラシック メニューの「送る」でファイルを送ることができる場所</value>
+  </data>
+  <data name="OpenWith" xml:space="preserve">
+    <value>プログラムから開く</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="OpenWithHint" xml:space="preserve">
+    <value>ファイルの種類に関係なく、Windows がすべてのファイルに表示するプログラム</value>
+  </data>
+  <data name="WinX" xml:space="preserve">
+    <value>Win+X</value>
+  </data>
+  <data name="WinXHint" xml:space="preserve">
+    <value>Win+X または「スタート」ボタンの右クリックで開くメニュー</value>
+  </data>
+  <data name="AddSendTo" xml:space="preserve">
+    <value>場所を追加</value>
+  </data>
+  <data name="AddOpenWith" xml:space="preserve">
+    <value>プログラムを追加</value>
+  </data>
+  <data name="AddWinX" xml:space="preserve">
+    <value>項目を追加</value>
+  </data>
+  <data name="DrivesInSendTo" xml:space="preserve">
+    <value>「送る」にドライブを表示</value>
+  </data>
+  <data name="DrivesInSendToHint" xml:space="preserve">
+    <value>リムーバブル ドライブとネットワーク ドライブ（このコンピューターのすべてのユーザー）</value>
+  </data>
+  <data name="StoreInOpenWith" xml:space="preserve">
+    <value>Microsoft Store で探す項目を表示</value>
+  </data>
+  <data name="StoreInOpenWithHint" xml:space="preserve">
+    <value>「プログラムから開く」の一覧に表示（このコンピューターのすべてのユーザー）</value>
+  </data>
+  <data name="KindShortcut" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="KindFile" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="KindProgram" xml:space="preserve">
+    <value>プログラム</value>
+  </data>
+  <data name="LockTooLarge" xml:space="preserve">
+    <value>このファイルは履歴に保存するには大きすぎるため、アプリでは変更しません。</value>
+  </data>
+  <data name="LockOnlyWithItsAppFormat" xml:space="preserve">
+    <value>これは {0} というアプリが追加したもので、Windows にはオフにするスイッチがありません。取り除くには、アプリをアンインストールするしかありません。</value>
+    <comment>{0} is the name of the app.</comment>
+  </data>
+  <data name="LockKeptByWindows" xml:space="preserve">
+    <value>このサブメニューは Windows 自体が追加するもので、空でも表示されるため、アプリで取り除くことはできません。表示されるアクションは Windows の設定でオフにできます：アプリ › アクション。</value>
+    <comment>Why the submenu “AI actions” has no switch. “Apps › Actions” is the page of Windows with a switch for each app.</comment>
+  </data>
+  <data name="LockUntilItsAppsAreOff" xml:space="preserve">
+    <value>このサブメニューは Windows 自体が追加するもので、アクションのあるアプリがインストールされ、オンになっている間だけ表示されます。これらのアプリは Windows の設定でオフにできます：アプリ › アクション。</value>
+    <comment>The same, on a Windows that shows the submenu only while an app has actions.</comment>
+  </data>
+  <data name="MarkNoOpenWith" xml:space="preserve">
+    <value>候補に表示されません（NoOpenWith）</value>
+  </data>
+  <data name="ProblemNotForWinX" xml:space="preserve">
+    <value>Windows がこのメニューの項目と認識するための印がないため、Windows では表示されません。一度保存すると印が付きます。</value>
+  </data>
+  <data name="OnlyInWindows" xml:space="preserve">
+    <value>これは Windows の設定でのみ変更できます：個人用設定 › コンテキスト メニュー。</value>
+  </data>
+  <data name="PlaceOnlyInWindows" xml:space="preserve">
+    <value>これは Windows の設定でのみ変更できます：個人用設定 › コンテキスト メニュー › アプリ拡張機能。</value>
+    <comment>The place of commands in the modern menu.</comment>
+  </data>
+  <data name="SwitchesStay" xml:space="preserve">
+    <value>Windows の設定でのみ変更できるものは、そのまま残ります：個人用設定 › コンテキスト メニュー。</value>
+    <comment>Follows after a change was undone in part.</comment>
+  </data>
+  <data name="MarkSwitchedOff" xml:space="preserve">
+    <value>ここ、または Windows の設定でオフにされました（Enabled）。</value>
+  </data>
+  <data name="MarkOffByDefault" xml:space="preserve">
+    <value>オンにするまで、Windows では表示されません。</value>
+  </data>
+  <data name="SameSwitchHint.Text" xml:space="preserve">
+    <value>これは Windows の設定にあるスイッチと同じです：個人用設定 › コンテキスト メニュー。</value>
+  </data>
+  <data name="OpenMenuSettings" xml:space="preserve">
+    <value>Windows の設定を開く</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="MenuSettingsLink.Content" xml:space="preserve">
+    <value>Windows の設定を開く</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="ProblemBrokenSwitchFormat" xml:space="preserve">
+    <value>{0} には数値が必要ですが、別のものが入っています。このままでは、これが表示されるはずの場所で、モダン メニューの代わりにクラシック メニューが開きます。</value>
+    <comment>{0} is a key of the registry.</comment>
+  </data>
+  <data name="SwitchItOnce" xml:space="preserve">
+    <value>一度切り替えると、正しい状態に戻ります。</value>
+    <comment>Follows after ProblemBrokenSwitchFormat.</comment>
+  </data>
+  <data name="PutItRightInDetails" xml:space="preserve">
+    <value>詳細にある「修復」で直すことができます。</value>
+    <comment>Follows after ProblemBrokenSwitchFormat, for what has PutRightButton in its details.</comment>
+  </data>
+  <data name="PutRightButton.Content" xml:space="preserve">
+    <value>修復</value>
+  </data>
+  <data name="PutRightFormat" xml:space="preserve">
+    <value>「{0}」を修復</value>
+    <comment>What a screen reader says of PutRightButton. {0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="IsPutRightFormat" xml:space="preserve">
+    <value>修復しました：「{0}」</value>
+    <comment>{0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="YourCommands" xml:space="preserve">
+    <value>自分のコマンド</value>
+  </data>
+  <data name="PlaceProblem.Title" xml:space="preserve">
+    <value>モダン メニューを開けません</value>
+  </data>
+  <data name="OwnIsPutRight" xml:space="preserve">
+    <value>自分のコマンドの場所を修復しました</value>
+  </data>
+  <data name="SwitchShowExtensions" xml:space="preserve">
+    <value>アプリ拡張機能サブメニューを表示する</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowExtensionsHint" xml:space="preserve">
+    <value>メイン メニューにないアプリのコマンドが入っているサブメニューです。オフにすると、これらのコマンドは表示されません。</value>
+  </data>
+  <data name="SwitchShowMore" xml:space="preserve">
+    <value>その他のオプションを確認</value>
+    <comment>The entry of the menu of Windows.</comment>
+  </data>
+  <data name="SwitchShowMoreHint" xml:space="preserve">
+    <value>クラシック メニューを開く項目です。この項目がないときは、Shift キーを押しながら右クリックします。Windows の設定では、このスイッチの名前は「その他のオプションを表示」です。</value>
+  </data>
+  <data name="SwitchDemoteTopBar" xml:space="preserve">
+    <value>主要なアクションをインラインで配置する</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchDemoteTopBarHint" xml:space="preserve">
+    <value>切り取り、コピー、貼り付け、名前の変更、共有、削除を、アイコンの列ではなく、メニュー内の文字の項目として表示します。</value>
+  </data>
+  <data name="SwitchCloudStorageActions" xml:space="preserve">
+    <value>クラウド ストレージ アクションを独自のセクションに保持する</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchCloudStorageActionsHint" xml:space="preserve">
+    <value>OneDrive などのサービスのフォルダーが対象です。オフにすると、ほかのアプリ拡張機能と一緒に表示されます。</value>
+  </data>
+  <data name="SwitchMoveProperties" xml:space="preserve">
+    <value>プロパティをコンテキスト メニューの下部に移動する</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenu" xml:space="preserve">
+    <value>コンテキスト メニューに「メニューのカスタマイズ」を表示する</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenuHint" xml:space="preserve">
+    <value>これらのスイッチがある Windows のページを開く項目です。</value>
+  </data>
+  <data name="InMainMenu" xml:space="preserve">
+    <value>メイン メニュー内</value>
+    <comment>Where the modern menu has a command.</comment>
+  </data>
+  <data name="UnderAppExtensions" xml:space="preserve">
+    <value>「アプリ拡張機能」内</value>
+    <comment>Where the modern menu has a command. The submenu is one of Windows.</comment>
+  </data>
+  <data name="AppExtensions" xml:space="preserve">
+    <value>「アプリ拡張機能」</value>
+    <comment>The submenu of Windows, as the place of a command in a list.</comment>
+  </data>
+  <data name="NotShownNow" xml:space="preserve">
+    <value>現在は非表示</value>
+    <comment>Of a command of the modern menu, in the place of UnderAppExtensions.</comment>
+  </data>
+  <data name="OnlyInClassicMenuNow" xml:space="preserve">
+    <value>現在はクラシック メニューのみ</value>
+    <comment>Of a command for both menus.</comment>
+  </data>
+  <data name="NotShownNowHint" xml:space="preserve">
+    <value>オンですが、「アプリ拡張機能」サブメニューがオフのため、モダン メニューには現在表示されません。</value>
+  </data>
+  <data name="NotShownNowAdvice" xml:space="preserve">
+    <value>メイン メニューに移すか、「アプリ拡張機能サブメニューを表示する」をオンにしてください：設定 › モダン メニューのカスタマイズ。</value>
+    <comment>Follows after NotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="MovesWithItFormat" xml:space="preserve">
+    <value>アプリのほかのコマンドも一緒に移動します：{0}。</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OwnNotShownNowHint" xml:space="preserve">
+    <value>「アプリ拡張機能」サブメニューがオフのため、モダン メニューには現在、自分のコマンドが表示されません。</value>
+  </data>
+  <data name="OwnNotShownNowAdvice" xml:space="preserve">
+    <value>メイン メニューに移すか、「アプリ拡張機能サブメニューを表示する」をオンにしてください：設定 › モダン メニューのカスタマイズ。</value>
+    <comment>Follows after OwnNotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="OwnEasilyMissedHint" xml:space="preserve">
+    <value>「アプリ拡張機能」にある自分のコマンドは見落としやすくなります。メイン メニューなら、クリックが 1 回少なくて済みます。</value>
+  </data>
+  <data name="OwnMoveTogether" xml:space="preserve">
+    <value>自分のコマンドはすべて一緒に移動します。</value>
+  </data>
+  <data name="PlaceTitle.Text" xml:space="preserve">
+    <value>モダン メニューでの場所</value>
+  </data>
+  <data name="PlaceBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>モダン メニューでの場所</value>
+  </data>
+  <data name="FieldLeadsTo" xml:space="preserve">
+    <value>リンク先</value>
+  </data>
+  <data name="FieldArguments" xml:space="preserve">
+    <value>引数</value>
+  </data>
+  <data name="FieldFileOfMenu" xml:space="preserve">
+    <value>メニューのファイル</value>
+  </data>
+  <data name="ShowMenuFile" xml:space="preserve">
+    <value>メニューのファイルを表示</value>
+    <comment>Shows the shortcut or the file that makes the item.</comment>
+  </data>
+  <data name="SendToBroughtBack" xml:space="preserve">
+    <value>「送る」の既定の項目を元に戻しました</value>
+  </data>
+  <data name="WinXBroughtBack" xml:space="preserve">
+    <value>Win+X の既定の項目を元に戻しました</value>
+  </data>
+  <data name="DrivesHidden" xml:space="preserve">
+    <value>「送る」のドライブを非表示にしました</value>
+  </data>
+  <data name="DrivesShown" xml:space="preserve">
+    <value>「送る」のドライブを再び表示するようにしました</value>
+  </data>
+  <data name="StoreHidden" xml:space="preserve">
+    <value>「プログラムから開く」の Microsoft Store の項目を非表示にしました</value>
+  </data>
+  <data name="StoreOffered" xml:space="preserve">
+    <value>「プログラムから開く」の Microsoft Store の項目を再び表示するようにしました</value>
+  </data>
+  <data name="HideDrivesTitle" xml:space="preserve">
+    <value>「送る」のドライブを非表示にしますか？</value>
+  </data>
+  <data name="ShowDrivesTitle" xml:space="preserve">
+    <value>「送る」にドライブを表示しますか？</value>
+  </data>
+  <data name="HideStoreTitle" xml:space="preserve">
+    <value>Microsoft Store で探す項目を非表示にしますか？</value>
+  </data>
+  <data name="OfferStoreTitle" xml:space="preserve">
+    <value>Microsoft Store で探す項目を表示しますか？</value>
+  </data>
+  <data name="NewGroupAtTop" xml:space="preserve">
+    <value>一番上に新しいグループ</value>
+  </data>
+  <data name="ProgramIsThere" xml:space="preserve">
+    <value>このプログラムは既に一覧にあります</value>
+  </data>
+  <data name="DefaultsButton.Label" xml:space="preserve">
+    <value>既定値に戻す</value>
+  </data>
+  <data name="ShortcutNameBox.Header" xml:space="preserve">
+    <value>メニューでの名前</value>
+  </data>
+  <data name="ShortcutFileBox.Header" xml:space="preserve">
+    <value>リンク先</value>
+  </data>
+  <data name="ChooseFileButton.Content" xml:space="preserve">
+    <value>ファイルを選択…</value>
+  </data>
+  <data name="ChooseFolderButton.Content" xml:space="preserve">
+    <value>フォルダーを選択…</value>
+  </data>
+  <data name="ShortcutArgumentsBox.Header" xml:space="preserve">
+    <value>引数</value>
+  </data>
+  <data name="SendToArgumentsHint.Text" xml:space="preserve">
+    <value>ファイルのパスは、Windows がこの後に付け加えます。</value>
+  </data>
+  <data name="ShortcutIconBox.Header" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="ShortcutIconBox.PlaceholderText" xml:space="preserve">
+    <value>ファイルのアイコン</value>
+  </data>
+  <data name="ShortcutAdministratorBox.Content" xml:space="preserve">
+    <value>管理者として実行</value>
+  </data>
+  <data name="ShortcutAdministratorHint.Text" xml:space="preserve">
+    <value>毎回 Windows が許可を求めます。</value>
+  </data>
+  <data name="SendToBatchFileHint.Text" xml:space="preserve">
+    <value>「送る」では、名前を渡すのは Windows 自体です。パスに &amp; が含まれ、スペースが含まれない場合、.bat ファイルや .cmd ファイルには、名前の一部がコマンドとして実行される形で渡されます。管理者として実行する場合は、スペースが含まれていても同じことが起こります。メニューの自分のコマンドでは、そのファイル自体をプログラムに指定すると、どの名前も完全な形で渡されます。</value>
+  </data>
+  <data name="WinXGroupBox.Header" xml:space="preserve">
+    <value>グループ</value>
+  </data>
+  <data name="ProblemFolderUnreadableFormat" xml:space="preserve">
+    <value>メニューの項目があるフォルダーを読み取れませんでした。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="ProgramIsThereHintFormat" xml:space="preserve">
+    <value>{0} として登録されています。オフになっている場合は、オンにしてください。</value>
+  </data>
+  <data name="AsAdministrator" xml:space="preserve">
+    <value>管理者として実行</value>
+  </data>
+  <data name="FactRights" xml:space="preserve">
+    <value>権限</value>
+  </data>
+  <data name="RunsAsAdministrator" xml:space="preserve">
+    <value>管理者として実行されます。毎回 Windows が許可を求めます。</value>
+  </data>
+  <data name="OneThing" xml:space="preserve">
+    <value>1 つのファイル/フォルダー</value>
+  </data>
+  <data name="OneThingHint" xml:space="preserve">
+    <value>1 つのファイル、フォルダー、またはドライブの右クリック メニューにあるすべての項目と、その追加元</value>
+  </data>
+  <data name="DropTitle" xml:space="preserve">
+    <value>ここにファイル、フォルダー、またはドライブをドロップ</value>
+  </data>
+  <data name="DropHint" xml:space="preserve">
+    <value>どのページを開いていても、このウィンドウのどこにでもドロップできます。</value>
+  </data>
+  <data name="DropCaption" xml:space="preserve">
+    <value>メニューを表示</value>
+  </data>
+  <data name="DropText.Text" xml:space="preserve">
+    <value>ドロップすると、右クリック メニューの内容が表示されます</value>
+  </data>
+  <data name="ChooseThingButton.Label" xml:space="preserve">
+    <value>参照</value>
+  </data>
+  <data name="ChooseThingButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>メニューを表示するものを選択</value>
+  </data>
+  <data name="ChooseFileItem.Text" xml:space="preserve">
+    <value>ファイル…</value>
+  </data>
+  <data name="ChooseFolderItem.Text" xml:space="preserve">
+    <value>フォルダーまたはドライブ…</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>ファイルを選択…</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>フォルダーまたはドライブを選択…</value>
+  </data>
+  <data name="FromProgram" xml:space="preserve">
+    <value>このファイルを開くプログラム</value>
+  </data>
+  <data name="OnlyWithShift" xml:space="preserve">
+    <value>Shift キーを押したときのみ</value>
+  </data>
+  <data name="PrintableFiles" xml:space="preserve">
+    <value>印刷できるファイル</value>
+    <comment>Stands among kinds of files, such as TypeImage.</comment>
+  </data>
+  <data name="OnlyIfConditionHolds" xml:space="preserve">
+    <value>条件を満たす場合のみ</value>
+  </data>
+  <data name="ShownByAnother" xml:space="preserve">
+    <value>代わりに同じ名前の別のコマンドが表示されます</value>
+  </data>
+  <data name="OfTarget" xml:space="preserve">
+    <value>ショートカットのリンク先</value>
+  </data>
+  <data name="OfTargetHint" xml:space="preserve">
+    <value>Windows がショートカットのメニューに追加するコマンドです</value>
+  </data>
+  <data name="ThingDecides" xml:space="preserve">
+    <value>この対象に項目を表示するか、どのような名前で表示するかは、拡張機能やアプリが自分のコードで決めるため、一部の項目は表示されないことがあります。「切り取り」「コピー」「削除」など、Windows 自体がすべてのメニューに表示する項目はオフにできないため、ここには表示されません。</value>
+  </data>
+  <data name="ThingGuessed" xml:space="preserve">
+    <value>ディスクまたはサーバーの応答が間に合わなかったため、名前だけで判断しています。もう一度確認するには、更新してください。</value>
+  </data>
+  <data name="ThingIsDesktop" xml:space="preserve">
+    <value>これはフォルダーのメニューです。デスクトップの何もない場所のメニューは別にあります。「デスクトップ」のページを参照してください。</value>
+  </data>
+  <data name="ThingLeadsToFormat" xml:space="preserve">
+    <value>ショートカットのリンク先は {0} です</value>
+  </data>
+  <data name="ThingLeadsToGoneFormat" xml:space="preserve">
+    <value>ショートカットのリンク先 {0} が見つかりませんでした。リンク先のコマンドは、名前だけで判断しています。</value>
+  </data>
+  <data name="NothingAt" xml:space="preserve">
+    <value>そこには何もありません</value>
+  </data>
+  <data name="NothingDropped" xml:space="preserve">
+    <value>これはディスク上に存在しません</value>
+  </data>
+  <data name="NothingDroppedHint" xml:space="preserve">
+    <value>このアプリで表示できるのは、ファイル、フォルダー、ドライブのメニューです。PC、ごみ箱、ライブラリには専用のページがあります。</value>
+  </data>
+  <data name="FirstOfSeveralFormat" xml:space="preserve">
+    <value>これは {0} のメニューです</value>
+  </data>
+  <data name="FirstOfSeveralHint" xml:space="preserve">
+    <value>複数のものがドロップされました。複数選択の場合、Windows は、クリックした 1 つのメニューから、単一の項目だけを対象とするコマンドを除いて表示します。</value>
+  </data>
+  <data name="LookingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>調べています</value>
+  </data>
+  <data name="Copies" xml:space="preserve">
+    <value>控え</value>
+  </data>
+  <data name="CopiesTitle.Text" xml:space="preserve">
+    <value>控え</value>
+  </data>
+  <data name="CopiesHint.Text" xml:space="preserve">
+    <value>メニューの内容をすべて 1 つのファイルに保存し、このコンピューターや別のコンピューターで復元できます</value>
+  </data>
+  <data name="MakeCopyTitle.Text" xml:space="preserve">
+    <value>控えの作成</value>
+  </data>
+  <data name="MakeCopyHint.Text" xml:space="preserve">
+    <value>オンとオフの両方を含むすべてのメニューの項目、自分のコマンド、「新規作成」「送る」「Win+X」「プログラムから開く」の内容、7-Zip などのアプリの項目が保存されます。プログラム自体や、ファイルを開くプログラムの設定は含まれません。</value>
+  </data>
+  <data name="MakeCopyButton.Content" xml:space="preserve">
+    <value>控えを作成…</value>
+  </data>
+  <data name="CompareCopyTitle.Text" xml:space="preserve">
+    <value>控えとの比較</value>
+  </data>
+  <data name="CompareCopyHint.Text" xml:space="preserve">
+    <value>現在と異なる点を確認し、選択したものを復元します</value>
+  </data>
+  <data name="OpenCopyButton.Content" xml:space="preserve">
+    <value>控えを開く…</value>
+  </data>
+  <data name="OpenOtherButton.Content" xml:space="preserve">
+    <value>別の控えを開く…</value>
+  </data>
+  <data name="CloseCopyButton.Content" xml:space="preserve">
+    <value>控えを閉じる</value>
+  </data>
+  <data name="CopyFileKind" xml:space="preserve">
+    <value>メニューの控え</value>
+  </data>
+  <data name="CopyFileNameFormat" xml:space="preserve">
+    <value>メニューの控え {0}</value>
+    <comment>The name of a file. {0} is a date.</comment>
+  </data>
+  <data name="CopyMade" xml:space="preserve">
+    <value>控えを作成しました</value>
+  </data>
+  <data name="CopyMadeHintFormat" xml:space="preserve">
+    <value>{0} 個の項目を {1} に保存しました</value>
+    <comment>{1} is a file. The forms go by {0}.</comment>
+  </data>
+  <data name="CopyLeftOutFormat" xml:space="preserve">
+    <value>次のものは完全に読み取れなかったため、含まれていません：{0}</value>
+  </data>
+  <data name="CopyNotMade" xml:space="preserve">
+    <value>控えは作成されませんでした</value>
+  </data>
+  <data name="CopyNotOpened" xml:space="preserve">
+    <value>控えを開けませんでした</value>
+  </data>
+  <data name="CopyNotRestored" xml:space="preserve">
+    <value>何も復元されませんでした</value>
+  </data>
+  <data name="CopyIsNone" xml:space="preserve">
+    <value>このファイルは、このアプリで作成したメニューの控えではありません。</value>
+  </data>
+  <data name="CopyIsNewer" xml:space="preserve">
+    <value>この控えは、このアプリの新しいバージョンで作成されています。開くには、アプリを更新してください。</value>
+  </data>
+  <data name="CopyIsTooLarge" xml:space="preserve">
+    <value>メニューの控えとしては、ファイルが大きすぎます。</value>
+  </data>
+  <data name="CopyIsDamaged" xml:space="preserve">
+    <value>ファイルが破損しています。一部が欠けているか、正しい内容ではありません。</value>
+  </data>
+  <data name="CopyIsForeign" xml:space="preserve">
+    <value>このファイルには、どのメニューにも属さないレジストリ キーまたはファイルが指定されているため、内容は一切使用されません。</value>
+  </data>
+  <data name="ReadingMenus" xml:space="preserve">
+    <value>すべてのメニューを読み取っています…</value>
+  </data>
+  <data name="ComparingMenus" xml:space="preserve">
+    <value>比較しています…</value>
+  </data>
+  <data name="CopyDetailsFormat" xml:space="preserve">
+    <value>{0} · バージョン {1} で作成 · {2} 個の項目は当時のままです</value>
+    <comment>{0} is the version of Windows, {1} that of the app. The forms go by {2}.</comment>
+  </data>
+  <data name="CommandsDetailsFormat" xml:space="preserve">
+    <value>{0} · バージョン {1} で作成</value>
+    <comment>{0} is the version of Windows, {1} that of the app.</comment>
+  </data>
+  <data name="ForeignCopyBar.Title" xml:space="preserve">
+    <value>この控えは、このコンピューターで自分が作成したものではありません</value>
+  </data>
+  <data name="ForeignCopyBar.Message" xml:space="preserve">
+    <value>ほかの人のコマンドが含まれている可能性があります。選択する前に、それぞれの項目が何を起動するかを確認してください。最初は何も選択されていません。</value>
+  </data>
+  <data name="SinceTurnedOff" xml:space="preserve">
+    <value>その後オフになった項目</value>
+    <comment>The head of a list: these were turned off since the copy was made. So it is with the other texts that begin with Since.</comment>
+  </data>
+  <data name="SinceTurnedOffHint" xml:space="preserve">
+    <value>復元すると、再びオンになります</value>
+  </data>
+  <data name="SinceTurnedOn" xml:space="preserve">
+    <value>その後オンになった項目</value>
+  </data>
+  <data name="SinceTurnedOnHint" xml:space="preserve">
+    <value>復元すると、再びオフになります</value>
+  </data>
+  <data name="SinceChanged" xml:space="preserve">
+    <value>その後変更された項目</value>
+  </data>
+  <data name="SinceChangedHint" xml:space="preserve">
+    <value>復元すると、以前の内容に戻ります</value>
+  </data>
+  <data name="SinceGone" xml:space="preserve">
+    <value>その後なくなった項目</value>
+  </data>
+  <data name="SinceGoneHint" xml:space="preserve">
+    <value>復元すると、メニューに戻ります</value>
+  </data>
+  <data name="SinceNotHere" xml:space="preserve">
+    <value>このコンピューターにないアプリの項目</value>
+  </data>
+  <data name="SinceNotHereHint" xml:space="preserve">
+    <value>復元しても、アプリがなければ機能しません</value>
+  </data>
+  <data name="SinceNoSuchSwitch" xml:space="preserve">
+    <value>このコンピューターでは変更できない項目</value>
+  </data>
+  <data name="SinceNoSuchSwitchHint" xml:space="preserve">
+    <value>このメニューがまだ Windows にないか、Windows の設定でのみ変更できます</value>
+  </data>
+  <data name="SinceNew" xml:space="preserve">
+    <value>その後増えた項目</value>
+  </data>
+  <data name="SinceNewHint" xml:space="preserve">
+    <value>控えにない項目です。オフにするものを選択してください。何も削除されません</value>
+  </data>
+  <data name="PickAllButton.Content" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="PickNoneButton.Content" xml:space="preserve">
+    <value>選択を解除</value>
+  </data>
+  <data name="PickedCountFormat" xml:space="preserve">
+    <value>選択 {0}/{1}</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="ShowOneByOneFormat" xml:space="preserve">
+    <value>「{0}」を 1 つずつ表示</value>
+    <comment>A button of a line that stands for the same item in many places: each of these gets a line of its own. {0} is the item.</comment>
+  </data>
+  <data name="ShowInOneLineFormat" xml:space="preserve">
+    <value>「{0}」を 1 行にまとめて表示</value>
+    <comment>The way back from ShowOneByOneFormat.</comment>
+  </data>
+  <data name="PickBarRoot.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>選択した項目に対する操作</value>
+  </data>
+  <data name="PickAllBox.Content" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="PickTurnOnButton.Label" xml:space="preserve">
+    <value>オンにする</value>
+  </data>
+  <data name="PickTurnOffButton.Label" xml:space="preserve">
+    <value>オフにする</value>
+  </data>
+  <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
+    <value>すべてのユーザーでオフにする</value>
+  </data>
+  <data name="PickDeleteButton.Label" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="PickEndButton.Label" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="RestoreButton.Content" xml:space="preserve">
+    <value>復元…</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>復元</value>
+  </data>
+  <data name="RestoreTitleFormat" xml:space="preserve">
+    <value>選択したもの（{0}）を復元しますか？</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="RestoredFormat" xml:space="preserve">
+    <value>{1} の控えから復元しました：{0}</value>
+    <comment>{0} is how many there are, {1} a computer, or MyCommands, and a time.</comment>
+  </data>
+  <data name="PutIntoSubmenuFormat" xml:space="preserve">
+    <value>{0} の項目をサブメニューにまとめました</value>
+  </data>
+  <data name="TakenOutOfSubmenuFormat" xml:space="preserve">
+    <value>{0} の項目をサブメニューから出しました</value>
+  </data>
+  <data name="SwitchedOnFormat" xml:space="preserve">
+    <value>オンにしました：「{0}」</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="SwitchedOffFormat" xml:space="preserve">
+    <value>オフにしました：「{0}」</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="PutIntoMainMenuFormat" xml:space="preserve">
+    <value>「{0}」をメイン メニューに移しました</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="PutUnderExtensionsFormat" xml:space="preserve">
+    <value>「{0}」を「アプリ拡張機能」に移しました</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="OwnPutIntoMainMenu" xml:space="preserve">
+    <value>自分のコマンドをメイン メニューに移しました</value>
+  </data>
+  <data name="OwnGoIntoMainMenu" xml:space="preserve">
+    <value>Windows に「アプリ拡張機能」サブメニューが追加されると、自分のコマンドはメイン メニューに入ります</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as Windows has no such submenu.</comment>
+  </data>
+  <data name="OwnToBeInMainMenu" xml:space="preserve">
+    <value>自分のコマンドはメイン メニューに入ります</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as they are not let in, though Windows has such a submenu.</comment>
+  </data>
+  <data name="OwnTakenOutOfMainMenu" xml:space="preserve">
+    <value>自分のコマンドをメイン メニューから外しました</value>
+  </data>
+  <data name="OwnGoIntoMainMenuNoMore" xml:space="preserve">
+    <value>自分のコマンドはメイン メニューに入らなくなります</value>
+    <comment>In the place of OwnTakenOutOfMainMenu as long as Windows has no submenu “App extensions”.</comment>
+  </data>
+  <data name="NothingDifferentTitle.Text" xml:space="preserve">
+    <value>異なる点はありません</value>
+  </data>
+  <data name="NothingDifferentText.Text" xml:space="preserve">
+    <value>メニューの内容は、すべてこの控えのとおりです。</value>
+  </data>
+  <data name="StartsTitle" xml:space="preserve">
+    <value>次のものは控えに含まれていたもので、今後実行できるようになります</value>
+  </data>
+  <data name="StartsCommandFormat" xml:space="preserve">
+    <value>起動：{0}</value>
+  </data>
+  <data name="StartsAsAdministratorFormat" xml:space="preserve">
+    <value>管理者として起動：{0}</value>
+  </data>
+  <data name="StartsHiddenFormat" xml:space="preserve">
+    <value>ウィンドウは表示されません。{0}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsInFolderFormat" xml:space="preserve">
+    <value>{0} · フォルダー：{1}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsClassFormat" xml:space="preserve">
+    <value>クラス {0} のコードを実行</value>
+  </data>
+  <data name="StartsFileFormat" xml:space="preserve">
+    <value>「送る」にあるファイル自体：{0}</value>
+  </data>
+  <data name="MoreStepsFormat" xml:space="preserve">
+    <value>そのほかの変更：{0}</value>
+  </data>
+  <data name="MoreStepsHint" xml:space="preserve">
+    <value>すべての変更は、後で履歴に表示されます。</value>
+  </data>
+  <data name="CopiedFirstMenu" xml:space="preserve">
+    <value>最初に開くメニュー</value>
+  </data>
+  <data name="CopiedOrder" xml:space="preserve">
+    <value>「新規作成」の順序</value>
+  </data>
+  <data name="CopiedOwnMenu" xml:space="preserve">
+    <value>モダン メニューの自分のサブメニュー</value>
+  </data>
+  <data name="CopiedOwnMenuHint" xml:space="preserve">
+    <value>名前とアイコン</value>
+  </data>
+  <data name="CopiedClassFormat" xml:space="preserve">
+    <value>ブロックされたクラス {0}</value>
+  </data>
+  <data name="WasInCopyFormat" xml:space="preserve">
+    <value>控えの内容：{0}</value>
+    <comment>{0} is StateOn, StateOff, ModernMenu, ClassicMenu, OrderWasKept, OrderWasNotKept or EntriesCountFormat.</comment>
+  </data>
+  <data name="ClassNamedFormat" xml:space="preserve">
+    <value>クラス {0}</value>
+    <comment>{0} is the id of a class that stands behind nothing here.</comment>
+  </data>
+  <data name="NameInCopyFormat" xml:space="preserve">
+    <value>控えでの名前：{0}</value>
+    <comment>{0} is what a copy calls something that has another name here, or none. The copy may be from anybody.</comment>
+  </data>
+  <data name="InSubmenuFormat" xml:space="preserve">
+    <value>サブメニュー：{0}</value>
+    <comment>{0} is the submenu that has the command among its entries, or several of them.</comment>
+  </data>
+  <data name="OrderWasKept" xml:space="preserve">
+    <value>自分で設定した順序を維持</value>
+  </data>
+  <data name="OrderWasNotKept" xml:space="preserve">
+    <value>Windows に任せる</value>
+  </data>
+  <data name="CannotPutBack" xml:space="preserve">
+    <value>アプリをインストールしないと元に戻りません</value>
+    <comment>Why something cannot be restored.</comment>
+  </data>
+  <data name="CannotWriteThere" xml:space="preserve">
+    <value>この項目の保存場所には、このアプリは書き込みません</value>
+  </data>
+  <data name="CannotKeepOrderYet" xml:space="preserve">
+    <value>エクスプローラーで「新規作成」を一度開くと、順序を復元できるようになります</value>
+  </data>
+  <data name="IsOffAlready" xml:space="preserve">
+    <value>既にオフ</value>
+  </data>
+  <data name="CopyFromFormat" xml:space="preserve">
+    <value>{0} の控え、{1}</value>
+    <comment>{0} is a computer, {1} a time.</comment>
+  </data>
+  <data name="PickList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>異なる点</value>
+  </data>
+  <data name="WorkingRing.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>処理中</value>
+    <comment>A screen reader says it of the ring that turns.</comment>
+  </data>
+  <data name="UpdatesTitle.Text" xml:space="preserve">
+    <value>アプリの更新</value>
+  </data>
+  <data name="UpdatesHint.Text" xml:space="preserve">
+    <value>アプリは GitHub に最新のリリースを問い合わせ、そのページを開きます。ユーザーやこのコンピューターに関する情報は一切送信せず、何もダウンロードしません。</value>
+  </data>
+  <data name="UpdateBox.Content" xml:space="preserve">
+    <value>アプリの起動時に毎回確認する</value>
+  </data>
+  <data name="AboutHint.Text" xml:space="preserve">
+    <value>© 2026 Qyperion。MIT ライセンスに基づき無料で利用できます。</value>
+  </data>
+  <data name="PageLink.Content" xml:space="preserve">
+    <value>GitHub のプロジェクト</value>
+  </data>
+  <data name="LicenseLink.Content" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
+  <data name="NoticesLink.Content" xml:space="preserve">
+    <value>アプリに含まれるほかの著作物のライセンス</value>
+  </data>
+  <data name="UpdateAsking" xml:space="preserve">
+    <value>最新バージョンを問い合わせています…</value>
+  </data>
+  <data name="UpdateNotAsked" xml:space="preserve">
+    <value>アプリの起動後、まだ確認していません</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>これは最新バージョンです</value>
+  </data>
+  <data name="UpdateNoRelease" xml:space="preserve">
+    <value>まだ何もリリースされていません</value>
+  </data>
+  <data name="UpdateUnknown" xml:space="preserve">
+    <value>GitHub から応答がありませんでした。後でもう一度試すか、プロジェクトのページを確認してください。</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>今すぐ確認</value>
+  </data>
+  <data name="OpenReleasePage" xml:space="preserve">
+    <value>ページを開く</value>
+  </data>
+  <data name="NewerVersionHint" xml:space="preserve">
+    <value>新機能の説明とファイルがページにあります。</value>
+  </data>
+  <data name="NewerVersionFormat" xml:space="preserve">
+    <value>バージョン {0} が公開されています</value>
+  </data>
+  <data name="AboutVersionFormat" xml:space="preserve">
+    <value>WinContextMenuEditor {0}</value>
+  </data>
+  <data name="RemovalReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>メニューを読み取っています</value>
+  </data>
+  <data name="RemovalScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>削除されるもの</value>
+  </data>
+  <data name="RemovalHint.Text" xml:space="preserve">
+    <value>自分のコマンドがメニューから削除され、変更の履歴、アプリが記憶しているメニューの内容、設定、モダン メニュー用のパッケージ、通知領域のアイコンも削除されます。履歴がなくなると、何も元に戻せなくなります。メニューでオフにしたり削除したりした項目は、そのままの状態になります。元の状態にしたい場合は、先に「履歴」で元に戻してください。「送る」と Win⁠+⁠X のショートカットも残ります。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
+  </data>
+  <data name="RemovalCardTitle.Text" xml:space="preserve">
+    <value>アプリが保存したデータの削除</value>
+  </data>
+  <data name="RemovalCardHint.Text" xml:space="preserve">
+    <value>メニューの自分のコマンド、変更の履歴、設定、モダン メニュー用のパッケージ、通知領域のアイコンを削除します。アプリの使用をやめるときや、最初からやり直すときに使います</value>
+  </data>
+  <data name="RemovalButton.Content" xml:space="preserve">
+    <value>削除…</value>
+  </data>
+  <data name="UninstallTitle.Text" xml:space="preserve">
+    <value>WinContextMenuEditor をアンインストールしますか？</value>
+  </data>
+  <data name="UninstallHint.Text" xml:space="preserve">
+    <value>アプリを削除し、現在のユーザーのアカウントからモダン メニュー用のパッケージと通知領域のアイコンを削除します。クラシック メニューの自分のコマンドは、アプリがなくても引き続き使えます。モダン メニューの自分のコマンドは、アプリをもう一度インストールしないと戻りません。</value>
+  </data>
+  <data name="UninstallKeepsHint.Text" xml:space="preserve">
+    <value>メニューでオフにしたり削除したりした項目は、そのままの状態になります。このコンピューターのほかのユーザーのアカウントにあるデータも残ります。</value>
+  </data>
+  <data name="UninstallDataBox.Content" xml:space="preserve">
+    <value>自分のコマンド、履歴、設定も削除する</value>
+  </data>
+  <data name="UninstallDataHint.Text" xml:space="preserve">
+    <value>履歴がなくなると、アプリが行った変更は何も元に戻せなくなります。メニューを元の状態にしたい場合は、先にアプリで元に戻してください。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
+  </data>
+  <data name="UninstallButton.Content" xml:space="preserve">
+    <value>アンインストール</value>
+  </data>
+  <data name="RemovalTitle" xml:space="preserve">
+    <value>アプリが保存したデータをすべて削除しますか？</value>
+  </data>
+  <data name="RemoveData" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="DataRemoved" xml:space="preserve">
+    <value>アプリが保存したデータを削除しました</value>
+  </data>
+  <data name="DataRemovedInstalled" xml:space="preserve">
+    <value>アプリも削除するには、Windows の設定の「アプリ」でアンインストールしてください。</value>
+  </data>
+  <data name="DataRemovedPortable" xml:space="preserve">
+    <value>アプリも削除するには、アプリを閉じて、そのフォルダーを削除してください。</value>
+  </data>
+  <data name="DataStays" xml:space="preserve">
+    <value>自分のコマンド、履歴、設定は残ります</value>
+  </data>
+  <data name="DataStaysHint" xml:space="preserve">
+    <value>アプリは管理者権限で実行されています。管理者権限で実行している間は、現在のユーザーのアカウントから何も削除しません。これらも削除するには、管理者権限なしでアプリを起動してください。</value>
+  </data>
+  <data name="DataStaysAtUninstallHint" xml:space="preserve">
+    <value>アプリは管理者権限で起動されました。管理者権限で実行している間は、現在のユーザーのアカウントから何も削除しません。これらも削除するには、「キャンセル」を押してアプリを開き、設定 › アプリが保存したデータの削除に進んでください。その後、アプリをアンインストールしてください。</value>
+    <comment>Follows after DataStays. It names CancelButton, RemovalCardTitle and SettingsTitle.</comment>
+  </data>
+  <data name="NothingInMenus" xml:space="preserve">
+    <value>メニューに自分のコマンドはありません。</value>
+  </data>
+  <data name="OtherWindowIsOpen" xml:space="preserve">
+    <value>アプリが別のウィンドウでまだ開いています。先に閉じてください。</value>
+  </data>
+  <data name="AppStays" xml:space="preserve">
+    <value>アプリはまだ削除されていません</value>
+  </data>
+  <data name="AppStaysHint" xml:space="preserve">
+    <value>アンインストーラーが起動しませんでした。アンインストーラーには管理者権限が必要です。もう一度試すには、「アンインストール」を押してください。</value>
+  </data>
+  <data name="HelperUnprotected" xml:space="preserve">
+    <value>このアプリは、管理者権限のないプログラムでも書き込めるフォルダーにあります。Windows が許可を求めているファイルが、そのようなプログラムによって別のファイルに置き換えられている可能性があります。インストールしたアプリでは、この心配はありません。</value>
+  </data>
+  <data name="RemoveForAllUsersFormat" xml:space="preserve">
+    <value>このコンピューターのすべてのユーザー向けに作成したものも含まれます：{0}。これには管理者権限が必要です。</value>
+  </data>
+  <data name="RemovedFromMenusFormat" xml:space="preserve">
+    <value>メニューから削除：{0}</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>新しい項目</value>
+  </data>
+  <data name="NewsHint" xml:space="preserve">
+    <value>ほかのプログラムがメニューに追加したり、再びオンにしたりした項目です。確認するまで、ここに表示されます。</value>
+  </data>
+  <data name="NothingNew" xml:space="preserve">
+    <value>新しい項目はありません</value>
+  </data>
+  <data name="NothingNewHint" xml:space="preserve">
+    <value>アプリは起動するたびに、メニューを前回確認したときの内容と比較します。ほかのプログラムが追加した項目があると、ここに表示されます。</value>
+  </data>
+  <data name="NothingNewIgnoredHint" xml:space="preserve">
+    <value>起動時に新しい項目を調べない設定になっています。「設定」でオンにできます。</value>
+  </data>
+  <data name="ShowNews" xml:space="preserve">
+    <value>表示</value>
+    <comment>A button: shows the new items.</comment>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨日</value>
+    <comment>Stands in NewsSinceFormat and in DayAndTimeFormat.</comment>
+  </data>
+  <data name="ItemOnAgainFormat" xml:space="preserve">
+    <value>「{0}」が再びオンになりました</value>
+  </data>
+  <data name="ItemsOnAgainFormat" xml:space="preserve">
+    <value>{0} 個の項目が再びオンになりました</value>
+  </data>
+  <data name="NewItemFormat" xml:space="preserve">
+    <value>「{0}」がメニューに追加されました</value>
+  </data>
+  <data name="NewItemsFormat" xml:space="preserve">
+    <value>{0} 個の項目がメニューに追加されました</value>
+  </data>
+  <data name="AppAddedItemFormat" xml:space="preserve">
+    <value>{0} が「{1}」を追加しました</value>
+    <comment>{0} is an app, {1} an item. The name of an app may be of any gender.</comment>
+  </data>
+  <data name="AppAddedItemsFormat" xml:space="preserve">
+    <value>{0} が {1} 個の項目を追加しました</value>
+    <comment>{0} is an app, whose name may be of any gender. The forms go by {1}.</comment>
+  </data>
+  <data name="TwoAppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} と {1} が {2} 個の項目を追加しました</value>
+    <comment>{0} and {1} are apps. The forms go by {2}.</comment>
+  </data>
+  <data name="AppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} とほか {1} 個のアプリが {2} 個の項目を追加しました</value>
+    <comment>{0} is an app, {1} how many more there are, at least 2. The forms go by {2}.</comment>
+  </data>
+  <data name="NewsSinceFormat" xml:space="preserve">
+    <value>{0}（{1}以降）</value>
+    <comment>{0} is a text such as AppAddedItemsFormat. {1} is when the app had looked before: “14:05”, “yesterday”, “Monday” or “24.12.2026”. It cannot be put into another case.</comment>
+  </data>
+  <data name="NamesAndMoreFormat" xml:space="preserve">
+    <value>{0}、ほか {1} 個</value>
+    <comment>{0} are names, {1} is how many more there are.</comment>
+  </data>
+  <data name="OnAgainSinceFormat" xml:space="preserve">
+    <value>別のプログラムがオンにしました（{0} に確認）</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="FirstSeenFormat" xml:space="preserve">
+    <value>{0} に初めて確認</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="DayAndTimeFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+    <comment>{0} is Yesterday or a day of the week, {1} a time.</comment>
+  </data>
+  <data name="NewsCountFormat" xml:space="preserve">
+    <value>まだ確認していない新しい項目：{0}</value>
+  </data>
+  <data name="NewItemsTitle.Text" xml:space="preserve">
+    <value>新しい項目</value>
+  </data>
+  <data name="NewItemsHint.Text" xml:space="preserve">
+    <value>アプリはメニューの内容を記憶し、その後ほかのプログラムが追加した項目を知らせます。記憶した内容は、このコンピューターの外には送られません。</value>
+  </data>
+  <data name="NewsBox.Content" xml:space="preserve">
+    <value>アプリの起動時に毎回調べる</value>
+  </data>
+  <data name="OpenApp" xml:space="preserve">
+    <value>開く</value>
+    <comment>In the menu of the icon in the notification area: opens the window.</comment>
+  </data>
+  <data name="PauseWatching" xml:space="preserve">
+    <value>一時停止</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="QuitIcon" xml:space="preserve">
+    <value>終了</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="IconPaused" xml:space="preserve">
+    <value>WinContextMenuEditor は一時停止中です</value>
+  </data>
+  <data name="WatchIconBox.Content" xml:space="preserve">
+    <value>通知領域のアイコンを使ってすぐに知らせる</value>
+  </data>
+  <data name="WatchIconHint.Text" xml:space="preserve">
+    <value>サインインすると起動し、メニューに変化があるまで待機します。現在のユーザーに対してのみオフにできる項目には、通知にそのためのボタンが表示されます。</value>
+  </data>
+  <data name="NotStartedHint.Text" xml:space="preserve">
+    <value>「スタートアップ」でオフになっているため、サインインしても Windows はこれを起動しません。</value>
+  </data>
+  <data name="StartupSettingsLink.Content" xml:space="preserve">
+    <value>Windows の設定を開く</value>
+  </data>
+  <data name="LeaveItOn" xml:space="preserve">
+    <value>オンのままにする</value>
+  </data>
+  <data name="LeaveThemOn" xml:space="preserve">
+    <value>オンのままにする</value>
+  </data>
+  <data name="NewsTurnedOffFormat" xml:space="preserve">
+    <value>{0} · 現在のユーザーに対してオフにしました</value>
+    <comment>{0} is a text such as AppAddedItemsFormat.</comment>
+  </data>
+  <data name="SomeTurnedOffFormat" xml:space="preserve">
+    <value>{0} · 現在のユーザーに対してオフにしました：{1}</value>
+    <comment>{0} are the names of all new items, {1} of those that are off.</comment>
+  </data>
+  <data name="EntriesTitleFormat" xml:space="preserve">
+    <value>{0} の項目</value>
+    <comment>{0} is an app such as 7-Zip.</comment>
+  </data>
+  <data name="EntriesHintFormat" xml:space="preserve">
+    <value>{0} が追加する項目を選択します。{0} 自体の設定が、現在のユーザーに対してのみ変更されます。同じ設定は「{1}」にもあります。</value>
+    <comment>{0} is an app such as 7-Zip, {1} where its own settings are, in English.</comment>
+  </data>
+  <data name="EntriesCountFormat" xml:space="preserve">
+    <value>{1} 個中 {0} 個がオン</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="EntriesInSubmenu" xml:space="preserve">
+    <value>サブメニューにまとめる</value>
+  </data>
+  <data name="EntriesSubmenuHintFormat" xml:space="preserve">
+    <value>{1} での名前は「{0}」です。</value>
+    <comment>{0} is what the app calls the setting, in English, {1} the app.</comment>
+  </data>
+  <data name="EntriesOneCommandFormat" xml:space="preserve">
+    <value>オフにすると、モダン メニューの {0} のコマンドは 1 つだけになります。どのコマンドにするかは {0} 自体で選択します。下のスイッチはモダン メニューには影響しません。</value>
+  </data>
+  <data name="EntryGoneFormat" xml:space="preserve">
+    <value>{0} にこの設定がなくなったか、その内容を読み取れません。</value>
+  </data>
+  <data name="TurnOffNewBox.Content" xml:space="preserve">
+    <value>許可するまで新しい項目をオフにする</value>
+  </data>
+  <data name="TurnOffNewHint.Text" xml:space="preserve">
+    <value>現在のユーザーにのみ適用され、ほかのユーザーの項目はそのまま残ります。パッケージ化されたアプリの項目、「送る」と Win⁠+⁠X のファイル、「プログラムから開く」のプログラム、管理者権限が必要なものは対象外です。プログラムが追加したか自分で追加したかは区別されません。別のエディターで自分が追加した項目もオフになります。</value>
+  </data>
+  <data name="LookTitle.Text" xml:space="preserve">
+    <value>追加する内容</value>
+  </data>
+  <data name="LookAsk" xml:space="preserve">
+    <value>追加する内容を調べる</value>
+  </data>
+  <data name="LookAskAgain" xml:space="preserve">
+    <value>もう一度調べる</value>
+  </data>
+  <data name="LookAsking.Text" xml:space="preserve">
+    <value>調べています…</value>
+  </data>
+  <data name="LookHintFormat" xml:space="preserve">
+    <value>何が追加されるかは、項目自体のコードにしかわかりません。そのコードをこのアプリとは別に実行し、次の対象について問い合わせます：{0}。何も起動されず、何も変更されません。</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookForFormat" xml:space="preserve">
+    <value>調べた対象：{0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookNothingFormat" xml:space="preserve">
+    <value>次の対象には何も追加しません：{0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>小さなテキスト ファイル</value>
+    <comment>The texts that begin with Sample stand at the end of LookHintFormat, LookForFormat and LookNothingFormat.</comment>
+  </data>
+  <data name="SampleFileFormat" xml:space="preserve">
+    <value>小さな {0} ファイル</value>
+  </data>
+  <data name="SampleWithoutExtension" xml:space="preserve">
+    <value>拡張子のない小さなファイル</value>
+  </data>
+  <data name="SampleShortcut" xml:space="preserve">
+    <value>小さなテキスト ファイルへのショートカット</value>
+  </data>
+  <data name="SampleProgram" xml:space="preserve">
+    <value>このアプリのプログラム</value>
+  </data>
+  <data name="SampleFolder" xml:space="preserve">
+    <value>空のフォルダー</value>
+  </data>
+  <data name="SampleSpace" xml:space="preserve">
+    <value>フォルダー内の何もない場所</value>
+  </data>
+  <data name="SampleDesktop" xml:space="preserve">
+    <value>デスクトップの何もない場所</value>
+  </data>
+  <data name="SampleDriveFormat" xml:space="preserve">
+    <value>ドライブ {0}</value>
+  </data>
+  <data name="SampleLibrary" xml:space="preserve">
+    <value>自分のライブラリの 1 つ</value>
+  </data>
+  <data name="SampleLibrarySpace" xml:space="preserve">
+    <value>自分のライブラリ内の何もない場所</value>
+  </data>
+  <data name="LookCrashed" xml:space="preserve">
+    <value>問い合わせ中に異常終了したため、メニューには表示されません。たまに起こるだけの場合も、毎回起こる場合もあります。</value>
+  </data>
+  <data name="LookCrashedInExplorer" xml:space="preserve">
+    <value>問い合わせ中に異常終了しました。オンの間はエクスプローラーもこのコードを実行します。ウィンドウやタスク バーが一瞬消えることがある場合は、これが原因かもしれません。</value>
+  </data>
+  <data name="LookTimedOutFormat" xml:space="preserve">
+    <value>{0} 秒以内に応答がなかったため、終了させました。オンの間は、メニューが開くまでに同じくらいか、それ以上待つことになります。</value>
+    <comment>{0} is always 10.</comment>
+  </data>
+  <data name="LookNotLoadedFormat" xml:space="preserve">
+    <value>Windows が読み込めなかったため、何も追加しません。{0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="LookNothingThere" xml:space="preserve">
+    <value>調べる対象がなくなっています。</value>
+  </data>
+  <data name="LookTimeFormat" xml:space="preserve">
+    <value>メニューの待ち時間は毎回 {0}です。読み込みが必要な初回は {1}です。</value>
+    <comment>{0} and {1} are such as “12 ms”, “1.5 s” or UnderAMillisecond, here and in the texts after this one.</comment>
+  </data>
+  <data name="LookTimeAlwaysFormat" xml:space="preserve">
+    <value>メニューの待ち時間は {0}です。</value>
+  </data>
+  <data name="LookTimeOfCommandFormat" xml:space="preserve">
+    <value>メニューの待ち時間は、既に実行中の場合は {0}、Windows が起動する必要がある場合は {1}です。しばらく使わないと、再び起動が必要になります。</value>
+  </data>
+  <data name="LookTimeOffFormat" xml:space="preserve">
+    <value>オフになっているため、現在メニューの待ち時間はありません。問い合わせたときにかかった時間は {0}、読み込みが必要な初回は {1}でした。</value>
+  </data>
+  <data name="LookTimeAlwaysOffFormat" xml:space="preserve">
+    <value>オフになっているため、現在メニューの待ち時間はありません。問い合わせたときにかかった時間は {0}でした。</value>
+  </data>
+  <data name="LookLineDrawn" xml:space="preserve">
+    <value>文字のない項目（自分で描画します）</value>
+  </data>
+  <data name="LookLineOpensFormat" xml:space="preserve">
+    <value>{0}、サブメニュー</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLineGrayFormat" xml:space="preserve">
+    <value>{0}、現在は選択できません</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLinesLeftOutFormat" xml:space="preserve">
+    <value>ほか {0} 個</value>
+  </data>
+  <data name="UnderAMillisecond" xml:space="preserve">
+    <value>1 ミリ秒未満</value>
+  </data>
+  <data name="MillisecondsFormat" xml:space="preserve">
+    <value>{0} ミリ秒</value>
+  </data>
+  <data name="SecondsFormat" xml:space="preserve">
+    <value>{0} 秒</value>
+  </data>
+  <data name="LookCrashedShort" xml:space="preserve">
+    <value>異常終了</value>
+    <comment>Stands in a line of a list beside a time or in the place of one, as do the four after it.</comment>
+  </data>
+  <data name="LookTimedOutShort" xml:space="preserve">
+    <value>応答なし</value>
+  </data>
+  <data name="LookNotLoadedShort" xml:space="preserve">
+    <value>読み込み失敗</value>
+  </data>
+  <data name="LookNothingShort" xml:space="preserve">
+    <value>追加なし</value>
+  </data>
+  <data name="LookNothingThereShort" xml:space="preserve">
+    <value>未確認</value>
+  </data>
+  <data name="WithItsTarget" xml:space="preserve">
+    <value>リンク先を含む</value>
+    <comment>Of a shortcut: the time is that of what it leads to as well.</comment>
+  </data>
+  <data name="FirstTimeFormat" xml:space="preserve">
+    <value>初回 {0}</value>
+  </data>
+  <data name="SlowestShortFormat" xml:space="preserve">
+    <value>最も遅い項目：{0}</value>
+  </data>
+  <data name="Measure" xml:space="preserve">
+    <value>メニューの待ち時間を測定</value>
+  </data>
+  <data name="MeasureAgain" xml:space="preserve">
+    <value>もう一度測定</value>
+  </data>
+  <data name="StopMeasuring" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="MeasuringItemFormat" xml:space="preserve">
+    <value>{1} 個中 {0} 個目を調べています：{2}</value>
+    <comment>{0} and {1} are numbers, {2} is an item.</comment>
+  </data>
+  <data name="MeasureProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>測定しています</value>
+  </data>
+  <data name="ModernMenuWaitsFormat" xml:space="preserve">
+    <value>モダン メニュー：毎回 {0}、初回 {1}</value>
+  </data>
+  <data name="ClassicMenuWaitsFormat" xml:space="preserve">
+    <value>クラシック メニュー：毎回 {0}、初回 {1}</value>
+  </data>
+  <data name="NotMeasuredFormat" xml:space="preserve">
+    <value>異常終了したか応答がなかったため、含まれていないもの：{0}</value>
+  </data>
+  <data name="ThingNotThere" xml:space="preserve">
+    <value>元の場所に見つからないため、何も測定しませんでした。更新すると、もう一度探します。</value>
+  </data>
+  <data name="TargetNotThere" xml:space="preserve">
+    <value>ショートカットのリンク先がないため、リンク先に対するメニューの内容を調べることができませんでした。</value>
+  </data>
+  <data name="NoneIsSlow.Text" xml:space="preserve">
+    <value>時間がかかる項目はありません。</value>
+  </data>
+  <data name="SlowestEachTimeFormat" xml:space="preserve">
+    <value>毎回の待ち時間が最も長い項目：{0}、{1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="SlowestFirstTimeFormat" xml:space="preserve">
+    <value>初回の待ち時間が最も長い項目：{0}、{1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="MeasureMeaningButton.Content" xml:space="preserve">
+    <value>数値の意味</value>
+  </data>
+  <data name="MeaningOfAgain.Text" xml:space="preserve">
+    <value>毎回：拡張機能やアプリのファイルが既に読み込まれているときの、メニューの待ち時間です。ほとんどの右クリックはこれに当たります。</value>
+  </data>
+  <data name="MeaningOfFirst.Text" xml:space="preserve">
+    <value>初回：サインインした後など、応答する前にファイルの読み込みが必要なときの待ち時間です。モダン メニューの拡張機能やアプリは、ほとんどがエクスプローラーとは別に実行され、しばらくどのメニューにも使われないと Windows が終了させます。そのため、間が空くたびにこの待ち時間が発生します。</value>
+  </data>
+  <data name="MeaningOfNow.Text" xml:space="preserve">
+    <value>すべて、測定を開始したときに 1 つずつ順番に測定したものです。コンピューターがほかの処理で忙しいと、数値は大きくなります。Windows 自体がメニューを開いたり、「切り取り」や「コピー」などをすべてのメニューに表示したりする時間は、これに加わります。「クイック アクセスにピン留めする」のように、コマンドを表示するかどうかを判断するだけのプログラムの時間も加わります。オフの項目はメニューを待たせないため、含まれていません。</value>
+  </data>
+  <data name="TurnOffAgainBox.Content" xml:space="preserve">
+    <value>オフにした項目が再びオンになったら、もう一度オフにする</value>
+  </data>
+  <data name="TurnOffAgainHint.Text" xml:space="preserve">
+    <value>プログラムの更新によって、項目が再びオンになることがよくあります。この設定も現在のユーザーにのみ適用され、対象外の項目も上と同じです。1 日のうちに 3 回オンになった項目はオンのままにして、通知します。項目を追加したプログラムの設定で自分でオンにした場合は、通知の「オンのままにする」を押してください。</value>
+  </data>
+  <data name="TurnOffAgain" xml:space="preserve">
+    <value>もう一度オフにする</value>
+  </data>
+  <data name="ItemBackTitleFormat" xml:space="preserve">
+    <value>オフにした「{0}」が再びオンになっています</value>
+  </data>
+  <data name="ItemsBackTitleFormat" xml:space="preserve">
+    <value>オフにした {0} 個の項目が再びオンになっています</value>
+  </data>
+  <data name="BackHint" xml:space="preserve">
+    <value>プログラムの更新でよく起こります。</value>
+  </data>
+  <data name="TurnOffItemAgainFormat" xml:space="preserve">
+    <value>「{0}」をもう一度オフにしますか？</value>
+  </data>
+  <data name="TurnOffItemsAgainFormat" xml:space="preserve">
+    <value>{0} 個の項目をもう一度オフにしますか？</value>
+  </data>
+  <data name="ItemOffAgainFormat" xml:space="preserve">
+    <value>「{0}」をもう一度オフにしました</value>
+  </data>
+  <data name="ItemsOffAgainFormat" xml:space="preserve">
+    <value>{0} 個の項目をもう一度オフにしました</value>
+  </data>
+  <data name="ItemOffAgainForUserFormat" xml:space="preserve">
+    <value>「{0}」を現在のユーザーに対してもう一度オフにしました</value>
+  </data>
+  <data name="ItemsOffAgainForUserFormat" xml:space="preserve">
+    <value>{0} 個の項目を現在のユーザーに対してもう一度オフにしました</value>
+  </data>
+  <data name="ItemOffAgainForAllFormat" xml:space="preserve">
+    <value>「{0}」をすべてのユーザーに対してもう一度オフにしました</value>
+  </data>
+  <data name="ItemsOffAgainForAllFormat" xml:space="preserve">
+    <value>{0} 個の項目をすべてのユーザーに対してもう一度オフにしました</value>
+  </data>
+  <data name="ItemsNewOrOnAgainFormat" xml:space="preserve">
+    <value>{0} 個の項目が追加されたか、再びオンになりました</value>
+  </data>
+  <data name="OtherTurnedItOn" xml:space="preserve">
+    <value>別のプログラムがオンにしていました。</value>
+  </data>
+  <data name="OtherTurnedThemOnFormat" xml:space="preserve">
+    <value>別のプログラムがオンにしていた項目：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItComesBackFormat" xml:space="preserve">
+    <value>1 日のうちに {0} 回オンになったため、オンのままにします。毎回オフにしても、同じことが繰り返されるだけです。</value>
+    <comment>{0} is at least 3.</comment>
+  </data>
+  <data name="TheyComeBackFormat" xml:space="preserve">
+    <value>毎回オンに戻るため、オンのままにする項目：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItMayBeYou" xml:space="preserve">
+    <value>自分でオンにした可能性や、同じ名前の別の項目である可能性があるため、オンのままにします。</value>
+  </data>
+  <data name="TheyMayBeYouFormat" xml:space="preserve">
+    <value>自分でオンにした可能性や、同じ名前の別の項目である可能性があるため、オンのままにする項目：{0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OnAgainOftenFormat" xml:space="preserve">
+    <value>別のプログラムが 1 日のうちに {0} 回オンにしました（最後の確認：{1}）</value>
+    <comment>{1} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case. The forms go by {0}, which is at least 3.</comment>
+  </data>
+  <data name="Suggestions" xml:space="preserve">
+    <value>アドバイス</value>
+  </data>
+  <data name="SuggestionsTitle.Text" xml:space="preserve">
+    <value>アドバイス</value>
+  </data>
+  <data name="SuggestionsHint.Text" xml:space="preserve">
+    <value>多くの人がオフにしている既知の項目のうち、自分のメニューにあるものです。何も削除されず、どの項目も再びオンにできます。</value>
+  </data>
+  <data name="SuggestionsReadingText.Text" xml:space="preserve">
+    <value>メニューを調べています…</value>
+  </data>
+  <data name="SuggestionsWorkingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>メニューを読み取っています</value>
+  </data>
+  <data name="SuggestionsAgainButton.Content" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="SuggestionsOffHint.Text" xml:space="preserve">
+    <value>既にオフになっている既知の項目（誰がオフにしたかは問いません）</value>
+  </data>
+  <data name="SuggestionTurnOnButton.Content" xml:space="preserve">
+    <value>オンにする</value>
+  </data>
+  <data name="SuggestionShield.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>すべてのユーザーに適用されるため、Windows が管理者権限を求めます。</value>
+  </data>
+  <data name="HardlyMissed" xml:space="preserve">
+    <value>なくてもほとんど困らない項目</value>
+  </data>
+  <data name="HardlyMissedHint" xml:space="preserve">
+    <value>使っているものは選択から外し、残りをオフにしてください。</value>
+  </data>
+  <data name="OnlyIfUnused" xml:space="preserve">
+    <value>使っていない場合にのみオフにする項目</value>
+  </data>
+  <data name="OnlyIfUnusedHint" xml:space="preserve">
+    <value>多くの人が使っている項目です。オフにするとどうなるかを、それぞれの下に示しています。</value>
+  </data>
+  <data name="NothingToSuggest" xml:space="preserve">
+    <value>アドバイスはありません</value>
+  </data>
+  <data name="NothingToSuggestHint" xml:space="preserve">
+    <value>このページでオフにすることを勧める項目は、メニューにありません。</value>
+  </data>
+  <data name="AllSuggestedOff" xml:space="preserve">
+    <value>オフにする項目は残っていません</value>
+  </data>
+  <data name="AllSuggestedOffHint" xml:space="preserve">
+    <value>このページでオフにすることを勧める項目は、すべてオフになっています。必要なものがあれば、下で再びオンにしてください。</value>
+  </data>
+  <data name="AlreadyOffFormat" xml:space="preserve">
+    <value>既にオフ：{0}</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="ShowItemsOfFormat" xml:space="preserve">
+    <value>「{0}」の項目を表示</value>
+  </data>
+  <data name="TurnOnNamedFormat" xml:space="preserve">
+    <value>「{0}」をオンにする</value>
+  </data>
+  <data name="TurnOffManyFormat" xml:space="preserve">
+    <value>{0} 個の項目をオフにする</value>
+  </data>
+  <data name="StaysForFormat" xml:space="preserve">
+    <value>このアプリでは、すべての場所でオフにすることはできません。次の場所には残ります：{0}。</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="NameWithSubjectsFormat" xml:space="preserve">
+    <value>{0}（{1}）</value>
+    <comment>{0} is an item, {1} are places such as PlaceDrive.</comment>
+  </data>
+  <data name="PickAllOfFormat" xml:space="preserve">
+    <value>「{0}」をすべて選択</value>
+  </data>
+  <data name="PickNoneOfFormat" xml:space="preserve">
+    <value>「{0}」の選択をすべて解除</value>
+  </data>
+  <data name="SuggestedItemsHint" xml:space="preserve">
+    <value>このアドバイスの対象となるすべての項目です。メニューでは別の名前で表示されることがあります。</value>
+  </data>
+  <data name="SuggestedLockedHint" xml:space="preserve">
+    <value>鍵のマークが付いた項目は変更されません。理由は、その項目の詳細に表示されます。</value>
+  </data>
+  <data name="BackToSuggestionsLink.Content" xml:space="preserve">
+    <value>アドバイスに戻る</value>
+  </data>
+  <data name="MoreIsLost" xml:space="preserve">
+    <value>メニューの項目以外にも影響があります</value>
+  </data>
+  <data name="TurnOffInstead" xml:space="preserve">
+    <value>メニューの項目だけをなくすには、ブロックせずにオフにしてください。</value>
+  </data>
+  <data name="LosesSharingTab" xml:space="preserve">
+    <value>フォルダーのプロパティの「共有」タブもなくなります。</value>
+  </data>
+  <data name="LosesPreviousVersionsTab" xml:space="preserve">
+    <value>ファイルやフォルダーのプロパティの「以前のバージョン」タブもなくなることがあります。</value>
+  </data>
+  <data name="LosesModernShare" xml:space="preserve">
+    <value>エクスプローラーの「共有」ボタンが機能しなくなります。</value>
+  </data>
+  <data name="LosesPhotoViewer" xml:space="preserve">
+    <value>この拡張機能は、従来の Windows フォト ビューアーで画像を表示したり印刷したりするために必要です。</value>
+  </data>
+  <data name="LosesPinsOfStart" xml:space="preserve">
+    <value>この拡張機能はスタート メニューでも必要なため、スタート メニューに何もピン留めできなくなることがあります。</value>
+  </data>
+  <data name="LosesCopyPathButton" xml:space="preserve">
+    <value>エクスプローラーの「パスのコピー」ボタンも機能しなくなります。</value>
+  </data>
+  <data name="LosesQuickAccess" xml:space="preserve">
+    <value>エクスプローラーで、クイック アクセスへのピン留め、お気に入りへの追加、それらの解除ができなくなります。</value>
+  </data>
+  <data name="LosesModernMenu" xml:space="preserve">
+    <value>以降、ファイルを右クリックすると、モダン メニューの代わりにクラシック メニューが開くことがあります。</value>
+  </data>
+  <data name="SuggestedAskCopilot" xml:space="preserve">
+    <value>Copilot に質問</value>
+    <comment>The texts that begin with Suggested are what Windows or the app calls the item in its menu, but for those that end with Loss.</comment>
+  </data>
+  <data name="SuggestedAskCopilotLoss" xml:space="preserve">
+    <value>右クリックで Copilot にファイルを渡せなくなります。Copilot 自体は引き続き使えます。</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365Copilot" xml:space="preserve">
+    <value>Copilot に質問</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365CopilotLoss" xml:space="preserve">
+    <value>右クリックで Microsoft 365 Copilot にドキュメントを渡せなくなります。アプリ自体は引き続き使えます。</value>
+  </data>
+  <data name="SuggestedClipchamp" xml:space="preserve">
+    <value>Clipchamp で編集</value>
+  </data>
+  <data name="SuggestedClipchampLoss" xml:space="preserve">
+    <value>ビデオを編集するには、Clipchamp の中から開いてください。</value>
+  </data>
+  <data name="SuggestedPhotosDesigner" xml:space="preserve">
+    <value>Designer で作成</value>
+  </data>
+  <data name="SuggestedPhotosDesignerLoss" xml:space="preserve">
+    <value>Designer を使用するには、Web のページを開くか、フォトで画像を開いてください。</value>
+  </data>
+  <data name="SuggestedPhotosErase" xml:space="preserve">
+    <value>フォトでオブジェクトを消去</value>
+  </data>
+  <data name="SuggestedPhotosEraseLoss" xml:space="preserve">
+    <value>画像から何かを取り除くには、フォトで画像を開いて「編集」を選択してください。</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearch" xml:space="preserve">
+    <value>Bing で画像検索</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearchLoss" xml:space="preserve">
+    <value>画像を使って検索するには、Bing のページを使用するか、フォトで画像を開いてください。</value>
+  </data>
+  <data name="SuggestedCastToDevice" xml:space="preserve">
+    <value>デバイス キャスト</value>
+  </data>
+  <data name="SuggestedCastToDeviceLoss" xml:space="preserve">
+    <value>映画をテレビで見るには、プレーヤーのキャスト ボタンを使用してください。</value>
+  </data>
+  <data name="SuggestedGiveAccess" xml:space="preserve">
+    <value>アクセスを許可する</value>
+  </data>
+  <data name="SuggestedGiveAccessLoss" xml:space="preserve">
+    <value>ネットワークでフォルダーを共有するには、フォルダーのプロパティを開いて「共有」タブを使用してください。</value>
+  </data>
+  <data name="SuggestedIncludeInLibrary" xml:space="preserve">
+    <value>ライブラリに追加</value>
+  </data>
+  <data name="SuggestedIncludeInLibraryLoss" xml:space="preserve">
+    <value>フォルダーをライブラリに追加するには、ライブラリのプロパティを開いてください。</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibility" xml:space="preserve">
+    <value>互換性のトラブルシューティング</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibilityLoss" xml:space="preserve">
+    <value>古いプログラムのための機能は、プログラムのプロパティの「互換性」タブにもあります。</value>
+  </data>
+  <data name="SuggestedPaint3D" xml:space="preserve">
+    <value>ペイント 3D で編集する</value>
+  </data>
+  <data name="SuggestedPaint3DLoss" xml:space="preserve">
+    <value>Microsoft はペイント 3D の提供を終了しました。まだインストールされている場合は、ペイント 3D の中から画像を開いてください。</value>
+  </data>
+  <data name="SuggestedSkype" xml:space="preserve">
+    <value>Skype で共有</value>
+  </data>
+  <data name="SuggestedSkypeLoss" xml:space="preserve">
+    <value>失うものはありません。Microsoft は Skype のサービスを終了しました。</value>
+  </data>
+  <data name="SuggestedAmdSoftware" xml:space="preserve">
+    <value>AMD Software</value>
+  </data>
+  <data name="SuggestedAmdSoftwareLoss" xml:space="preserve">
+    <value>AMD Software は、スタート メニューまたは時計の近くのアイコンから開いてください。</value>
+  </data>
+  <data name="SuggestedNvidiaApp" xml:space="preserve">
+    <value>NVIDIA App</value>
+  </data>
+  <data name="SuggestedNvidiaAppLoss" xml:space="preserve">
+    <value>NVIDIA App は、スタート メニューから開いてください。</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanel" xml:space="preserve">
+    <value>NVIDIA コントロール パネル</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanelLoss" xml:space="preserve">
+    <value>NVIDIA コントロール パネルは、スタート メニューから開いてください。</value>
+  </data>
+  <data name="SuggestedIntelGraphics" xml:space="preserve">
+    <value>インテル グラフィックス</value>
+  </data>
+  <data name="SuggestedIntelGraphicsLoss" xml:space="preserve">
+    <value>グラフィックスの設定は、スタート メニューから開いてください。</value>
+  </data>
+  <data name="SuggestedWorkFolders" xml:space="preserve">
+    <value>ワーク フォルダー</value>
+  </data>
+  <data name="SuggestedWorkFoldersLoss" xml:space="preserve">
+    <value>このようなフォルダーを使うのは企業だけです。家庭では、この項目が表示されることはほとんどありません。</value>
+  </data>
+  <data name="SuggestedEditInNotepad" xml:space="preserve">
+    <value>メモ帳で編集</value>
+  </data>
+  <data name="SuggestedEditInNotepadLoss" xml:space="preserve">
+    <value>ファイルをテキストとして開くには、「プログラムから開く」から「メモ帳」を選択してください。</value>
+  </data>
+  <data name="SuggestedEditWithPaint" xml:space="preserve">
+    <value>ペイントで編集</value>
+  </data>
+  <data name="SuggestedEditWithPaintLoss" xml:space="preserve">
+    <value>画像をペイントで開くには、「プログラムから開く」から「ペイント」を選択してください。</value>
+  </data>
+  <data name="SuggestedEditWithPhotos" xml:space="preserve">
+    <value>フォトで編集</value>
+  </data>
+  <data name="SuggestedEditWithPhotosLoss" xml:space="preserve">
+    <value>フォトで画像を開き、「編集」を選択してください。</value>
+  </data>
+  <data name="SuggestedOneDrive" xml:space="preserve">
+    <value>OneDrive に移動</value>
+  </data>
+  <data name="SuggestedOneDriveLoss" xml:space="preserve">
+    <value>ファイルを OneDrive に移動するには、OneDrive フォルダーにドラッグしてください。同期はこれまでどおり行われます。</value>
+  </data>
+  <data name="SuggestedShare" xml:space="preserve">
+    <value>共有</value>
+  </data>
+  <data name="SuggestedShareLoss" xml:space="preserve">
+    <value>メニューから、アプリや近くのコンピューターにファイルを送信できなくなります。エクスプローラーの「共有」ボタンからは引き続き送信できます。</value>
+  </data>
+  <data name="SuggestedSendToMyPhone" xml:space="preserve">
+    <value>My Phone に送信</value>
+  </data>
+  <data name="SuggestedSendToMyPhoneLoss" xml:space="preserve">
+    <value>スマートフォンにファイルを送信するには、スマートフォン連携アプリを使用してください。</value>
+  </data>
+  <data name="SuggestedOpenInTerminal" xml:space="preserve">
+    <value>ターミナルで開く</value>
+  </data>
+  <data name="SuggestedOpenInTerminalLoss" xml:space="preserve">
+    <value>フォルダーから直接コマンドのウィンドウを開けなくなります。</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersions" xml:space="preserve">
+    <value>以前のバージョンの復元</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersionsLoss" xml:space="preserve">
+    <value>ファイルの以前のコピーは、プロパティの「以前のバージョン」タブにもあります。</value>
+  </data>
+  <data name="SuggestedDefender" xml:space="preserve">
+    <value>Microsoft Defender でスキャンする...</value>
+  </data>
+  <data name="SuggestedDefenderLoss" xml:space="preserve">
+    <value>ファイルを 1 つだけ自分で検査することができなくなります。保護機能は引き続き動作します。</value>
+  </data>
+  <data name="SuggestedAddToFavorites" xml:space="preserve">
+    <value>お気に入りに追加</value>
+  </data>
+  <data name="SuggestedAddToFavoritesLoss" xml:space="preserve">
+    <value>ファイルをお気に入りに追加して、エクスプローラーの「ホーム」に表示することができなくなります。既に追加したものは残ります。</value>
+  </data>
+  <data name="SuggestedPinToQuickAccess" xml:space="preserve">
+    <value>クイック アクセスにピン留めする</value>
+  </data>
+  <data name="SuggestedPinToQuickAccessLoss" xml:space="preserve">
+    <value>フォルダーをエクスプローラーの左側に表示しておくには、そこにドラッグしてください。ピン留めを外す項目もなくなります。</value>
+  </data>
+  <data name="SuggestedPinToStart" xml:space="preserve">
+    <value>スタート メニューにピン留めする</value>
+  </data>
+  <data name="SuggestedPinToStartLoss" xml:space="preserve">
+    <value>エクスプローラーからフォルダーをスタート メニューに追加できなくなります。</value>
+  </data>
+  <data name="SuggestedSpotlight" xml:space="preserve">
+    <value>背景を探索、次の背景</value>
+  </data>
+  <data name="SuggestedSpotlightLoss" xml:space="preserve">
+    <value>Windows がデスクトップの画像を切り替えたときに、画像の説明を見たり、次の画像に進んだりする操作が、このメニューからできなくなります。</value>
+  </data>
+  <data name="SuggestedBitLocker" xml:space="preserve">
+    <value>BitLocker を有効にする</value>
+  </data>
+  <data name="SuggestedBitLockerLoss" xml:space="preserve">
+    <value>ドライブを暗号化するには、設定またはコントロール パネルを使用してください。</value>
+  </data>
+  <data name="SuggestedPrint" xml:space="preserve">
+    <value>印刷</value>
+  </data>
+  <data name="SuggestedPrintLoss" xml:space="preserve">
+    <value>ファイルを開くプログラムから印刷してください。</value>
+  </data>
+  <data name="SuggestedRotate" xml:space="preserve">
+    <value>右に回転、左に回転</value>
+  </data>
+  <data name="SuggestedRotateLoss" xml:space="preserve">
+    <value>画像はフォトで回転してください。</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackground" xml:space="preserve">
+    <value>デスクトップの背景として設定</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackgroundLoss" xml:space="preserve">
+    <value>画像は、設定の「個人用設定」で選択してください。</value>
+  </data>
+  <data name="SuggestedExtractAll" xml:space="preserve">
+    <value>すべて展開...</value>
+  </data>
+  <data name="SuggestedExtractAllLoss" xml:space="preserve">
+    <value>7-Zip や WinRAR など、メニューにあるほかの展開用プログラムを使用してください。</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOffline" xml:space="preserve">
+    <value>常にオフラインで使用する</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOfflineLoss" xml:space="preserve">
+    <value>メニューから、サーバーのファイルをこのコンピューターに保存しておくことができなくなります。</value>
+  </data>
+  <data name="SuggestedDropbox" xml:space="preserve">
+    <value>Dropbox</value>
+  </data>
+  <data name="SuggestedDropboxLoss" xml:space="preserve">
+    <value>共有やリンクのコピーは、Dropbox アプリまたは Web で行ってください。</value>
+  </data>
+  <data name="SuggestedGoogleDrive" xml:space="preserve">
+    <value>Google ドライブ</value>
+  </data>
+  <data name="SuggestedGoogleDriveLoss" xml:space="preserve">
+    <value>リンクのコピーやオフラインで使うファイルの選択は、Google ドライブのアプリまたは Web で行ってください。Google ドライブの項目は、しばらくすると自動的に元に戻ります。</value>
+  </data>
+  <data name="SuggestedAcrobat" xml:space="preserve">
+    <value>Adobe PDF に変換、Acrobat でファイルを結合</value>
+  </data>
+  <data name="SuggestedAcrobatLoss" xml:space="preserve">
+    <value>PDF は、Acrobat の中から、または印刷によって作成してください。</value>
+  </data>
+  <data name="SuggestedVisualStudio" xml:space="preserve">
+    <value>Visual Studio で開く</value>
+  </data>
+  <data name="SuggestedVisualStudioLoss" xml:space="preserve">
+    <value>フォルダーは、Visual Studio の中から開いてください。</value>
+  </data>
+  <data name="SuggestedGitGui" xml:space="preserve">
+    <value>Open Git GUI here</value>
+  </data>
+  <data name="SuggestedGitGuiLoss" xml:space="preserve">
+    <value>Git GUI を自分で起動し、そこでフォルダーを選択してください。</value>
+  </data>
+  <data name="SuggestedGitBash" xml:space="preserve">
+    <value>Open Git Bash here</value>
+  </data>
+  <data name="SuggestedGitBashLoss" xml:space="preserve">
+    <value>Git Bash を自分で起動し、そこでフォルダーに移動してください。</value>
+  </data>
+  <data name="SuggestedVlc" xml:space="preserve">
+    <value>VLCメディアプレイヤーで再生、VLCメディアプレイヤーのプレイリストに追加</value>
+  </data>
+  <data name="SuggestedVlcLoss" xml:space="preserve">
+    <value>ファイルやフォルダーは、VLC の中で追加してください。ダブルクリックによるファイルの再生は、これまでどおりできます。</value>
+  </data>
+  <data name="SuggestedMediaPlayerList" xml:space="preserve">
+    <value>Windows メディア プレーヤー従来版リストに追加</value>
+  </data>
+  <data name="SuggestedMediaPlayerListLoss" xml:space="preserve">
+    <value>リストは、プレーヤーの中で作成してください。</value>
+  </data>
+  <data name="SuggestedNewBitmap" xml:space="preserve">
+    <value>ビットマップ イメージ</value>
+  </data>
+  <data name="SuggestedNewBitmapLoss" xml:space="preserve">
+    <value>空の画像は、ペイントで作成してください。</value>
+  </data>
+  <data name="SuggestedNewRichText" xml:space="preserve">
+    <value>リッチ テキスト ドキュメント</value>
+  </data>
+  <data name="SuggestedNewRichTextLoss" xml:space="preserve">
+    <value>このようなドキュメントは、Word またはワードパッドで作成してください。</value>
+  </data>
+  <data name="SuggestedNewZip" xml:space="preserve">
+    <value>圧縮 (zip 形式) フォルダー</value>
+  </data>
+  <data name="SuggestedNewZipLoss" xml:space="preserve">
+    <value>これは空の圧縮ファイルを作成する項目です。ファイルを圧縮するには、そのファイルを右クリックしてください。</value>
+  </data>
+  <data name="SuggestedNewAccess" xml:space="preserve">
+    <value>Microsoft Access データベース</value>
+  </data>
+  <data name="SuggestedNewAccessLoss" xml:space="preserve">
+    <value>データベースは、Access で作成してください。</value>
+  </data>
+  <data name="SuggestedNewPublisher" xml:space="preserve">
+    <value>Microsoft Publisher ドキュメント</value>
+  </data>
+  <data name="SuggestedNewPublisherLoss" xml:space="preserve">
+    <value>このようなドキュメントは、Publisher で作成してください。</value>
+  </data>
+  <data name="SuggestedSendToMail" xml:space="preserve">
+    <value>メール受信者</value>
+  </data>
+  <data name="SuggestedSendToMailLoss" xml:space="preserve">
+    <value>ファイルは、メール プログラムで添付してください。</value>
+  </data>
+  <data name="SuggestedSendToFax" xml:space="preserve">
+    <value>FAX 受信者</value>
+  </data>
+  <data name="SuggestedSendToFaxLoss" xml:space="preserve">
+    <value>メニューから、ファイルを FAX で送信できなくなります。</value>
+  </data>
+  <data name="SuggestedSendToDocuments" xml:space="preserve">
+    <value>ドキュメント</value>
+  </data>
+  <data name="SuggestedSendToDocumentsLoss" xml:space="preserve">
+    <value>ファイルは、自分で「ドキュメント」にコピーしてください。</value>
+  </data>
+  <data name="SuggestedSendToBluetooth" xml:space="preserve">
+    <value>Bluetooth デバイス</value>
+  </data>
+  <data name="SuggestedSendToBluetoothLoss" xml:space="preserve">
+    <value>Bluetooth によるファイルの送信は、設定から行ってください。</value>
+  </data>
+  <data name="NamedPinToTaskbar" xml:space="preserve">
+    <value>タスク バーにピン留めする</value>
+  </data>
+  <data name="NamedActions" xml:space="preserve">
+    <value>AI アクション</value>
+  </data>
+  <data name="NamedCopyAsPath" xml:space="preserve">
+    <value>パスのコピー</value>
+  </data>
+  <data name="NamedSendTo" xml:space="preserve">
+    <value>送る</value>
+  </data>
+  <data name="NamedNew" xml:space="preserve">
+    <value>新規作成</value>
+  </data>
+  <data name="NamedOpenWith" xml:space="preserve">
+    <value>プログラムから開く</value>
+  </data>
+  <data name="NamedOpenFileLocation" xml:space="preserve">
+    <value>ファイルの場所を開く</value>
+  </data>
+  <data name="NamedNextDesktopBackground" xml:space="preserve">
+    <value>次のデスクトップの背景</value>
+  </data>
+  <data name="NamedShowInNavigationPane" xml:space="preserve">
+    <value>ナビゲーション ウィンドウに表示</value>
+  </data>
+  <data name="NamedBurnToDisc" xml:space="preserve">
+    <value>ディスクに書き込む</value>
+  </data>
+  <data name="NamedEncrypt" xml:space="preserve">
+    <value>暗号化、暗号化の解除</value>
+  </data>
+  <data name="NamedEnhancedStorage" xml:space="preserve">
+    <value>拡張記憶域デバイス</value>
+  </data>
+  <data name="NamedMenuOfTarget" xml:space="preserve">
+    <value>ショートカットのリンク先</value>
+  </data>
+  <data name="NamedExtractDragged" xml:space="preserve">
+    <value>展開...</value>
+  </data>
+  <data name="NamedRemoveProperties" xml:space="preserve">
+    <value>プロパティの削除</value>
+  </data>
+  <data name="NamedProperties" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="NamedSyncCenter" xml:space="preserve">
+    <value>同期センター</value>
+  </data>
+  <data name="NamedExploreBackground" xml:space="preserve">
+    <value>背景を探索</value>
+  </data>
+  <data name="NamedNextBackground" xml:space="preserve">
+    <value>次の背景</value>
+  </data>
+  <data name="NamedEditStickers" xml:space="preserve">
+    <value>ステッカーの追加または編集</value>
+  </data>
+  <data name="NamedMount" xml:space="preserve">
+    <value>マウント</value>
+    <comment>What Windows calls the item that opens a disk image as a drive.</comment>
+  </data>
+  <data name="NamedOneDriveMenu" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="NamedPowerRename" xml:space="preserve">
+    <value>PowerRename</value>
+  </data>
+  <data name="NamedFileLocksmith" xml:space="preserve">
+    <value>File Locksmith</value>
+  </data>
+  <data name="NamedImageResizer" xml:space="preserve">
+    <value>Image Resizer</value>
+  </data>
+  <data name="NamedNewPlus" xml:space="preserve">
+    <value>New+</value>
+  </data>
+  <data name="NamedOpenWithCode" xml:space="preserve">
+    <value>Code で開く</value>
+  </data>
+  <data name="NamedRunWithGraphicsProcessor" xml:space="preserve">
+    <value>グラフィックス プロセッサと共に実行</value>
+  </data>
+  <data name="NamedRenderOpenGl" xml:space="preserve">
+    <value>OpenGL のレンダリング先</value>
+  </data>
+  <data name="NamedMega" xml:space="preserve">
+    <value>MEGA</value>
+  </data>
+  <data name="NamedSevenZip" xml:space="preserve">
+    <value>7-Zip</value>
+  </data>
+  <data name="NamedBandizip" xml:space="preserve">
+    <value>Bandizip</value>
+  </data>
+  <data name="NamedEditWithNotepadPlusPlus" xml:space="preserve">
+    <value>Notepad++ で編集</value>
+  </data>
+  <data name="NamedConvertWithFoxit" xml:space="preserve">
+    <value>Foxit PDF Editor で PDF に変換</value>
+  </data>
+  <data name="NamedOpenInChatGpt" xml:space="preserve">
+    <value>プロジェクトを ChatGPT で開く</value>
+  </data>
+  <data name="NamedPlayWithVlc" xml:space="preserve">
+    <value>VLCメディアプレイヤーで再生</value>
+  </data>
+  <data name="NamedAddToVlcPlaylist" xml:space="preserve">
+    <value>VLCメディアプレイヤーのプレイリストに追加</value>
+  </data>
+</root>

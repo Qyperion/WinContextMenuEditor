@@ -1,0 +1,4303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>tr-TR</value>
+    <comment>The name of the folder this file is in.</comment>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>WinContextMenuEditor</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="FilesHint" xml:space="preserve">
+    <value>Bir dosyaya sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="FoldersHint" xml:space="preserve">
+    <value>Bir klasöre sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="FolderBackground" xml:space="preserve">
+    <value>Klasör arka planı</value>
+  </data>
+  <data name="FolderBackgroundHint" xml:space="preserve">
+    <value>Bir klasörün içindeki boş alana sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="Desktop" xml:space="preserve">
+    <value>Masaüstü</value>
+  </data>
+  <data name="DesktopHint" xml:space="preserve">
+    <value>Masaüstündeki boş alana sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="Drives" xml:space="preserve">
+    <value>Sürücüler</value>
+  </data>
+  <data name="DrivesHint" xml:space="preserve">
+    <value>Bu Bilgisayar’daki bir sürücüye sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="ThisPC" xml:space="preserve">
+    <value>Bu Bilgisayar</value>
+  </data>
+  <data name="ThisPCHint" xml:space="preserve">
+    <value>Masaüstünde veya Dosya Gezgini’nde Bu Bilgisayar’a sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="RecycleBin" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu</value>
+  </data>
+  <data name="RecycleBinHint" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu’na sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>Kitaplıklar</value>
+  </data>
+  <data name="LibrariesHint" xml:space="preserve">
+    <value>Bir kitaplığa veya içindeki boş alana sağ tıkladığınızda açılan menü.</value>
+  </data>
+  <data name="ByApp" xml:space="preserve">
+    <value>Uygulamaya göre</value>
+  </data>
+  <data name="ByAppHint" xml:space="preserve">
+    <value>Menülerdeki her şey, ekleyen uygulamaya göre gruplandırılmış olarak. Tek bir dosya türüne ait öğeler, siz isteyene kadar gösterilmez.</value>
+  </data>
+  <data name="ByAppWithTypesHint" xml:space="preserve">
+    <value>Menülerdeki her şey, tek bir dosya türüne ait öğelerle birlikte, ekleyen uygulamaya göre gruplandırılmış olarak.</value>
+  </data>
+  <data name="Leftovers" xml:space="preserve">
+    <value>Kalıntılar</value>
+  </data>
+  <data name="LeftoversHint" xml:space="preserve">
+    <value>Artık bulunmayan uygulamaların öğeleri: Arkalarındaki program veya kitaplık artık yok ya da bir kaldırma programı geriye yalnızca metinlerini bırakmış. Bağlı olmayan bir sürücüdekiler gibi, yalnızca o anda erişilemiyor olabilecek öğeler listelenmez.</value>
+  </data>
+  <data name="LeftoversDoubleClickHint" xml:space="preserve">
+    <value>Çift tıklamanın yaptığı iş hiçbir zaman silinmez.</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Arama sonuçları</value>
+  </data>
+  <data name="SearchAllMenus" xml:space="preserve">
+    <value>Tüm menülerde ara</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="PlaceAllFiles" xml:space="preserve">
+    <value>Tüm dosyalar</value>
+  </data>
+  <data name="PlaceAllObjects" xml:space="preserve">
+    <value>Dosyalar ve klasörler</value>
+  </data>
+  <data name="PlaceDirectory" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="PlaceFolder" xml:space="preserve">
+    <value>Klasörler, sürücüler ve sistem klasörleri</value>
+  </data>
+  <data name="PlaceDirectoryBackground" xml:space="preserve">
+    <value>Klasör arka planı ve masaüstü</value>
+  </data>
+  <data name="PlaceDesktopBackground" xml:space="preserve">
+    <value>Masaüstü</value>
+  </data>
+  <data name="PlaceDrive" xml:space="preserve">
+    <value>Sürücüler</value>
+  </data>
+  <data name="PlaceLibraryFolder" xml:space="preserve">
+    <value>Kitaplıklar</value>
+  </data>
+  <data name="PlaceLibraryBackground" xml:space="preserve">
+    <value>Kitaplık arka planı</value>
+  </data>
+  <data name="PlaceUserLibraryFolder" xml:space="preserve">
+    <value>Kendi kitaplıklarınız</value>
+  </data>
+  <data name="ModernMenu" xml:space="preserve">
+    <value>Modern menü</value>
+  </data>
+  <data name="ModernMenuHint" xml:space="preserve">
+    <value>Windows 11’de ilk açılan menü</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenu" xml:space="preserve">
+    <value>Klasik menü</value>
+  </data>
+  <data name="ModernMenuReplaced" xml:space="preserve">
+    <value>Bunun yerine, uygulama komutlarıyla birlikte klasik menü açılıyor</value>
+  </data>
+  <data name="ClassicMenuOpensFirst" xml:space="preserve">
+    <value>İlk bu açılır</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuHint" xml:space="preserve">
+    <value>“Diğer seçenekleri göster” veya Shift+F10 ile açılır</value>
+    <comment>Stands beside the name of the menu.</comment>
+  </data>
+  <data name="ClassicMenuShiftHint" xml:space="preserve">
+    <value>Shift + sağ tıklama ile açılır</value>
+  </data>
+  <data name="ClassicMenuShiftOrMoreHint" xml:space="preserve">
+    <value>Shift + sağ tıklama veya “Diğer seçenekleri göster” ile açılır</value>
+    <comment>“Show more options” is an entry of the menu of Windows.</comment>
+  </data>
+  <data name="UnknownApp" xml:space="preserve">
+    <value>Bilinmeyen uygulama</value>
+  </data>
+  <data name="StateOn" xml:space="preserve">
+    <value>Açık</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateOff" xml:space="preserve">
+    <value>Kapalı</value>
+    <comment>Of an item in a menu.</comment>
+  </data>
+  <data name="StateUnknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+    <comment>Whether an item is on or off.</comment>
+  </data>
+  <data name="StateUnknownHint" xml:space="preserve">
+    <value>Windows, bu öğenin kapatılmış olabileceği yerlerin hepsini okumaya izin vermedi; bu nedenle öğe kapalı olabilir.</value>
+  </data>
+  <data name="KindCommand" xml:space="preserve">
+    <value>Komut</value>
+  </data>
+  <data name="KindSubmenu" xml:space="preserve">
+    <value>Alt menü</value>
+  </data>
+  <data name="KindExtension" xml:space="preserve">
+    <value>Uzantı. Öğeleri kitaplığı kendisi ekler; bu nedenle menüdeki adları farklı olabilir.</value>
+  </data>
+  <data name="KindPackaged" xml:space="preserve">
+    <value>Uygulama komutu. Metnini uygulama kendisi belirler; bu nedenle menüdeki adı farklı olabilir.</value>
+  </data>
+  <data name="KindSystem" xml:space="preserve">
+    <value>Windows’un kendi komutu</value>
+  </data>
+  <data name="ScopeUser" xml:space="preserve">
+    <value>Yalnızca siz</value>
+  </data>
+  <data name="ScopeAllUsers" xml:space="preserve">
+    <value>Bu bilgisayarın tüm kullanıcıları</value>
+  </data>
+  <data name="ScopePackage" xml:space="preserve">
+    <value>Uygulamanın yüklü olduğu hesabınız</value>
+  </data>
+  <data name="MarkLegacyDisable" xml:space="preserve">
+    <value>Komut devre dışı olarak işaretlenmiş (LegacyDisable).</value>
+  </data>
+  <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
+    <value>Bunu yalnızca programlar başlatabilir; bu nedenle menülerde yer almaz (ProgrammaticAccessOnly).</value>
+  </data>
+  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
+    <value>Windows’un artık kullanmadığı komutları gizlediği yöntemle gizlenmiş (HideBasedOnVelocityId).</value>
+  </data>
+  <data name="MarkCommandFlags" xml:space="preserve">
+    <value>Windows bunun yerine bir ayırıcı çizgi gösterir (CommandFlags).</value>
+  </data>
+  <data name="MarkMovedAside" xml:space="preserve">
+    <value>Anahtarı, Windows’un bakmadığı bir yere taşınmış (-ContextMenuHandlers).</value>
+  </data>
+  <data name="MarkClassHidden" xml:space="preserve">
+    <value>Sizde aynı adı taşıyan ama hiçbir sınıf belirtmeyen bir anahtar var; bu nedenle Windows burada sizin için hiçbir şey yüklemez.</value>
+  </data>
+  <data name="MarkBlocked" xml:space="preserve">
+    <value>Sınıfı, engellenen uzantılar listesinde (Blocked).</value>
+  </data>
+  <data name="FactKind" xml:space="preserve">
+    <value>Tür</value>
+    <comment>Beside it stands KindCommand, KindSubmenu and so on.</comment>
+  </data>
+  <data name="FactPlaces" xml:space="preserve">
+    <value>Gösterildiği yerler</value>
+    <comment>Beside it stand places such as PlaceDrive.</comment>
+  </data>
+  <data name="FactScope" xml:space="preserve">
+    <value>Kimler için</value>
+    <comment>Beside it stands ScopeUser and so on.</comment>
+  </data>
+  <data name="FieldCommand" xml:space="preserve">
+    <value>Komut</value>
+  </data>
+  <data name="FieldFile" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="FieldKey" xml:space="preserve">
+    <value>Kayıt defteri anahtarı</value>
+  </data>
+  <data name="FieldOtherKey" xml:space="preserve">
+    <value>Burada da kayıtlı; Windows ikisini tek öğe olarak gösterir</value>
+  </data>
+  <data name="FieldClass" xml:space="preserve">
+    <value>Sınıf kimliği (CLSID)</value>
+  </data>
+  <data name="FieldRegisteredName" xml:space="preserve">
+    <value>Kayıtlı adı</value>
+  </data>
+  <data name="FieldOtherName" xml:space="preserve">
+    <value>Diğer adı</value>
+  </data>
+  <data name="FieldPackage" xml:space="preserve">
+    <value>Paket</value>
+  </data>
+  <data name="SignatureLabel.Text" xml:space="preserve">
+    <value>İmza</value>
+  </data>
+  <data name="ReadingSignature" xml:space="preserve">
+    <value>Denetleniyor…</value>
+  </data>
+  <data name="NotSigned" xml:space="preserve">
+    <value>İmzalı değil</value>
+  </data>
+  <data name="SignedByFormat" xml:space="preserve">
+    <value>İmzalayan: {0}</value>
+  </data>
+  <data name="SignedByStore" xml:space="preserve">
+    <value>Microsoft Store tarafından imzalanmış</value>
+  </data>
+  <data name="SignedByNobody" xml:space="preserve">
+    <value>İmzalı, ancak ad belirtilmemiş</value>
+  </data>
+  <data name="SignedAsFormat" xml:space="preserve">
+    <value>“{0}” adıyla imzalanmış, ancak Windows bunun doğru olup olmadığını bilemiyor</value>
+  </data>
+  <data name="SignatureInvalid" xml:space="preserve">
+    <value>İmza geçerli değil: Dosya imzalandıktan sonra değiştirilmiş veya Windows imzalayana güvenmiyor</value>
+  </data>
+  <data name="OpenRegistryEditor" xml:space="preserve">
+    <value>Kayıt Defteri Düzenleyicisi’nde aç</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>.reg olarak dışarı aktar…</value>
+  </data>
+  <data name="ShowFile" xml:space="preserve">
+    <value>Dosya konumunu aç</value>
+  </data>
+  <data name="FileProperties" xml:space="preserve">
+    <value>Dosya özellikleri</value>
+  </data>
+  <data name="OpenPackageFolder" xml:space="preserve">
+    <value>Paket klasörünü aç</value>
+  </data>
+  <data name="AppSettings" xml:space="preserve">
+    <value>Uygulama ayarları</value>
+  </data>
+  <data name="InstalledApps" xml:space="preserve">
+    <value>Yüklü uygulamalar</value>
+  </data>
+  <data name="StorePage" xml:space="preserve">
+    <value>Microsoft Store sayfası</value>
+  </data>
+  <data name="WebSearch" xml:space="preserve">
+    <value>Web’de ara</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+    <comment>Opens a list of what can be put on the clipboard.</comment>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopyalandı</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>Hiçbir şey bulunamadı</value>
+  </data>
+  <data name="NothingFoundHint" xml:space="preserve">
+    <value>Daha az veya daha kısa sözcük deneyin. Arama; adlara, uygulamalara, komutlara, dosya yollarına, kayıt defteri anahtarlarına, sınıf kimliklerine ve paketlere bakar.</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Aramayı temizle</value>
+  </data>
+  <data name="AllHidden" xml:space="preserve">
+    <value>Buradaki her şey kapalı</value>
+  </data>
+  <data name="AllHiddenHint" xml:space="preserve">
+    <value>Kapalı öğeler şu anda gizli.</value>
+  </data>
+  <data name="ShowTurnedOff" xml:space="preserve">
+    <value>Kapalı öğeleri göster</value>
+  </data>
+  <data name="NothingHere" xml:space="preserve">
+    <value>Burada bir şey yok</value>
+  </data>
+  <data name="NothingHereHint" xml:space="preserve">
+    <value>Ne bir uygulama ne de Windows’un bir bölümü bu menüye bir şey ekliyor.</value>
+  </data>
+  <data name="ReadingFailed" xml:space="preserve">
+    <value>Menüler okunamadı</value>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>Yeniden dene</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>İşlem yapılamadı</value>
+  </data>
+  <data name="KeyGone" xml:space="preserve">
+    <value>Kayıt defteri anahtarı artık yok. Şu anda nelerin bulunduğunu görmek için listeyi yenileyin.</value>
+  </data>
+  <data name="UnfitFile" xml:space="preserve">
+    <value>Uygulama bu dosyayı değiştiremiyor: Dosya çok büyük veya bozuk ya da başka bir yere yönlendiriyor.</value>
+  </data>
+  <data name="SharedTemplate" xml:space="preserve">
+    <value>Bir uygulama, tüm kullanıcılar için bir dosya belirlemiş; sizin için hangi metin yazılırsa yazılsın, Windows o dosyayı kopyalar. Bunun yerine “Bir dosyanın kopyası” seçeneğini belirleyip kendi dosyanızı kullanın.</value>
+  </data>
+  <data name="ClipboardInUse" xml:space="preserve">
+    <value>Panoyu başka bir program kullanıyor. Yeniden deneyin.</value>
+  </data>
+  <data name="SettingsNotSaved" xml:space="preserve">
+    <value>Ayarlar kaydedilemedi</value>
+  </data>
+  <data name="Exported" xml:space="preserve">
+    <value>Dışarı aktarıldı</value>
+  </data>
+  <data name="RegistrationFile" xml:space="preserve">
+    <value>Kayıt dosyası</value>
+  </data>
+  <data name="ShowInFolder" xml:space="preserve">
+    <value>Klasörde göster</value>
+  </data>
+  <data name="SaveListButton.Label" xml:space="preserve">
+    <value>Listeyi kaydet</value>
+  </data>
+  <data name="SaveShownItem.Text" xml:space="preserve">
+    <value>Bu sayfada gösterilenler…</value>
+  </data>
+  <data name="SaveAllItem.Text" xml:space="preserve">
+    <value>Tüm menülerdeki her şey…</value>
+  </data>
+  <data name="AllMenus" xml:space="preserve">
+    <value>Tüm menüler</value>
+  </data>
+  <data name="TableFile" xml:space="preserve">
+    <value>Excel için tablo</value>
+  </data>
+  <data name="WebPageFile" xml:space="preserve">
+    <value>Web sayfası</value>
+  </data>
+  <data name="SavingList" xml:space="preserve">
+    <value>Liste kaydediliyor</value>
+  </data>
+  <data name="ListSaved" xml:space="preserve">
+    <value>Liste kaydedildi</value>
+  </data>
+  <data name="ListSavedHintFormat" xml:space="preserve">
+    <value>{0}. İçinde bu bilgisayardaki yollar var ve bunlardan kullanıcı adınız anlaşılabilir: Birine göndermeden önce gözden geçirin.</value>
+  </data>
+  <data name="ListNoteFormat" xml:space="preserve">
+    <value>Öğe sayısı: {0} · {1} · {2} · WinContextMenuEditor {3}</value>
+    <comment>{1} is a time, {2} the version of Windows, {3} that of the app.</comment>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="ColumnApp" xml:space="preserve">
+    <value>Uygulama</value>
+  </data>
+  <data name="ColumnPublisher" xml:space="preserve">
+    <value>Yayımcı</value>
+  </data>
+  <data name="ColumnMenu" xml:space="preserve">
+    <value>Menü</value>
+  </data>
+  <data name="ColumnState" xml:space="preserve">
+    <value>Açık veya kapalı</value>
+  </data>
+  <data name="ColumnReason" xml:space="preserve">
+    <value>Neden kapalı</value>
+  </data>
+  <data name="ColumnStarts" xml:space="preserve">
+    <value>Komut veya dosya</value>
+  </data>
+  <data name="ColumnRegisteredName" xml:space="preserve">
+    <value>Kayıtlı ad</value>
+  </data>
+  <data name="ColumnRegistered" xml:space="preserve">
+    <value>Kayıt defteri anahtarı, paket veya menü dosyası</value>
+  </data>
+  <data name="ColumnProblems" xml:space="preserve">
+    <value>Sorunlar</value>
+  </data>
+  <data name="MarkFileHidden" xml:space="preserve">
+    <value>Dosyası gizli.</value>
+  </data>
+  <data name="MarkFileRenamed" xml:space="preserve">
+    <value>Dosyasının adı .off ile bitiyor; bu nedenle Windows onu atlar.</value>
+  </data>
+  <data name="ItemNameFormat" xml:space="preserve">
+    <value>{0}, {1}, {2}</value>
+    <comment>A screen reader says it. {0} is the name of an item, {1} is StateOn, StateOff or StateUnknown, {2} its app and where it is shown.</comment>
+  </data>
+  <data name="MoreTypesFormat" xml:space="preserve">
+    <value>{0} ve {1} dosya türü daha</value>
+    <comment>{0} are types of files, {1} is how many more there are.</comment>
+  </data>
+  <data name="FoundFormat" xml:space="preserve">
+    <value>Bulunan öğe sayısı: {0}</value>
+  </data>
+  <data name="HiddenCountFormat" xml:space="preserve">
+    <value>Gizlenen kapalı öğeleri göster: {0}</value>
+  </data>
+  <data name="CopyFieldFormat" xml:space="preserve">
+    <value>Kopyala: {0}</value>
+    <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
+  </data>
+  <data name="GoneFormat" xml:space="preserve">
+    <value>{0} artık yok.</value>
+  </data>
+  <data name="SetForUserFormat" xml:space="preserve">
+    <value>Yalnızca sizin için şurada ayarlanmış: {0}</value>
+  </data>
+  <data name="SetForAllUsersFormat" xml:space="preserve">
+    <value>Tüm kullanıcılar için şurada ayarlanmış: {0}</value>
+  </data>
+  <data name="ProblemKeyUnreadableFormat" xml:space="preserve">
+    <value>Windows, {0} kayıt defteri anahtarını okumaya izin vermedi.</value>
+  </data>
+  <data name="ProblemNoClassIdFormat" xml:space="preserve">
+    <value>{0} anahtarındaki kayıt hangi sınıfın yükleneceğini belirtmiyor; bu nedenle menüye hiçbir şey eklemiyor.</value>
+  </data>
+  <data name="ProblemClassNotRegisteredFormat" xml:space="preserve">
+    <value>Bu öğenin arkasındaki {0} sınıfı kayıtlı değil. Uygulaması kaldırılmış olabilir.</value>
+  </data>
+  <data name="ProblemFileMissingFormat" xml:space="preserve">
+    <value>{0} dosyası yok. Uygulaması kaldırılmış olabilir.</value>
+  </data>
+  <data name="ProblemFileOutOfReachFormat" xml:space="preserve">
+    <value>{0} dosyası bulunamadı. Bağlı olmayan bir sürücüde veya sunucuda ya da bakma izninizin olmadığı bir yerde olabilir.</value>
+  </data>
+  <data name="ProblemClassOutOfReachFormat" xml:space="preserve">
+    <value>Bu öğenin arkasındaki {0} sınıfı, sınıfların kaydedildiği yerde bulunamadı. Windows’un şu anda hakkında bilgi vermediği bir uygulamaya ait olabilir.</value>
+  </data>
+  <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
+    <value>Bu öğeyi yalnızca 32 bit programlar, dosya açma ve kaydetme pencerelerinde gösterir. Dosya Gezgini göstermez: {0} sınıfı onun için kayıtlı değil.</value>
+  </data>
+  <data name="ProblemNoActionFormat" xml:space="preserve">
+    <value>Komut hiçbir şey başlatmıyor: {0} anahtarında program, sınıf veya alt menü belirtilmemiş.</value>
+  </data>
+  <data name="ProblemPackageUnreadableFormat" xml:space="preserve">
+    <value>Bir uygulama paketi okunamadı. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Tüm menülerde ara</value>
+  </data>
+  <data name="MenusHeader.Content" xml:space="preserve">
+    <value>Sağ tıklama menüleri</value>
+  </data>
+  <data name="HideTurnedOffButton.Label" xml:space="preserve">
+    <value>Kapalıları gizle</value>
+  </data>
+  <data name="CompactButton.Label" xml:space="preserve">
+    <value>Kompakt</value>
+  </data>
+  <data name="SelectButton.Label" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="DeleteAllButton.Label" xml:space="preserve">
+    <value>Tümünü sil</value>
+  </data>
+  <data name="RefreshButton.Label" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="GapBar.Title" xml:space="preserve">
+    <value>Bazı menüler okunamadı</value>
+  </data>
+  <data name="GapBar.Message" xml:space="preserve">
+    <value>Listelerde eksik öğeler olabilir.</value>
+  </data>
+  <data name="ReadingText.Text" xml:space="preserve">
+    <value>Menüler okunuyor…</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Kapat (Esc)</value>
+  </data>
+  <data name="CloseDetailsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ayrıntıları kapat</value>
+  </data>
+  <data name="DetailsPane.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ayrıntılar</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>Uygulama teması</value>
+  </data>
+  <data name="ThemeHint.Text" xml:space="preserve">
+    <value>Bu pencerenin renkleri</value>
+  </data>
+  <data name="ThemeBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Uygulama teması</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Sistem ayarını kullan</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="LanguageTitle.Text" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="LanguageHint.Text" xml:space="preserve">
+    <value>Bu pencerenin ve bildirimlerin dili</value>
+  </data>
+  <data name="LanguageBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="LanguageOfWindows" xml:space="preserve">
+    <value>Windows ile aynı</value>
+    <comment>A choice in the list of languages.</comment>
+  </data>
+  <data name="LanguageWaitsText.Text" xml:space="preserve">
+    <value>Uygulama bir sonraki kez başlatıldığında geçerli olur.</value>
+  </data>
+  <data name="RestartAppButton.Content" xml:space="preserve">
+    <value>Uygulamayı yeniden başlat</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>Geçmiş</value>
+  </data>
+  <data name="NeedsAdministrator" xml:space="preserve">
+    <value>Tüm kullanıcılar için. Değiştirmek için yönetici hakları gerekir.</value>
+  </data>
+  <data name="SwitchIsForYou" xml:space="preserve">
+    <value>Tüm kullanıcılara ait, ancak bu düğme yalnızca sizin için geçerli.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="ShareIsInBothMenus" xml:space="preserve">
+    <value>Bu düğme her iki menüde birden geçerlidir. Dosya Gezgini’ndeki “Paylaş” düğmesi kalır.</value>
+    <comment>Beside the switch of the item “Share”, which the modern and the classic menu both have. The button is the one at the top of a window of Explorer.</comment>
+  </data>
+  <data name="TurnOff" xml:space="preserve">
+    <value>Menüde kapat</value>
+  </data>
+  <data name="TurnOn" xml:space="preserve">
+    <value>Menüde aç</value>
+  </data>
+  <data name="TurnOffForAllUsers" xml:space="preserve">
+    <value>Tüm kullanıcılar için kapat</value>
+  </data>
+  <data name="Block" xml:space="preserve">
+    <value>Engelle</value>
+  </data>
+  <data name="BlockForUser" xml:space="preserve">
+    <value>Sizin için tüm menülerde engelle</value>
+  </data>
+  <data name="BlockForAllUsers" xml:space="preserve">
+    <value>Tüm kullanıcılar için tüm menülerde engelle</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="TurnAllOff" xml:space="preserve">
+    <value>Tümünü kapat</value>
+  </data>
+  <data name="TurnAllOn" xml:space="preserve">
+    <value>Tümünü aç</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>Geri al</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>Yinele</value>
+  </data>
+  <data name="RestartExplorer" xml:space="preserve">
+    <value>Dosya Gezgini’ni yeniden başlat</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>Yeniden başlat</value>
+  </data>
+  <data name="ChangeForUser" xml:space="preserve">
+    <value>Kayıt defterinde ve menü dosyalarında yapılacak değişiklikler bunlar. Yalnızca sizin için geçerlidir ve geri alınabilir.</value>
+  </data>
+  <data name="ChangeForAllUsers" xml:space="preserve">
+    <value>Kayıt defterinde yapılacak değişiklikler bunlar. Bu bilgisayarın tüm kullanıcıları için geçerlidir ve geri alınabilir.</value>
+  </data>
+  <data name="ChangeForAllInPart" xml:space="preserve">
+    <value>Kayıt defterinde ve menü dosyalarında yapılacak değişiklikler bunlar. Bir bölümü bu bilgisayarın tüm kullanıcıları için, geri kalanı yalnızca sizin için geçerlidir. Geri alınabilir.</value>
+  </data>
+  <data name="SeveralForUser" xml:space="preserve">
+    <value>Yalnızca sizin için geçerlidir ve geri alınabilir.</value>
+  </data>
+  <data name="SeveralForAllUsers" xml:space="preserve">
+    <value>Bu bilgisayarın tüm kullanıcıları için geçerlidir ve geri alınabilir.</value>
+  </data>
+  <data name="SeveralForAllInPart" xml:space="preserve">
+    <value>Bunun bir bölümü bu bilgisayarın tüm kullanıcıları için, geri kalanı yalnızca sizin için geçerlidir. Geri alınabilir.</value>
+  </data>
+  <data name="PermissionOnce" xml:space="preserve">
+    <value>Windows izin isteyecek. Yalnızca bir kez sorar: Bu pencereyi kapatana kadar sonraki değişiklikler için yeniden yanıt vermeniz gerekmez.</value>
+  </data>
+  <data name="OtherItemsChange" xml:space="preserve">
+    <value>Başka öğeler de değişecek</value>
+  </data>
+  <data name="GoOnAnyway" xml:space="preserve">
+    <value>Yine de devam et</value>
+  </data>
+  <data name="ConflictTitle" xml:space="preserve">
+    <value>O zamandan beri bunu başka bir şey değiştirmiş</value>
+  </data>
+  <data name="ConflictHint" xml:space="preserve">
+    <value>Bu anahtarlarda artık bu uygulamanın yazdıkları yok. Devam ederseniz şu anda içerdikleri değiştirilir; geçmiş onları da saklar.</value>
+  </data>
+  <data name="RestartExplorerTitle" xml:space="preserve">
+    <value>Dosya Gezgini yeniden başlatılsın mı?</value>
+  </data>
+  <data name="RestartExplorerHint" xml:space="preserve">
+    <value>Görev çubuğu ve masaüstü kısa bir süre için kaybolur, açık Dosya Gezgini pencereleri kapanır. Diğer programlar çalışmaya devam eder.</value>
+  </data>
+  <data name="ExplorerRestarted" xml:space="preserve">
+    <value>Dosya Gezgini yeniden başlatıldı</value>
+  </data>
+  <data name="AfterExplorerRestart" xml:space="preserve">
+    <value>Bunu Dosya Gezgini yeniden başlatıldıktan sonra göreceksiniz.</value>
+  </data>
+  <data name="ClassicAfterExplorerRestart" xml:space="preserve">
+    <value>Modern menü bunu hemen, klasik menü ise Dosya Gezgini yeniden başlatıldıktan sonra gösterir.</value>
+  </data>
+  <data name="ClassicMenuFirst" xml:space="preserve">
+    <value>Önce klasik menü açılıyor</value>
+  </data>
+  <data name="ModernMenuFirst" xml:space="preserve">
+    <value>Önce modern menü açılıyor</value>
+  </data>
+  <data name="ChangeUndone" xml:space="preserve">
+    <value>Geri alındı</value>
+  </data>
+  <data name="ChangeStays" xml:space="preserve">
+    <value>Geri alınamaz: Eski değer modern menünün açılmasını engelliyordu</value>
+    <comment>Stands in the history in the place of ChangeUndone, for what has IsPutRightFormat or OwnIsPutRight as its title.</comment>
+  </data>
+  <data name="ChangeUnfinished" xml:space="preserve">
+    <value>Tamamlanmadı: Her şeyin eskisi gibi olduğundan emin olmak için geri alın</value>
+  </data>
+  <data name="KeyIsMoved" xml:space="preserve">
+    <value>Bir anahtar taşınır</value>
+  </data>
+  <data name="KeyIsAdded" xml:space="preserve">
+    <value>Bir anahtar eklenir</value>
+  </data>
+  <data name="KeyIsRemoved" xml:space="preserve">
+    <value>Bir anahtar kaldırılır</value>
+  </data>
+  <data name="DefaultValue" xml:space="preserve">
+    <value>(Varsayılan)</value>
+  </data>
+  <data name="EmptyValue" xml:space="preserve">
+    <value>boş</value>
+  </data>
+  <data name="NothingToChange" xml:space="preserve">
+    <value>Değiştirilecek bir şey yok</value>
+  </data>
+  <data name="NothingToChangeHint" xml:space="preserve">
+    <value>Zaten bu durumda. Liste, şu anda nelerin bulunduğunu gösteriyor.</value>
+  </data>
+  <data name="NothingChanged" xml:space="preserve">
+    <value>Hiçbir şey değiştirilmedi</value>
+  </data>
+  <data name="RightsDeclined" xml:space="preserve">
+    <value>Yönetici hakları gerektiren değişikliğe izin vermediniz.</value>
+  </data>
+  <data name="NoAdministratorRights" xml:space="preserve">
+    <value>Bu hesabın yönetici hakları yok.</value>
+  </data>
+  <data name="HelperRefused" xml:space="preserve">
+    <value>Uygulamanın tüm kullanıcılar için yazan bölümü bu anahtarı değiştirmez.</value>
+  </data>
+  <data name="HelperUnavailable" xml:space="preserve">
+    <value>Uygulamanın tüm kullanıcılar için yazan bölümü başlatılamadı.</value>
+  </data>
+  <data name="HelperTooMuch" xml:space="preserve">
+    <value>Bu, tek seferde değiştirilebilecek olandan fazla. Daha az öğe seçin.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Windows buna izin vermedi. Bu anahtarı bir güvenlik yazılımı veya ilke koruyor olabilir.</value>
+  </data>
+  <data name="ChangeIncomplete" xml:space="preserve">
+    <value>Değişiklik yarıda kaldı</value>
+  </data>
+  <data name="ChangeIncompleteHint" xml:space="preserve">
+    <value>Bir bölümü eski haline getirilemedi. Her şeyi eski haline getirmek için geçmişten geri alın.</value>
+  </data>
+  <data name="TurnOffItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi kapatılsın mı?</value>
+  </data>
+  <data name="TurnOffForAllItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi tüm kullanıcılar için kapatılsın mı?</value>
+  </data>
+  <data name="TurnOnItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi açılsın mı?</value>
+  </data>
+  <data name="BlockItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi sizin için engellensin mi?</value>
+  </data>
+  <data name="BlockForAllItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi tüm kullanıcılar için engellensin mi?</value>
+  </data>
+  <data name="DeleteItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi silinsin mi?</value>
+  </data>
+  <data name="TurnOffAppFormat" xml:space="preserve">
+    <value>{0}: {1} öğe kapatılsın mı?</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOnAppFormat" xml:space="preserve">
+    <value>{0}: {1} öğe açılsın mı?</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="TurnOffSeveralFormat" xml:space="preserve">
+    <value>{0} öğe kapatılsın mı?</value>
+  </data>
+  <data name="TurnOffForAllSeveralFormat" xml:space="preserve">
+    <value>{0} öğe tüm kullanıcılar için kapatılsın mı?</value>
+  </data>
+  <data name="TurnOnSeveralFormat" xml:space="preserve">
+    <value>{0} öğe açılsın mı?</value>
+  </data>
+  <data name="DeleteSeveralFormat" xml:space="preserve">
+    <value>{0} öğe silinsin mi?</value>
+  </data>
+  <data name="TurnedOffFormat" xml:space="preserve">
+    <value>“{0}” öğesi kapatıldı</value>
+  </data>
+  <data name="TurnedOffForUserFormat" xml:space="preserve">
+    <value>“{0}” öğesi sizin için kapatıldı</value>
+  </data>
+  <data name="TurnedOffForAllFormat" xml:space="preserve">
+    <value>“{0}” öğesi tüm kullanıcılar için kapatıldı</value>
+  </data>
+  <data name="TurnedOnFormat" xml:space="preserve">
+    <value>“{0}” öğesi açıldı</value>
+  </data>
+  <data name="BlockedFormat" xml:space="preserve">
+    <value>“{0}” öğesi sizin için engellendi</value>
+  </data>
+  <data name="BlockedForAllFormat" xml:space="preserve">
+    <value>“{0}” öğesi tüm kullanıcılar için engellendi</value>
+  </data>
+  <data name="DeletedFormat" xml:space="preserve">
+    <value>“{0}” öğesi silindi</value>
+  </data>
+  <data name="AppTurnedOffFormat" xml:space="preserve">
+    <value>{0}: {1} öğe kapatıldı</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForUserFormat" xml:space="preserve">
+    <value>{0}: {1} öğe sizin için kapatıldı</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOffForAllFormat" xml:space="preserve">
+    <value>{0}: {1} öğe tüm kullanıcılar için kapatıldı</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="AppTurnedOnFormat" xml:space="preserve">
+    <value>{0}: {1} öğe açıldı</value>
+    <comment>{0} is an app. The forms go by {1}.</comment>
+  </data>
+  <data name="SeveralTurnedOffFormat" xml:space="preserve">
+    <value>{0} öğe kapatıldı</value>
+  </data>
+  <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
+    <value>{0} öğe sizin için kapatıldı</value>
+  </data>
+  <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
+    <value>{0} öğe tüm kullanıcılar için kapatıldı</value>
+  </data>
+  <data name="SeveralTurnedOnFormat" xml:space="preserve">
+    <value>{0} öğe açıldı</value>
+  </data>
+  <data name="SeveralDeletedFormat" xml:space="preserve">
+    <value>{0} öğe silindi</value>
+  </data>
+  <data name="StayAsTheyAreFormat" xml:space="preserve">
+    <value>Bu, hepsi için yapılamaz. Olduğu gibi kalanlar ({0}): {1}.</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="DoubleClickWouldChange" xml:space="preserve">
+    <value>Bundan sonra çift tıklama başka bir şey yapardı; bu uygulama ise çift tıklamanın yaptığını hiçbir zaman değiştirmez.</value>
+  </data>
+  <data name="DoubleClickStays" xml:space="preserve">
+    <value>Çift tıklamanın yaptığı burada değiştirilmez. Dosyaları başka bir programla açmak için Windows’ta onlara başka bir program seçin.</value>
+  </data>
+  <data name="CameBackFormat" xml:space="preserve">
+    <value>Arkalarındaki program veya kitaplık yeniden yerinde olduğundan bunlar kalıyor ({0}): {1}.</value>
+    <comment>{0} is how many there are, {1} are their names.</comment>
+  </data>
+  <data name="SeveralOfNameFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>{0} is the name that several items have, {1} how many there are.</comment>
+  </data>
+  <data name="WhatChangesFormat" xml:space="preserve">
+    <value>Kayıt defterinde ve menü dosyalarında yapılacak değişiklikler ({0})</value>
+    <comment>{0} is how many changes there are.</comment>
+  </data>
+  <data name="UndoneFormat" xml:space="preserve">
+    <value>Geri alındı: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="UndoChangeFormat" xml:space="preserve">
+    <value>Geri al: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="RedoChangeFormat" xml:space="preserve">
+    <value>Yinele: {0}</value>
+    <comment>{0} is a text such as TurnedOffFormat.</comment>
+  </data>
+  <data name="ActsInFormat" xml:space="preserve">
+    <value>Birden çok sayfada tek öğe: {0}.</value>
+    <comment>{0} are pages such as Files and Folders.</comment>
+  </data>
+  <data name="SharedClassFormat" xml:space="preserve">
+    <value>Şu öğeler aynı sınıfı kullanıyor ve Windows bir sınıfı bütünüyle kapatır: {0}.</value>
+  </data>
+  <data name="LeavesOutFormat" xml:space="preserve">
+    <value>Şu öğeler de klasik menüden kaybolur, çünkü Windows orada kapalı olan ilk uygulama komutunda durur: {0}.</value>
+  </data>
+  <data name="LeftOutFormat" xml:space="preserve">
+    <value>Açık, ancak klasik menüde yer almıyor ({0}). Windows orada kapalı olan “{1}” öğesinde duruyor.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case. {1} is an item.</comment>
+  </data>
+  <data name="AffectedItemFormat" xml:space="preserve">
+    <value>“{0}” ({1} · {2})</value>
+    <comment>{0} is an item, {1} its app, {2} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ValueFormat" xml:space="preserve">
+    <value>“{0}” değeri</value>
+  </data>
+  <data name="ValueAddedFormat" xml:space="preserve">
+    <value>Eklenen: {0}</value>
+  </data>
+  <data name="ValueRemovedFormat" xml:space="preserve">
+    <value>Kaldırılan: {0}</value>
+  </data>
+  <data name="BeforeAfterFormat" xml:space="preserve">
+    <value>{0} → {1}</value>
+  </data>
+  <data name="MovedToFormat" xml:space="preserve">
+    <value>→ {0}</value>
+  </data>
+  <data name="KeySizeFormat" xml:space="preserve">
+    <value>Değer sayısı: {0}, içindeki anahtar sayısı: {1}</value>
+  </data>
+  <data name="QuotedFormat" xml:space="preserve">
+    <value>“{0}”</value>
+  </data>
+  <data name="ConflictFormat" xml:space="preserve">
+    <value>Başka bir şey tarafından değiştirilmiş: {0}. Listeyi yenileyip yeniden deneyin.</value>
+    <comment>{0} is a registry key or a file.</comment>
+  </data>
+  <data name="HistoryUnreadableFormat" xml:space="preserve">
+    <value>Okunamayan kayıt sayısı: {0}</value>
+  </data>
+  <data name="HistoryTitle.Text" xml:space="preserve">
+    <value>Geçmiş</value>
+  </data>
+  <data name="HistoryHint.Text" xml:space="preserve">
+    <value>Bu uygulamanın değiştirdiği her şey. Değişiklikleri istediğiniz sırayla geri alabilirsiniz.</value>
+  </data>
+  <data name="HistoryEmptyTitle.Text" xml:space="preserve">
+    <value>Henüz hiçbir şey değiştirilmedi</value>
+  </data>
+  <data name="HistoryEmptyHint.Text" xml:space="preserve">
+    <value>Kapattığınız, açtığınız veya sildiğiniz öğeler burada listelenir.</value>
+  </data>
+  <data name="FirstMenuTitle.Text" xml:space="preserve">
+    <value>İlk açılan menü</value>
+  </data>
+  <data name="FirstMenuHint.Text" xml:space="preserve">
+    <value>Dosya Gezgini’nde ve masaüstünde sağ tıklamanın açtığı menü. Yalnızca sizin için.</value>
+  </data>
+  <data name="StartAllBackHint.Text" xml:space="preserve">
+    <value>StartAllBack klasik menüyü açıyor. Modern menüye geçmek için StartAllBack ayarlarında “Classic context menus” (klasik bağlam menüleri) seçeneğini kapatın.</value>
+  </data>
+  <data name="ArrangeTitle.Text" xml:space="preserve">
+    <value>Modern menünün düzeni</value>
+  </data>
+  <data name="ArrangeSection.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Modern menünün düzeni</value>
+  </data>
+  <data name="ArrangeHint.Text" xml:space="preserve">
+    <value>Windows ayarlarındaki düğmelerin aynısı: Kişiselleştirme › Bağlam menüsü. Yalnızca sizin için.</value>
+  </data>
+  <data name="ArrangeNotSeen.Text" xml:space="preserve">
+    <value>Sağ tıklama şu anda klasik menüyü açıyor; bu nedenle modern menü yeniden ilk açılan menü olana kadar bunların hiçbirini görmezsiniz.</value>
+  </data>
+  <data name="FirstMenuBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>İlk açılan menü</value>
+  </data>
+  <data name="FirstMenuModern.Content" xml:space="preserve">
+    <value>Modern menü</value>
+  </data>
+  <data name="FirstMenuClassic.Content" xml:space="preserve">
+    <value>Klasik menü</value>
+  </data>
+  <data name="RestartTitle.Text" xml:space="preserve">
+    <value>Dosya Gezgini’ni yeniden başlat</value>
+  </data>
+  <data name="RestartHint.Text" xml:space="preserve">
+    <value>Değişikliklerin çoğu bu olmadan da görünür. Şunlar için gereklidir: ilk açılan menü, engellenen öğeler, modern menüdeki uygulama komutları, Bandizip öğeleri ve Gönder ile Birlikte aç sayfalarında tüm kullanıcılar için geçerli olan iki düğme.</value>
+  </data>
+  <data name="RestartArrangedHint.Text" xml:space="preserve">
+    <value>Değişikliklerin çoğu bu olmadan da görünür. Şunlar için gereklidir: modern menünün yerine klasik menünün açılması, klasik menüdeki engellenen öğeler ve uygulama komutları, Bandizip öğeleri ve Gönder ile Birlikte aç sayfalarında tüm kullanıcılar için geçerli olan iki düğme.</value>
+    <comment>In the place of RestartHint where Windows has the menu that can be arranged.</comment>
+  </data>
+  <data name="RestartButton.Content" xml:space="preserve">
+    <value>Yeniden başlat…</value>
+  </data>
+  <data name="TurnAllOffButton.Content" xml:space="preserve">
+    <value>Tümünü kapat</value>
+  </data>
+  <data name="TurnAllOnButton.Content" xml:space="preserve">
+    <value>Tümünü aç</value>
+  </data>
+  <data name="DetailsSwitch.OnContent" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="DetailsSwitch.OffContent" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="ChangeSteps.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Yapılacak değişiklikler</value>
+  </data>
+  <data name="MyCommands" xml:space="preserve">
+    <value>Komutlarım</value>
+  </data>
+  <data name="MyCommandsHint" xml:space="preserve">
+    <value>Bu uygulamayla oluşturduklarınız. Her komut, nerede gösterilirse gösterilsin bir kez listelenir.</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>Çoğalt…</value>
+  </data>
+  <data name="SaveCommand" xml:space="preserve">
+    <value>Dosyaya kaydet…</value>
+  </data>
+  <data name="CommandSavedFormat" xml:space="preserve">
+    <value>“{0}” bir dosyaya kaydedildi</value>
+  </data>
+  <data name="CommandSavedHint" xml:space="preserve">
+    <value>Başka bir bilgisayarda bunu Yeni › Dosyadan ile açın. Dosyada bilgisayarınızın adı yer almaz; yollar ve bağımsız değişkenler yer alır.</value>
+  </data>
+  <data name="CopyOfNameFormat" xml:space="preserve">
+    <value>{0} (kopya)</value>
+  </data>
+  <data name="CommandsFromFormat" xml:space="preserve">
+    <value>Şu tarihte kaydedilen komutlar: {0}</value>
+    <comment>{0} is a time.</comment>
+  </data>
+  <data name="NotInMenus" xml:space="preserve">
+    <value>Menülerinizde yok</value>
+  </data>
+  <data name="NotInMenusHint" xml:space="preserve">
+    <value>Geri yüklediğinizde eklenirler</value>
+  </data>
+  <data name="ReadyMadeCommands" xml:space="preserve">
+    <value>Hazır komutlar</value>
+  </data>
+  <data name="AddReadyMadeCommand" xml:space="preserve">
+    <value>Hazır komut ekle</value>
+  </data>
+  <data name="NothingOwn" xml:space="preserve">
+    <value>Henüz komutunuz yok</value>
+  </data>
+  <data name="NothingOwnHint" xml:space="preserve">
+    <value>Bir komut, sağ tıkladığınız şey için bir program başlatır. Kendi komutunuzu oluşturun veya hazır komutlardan birini kullanın.</value>
+  </data>
+  <data name="NewCommand" xml:space="preserve">
+    <value>Yeni komut</value>
+  </data>
+  <data name="NewSubmenu" xml:space="preserve">
+    <value>Yeni alt menü</value>
+  </data>
+  <data name="AddToModernMenu" xml:space="preserve">
+    <value>Modern menüye ekle…</value>
+  </data>
+  <data name="EditInModernMenu" xml:space="preserve">
+    <value>Modern menüde düzenle</value>
+  </data>
+  <data name="TakenTitle" xml:space="preserve">
+    <value>Modern menüye ekle</value>
+  </data>
+  <data name="TakenHint" xml:space="preserve">
+    <value>Klasik menüdeki komut olduğu gibi kalır. Kopya, uygulamasını izlemez: Uygulama, komutu değiştirse veya kaldırılsa bile kopya, siz onu değiştirene ya da silene kadar kalır.</value>
+  </data>
+  <data name="TakenSubmenuHint" xml:space="preserve">
+    <value>Öğeleri de birlikte gelir; eklendikten sonra bunları değiştirebilirsiniz. Klasik menüdeki alt menü olduğu gibi kalır. Kopya, uygulamasını izlemez: Uygulama, alt menüyü değiştirse veya kaldırılsa bile kopya, siz onu değiştirene ya da silene kadar kalır.</value>
+  </data>
+  <data name="TakenBar.Title" xml:space="preserve">
+    <value>Modern menü için bir kopya</value>
+  </data>
+  <data name="TakenNotesBar.Title" xml:space="preserve">
+    <value>Aslıyla tam olarak aynı değil</value>
+  </data>
+  <data name="TakenConditionUntoldFormat" xml:space="preserve">
+    <value>Klasik menü bunu yalnızca şu koşul doğru olduğunda gösterir: {0}. Modern menü bunu denetleyemez ve komutu aşağıda seçilen her şey için gösterir.</value>
+  </data>
+  <data name="TakenConditionOfCode" xml:space="preserve">
+    <value>Klasik menüde ne zaman gösterileceğine uygulama kendisi karar verir. Modern menü her zaman gösterir.</value>
+  </data>
+  <data name="TakenNeedsShift" xml:space="preserve">
+    <value>Klasik menü bunu yalnızca Shift tuşu basılı tutulurken gösterir. Modern menü her zaman gösterir.</value>
+  </data>
+  <data name="TakenKindOfFolder" xml:space="preserve">
+    <value>Bu, resim klasörleri gibi tek bir klasör türü için tasarlanmış. Modern menü onu tüm klasörler için gösterir.</value>
+  </data>
+  <data name="TakenExtensionsOfNow" xml:space="preserve">
+    <value>Bu, komutun bugün klasik menüde yer aldığı dosya türleri içindir. Komutu sonradan alan türler kendiliğinden eklenmez.</value>
+  </data>
+  <data name="TakenExtensionsUntold" xml:space="preserve">
+    <value>Bu, uzantısından ayırt edilemeyen dosyalar için tasarlanmış. Komutu hangi uzantılar için istediğinizi girin.</value>
+  </data>
+  <data name="TakenEntriesLeftOutFormat" xml:space="preserve">
+    <value>Eklenemedikleri için dışarıda bırakılanlar: {0}.</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="TakenEntriesWithConditionFormat" xml:space="preserve">
+    <value>Klasik menü şu öğeleri yalnızca koşulları doğru olduğunda gösterir: {0}. Modern menü bunu denetleyemez ve onları her zaman gösterir.</value>
+    <comment>{0} are names of commands.</comment>
+  </data>
+  <data name="NotTakenRunByCode" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Uygulama bu işi kendi koduyla yapıyor ve başlatılacak bir program belirtmiyor.</value>
+  </data>
+  <data name="NotTakenSentToApp" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Windows bir program başlatmak yerine komutu çalışan uygulamaya gönderiyor.</value>
+  </data>
+  <data name="NotTakenNoProgram" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Başlatılacak bir program belirtmiyor.</value>
+  </data>
+  <data name="NotTakenProgramMissing" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Programı artık yok.</value>
+  </data>
+  <data name="NotTakenNeedsItem" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Programına bir yol yetmiyor, modern menünün ise verebileceği başka bir şey yok.</value>
+  </data>
+  <data name="NotTakenPlace" xml:space="preserve">
+    <value>Bu komut oraya eklenemez: Modern menüde bu yer için uygulama komutu bulunmaz.</value>
+  </data>
+  <data name="NotTakenNothingInside" xml:space="preserve">
+    <value>Bu alt menü oraya eklenemez: Öğelerinden hiçbiri başlatılacak bir program belirtmiyor.</value>
+  </data>
+  <data name="ChooseClassicCommand" xml:space="preserve">
+    <value>Klasik menüden komut ekle</value>
+  </data>
+  <data name="ChooseClassicCommandHint" xml:space="preserve">
+    <value>Klasik menünün program başlatan komutları. Eklemeden önce komutu değiştirebilirsiniz; aslı olduğu gibi kalır.</value>
+  </data>
+  <data name="CommandsOfTypesHint" xml:space="preserve">
+    <value>Tek bir dosya türüne ait bir komut için Dosya türleri sayfasına gidin ve komutu oradan ekleyin.</value>
+  </data>
+  <data name="CommandsOfClassicMenu" xml:space="preserve">
+    <value>Klasik menünün komutları</value>
+  </data>
+  <data name="NothingToTake" xml:space="preserve">
+    <value>Eklenecek bir şey yok</value>
+  </data>
+  <data name="NothingToTakeHint" xml:space="preserve">
+    <value>Klasik menünün hiçbir komutu eklenemiyor ya da eklenebilenlerin hepsi zaten modern menüde.</value>
+  </data>
+  <data name="EditSettings" xml:space="preserve">
+    <value>Düzenle…</value>
+  </data>
+  <data name="EditEntries" xml:space="preserve">
+    <value>İçindekileri düzenle…</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle…</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>Taşı</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>At</value>
+  </data>
+  <data name="DiscardTitle" xml:space="preserve">
+    <value>Girdikleriniz atılsın mı?</value>
+  </data>
+  <data name="DiscardHint" xml:space="preserve">
+    <value>Bunlar henüz kaydedilmedi.</value>
+  </data>
+  <data name="Separator" xml:space="preserve">
+    <value>Ayırıcı</value>
+    <comment>A line between the items of a menu.</comment>
+  </data>
+  <data name="CommandOfWindows" xml:space="preserve">
+    <value>Windows’un veya bir uygulamanın kendi kodunun komutu</value>
+  </data>
+  <data name="ChooseCommandOfWindows" xml:space="preserve">
+    <value>Windows komutu ekle</value>
+  </data>
+  <data name="NotInThisWindows" xml:space="preserve">
+    <value>Windows’un bu sürümünde yok.</value>
+  </data>
+  <data name="AddSeparator" xml:space="preserve">
+    <value>Ayırıcı eklensin mi?</value>
+  </data>
+  <data name="DeleteSeparator" xml:space="preserve">
+    <value>Ayırıcı silinsin mi?</value>
+  </data>
+  <data name="MoveSeparator" xml:space="preserve">
+    <value>Ayırıcı taşınsın mı?</value>
+  </data>
+  <data name="SeparatorAdded" xml:space="preserve">
+    <value>Bir ayırıcı eklendi</value>
+  </data>
+  <data name="SeparatorDeleted" xml:space="preserve">
+    <value>Bir ayırıcı silindi</value>
+  </data>
+  <data name="SeparatorMoved" xml:space="preserve">
+    <value>Bir ayırıcı taşındı</value>
+  </data>
+  <data name="FieldCondition" xml:space="preserve">
+    <value>Yalnızca şu durumda gösterilir</value>
+  </data>
+  <data name="ProblemNameMissing" xml:space="preserve">
+    <value>Bir ad girin.</value>
+  </data>
+  <data name="ProblemNameIsReference" xml:space="preserve">
+    <value>Ad @ ile başlayamaz: Windows bunu, adın aranacağı bir yer olarak algılar.</value>
+  </data>
+  <data name="ProblemProgramMissing" xml:space="preserve">
+    <value>Neyin başlatılacağını seçin.</value>
+  </data>
+  <data name="ProblemProgramNotFound" xml:space="preserve">
+    <value>Böyle bir program, dosya veya klasör yok. Yolu denetleyin ya da Göz at düğmesini kullanın. Bağımsız değişkenlerin ayrı bir alanı vardır.</value>
+  </data>
+  <data name="ProblemProgramIsDocument" xml:space="preserve">
+    <value>Bu dosya bir program değil; uzantısı olmadığından Windows onu hangi programın açacağını bilemez. Burada Not Defteri gibi bir program seçin ve dosyayı bağımsız değişkenlere yazın.</value>
+  </data>
+  <data name="ProblemNotForAdministrator" xml:space="preserve">
+    <value>Windows yalnızca programları yönetici olarak başlatır; bağlantıları, belgeleri, klasörleri veya .com dosyalarını başlatmaz. Bunun işaretini kaldırın ya da dosyayı açan programı seçip dosyayı bağımsız değişkenlere yazın.</value>
+  </data>
+  <data name="ProblemShortcutToBatchFile" xml:space="preserve">
+    <value>Bu kısayol bir .bat veya .cmd dosyasına götürüyor. Dosya adının hiçbir bölümü komut olarak çalışamasın diye o dosyanın kendisini seçin.</value>
+  </data>
+  <data name="ProblemArgumentsUnused" xml:space="preserve">
+    <value>Yalnızca programlar bağımsız değişken alır. Bağlantı, belge veya klasör yalnızca açılır; bu nedenle burayı boş bırakın.</value>
+  </data>
+  <data name="ProblemQuotationNotClosed" xml:space="preserve">
+    <value>Bir tırnak işareti açılmış ama kapatılmamış. Tırnak işaretinin kendisini iletmek için \" yazın.</value>
+  </data>
+  <data name="ProblemPathNotQuoted" xml:space="preserve">
+    <value>Bunu "%V" örneğindeki gibi tırnak içine alın. Aksi halde boşluk içeren bir yol veya ad programa parçalar halinde ulaşır.</value>
+  </data>
+  <data name="ProblemPromptNotUnderstood" xml:space="preserve">
+    <value>Uygulama, Komut İstemi’nin bu satırı nasıl okuyacağını bilemiyor. Komuta güvenmeden önce onu deneyin: Bir adın &amp; veya % içeren bölümü komut olarak çalışabilir.</value>
+  </data>
+  <data name="ProblemFolderNotMarked" xml:space="preserve">
+    <value>Komut İstemi, %CD% yerine bir klasörün yolunu koyar. Bunu "%CD%" örneğindeki gibi tırnak içinde yazın: Aksi halde bir adın &amp; içeren bölümü komut olarak çalışır. start ve cmd için tırnak işaretleri yeterli değildir.</value>
+  </data>
+  <data name="ProblemSecondPrompt" xml:space="preserve">
+    <value>Bu satırı veya bir bölümünü başka bir Komut İstemi bir kez daha okur. Tırnak işaretlerini kaldırabilir ve bir adın &amp; veya % içeren bölümü komut olarak çalışabilir. Aynı satır bir .bat dosyasında da daha güvenli değildir. Güvenli yol start, cmd ve for /f kullanmamaktır: Adı alan programı veya .bat dosyasını bu komutun programı olarak seçin.</value>
+  </data>
+  <data name="ProblemRoomForOnePath" xml:space="preserve">
+    <value>Birden çok dosya seçildiğinde Komut İstemi, yalnızca bir yol aldığı yerde hepsinin yolunu alır ve ikinci dosyayı başlatabilir. Diğer seçenekler altında birden çok dosya için başka bağımsız değişkenler yazın ya da komutun her dosya için bir kez başlatılmasını sağlayın.</value>
+  </data>
+  <data name="ProblemMarksTakenAlong" xml:space="preserve">
+    <value>Uygulama, parçalanmasın diye yolu veya adı tırnak içine alır; burada tırnaklar da onunla birlikte gider: echo onları yazar, set saklar, if karşılaştırır; bir .bat dosyasında %1 onları içerir, %~1 ise içermez.</value>
+  </data>
+  <data name="ProblemItemOfBackground" xml:space="preserve">
+    <value>%I, hiçbir öğeye tıklanmadığı için bir klasörün boş alanında veya masaüstünde çalışmaz. Orada "%V" kullanın.</value>
+  </data>
+  <data name="ProblemIconNotFound" xml:space="preserve">
+    <value>Böyle bir dosya yok. Simge bir dosyadır; dosyada birden çok simge varsa dosyanın ardına virgül ve simgenin numarası yazılır.</value>
+  </data>
+  <data name="ProblemPlaceMissing" xml:space="preserve">
+    <value>En az bir yer seçin.</value>
+  </data>
+  <data name="ReadyMadeGroupOpenHere" xml:space="preserve">
+    <value>Burada aç</value>
+  </data>
+  <data name="ReadyMadeGroupFilesAndFolders" xml:space="preserve">
+    <value>Dosyalar ve klasörler</value>
+  </data>
+  <data name="ReadyMadeGroupPrograms" xml:space="preserve">
+    <value>Programlar ve kitaplıklar</value>
+  </data>
+  <data name="ReadyMadeGroupExplorer" xml:space="preserve">
+    <value>Dosya Gezgini</value>
+  </data>
+  <data name="ReadyMadeGroupWindows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="EditTitleFormat" xml:space="preserve">
+    <value>“{0}” öğesini düzenle</value>
+  </data>
+  <data name="AddItemFormat" xml:space="preserve">
+    <value>“{0}” öğesini ekle</value>
+  </data>
+  <data name="EditItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi kaydedilsin mi?</value>
+  </data>
+  <data name="MoveItemFormat" xml:space="preserve">
+    <value>“{0}” öğesi taşınsın mı?</value>
+  </data>
+  <data name="AddedFormat" xml:space="preserve">
+    <value>“{0}” öğesi eklendi</value>
+  </data>
+  <data name="EditedFormat" xml:space="preserve">
+    <value>“{0}” öğesi değiştirildi</value>
+  </data>
+  <data name="MovedFormat" xml:space="preserve">
+    <value>“{0}” öğesi taşındı</value>
+  </data>
+  <data name="DeleteEntryFormat" xml:space="preserve">
+    <value>“{0}” öğesini sil</value>
+  </data>
+  <data name="MoveUpFormat" xml:space="preserve">
+    <value>“{0}” öğesini yukarı taşı (Alt+Yukarı Ok)</value>
+  </data>
+  <data name="MoveDownFormat" xml:space="preserve">
+    <value>“{0}” öğesini aşağı taşı (Alt+Aşağı Ok)</value>
+  </data>
+  <data name="NameInMenuFormat" xml:space="preserve">
+    <value>Menüdeki adı: {0}</value>
+    <comment>{0} is the name as the menu shows it.</comment>
+  </data>
+  <data name="NamedValueFormat" xml:space="preserve">
+    <value>{0} = {1}</value>
+  </data>
+  <data name="ShownForFormat" xml:space="preserve">
+    <value>Yerler: {0}</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ShownForAsAdministratorFormat" xml:space="preserve">
+    <value>Yerler: {0}. Yönetici olarak çalışır.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="ProblemNameTooLongFormat" xml:space="preserve">
+    <value>Ad çok uzun. Windows, adı {0} karakterden uzun olan komutları göstermez.</value>
+    <comment>{0} is always 79.</comment>
+  </data>
+  <data name="TooManyEntriesFormat" xml:space="preserve">
+    <value>Windows, “{0}” içinde, alt menülerindekilerle birlikte yalnızca {1} komut ve alt menü gösterir. Şu anda {2} tane var; bu nedenle sonuncular gösterilmez.</value>
+    <comment>{0} is a submenu, {1} always 16, {2} how many there are.</comment>
+  </data>
+  <data name="NewButton.Label" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="NewCommandItem.Text" xml:space="preserve">
+    <value>Komut…</value>
+  </data>
+  <data name="NewSubmenuItem.Text" xml:space="preserve">
+    <value>Alt menü…</value>
+  </data>
+  <data name="NewReadyMadeItem.Text" xml:space="preserve">
+    <value>Hazır komut…</value>
+  </data>
+  <data name="NewFromClassicItem.Text" xml:space="preserve">
+    <value>Klasik menüden…</value>
+  </data>
+  <data name="NewFromFileItem.Text" xml:space="preserve">
+    <value>Dosyadan…</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Geri (Esc)</value>
+  </data>
+  <data name="BackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="RunByCodeBar.Title" xml:space="preserve">
+    <value>Bu komutu bir uygulamanın kendi kodu çalıştırıyor</value>
+  </data>
+  <data name="RunByCodeBar.Message" xml:space="preserve">
+    <value>Bu nedenle burada değiştirilecek bir program yok; yalnızca komutun nasıl gösterileceği değiştirilebilir.</value>
+  </data>
+  <data name="AdministratorByNameBar.Title" xml:space="preserve">
+    <value>Yönetici olarak çalışır</value>
+  </data>
+  <data name="AdministratorByNameBar.Message" xml:space="preserve">
+    <value>Windows bunu, anahtarının adı “runas” olan her komut için yapar.</value>
+  </data>
+  <data name="NameLabel.Text" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="NameBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="NameBox.PlaceholderText" xml:space="preserve">
+    <value>Düzenleyicimde aç</value>
+    <comment>An example of a name.</comment>
+  </data>
+  <data name="NameHint.Text" xml:space="preserve">
+    <value>Komutun bir harf tuşuyla seçilebilmesi için o harfin önüne &amp; koyun. &amp; işaretinin kendisini göstermek için &amp;&amp; yazın.</value>
+  </data>
+  <data name="ProgramLabel.Text" xml:space="preserve">
+    <value>Program, bağlantı, dosya veya klasör</value>
+  </data>
+  <data name="ProgramBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Program, bağlantı, dosya veya klasör</value>
+  </data>
+  <data name="ProgramBox.PlaceholderText" xml:space="preserve">
+    <value>C:\Program Files\App\app.exe</value>
+  </data>
+  <data name="BrowseProgramButton.Content" xml:space="preserve">
+    <value>Göz at…</value>
+  </data>
+  <data name="BrowseProgramButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Neyin başlatılacağını seçmek için göz at</value>
+  </data>
+  <data name="BrowseProgramItem.Text" xml:space="preserve">
+    <value>Program veya betik…</value>
+  </data>
+  <data name="BrowseAppItem.Text" xml:space="preserve">
+    <value>Yüklü uygulama…</value>
+  </data>
+  <data name="BrowseFileItem.Text" xml:space="preserve">
+    <value>Açılacak dosya…</value>
+  </data>
+  <data name="BrowseFolderItem.Text" xml:space="preserve">
+    <value>Açılacak klasör…</value>
+  </data>
+  <data name="ArgumentsLabel.Text" xml:space="preserve">
+    <value>Bağımsız değişkenler</value>
+  </data>
+  <data name="ArgumentsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Bağımsız değişkenler</value>
+  </data>
+  <data name="InsertButton.Content" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="InsertButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Bağımsız değişkenlere yol veya ad ekle</value>
+  </data>
+  <data name="InsertPathItem.Text" xml:space="preserve">
+    <value>Sağ tıklanan öğe (%V)</value>
+  </data>
+  <data name="InsertFolderItem.Text" xml:space="preserve">
+    <value>Öğenin bulunduğu klasör (%W)</value>
+  </data>
+  <data name="InsertNameItem.Text" xml:space="preserve">
+    <value>Öğenin adı (%FileName%)</value>
+  </data>
+  <data name="InsertBaseNameItem.Text" xml:space="preserve">
+    <value>Öğenin uzantısız adı (%BaseName%)</value>
+  </data>
+  <data name="InsertExtensionItem.Text" xml:space="preserve">
+    <value>Öğenin uzantısı (%Extension%)</value>
+  </data>
+  <data name="PreviewLabel.Text" xml:space="preserve">
+    <value>Programa iletilen</value>
+  </data>
+  <data name="ClassicPreviewLabel.Text" xml:space="preserve">
+    <value>Klasik menüde (aynı yol farklı yazılmış olarak iletilir)</value>
+  </data>
+  <data name="PreviewForFormat" xml:space="preserve">
+    <value>{0} için</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
+  <data name="PreviewForSeveralFormat" xml:space="preserve">
+    <value>{0} ve {1} için birlikte</value>
+    <comment>{0} and {1} are names of files.</comment>
+  </data>
+  <data name="PreviewNothing" xml:space="preserve">
+    <value>Hiçbir şey</value>
+  </data>
+  <data name="StartedByPowerShell" xml:space="preserve">
+    <value>Klasik menüde bunu PowerShell başlatır, çünkü Windows orada bunu tek başına yapamaz. PowerShell penceresi kısa bir süre görünür, ardından program açılır. Modern menüde böyle bir pencere yoktur.</value>
+  </data>
+  <data name="ArgumentsHint.Text" xml:space="preserve">
+    <value>"%V", sağ tıklanan öğenin yolunun yerine geçer; bir klasörün boş alanında ise o klasörün yolunun yerine geçer. Ekle düğmesinde dosyanın adı gibi başka seçenekler de vardır. Birden çok dosya seçildiğinde, Diğer seçenekler altında başka bir şey seçmediğiniz sürece program her dosya için bir kez başlatılır. %NAME% bir ortam değişkenidir.</value>
+  </data>
+  <data name="AdministratorBox.Content" xml:space="preserve">
+    <value>Yönetici olarak çalıştır</value>
+  </data>
+  <data name="AdministratorHint.Text" xml:space="preserve">
+    <value>Windows her seferinde izin ister. Klasik menüde izni PowerShell ister: PowerShell penceresi kısa bir süre görünür, ardından program açılır. Modern menüde böyle bir pencere yoktur.</value>
+  </data>
+  <data name="IconLabel.Text" xml:space="preserve">
+    <value>Simge</value>
+  </data>
+  <data name="IconBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Simge</value>
+  </data>
+  <data name="IconBox.PlaceholderText" xml:space="preserve">
+    <value>Simge yok</value>
+  </data>
+  <data name="ChooseIconButton.Content" xml:space="preserve">
+    <value>Seç…</value>
+  </data>
+  <data name="ChooseIconButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Simge seç</value>
+  </data>
+  <data name="ShownForLabel.Text" xml:space="preserve">
+    <value>Gösterildiği yerler</value>
+  </data>
+  <data name="PlacesLabel.Text" xml:space="preserve">
+    <value>Şunlara sağ tıkladığınızda göster</value>
+  </data>
+  <data name="PlaceList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Şunlara sağ tıkladığınızda göster</value>
+  </data>
+  <data name="ScopeBox.Header" xml:space="preserve">
+    <value>Kimler için</value>
+  </data>
+  <data name="ScopeBoxUser.Content" xml:space="preserve">
+    <value>Yalnızca siz</value>
+  </data>
+  <data name="ScopeBoxAllUsers.Content" xml:space="preserve">
+    <value>Bu bilgisayarın tüm kullanıcıları (yönetici hakları gerekir)</value>
+  </data>
+  <data name="PositionBox.Header" xml:space="preserve">
+    <value>Klasik menüdeki yeri</value>
+  </data>
+  <data name="PositionUsual.Content" xml:space="preserve">
+    <value>Normal</value>
+    <comment>Of the places in the menu.</comment>
+  </data>
+  <data name="PositionTop.Content" xml:space="preserve">
+    <value>En üstte</value>
+  </data>
+  <data name="PositionBottom.Content" xml:space="preserve">
+    <value>En altta</value>
+  </data>
+  <data name="ShiftBox.Content" xml:space="preserve">
+    <value>Yalnızca Shift tuşu basılı tutulurken göster (klasik menü)</value>
+  </data>
+  <data name="MoreExpander.Header" xml:space="preserve">
+    <value>Diğer seçenekler</value>
+  </data>
+  <data name="SelectionBox.Header" xml:space="preserve">
+    <value>Birden çok dosya veya klasör seçildiğinde</value>
+  </data>
+  <data name="SelectionFifteen.Content" xml:space="preserve">
+    <value>En çok 15 öğe için göster</value>
+  </data>
+  <data name="SelectionOne.Content" xml:space="preserve">
+    <value>Yalnızca tek öğe için göster</value>
+  </data>
+  <data name="SelectionAny.Content" xml:space="preserve">
+    <value>Kaç öğe olursa olsun göster</value>
+  </data>
+  <data name="OnlyInExplorerBox.Content" xml:space="preserve">
+    <value>Yalnızca Dosya Gezgini pencerelerinde göster, masaüstünde gösterme</value>
+  </data>
+  <data name="WorkingFolderBox.Content" xml:space="preserve">
+    <value>Program, açık olan klasörde başlatılmasın</value>
+  </data>
+  <data name="NeverDefaultBox.Content" xml:space="preserve">
+    <value>Çift tıklamayla hiçbir zaman çalıştırılmasın</value>
+  </data>
+  <data name="ShieldBox.Content" xml:space="preserve">
+    <value>Simgenin üzerine yönetici kalkanı koy</value>
+  </data>
+  <data name="ConditionLabel.Text" xml:space="preserve">
+    <value>Koşul</value>
+  </data>
+  <data name="ConditionHint.Text" xml:space="preserve">
+    <value>Windows komutu yalnızca bu koşul doğru olduğunda gösterir. Koşul burada değiştirilemez.</value>
+  </data>
+  <data name="GrayBox.Content" xml:space="preserve">
+    <value>Koşul karşılanmadığında gri olarak göster</value>
+  </data>
+  <data name="StoredLineLabel.Text" xml:space="preserve">
+    <value>Windows’un başlatacağı komut satırı</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="SubmenuHint" xml:space="preserve">
+    <value>Menüdeki sırayla. Buradaki her değişiklik hemen yapılır.</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Alt menünün kendisini düzenle</value>
+  </data>
+  <data name="SubmenuSettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Alt menünün kendisini düzenle</value>
+  </data>
+  <data name="SubmenuSettingsText.Text" xml:space="preserve">
+    <value>Alt menüyü düzenle</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Öğe ekle</value>
+  </data>
+  <data name="AddEntryButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Öğe ekle</value>
+  </data>
+  <data name="AddEntryText.Text" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="AddCommandItem.Text" xml:space="preserve">
+    <value>Komut…</value>
+  </data>
+  <data name="AddReadyMadeItem.Text" xml:space="preserve">
+    <value>Hazır komut…</value>
+  </data>
+  <data name="AddStoreCommandItem.Text" xml:space="preserve">
+    <value>Windows komutu…</value>
+  </data>
+  <data name="AddSubmenuItem.Text" xml:space="preserve">
+    <value>Alt menü…</value>
+  </data>
+  <data name="AddSeparatorItem.Text" xml:space="preserve">
+    <value>Ayırıcı</value>
+  </data>
+  <data name="LimitBar.Title" xml:space="preserve">
+    <value>Çok fazla öğe var</value>
+  </data>
+  <data name="ListOfWindowsBar.Title" xml:space="preserve">
+    <value>Bu alt menü Windows komutlarını adlarıyla listeliyor</value>
+  </data>
+  <data name="ListOfWindowsBar.Message" xml:space="preserve">
+    <value>Windows komutları ve ayırıcılar ekleyebilir, sıralarını değiştirebilir ve bunları silebilirsiniz. Böyle bir alt menüye başka komutlar konulamaz.</value>
+  </data>
+  <data name="ItemList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Menülerin öğeleri</value>
+  </data>
+  <data name="EntryList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Alt menünün öğeleri</value>
+  </data>
+  <data name="SubmenuEmptyTitle.Text" xml:space="preserve">
+    <value>Alt menü boş</value>
+  </data>
+  <data name="SubmenuEmptyHint.Text" xml:space="preserve">
+    <value>İçine komutlar, ayırıcılar ve başka alt menüler koymak için Ekle düğmesini kullanın.</value>
+  </data>
+  <data name="CommandsOfWindowsHint" xml:space="preserve">
+    <value>Windows bunları kendi menüleri ve pencereleri için kullanır. Bazıları yalnızca belirli dosyalar veya yerler için çalışır, başka yerlerde gri kalır.</value>
+  </data>
+  <data name="ChoiceFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Filtrele</value>
+  </data>
+  <data name="FilterCommands" xml:space="preserve">
+    <value>Komutları filtrele</value>
+  </data>
+  <data name="CommandsOfWindows" xml:space="preserve">
+    <value>Windows komutları</value>
+  </data>
+  <data name="Choose" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="ChooseApp" xml:space="preserve">
+    <value>Uygulama seç</value>
+  </data>
+  <data name="ChooseAppHint" xml:space="preserve">
+    <value>Başlat menüsünde bulunanlar. Bir Store uygulaması, sağ tıklanan öğeyi yalnızca listede öyle belirtilmişse alır. Diğerleri yalnızca açılır.</value>
+  </data>
+  <data name="FilterApps" xml:space="preserve">
+    <value>Uygulamaları filtrele</value>
+  </data>
+  <data name="AppOfTheStore" xml:space="preserve">
+    <value>Store uygulaması veya bağlantı; yalnızca açılır</value>
+  </data>
+  <data name="StoreAppWithFile" xml:space="preserve">
+    <value>Store uygulaması; sağ tıklanan öğeyi alır</value>
+  </data>
+  <data name="StoreAppOnlyOpens" xml:space="preserve">
+    <value>Uygulama yalnızca açılır: Sağ tıklanan dosyayı veya klasörü almaz.</value>
+    <comment>Under the field for the program.</comment>
+  </data>
+  <data name="IconOnlyForYou" xml:space="preserve">
+    <value>Bu uygulamanın simgesi yalnızca size gösterilebilir. Tüm kullanıcılar için bir simge olmasını istiyorsanız başka birini seçin.</value>
+    <comment>Below the icon of a command for all users, when an app of the Store was chosen.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHere" xml:space="preserve">
+    <value>Terminali burada aç</value>
+    <comment>The texts that begin with ReadyMade are the names of commands in the menus, but for those that end with Hint. What was added keeps its name when the user chooses another language. At most 79 characters.</comment>
+  </data>
+  <data name="ReadyMadeTerminalHereHint" xml:space="preserve">
+    <value>Windows Terminal’i bu klasörde açar.</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministrator" xml:space="preserve">
+    <value>Terminali burada yönetici olarak aç</value>
+  </data>
+  <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
+    <value>Windows Terminal’i bu klasörde yönetici haklarıyla açar.</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
+    <value>Komut İstemi’ni burada aç</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereHint" xml:space="preserve">
+    <value>Komut İstemi’ni bu klasörde açar.</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministrator" xml:space="preserve">
+    <value>Komut İstemi’ni burada yönetici olarak aç</value>
+  </data>
+  <data name="ReadyMadeCommandPromptHereAsAdministratorHint" xml:space="preserve">
+    <value>Komut İstemi’ni bu klasörde yönetici haklarıyla açar.</value>
+  </data>
+  <data name="ReadyMadePowerShellHere" xml:space="preserve">
+    <value>PowerShell’i burada aç</value>
+  </data>
+  <data name="ReadyMadePowerShellHereHint" xml:space="preserve">
+    <value>Windows PowerShell’i bu klasörde açar.</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministrator" xml:space="preserve">
+    <value>PowerShell’i burada yönetici olarak aç</value>
+  </data>
+  <data name="ReadyMadePowerShellHereAsAdministratorHint" xml:space="preserve">
+    <value>Windows PowerShell’i bu klasörde yönetici haklarıyla açar.</value>
+  </data>
+  <data name="ReadyMadeCopyPath" xml:space="preserve">
+    <value>Yolu tırnak işaretleri olmadan kopyala</value>
+  </data>
+  <data name="ReadyMadeCopyPathHint" xml:space="preserve">
+    <value>Tam yolu düz metin olarak kopyalar. Windows’un kendi “Yol olarak kopyala” komutu yolu tırnak içine alır.</value>
+  </data>
+  <data name="ReadyMadeCopyName" xml:space="preserve">
+    <value>Adı kopyala</value>
+  </data>
+  <data name="ReadyMadeCopyNameHint" xml:space="preserve">
+    <value>Dosyanın veya klasörün adını, yolu olmadan kopyalar.</value>
+  </data>
+  <data name="ReadyMadeCopyText" xml:space="preserve">
+    <value>Dosyanın metnini kopyala</value>
+  </data>
+  <data name="ReadyMadeCopyTextHint" xml:space="preserve">
+    <value>Bir metin dosyasındaki her şeyi, dosyayı açmadan kopyalar.</value>
+  </data>
+  <data name="ReadyMadeCopyListing" xml:space="preserve">
+    <value>Dosya listesini kopyala</value>
+  </data>
+  <data name="ReadyMadeCopyListingHint" xml:space="preserve">
+    <value>Bu klasördeki tüm dosyaların ve klasörlerin adlarını, her satıra bir ad gelecek şekilde kopyalar.</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepad" xml:space="preserve">
+    <value>Not Defteri’nde aç</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadHint" xml:space="preserve">
+    <value>Türü ne olursa olsun her dosyayı metin olarak açar.</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministrator" xml:space="preserve">
+    <value>Not Defteri’nde yönetici olarak aç</value>
+  </data>
+  <data name="ReadyMadeOpenInNotepadAsAdministratorHint" xml:space="preserve">
+    <value>hosts dosyası gibi, yalnızca yöneticilerin kaydedebildiği metin dosyaları için.</value>
+  </data>
+  <data name="ReadyMadeCopyTo" xml:space="preserve">
+    <value>Şuraya kopyala</value>
+  </data>
+  <data name="ReadyMadeCopyToHint" xml:space="preserve">
+    <value>Dosyaları ve klasörleri seçtiğiniz bir klasöre kopyalamak için Windows’un kendi alt menüsü. Metni Windows’tan gelir.</value>
+  </data>
+  <data name="ReadyMadeMoveTo" xml:space="preserve">
+    <value>Şuraya taşı</value>
+  </data>
+  <data name="ReadyMadeMoveToHint" xml:space="preserve">
+    <value>Dosyaları ve klasörleri seçtiğiniz bir klasöre taşımak için Windows’un kendi alt menüsü. Metni Windows’tan gelir.</value>
+  </data>
+  <data name="ReadyMadeNewWindow" xml:space="preserve">
+    <value>Yeni pencerede aç</value>
+  </data>
+  <data name="ReadyMadeNewWindowHint" xml:space="preserve">
+    <value>Klasörü bir sekmede değil, ayrı bir pencerede açar.</value>
+  </data>
+  <data name="ReadyMadeFileHash" xml:space="preserve">
+    <value>Dosya karması</value>
+  </data>
+  <data name="ReadyMadeFileHashHint" xml:space="preserve">
+    <value>Dosyanın sağlama toplamını SHA-256, SHA-1, MD5 veya SHA-512 olarak hesaplayan bir alt menü; sonucu, dosyayı hazırlayanın yayımladığıyla karşılaştırabilirsiniz.</value>
+  </data>
+  <data name="ReadyMadeFileHashSha256" xml:space="preserve">
+    <value>SHA-256</value>
+  </data>
+  <data name="ReadyMadeFileHashSha1" xml:space="preserve">
+    <value>SHA-1</value>
+  </data>
+  <data name="ReadyMadeFileHashMd5" xml:space="preserve">
+    <value>MD5</value>
+  </data>
+  <data name="ReadyMadeFileHashSha512" xml:space="preserve">
+    <value>SHA-512</value>
+  </data>
+  <data name="ReadyMadeAttributes" xml:space="preserve">
+    <value>Öznitelikler</value>
+  </data>
+  <data name="ReadyMadeAttributesHint" xml:space="preserve">
+    <value>Dosyaları ve klasörleri gizlemek veya yeniden göstermek, dosyaları değişikliklere karşı korumak veya bu korumayı kaldırmak için bir alt menü.</value>
+  </data>
+  <data name="ReadyMadeAttributesHide" xml:space="preserve">
+    <value>Gizle</value>
+  </data>
+  <data name="ReadyMadeAttributesShow" xml:space="preserve">
+    <value>Gizlemeyi kaldır</value>
+  </data>
+  <data name="ReadyMadeAttributesProtect" xml:space="preserve">
+    <value>Salt okunur yap</value>
+  </data>
+  <data name="ReadyMadeAttributesUnprotect" xml:space="preserve">
+    <value>Yazılabilir yap</value>
+  </data>
+  <data name="ReadyMadeRunWithArguments" xml:space="preserve">
+    <value>Bağımsız değişkenlerle çalıştır</value>
+  </data>
+  <data name="ReadyMadeRunWithArgumentsHint" xml:space="preserve">
+    <value>Önce bağımsız değişkenleri sorar, ardından programı onlarla başlatır.</value>
+  </data>
+  <data name="ReadyMadeFirewall" xml:space="preserve">
+    <value>İnternet erişimi</value>
+  </data>
+  <data name="ReadyMadeFirewallHint" xml:space="preserve">
+    <value>Bir programı Windows güvenlik duvarında engellemek ve bu engeli kaldırmak için bir alt menü. Başka yerlerde oluşturulan kurallar olduğu gibi kalır.</value>
+  </data>
+  <data name="ReadyMadeFirewallBlock" xml:space="preserve">
+    <value>Engelle</value>
+  </data>
+  <data name="ReadyMadeFirewallAllow" xml:space="preserve">
+    <value>Engellemeyi kaldır</value>
+  </data>
+  <data name="ReadyMadeLibrary" xml:space="preserve">
+    <value>Kitaplık kaydı</value>
+  </data>
+  <data name="ReadyMadeLibraryHint" xml:space="preserve">
+    <value>Eski bir programın kayıtlı olmasını gerektirdiği .dll ve .ocx dosyaları için bir alt menü.</value>
+  </data>
+  <data name="ReadyMadeLibraryRegister" xml:space="preserve">
+    <value>Kayıt defterine kaydet</value>
+  </data>
+  <data name="ReadyMadeLibraryUnregister" xml:space="preserve">
+    <value>Kaydı kaldır</value>
+  </data>
+  <data name="ReadyMadeHiddenFiles" xml:space="preserve">
+    <value>Gizli dosyaları göster</value>
+  </data>
+  <data name="ReadyMadeHiddenFilesHint" xml:space="preserve">
+    <value>Windows’un kendi düğmesi: Dosya Gezgini’nde gizli dosyaları ve klasörleri gösterir veya yeniden gizler. Metni Windows’tan gelir.</value>
+  </data>
+  <data name="ReadyMadeFileExtensions" xml:space="preserve">
+    <value>Dosya adı uzantılarını göster</value>
+  </data>
+  <data name="ReadyMadeFileExtensionsHint" xml:space="preserve">
+    <value>Windows’un kendi düğmesi: Dosya Gezgini’nde .txt gibi uzantıları gösterir veya yeniden gizler. Metni Windows’tan gelir.</value>
+  </data>
+  <data name="ReadyMadeEmptyBin" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu’nu Boşalt</value>
+  </data>
+  <data name="ReadyMadeEmptyBinHint" xml:space="preserve">
+    <value>Windows’un kendi komutu. Onay istemesini kapatmadıysanız bir şey silmeden önce sorar. Metni Windows’tan gelir.</value>
+  </data>
+  <data name="ReadyMadeRefreshIcons" xml:space="preserve">
+    <value>Simgeleri yenile</value>
+  </data>
+  <data name="ReadyMadeRefreshIconsHint" xml:space="preserve">
+    <value>Dosya simgeleri boş veya eski göründüğünde Windows’un onları yeniden çizmesini sağlar.</value>
+  </data>
+  <data name="ReadyMadeRestartExplorer" xml:space="preserve">
+    <value>Dosya Gezgini’ni yeniden başlat</value>
+  </data>
+  <data name="ReadyMadeRestartExplorerHint" xml:space="preserve">
+    <value>Dosya Gezgini’ni tüm pencereleriyle birlikte kapatıp yeniden başlatır. Görev çubuğu kısa bir süre için kaybolur.</value>
+  </data>
+  <data name="ReadyMadeScreenshot" xml:space="preserve">
+    <value>Ekran görüntüsü al</value>
+  </data>
+  <data name="ReadyMadeScreenshotHint" xml:space="preserve">
+    <value>Windows tuşu + Shift + S gibi, ekranın bir bölümünü seçmenizi sağlar.</value>
+  </data>
+  <data name="ReadyMadeWindowsTools" xml:space="preserve">
+    <value>Windows araçları</value>
+  </data>
+  <data name="ReadyMadeWindowsToolsHint" xml:space="preserve">
+    <value>Görev Yöneticisi, Ayarlar, Denetim Masası, Aygıt Yöneticisi, Kayıt Defteri Düzenleyicisi ve başka araçları içeren bir alt menü.</value>
+  </data>
+  <data name="ReadyMadeTaskManager" xml:space="preserve">
+    <value>Görev Yöneticisi</value>
+  </data>
+  <data name="ReadyMadeWindowsSettings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="ReadyMadeInstalledApps" xml:space="preserve">
+    <value>Yüklü uygulamalar</value>
+  </data>
+  <data name="ReadyMadeControlPanel" xml:space="preserve">
+    <value>Denetim Masası</value>
+  </data>
+  <data name="ReadyMadeDeviceManager" xml:space="preserve">
+    <value>Aygıt Yöneticisi</value>
+  </data>
+  <data name="ReadyMadeDiskManagement" xml:space="preserve">
+    <value>Disk Yönetimi</value>
+  </data>
+  <data name="ReadyMadeNetworkConnections" xml:space="preserve">
+    <value>Ağ bağlantıları</value>
+  </data>
+  <data name="ReadyMadeHostsFile" xml:space="preserve">
+    <value>hosts dosyasını düzenle</value>
+  </data>
+  <data name="ReadyMadeFlushDns" xml:space="preserve">
+    <value>DNS önbelleğini temizle</value>
+  </data>
+  <data name="ReadyMadeServices" xml:space="preserve">
+    <value>Hizmetler</value>
+  </data>
+  <data name="ReadyMadeEventViewer" xml:space="preserve">
+    <value>Olay Görüntüleyicisi</value>
+  </data>
+  <data name="ReadyMadeSystemInformation" xml:space="preserve">
+    <value>Sistem Bilgisi</value>
+  </data>
+  <data name="ReadyMadeRegistryEditor" xml:space="preserve">
+    <value>Kayıt Defteri Düzenleyicisi</value>
+  </data>
+  <data name="ReadyMadeEnvironmentVariables" xml:space="preserve">
+    <value>Ortam değişkenleri</value>
+  </data>
+  <data name="ReadyMadePower" xml:space="preserve">
+    <value>Güç</value>
+  </data>
+  <data name="ReadyMadePowerHint" xml:space="preserve">
+    <value>Bilgisayarı kilitlemek, oturumu kapatmak, bilgisayarı uyku moduna almak, yeniden başlatmak veya kapatmak için bir alt menü. Kaydedilmemiş çalışması olan programlar yine de size sorabilir.</value>
+  </data>
+  <data name="ReadyMadePowerLock" xml:space="preserve">
+    <value>Kilitle</value>
+  </data>
+  <data name="ReadyMadePowerSignOut" xml:space="preserve">
+    <value>Oturumu kapat</value>
+  </data>
+  <data name="ReadyMadePowerSleep" xml:space="preserve">
+    <value>Uyku</value>
+  </data>
+  <data name="ReadyMadePowerHibernate" xml:space="preserve">
+    <value>Hazırda beklet</value>
+  </data>
+  <data name="ReadyMadePowerRestart" xml:space="preserve">
+    <value>Yeniden başlat</value>
+  </data>
+  <data name="ReadyMadePowerRecovery" xml:space="preserve">
+    <value>Kurtarma seçenekleriyle yeniden başlat</value>
+  </data>
+  <data name="ReadyMadePowerShutDown" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="ReadyMadePowerPlan" xml:space="preserve">
+    <value>Güç planı</value>
+  </data>
+  <data name="ReadyMadePowerPlanHint" xml:space="preserve">
+    <value>Windows’un güç planları arasında geçiş yapmak için bir alt menü. Bu planlardan birinin bulunmadığı bilgisayar olduğu gibi kalır.</value>
+  </data>
+  <data name="ReadyMadePowerPlanSaver" xml:space="preserve">
+    <value>Güç tasarrufu</value>
+  </data>
+  <data name="ReadyMadePowerPlanBalanced" xml:space="preserve">
+    <value>Dengeli</value>
+  </data>
+  <data name="ReadyMadePowerPlanPerformance" xml:space="preserve">
+    <value>Yüksek performans</value>
+  </data>
+  <data name="ReadyMadeCommandsHint" xml:space="preserve">
+    <value>Tek bir tıklamayla komut yalnızca sizin için eklenir. Daha sonra onu diğerleri gibi düzenleyebilir veya silebilirsiniz.</value>
+  </data>
+  <data name="AddReadyMadeCommandHint" xml:space="preserve">
+    <value>Tek bir tıklamayla komut alt menüye eklenir. Daha sonra onu diğerleri gibi düzenleyebilir veya silebilirsiniz.</value>
+  </data>
+  <data name="MadeByYou" xml:space="preserve">
+    <value>Siz oluşturdunuz</value>
+  </data>
+  <data name="BothMenus" xml:space="preserve">
+    <value>Her iki menü</value>
+  </data>
+  <data name="BothMenusHint" xml:space="preserve">
+    <value>Hem modern menü hem klasik menü için oluşturuldu</value>
+  </data>
+  <data name="ModernMenuReplacedForOwn" xml:space="preserve">
+    <value>Bunun yerine, bu komutlar olmadan klasik menü açılıyor</value>
+  </data>
+  <data name="MarkTurnedOff" xml:space="preserve">
+    <value>Bunu bu uygulamada siz kapattınız.</value>
+  </data>
+  <data name="ProblemNotInModernMenu" xml:space="preserve">
+    <value>Windows bunu göstermiyor: Bu uygulama modern menüde yer almıyor. Ayarlar’dan menüye alın.</value>
+  </data>
+  <data name="ProblemMenuMissing" xml:space="preserve">
+    <value>En az bir menü seçin.</value>
+  </data>
+  <data name="ProblemPlaceNotInModernMenu" xml:space="preserve">
+    <value>Modern menüde bu yerler için uygulama komutu bulunmaz. Dosyaları, klasörleri, klasör arka planını, masaüstünü veya sürücüleri de seçin.</value>
+  </data>
+  <data name="ProblemItemOfModernMenu" xml:space="preserve">
+    <value>%I modern menüde çalışmaz. Yol için "%V" kullanın.</value>
+  </data>
+  <data name="ProblemExtensionMissing" xml:space="preserve">
+    <value>.jpg gibi en az bir uzantı girin.</value>
+  </data>
+  <data name="ProblemExtensionInvalid" xml:space="preserve">
+    <value>Bir uzantının başında tek bir nokta bulunur; içinde boşluk veya * ya da ? gibi işaretler bulunmaz.</value>
+  </data>
+  <data name="ProblemPatternInvalid" xml:space="preserve">
+    <value>Bu bir düzenli ifade değil.</value>
+  </data>
+  <data name="OnlyInClassicMenu" xml:space="preserve">
+    <value>Yalnızca klasik menü için</value>
+  </data>
+  <data name="MenuPackageNotIncluded" xml:space="preserve">
+    <value>Uygulamanın bu kopyasında modern menüye ait bölüm yok.</value>
+  </data>
+  <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
+    <value>Windows, imzası olmayan bir uygulamanın komutlarını yalnızca geliştirici modunda kabul eder; bu mod ise kapalı.</value>
+  </data>
+  <data name="MenuPackageRegistered" xml:space="preserve">
+    <value>Windows komutlarınızı orada gösteriyor. Tek bir komut kendi başına gösterilir, birden çok komut bir alt menüyü paylaşır.</value>
+  </data>
+  <data name="MenuPackageNotRegistered" xml:space="preserve">
+    <value>Windows komutlarınızı orada henüz göstermiyor. Uygulama onları menüye almadan önce sorar.</value>
+  </data>
+  <data name="RegisterPackageTitle" xml:space="preserve">
+    <value>Komutlarınız modern menüye alınsın mı?</value>
+  </data>
+  <data name="RegisterPackageHint" xml:space="preserve">
+    <value>Windows orada yalnızca paketi kayıtlı olan uygulamaların komutlarını gösterir. Bu uygulama “WinContextMenuEditor (modern menu)” adlı küçük bir paketi, yalnızca sizin için ve yönetici hakları olmadan kaydeder. Pakette, Windows’un ayrı bir işlemde çalıştırdığı bir kitaplık bulunur; uygulamayı taşısanız veya silseniz de paket kalır. Onu Ayarlar’dan yeniden çıkarabilirsiniz.</value>
+  </data>
+  <data name="RegisterPackageMainMenu" xml:space="preserve">
+    <value>Windows’ta “Uygulama uzantıları” alt menüsü varsa komutlarınız bunun yerine ana menüye yerleştirilir.</value>
+    <comment>Follows after RegisterPackageHint.</comment>
+  </data>
+  <data name="RegisterPackageExtensions" xml:space="preserve">
+    <value>Windows’ta “Uygulama uzantıları” alt menüsü varsa komutlarınız orada yer alır: Onları ana menüye yalnızca Windows ayarları taşıyabilir.</value>
+    <comment>Follows after RegisterPackageHint, in the place of RegisterPackageMainMenu.</comment>
+  </data>
+  <data name="RegisterPackage" xml:space="preserve">
+    <value>Menüye al</value>
+  </data>
+  <data name="RemovePackageTitle" xml:space="preserve">
+    <value>Komutlarınız modern menüden çıkarılsın mı?</value>
+  </data>
+  <data name="RemovePackageHint" xml:space="preserve">
+    <value>Windows, “WinContextMenuEditor (modern menu)” paketini unutur. Komutlarınız bu uygulamada ve klasik menüde kalır. Modern menüye ait olanlar, komutlarınızı yeniden menüye aldığınız anda geri gelir.</value>
+  </data>
+  <data name="RemovePackage" xml:space="preserve">
+    <value>Menüden çıkar</value>
+  </data>
+  <data name="PackageRemoved" xml:space="preserve">
+    <value>Komutlarınız modern menüden çıkarıldı</value>
+  </data>
+  <data name="PackageFailed" xml:space="preserve">
+    <value>Windows bunu yapmadı</value>
+  </data>
+  <data name="PackageNotDone" xml:space="preserve">
+    <value>Henüz tamamlanmadı</value>
+  </data>
+  <data name="PackageNotDoneHint" xml:space="preserve">
+    <value>Windows bu uygulamanın paketiyle işini henüz bitirmedi. Bu birkaç dakika sürebilir.</value>
+  </data>
+  <data name="PackageNotRenewed" xml:space="preserve">
+    <value>Uygulamanın modern menüye ait bölümü yenilenemedi</value>
+  </data>
+  <data name="PackageNotRenewedHint" xml:space="preserve">
+    <value>Komutlarınız orada eskisi gibi çalışıyor. Uygulama her başlatıldığında yeniden dener.</value>
+    <comment>Follows after PackageNotRenewed.</comment>
+  </data>
+  <data name="PackageNotRenewedLostHint" xml:space="preserve">
+    <value>Komutlarınız şu anda orada görünmüyor. Uygulama her başlatıldığında yeniden dener. Onları menüye kendiniz de alabilirsiniz: Ayarlar › Modern menüdeki komutlarınız.</value>
+    <comment>Follows after PackageNotRenewed when the commands are not in the menu any more. It names SettingsTitle and PackageTitle.</comment>
+  </data>
+  <data name="PackageLetIn" xml:space="preserve">
+    <value>Komutlarınız menüye alındı</value>
+    <comment>Of the modern menu. A text follows that says why they are not to be seen there yet.</comment>
+  </data>
+  <data name="OwnInModernMenu" xml:space="preserve">
+    <value>Komutlarınız modern menüde</value>
+  </data>
+  <data name="OwnUnderExtensions" xml:space="preserve">
+    <value>Komutlarınız “Uygulama uzantıları” altında</value>
+    <comment>The submenu is one of Windows.</comment>
+  </data>
+  <data name="OpenDeveloperSettings" xml:space="preserve">
+    <value>Geliştirici ayarları</value>
+  </data>
+  <data name="ModernMenuItselfHint" xml:space="preserve">
+    <value>Sağ tıkladığınız şeye birden çok komutunuz uyuyorsa bunlar bu alt menüyü, bu sırayla paylaşır. Modern menü bir alt menünün içinde başka bir alt menü açmadığından, alt menülerin öğeleri tek tek sıralanır.</value>
+  </data>
+  <data name="SubmenuInModernMenuHint" xml:space="preserve">
+    <value>Modern menü, ayırıcıları ve Windows komutlarını göstermez; içteki alt menülerin öğelerini tek tek listeler.</value>
+  </data>
+  <data name="ModernMenuButton.Label" xml:space="preserve">
+    <value>Modern menüdeki sıra</value>
+  </data>
+  <data name="IconOnDarkLabel.Text" xml:space="preserve">
+    <value>Koyu tema için simge</value>
+  </data>
+  <data name="IconOnDarkBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Koyu tema için simge</value>
+  </data>
+  <data name="IconOnDarkBox.PlaceholderText" xml:space="preserve">
+    <value>Aynısı. Yalnızca modern menüde farklı bir simge olabilir.</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.Content" xml:space="preserve">
+    <value>Seç…</value>
+  </data>
+  <data name="ChooseIconOnDarkButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Koyu tema için simge seç</value>
+  </data>
+  <data name="MenusLabel.Text" xml:space="preserve">
+    <value>Menüler</value>
+  </data>
+  <data name="ModernBox.Content" xml:space="preserve">
+    <value>Modern menü</value>
+  </data>
+  <data name="ClassicBox.Content" xml:space="preserve">
+    <value>Klasik menü</value>
+  </data>
+  <data name="FilesBox.Header" xml:space="preserve">
+    <value>Hangi dosyalar</value>
+  </data>
+  <data name="FilesAll.Content" xml:space="preserve">
+    <value>Tüm dosyalar</value>
+  </data>
+  <data name="FilesByExtension.Content" xml:space="preserve">
+    <value>Şu uzantılara sahip dosyalar</value>
+  </data>
+  <data name="FilesByName.Content" xml:space="preserve">
+    <value>Adı bir ifadeyle eşleşen dosyalar</value>
+  </data>
+  <data name="ExtensionsBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Uzantılar</value>
+  </data>
+  <data name="ExtensionsBox.PlaceholderText" xml:space="preserve">
+    <value>.jpg, .png</value>
+  </data>
+  <data name="PatternBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Düzenli ifade</value>
+  </data>
+  <data name="PatternBox.PlaceholderText" xml:space="preserve">
+    <value>^IMG_\d+</value>
+  </data>
+  <data name="PatternHint.Text" xml:space="preserve">
+    <value>Uzantısıyla birlikte dosya adının içinde aranan bir düzenli ifade. Büyük/küçük harf ayrımı yapılmaz.</value>
+  </data>
+  <data name="PatternOnlyInModernHint.Text" xml:space="preserve">
+    <value>Klasik menü böyle ifadeleri tanımaz. Komut orada tüm dosyalar için gösterilir.</value>
+  </data>
+  <data name="SelectionTogether.Content" xml:space="preserve">
+    <value>Kaç öğe olursa olsun göster ve hepsiyle bir kez başlat (modern menü)</value>
+  </data>
+  <data name="TogetherHint.Text" xml:space="preserve">
+    <value>Windows, bir programın başlatıldığı satırın uzunluğunu sınırlar. Yolların hepsi sığmazsa program kalanlar için bir kez daha başlatılır: .bat veya .cmd dosyaları ve Komut İstemi yaklaşık 7.500 karakterden, diğer programlar 32.000 karakterden sonra.</value>
+  </data>
+  <data name="ManyFilesHint.Text" xml:space="preserve">
+    <value>100’den fazla dosya veya klasör seçildiğinde klasik menü komutu yalnızca biri için başlatır: Bu, Windows’un bir sınırıdır. Modern menü komutu hepsi için başlatır.</value>
+  </data>
+  <data name="WorkingFolderText.Header" xml:space="preserve">
+    <value>Başlama yeri (modern menü)</value>
+  </data>
+  <data name="WorkingFolderText.PlaceholderText" xml:space="preserve">
+    <value>Açık olan klasör</value>
+  </data>
+  <data name="WindowBox.Header" xml:space="preserve">
+    <value>Pencere</value>
+  </data>
+  <data name="WindowUsual.Content" xml:space="preserve">
+    <value>Program nasıl açıyorsa</value>
+    <comment>Of the window of a program, as are the three after it.</comment>
+  </data>
+  <data name="WindowMinimized.Content" xml:space="preserve">
+    <value>Simge durumuna küçültülmüş</value>
+  </data>
+  <data name="WindowMaximized.Content" xml:space="preserve">
+    <value>Ekranı kaplamış</value>
+  </data>
+  <data name="WindowHidden.Content" xml:space="preserve">
+    <value>Gizli</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.Header" xml:space="preserve">
+    <value>Birden çok öğe için bağımsız değişkenler (modern menü)</value>
+  </data>
+  <data name="ArgumentsForSeveralBox.PlaceholderText" xml:space="preserve">
+    <value>Tek öğe için olanlarla aynı</value>
+  </data>
+  <data name="SeparatorBox.Header" xml:space="preserve">
+    <value>Yolların arasında (modern menü)</value>
+    <comment>What is put between the paths of several files.</comment>
+  </data>
+  <data name="SeparatorBox.PlaceholderText" xml:space="preserve">
+    <value>Her yol ayrı bir bağımsız değişkendir</value>
+  </data>
+  <data name="SeparatorHint.Text" xml:space="preserve">
+    <value>Program tüm yolları tek bir bağımsız değişkende istiyorsa ; veya , gibi. %BaseName% gibi bir ad, ilk dosyanın adıdır.</value>
+  </data>
+  <data name="ReadyMadeMenusBox.Header" xml:space="preserve">
+    <value>Şuraya ekle</value>
+  </data>
+  <data name="ReadyMadeInBoth.Content" xml:space="preserve">
+    <value>Her iki menü</value>
+  </data>
+  <data name="ReadyMadeInModern.Content" xml:space="preserve">
+    <value>Modern menü</value>
+  </data>
+  <data name="ReadyMadeInClassic.Content" xml:space="preserve">
+    <value>Klasik menü</value>
+  </data>
+  <data name="PackageTitle.Text" xml:space="preserve">
+    <value>Modern menüdeki komutlarınız</value>
+  </data>
+  <data name="ClassicMenuOpensInstead" xml:space="preserve">
+    <value>Bu bilgisayarda modern menünün yerine klasik menü açılıyor. Yalnızca modern menüye ait komutlar klasik menüde yer almaz.</value>
+  </data>
+  <data name="PlacesOnlyInClassicHint.Text" xml:space="preserve">
+    <value>Bu Bilgisayar, Geri Dönüşüm Kutusu ve kitaplıklar için kendi komutlarınız yalnızca klasik menüde bulunur.</value>
+  </data>
+  <data name="KeyIsLocked" xml:space="preserve">
+    <value>Bir anahtar kilitlenir</value>
+  </data>
+  <data name="KeyIsLockedHint" xml:space="preserve">
+    <value>Değerlerini hiç kimse, Windows bile değiştiremez.</value>
+  </data>
+  <data name="KeyIsUnlocked" xml:space="preserve">
+    <value>Bir anahtarın kilidi açılır</value>
+  </data>
+  <data name="KeyIsUnlockedHint" xml:space="preserve">
+    <value>Windows değerlerini yeniden değiştirebilir.</value>
+  </data>
+  <data name="FileIsRenamed" xml:space="preserve">
+    <value>Bir dosyanın adı değişir</value>
+  </data>
+  <data name="FileIsAdded" xml:space="preserve">
+    <value>Bir dosya eklenir</value>
+  </data>
+  <data name="FileIsRemoved" xml:space="preserve">
+    <value>Bir dosya kaldırılır</value>
+  </data>
+  <data name="FileIsChanged" xml:space="preserve">
+    <value>Bir dosya değiştirilir</value>
+  </data>
+  <data name="FileIsHidden" xml:space="preserve">
+    <value>Bir dosya gizlenir</value>
+  </data>
+  <data name="FileIsShown" xml:space="preserve">
+    <value>Bir dosya yeniden gösterilir</value>
+  </data>
+  <data name="GroupIsAdded" xml:space="preserve">
+    <value>Bir grup eklenir</value>
+  </data>
+  <data name="GroupIsRemoved" xml:space="preserve">
+    <value>Boş bir grup kaldırılır</value>
+  </data>
+  <data name="FileSizeFormat" xml:space="preserve">
+    <value>{0:N0} bayt</value>
+  </data>
+  <data name="FileTypes" xml:space="preserve">
+    <value>Dosya türleri</value>
+  </data>
+  <data name="FileTypesHint" xml:space="preserve">
+    <value>Tek bir türdeki dosyaların menülerinde, tüm dosyalara ait öğelerin dışında bulunanlar</value>
+  </data>
+  <data name="FileTypesHintOfFolders" xml:space="preserve">
+    <value>Bu tür klasörlerin klasik menüsünde, tüm klasörlere ait öğelerin dışında bulunanlar</value>
+  </data>
+  <data name="FileTypesGroupHint" xml:space="preserve">
+    <value>Tek bir dosya türünün klasik menüsünde</value>
+  </data>
+  <data name="TypeText" xml:space="preserve">
+    <value>Metin dosyaları</value>
+  </data>
+  <data name="TypeDocument" xml:space="preserve">
+    <value>Belgeler</value>
+  </data>
+  <data name="TypeImage" xml:space="preserve">
+    <value>Resimler</value>
+  </data>
+  <data name="TypeVideo" xml:space="preserve">
+    <value>Videolar</value>
+  </data>
+  <data name="TypeAudio" xml:space="preserve">
+    <value>Ses dosyaları</value>
+  </data>
+  <data name="TypeCompressed" xml:space="preserve">
+    <value>Arşivler</value>
+  </data>
+  <data name="TypeSystem" xml:space="preserve">
+    <value>Sistem dosyaları</value>
+  </data>
+  <data name="TypeFolderDocument" xml:space="preserve">
+    <value>Belge içeren klasörler</value>
+  </data>
+  <data name="TypeFolderImage" xml:space="preserve">
+    <value>Resim içeren klasörler</value>
+  </data>
+  <data name="TypeFolderVideo" xml:space="preserve">
+    <value>Video içeren klasörler</value>
+  </data>
+  <data name="TypeFolderAudio" xml:space="preserve">
+    <value>Müzik içeren klasörler</value>
+  </data>
+  <data name="TypeShortcut" xml:space="preserve">
+    <value>Kısayollar</value>
+  </data>
+  <data name="TypeAppShortcut" xml:space="preserve">
+    <value>Store uygulamaları</value>
+  </data>
+  <data name="TypeDesktopAppShortcut" xml:space="preserve">
+    <value>Store’dan yüklenen masaüstü uygulamaları</value>
+  </data>
+  <data name="TypeProgram" xml:space="preserve">
+    <value>Programlar</value>
+  </data>
+  <data name="TypeUnknown" xml:space="preserve">
+    <value>Hiçbir programın açmadığı dosyalar</value>
+  </data>
+  <data name="KeyOfProgramHint" xml:space="preserve">
+    <value>Yalnızca onları açan programla</value>
+    <comment>Beside the name of that program, such as Notepad, or of what it calls these files, such as Windows Batch File.</comment>
+  </data>
+  <data name="KeyWithoutProgramHint" xml:space="preserve">
+    <value>Bu dosyalar için bir program seçilmediği sürece</value>
+  </data>
+  <data name="KeyOfTypeHint" xml:space="preserve">
+    <value>Hangi program açarsa açsın</value>
+  </data>
+  <data name="KeyOfKindHint" xml:space="preserve">
+    <value>Bu çeşitteki tüm dosyalar</value>
+  </data>
+  <data name="LockOpensFiles" xml:space="preserve">
+    <value>Çift tıklamanın yaptığı iş budur. O olmadan bu türden hiçbir şey açılmazdı; bu nedenle açık kalır.</value>
+  </data>
+  <data name="LockOpensGone" xml:space="preserve">
+    <value>Çift tıklamanın yaptığı iş budur ve bu uygulama onu değiştirmez. Dosyaları başka bir programla açmak için Windows’ta onlara başka bir program seçin.</value>
+  </data>
+  <data name="LockRunsPrograms" xml:space="preserve">
+    <value>Bu, tüm kullanıcılara ve çalıştırılan dosyalara aittir. Bunu değiştirebilen biri herkesin adına her şeyi çalıştırabilirdi; bu nedenle buna burada yalnızca bakılabilir.</value>
+  </data>
+  <data name="OnlyForYouRunsPrograms" xml:space="preserve">
+    <value>Bu, tüm kullanıcılara ve çalıştırılan dosyalara aittir. Bunu onlar için değiştirebilen biri herkesin adına her şeyi çalıştırabilirdi; bu nedenle burada yapabileceğiniz tek şey onu kendiniz için kapatmaktır.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="LockOfAllUsers" xml:space="preserve">
+    <value>Bu, tüm kullanıcılara aittir ve bu uygulamanın onlar için hiçbir şey yazmadığı bir yerde tutulur; bu nedenle buna burada yalnızca bakılabilir.</value>
+  </data>
+  <data name="BlockInsteadFormat" xml:space="preserve">
+    <value>“{0}” yine de onu menülerinizden uzak tutar.</value>
+    <comment>{0} is the text of the button BlockForUser.</comment>
+  </data>
+  <data name="OnlyForYouOfAllUsers" xml:space="preserve">
+    <value>Bu, tüm kullanıcılara aittir ve bu uygulamanın onlar için hiçbir şey yazmadığı bir yerde tutulur; bu nedenle burada yapabileceğiniz tek şey onu kendiniz için kapatmaktır.</value>
+    <comment>Beside the switch of an item.</comment>
+  </data>
+  <data name="SearchTypes" xml:space="preserve">
+    <value>Tek bir dosya türüne ait öğelerde de ara</value>
+  </data>
+  <data name="ShowTypes" xml:space="preserve">
+    <value>Tek bir dosya türüne ait öğeleri de göster</value>
+  </data>
+  <data name="LeaveOutTypes" xml:space="preserve">
+    <value>Tek bir dosya türüne ait öğeleri gizle</value>
+  </data>
+  <data name="NoLeftovers" xml:space="preserve">
+    <value>Kalıntı yok</value>
+  </data>
+  <data name="NoLeftoversHint" xml:space="preserve">
+    <value>Programı veya kitaplığı kesin olarak ortadan kalkmış bir öğe bulunamadı. Tek bir dosya türüne ait öğelere bakılmadı.</value>
+  </data>
+  <data name="NoLeftoversWithTypesHint" xml:space="preserve">
+    <value>Tek bir dosya türüne ait olanlar dahil, programı veya kitaplığı kesin olarak ortadan kalkmış bir öğe bulunamadı.</value>
+  </data>
+  <data name="UnknownFolder" xml:space="preserve">
+    <value>Bilinmeyen klasör</value>
+  </data>
+  <data name="GoneFileFormat" xml:space="preserve">
+    <value>{0} artık yok</value>
+  </data>
+  <data name="GoneClass" xml:space="preserve">
+    <value>Sınıfı artık kayıtlı değil</value>
+  </data>
+  <data name="GoneCommand" xml:space="preserve">
+    <value>Yalnızca metni kalmış, komutu yok</value>
+  </data>
+  <data name="ReadingTypes" xml:space="preserve">
+    <value>Dosya türleri okunuyor…</value>
+  </data>
+  <data name="OneExtension" xml:space="preserve">
+    <value>Tek bir uzantıya sahip dosyalar</value>
+  </data>
+  <data name="FilesWithExtensionFormat" xml:space="preserve">
+    <value>{0} dosyaları</value>
+  </data>
+  <data name="TypeBox.Header" xml:space="preserve">
+    <value>Şunun menüsünü göster</value>
+  </data>
+  <data name="ExtensionBox.Header" xml:space="preserve">
+    <value>Uzantı</value>
+  </data>
+  <data name="ExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.txt</value>
+  </data>
+  <data name="NothingOfTypeHint" xml:space="preserve">
+    <value>Bu tür dosyalarda veya klasörlerde yalnızca tüm dosyalara veya klasörlere ait öğeler var. Burada oluşturulan bir komut yalnızca bunlar için gösterilir.</value>
+  </data>
+  <data name="Dragging" xml:space="preserve">
+    <value>Sağ tuşla sürükleme</value>
+    <comment>What is done with the mouse; also the name of the menu that opens after it.</comment>
+  </data>
+  <data name="DraggingHint" xml:space="preserve">
+    <value>Bir şeyi sağ tuşla sürükleyip bıraktığınızda açılan menüye uygulamaların ekledikleri</value>
+  </data>
+  <data name="DraggingGroupHint" xml:space="preserve">
+    <value>Sağ tuşla sürüklediğinizde</value>
+  </data>
+  <data name="NothingToDragHint" xml:space="preserve">
+    <value>Hiçbir uygulama bu menüye bir şey eklemedi.</value>
+  </data>
+  <data name="NewFiles" xml:space="preserve">
+    <value>Yeni</value>
+    <comment>The submenu “New” of Windows.</comment>
+  </data>
+  <data name="NewFilesHint" xml:space="preserve">
+    <value>“Yeni” alt menüsünün bir klasörde veya masaüstünde oluşturdukları</value>
+  </data>
+  <data name="AddNewFile" xml:space="preserve">
+    <value>Dosya türü ekle</value>
+  </data>
+  <data name="KindNewFile" xml:space="preserve">
+    <value>Yeni dosya</value>
+  </data>
+  <data name="FieldNewFile" xml:space="preserve">
+    <value>Yeni dosyanın içeriği</value>
+  </data>
+  <data name="AboveLine" xml:space="preserve">
+    <value>Çizginin üstünde</value>
+  </data>
+  <data name="BelowLine" xml:space="preserve">
+    <value>Çizginin altında</value>
+  </data>
+  <data name="KeepOrder" xml:space="preserve">
+    <value>Sırayı koru</value>
+  </data>
+  <data name="KeepOrderHint" xml:space="preserve">
+    <value>Aksi halde Windows her başlatıldığında öğeleri uzantıya göre sıralar. Sıra korunurken yeni programların ekledikleri gösterilmez. Paketli uygulamaların öğeleri yine de gösterilir.</value>
+  </data>
+  <data name="NoOrderYetHint" xml:space="preserve">
+    <value>Windows bu alt menüyü henüz oluşturmadı. Onu bir kez açın, ardından yenileyin.</value>
+  </data>
+  <data name="OrderKept" xml:space="preserve">
+    <value>“Yeni” menüsünün sırası korunuyor</value>
+  </data>
+  <data name="OrderLetGo" xml:space="preserve">
+    <value>“Yeni” menüsünü yeniden Windows sıralıyor</value>
+  </data>
+  <data name="MoveItemUp" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="MoveItemDown" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="ContentEmpty" xml:space="preserve">
+    <value>Hiçbir şey</value>
+  </data>
+  <data name="ContentText" xml:space="preserve">
+    <value>Bir metin</value>
+  </data>
+  <data name="ContentCopy" xml:space="preserve">
+    <value>Bir dosyanın kopyası</value>
+  </data>
+  <data name="ContentOfApp" xml:space="preserve">
+    <value>Uygulaması oluşturur</value>
+  </data>
+  <data name="ContentFolder" xml:space="preserve">
+    <value>Bu bir klasör</value>
+  </data>
+  <data name="ExtensionTaken" xml:space="preserve">
+    <value>Bu uzantı için zaten bir öğe var.</value>
+  </data>
+  <data name="ProblemFileNotFound" xml:space="preserve">
+    <value>Böyle bir dosya yok.</value>
+  </data>
+  <data name="ProblemNotInKeptOrder" xml:space="preserve">
+    <value>Bu öğe, “Yeni” menüsünün sırası korunmaya başladıktan sonra eklendi; bu nedenle Windows onu göstermiyor. Öğeyi kapatıp yeniden açın veya sıralamayı yine Windows’a bırakın.</value>
+  </data>
+  <data name="CopyOfFormat" xml:space="preserve">
+    <value>{0} dosyasının kopyası</value>
+  </data>
+  <data name="ProblemTextMissingFormat" xml:space="preserve">
+    <value>Windows bunu göstermiyor: Adının {0} konumundan gelmesi gerekiyor, ancak orada bir ad yok.</value>
+  </data>
+  <data name="NewFileExtensionBox.Header" xml:space="preserve">
+    <value>Uzantı</value>
+  </data>
+  <data name="NewFileExtensionBox.PlaceholderText" xml:space="preserve">
+    <value>.md</value>
+  </data>
+  <data name="NewFileNameBox.Header" xml:space="preserve">
+    <value>Menüdeki adı</value>
+  </data>
+  <data name="NewFileNameHint.Text" xml:space="preserve">
+    <value>Windows bunu, yalnızca sizin için, bu dosyaların türü olarak da gösterir.</value>
+  </data>
+  <data name="NewFileContentBox.Header" xml:space="preserve">
+    <value>Yeni dosyanın içeriği</value>
+  </data>
+  <data name="NewFileTextBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Yeni dosyanın metni</value>
+  </data>
+  <data name="NewFileCopyBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Kopyalanacak dosya</value>
+  </data>
+  <data name="BrowseFileButton.Content" xml:space="preserve">
+    <value>Göz at…</value>
+  </data>
+  <data name="NewFileIconBox.Header" xml:space="preserve">
+    <value>Simge</value>
+  </data>
+  <data name="NewFileIconBox.PlaceholderText" xml:space="preserve">
+    <value>Türün simgesi</value>
+  </data>
+  <data name="NewFileAboveLineBox.Content" xml:space="preserve">
+    <value>Çizginin üstünde, klasörlerin ve kısayolların yanında</value>
+  </data>
+  <data name="ProblemNoExtension" xml:space="preserve">
+    <value>.md gibi bir uzantı girin.</value>
+  </data>
+  <data name="SendTo" xml:space="preserve">
+    <value>Gönder</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="SendToHint" xml:space="preserve">
+    <value>Klasik menüdeki “Gönder” alt menüsünün dosyaları götürebildiği yerler</value>
+  </data>
+  <data name="OpenWith" xml:space="preserve">
+    <value>Birlikte aç</value>
+    <comment>The submenu of Windows.</comment>
+  </data>
+  <data name="OpenWithHint" xml:space="preserve">
+    <value>Türü ne olursa olsun, Windows’un her dosya için önerdiği programlar</value>
+  </data>
+  <data name="WinX" xml:space="preserve">
+    <value>Win+X</value>
+  </data>
+  <data name="WinXHint" xml:space="preserve">
+    <value>Win+X ile ve Başlat düğmesine sağ tıklamayla açılan menü</value>
+  </data>
+  <data name="AddSendTo" xml:space="preserve">
+    <value>Yer ekle</value>
+  </data>
+  <data name="AddOpenWith" xml:space="preserve">
+    <value>Program ekle</value>
+  </data>
+  <data name="AddWinX" xml:space="preserve">
+    <value>Öğe ekle</value>
+  </data>
+  <data name="DrivesInSendTo" xml:space="preserve">
+    <value>Sürücüleri “Gönder” menüsünde göster</value>
+  </data>
+  <data name="DrivesInSendToHint" xml:space="preserve">
+    <value>Çıkarılabilir sürücüler ve ağ sürücüleri, bu bilgisayarın tüm kullanıcıları için</value>
+  </data>
+  <data name="StoreInOpenWith" xml:space="preserve">
+    <value>Store’da aramayı öner</value>
+  </data>
+  <data name="StoreInOpenWithHint" xml:space="preserve">
+    <value>“Birlikte aç” listesinde, bu bilgisayarın tüm kullanıcıları için</value>
+  </data>
+  <data name="KindShortcut" xml:space="preserve">
+    <value>Kısayol</value>
+  </data>
+  <data name="KindFile" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="KindProgram" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="LockTooLarge" xml:space="preserve">
+    <value>Bu dosya geçmişte saklanamayacak kadar büyük; bu nedenle uygulama onu değiştirmez.</value>
+  </data>
+  <data name="LockOnlyWithItsAppFormat" xml:space="preserve">
+    <value>Bunu ekleyen uygulama: {0}. Windows’ta bunun için bir düğme yok; bundan kurtulmanın tek yolu uygulamayı kaldırmaktır.</value>
+    <comment>{0} is the name of the app.</comment>
+  </data>
+  <data name="LockKeptByWindows" xml:space="preserve">
+    <value>Bu alt menüyü Windows’un kendisi ekler ve boşken bile gösterir; bu nedenle hiçbir uygulama onu kaldıramaz. Sunduğu işlemler Windows ayarlarından kapatılabilir: Uygulamalar › İşlemler.</value>
+    <comment>Why the submenu “AI actions” has no switch. “Apps › Actions” is the page of Windows with a switch for each app.</comment>
+  </data>
+  <data name="LockUntilItsAppsAreOff" xml:space="preserve">
+    <value>Bu alt menüyü Windows’un kendisi ekler, ama yalnızca işlem sunan bir uygulama yüklü ve açık olduğu sürece. Bu uygulamalar Windows ayarlarından kapatılabilir: Uygulamalar › İşlemler.</value>
+    <comment>The same, on a Windows that shows the submenu only while an app has actions.</comment>
+  </data>
+  <data name="MarkNoOpenWith" xml:space="preserve">
+    <value>Önerilmiyor (NoOpenWith)</value>
+  </data>
+  <data name="ProblemNotForWinX" xml:space="preserve">
+    <value>Windows’un bu menünün öğelerini tanımasını sağlayan işaret eksik; bu nedenle Windows onu göstermiyor. İşaretin eklenmesi için öğeyi bir kez kaydedin.</value>
+  </data>
+  <data name="OnlyInWindows" xml:space="preserve">
+    <value>Windows bunun yalnızca kendi ayarlarından değiştirilmesine izin verir: Kişiselleştirme › Bağlam menüsü.</value>
+  </data>
+  <data name="PlaceOnlyInWindows" xml:space="preserve">
+    <value>Windows bunun yalnızca kendi ayarlarından değiştirilmesine izin verir: Kişiselleştirme › Bağlam menüsü › Uygulama uzantıları.</value>
+    <comment>The place of commands in the modern menu.</comment>
+  </data>
+  <data name="SwitchesStay" xml:space="preserve">
+    <value>Windows’un yalnızca kendi ayarlarından değiştirilmesine izin verdikleri olduğu gibi kalır: Kişiselleştirme › Bağlam menüsü.</value>
+    <comment>Follows after a change was undone in part.</comment>
+  </data>
+  <data name="MarkSwitchedOff" xml:space="preserve">
+    <value>Burada veya Windows ayarlarında kapatılmış (Enabled).</value>
+  </data>
+  <data name="MarkOffByDefault" xml:space="preserve">
+    <value>Siz açana kadar Windows bunu göstermez.</value>
+  </data>
+  <data name="SameSwitchHint.Text" xml:space="preserve">
+    <value>Bu, Windows ayarlarındaki düğmenin aynısıdır: Kişiselleştirme › Bağlam menüsü.</value>
+  </data>
+  <data name="OpenMenuSettings" xml:space="preserve">
+    <value>Windows ayarlarını aç</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="MenuSettingsLink.Content" xml:space="preserve">
+    <value>Windows ayarlarını aç</value>
+    <comment>Leads to Personalization &gt; Context menu.</comment>
+  </data>
+  <data name="ProblemBrokenSwitchFormat" xml:space="preserve">
+    <value>Windows, {0} anahtarında bir sayı bekliyor ama başka bir şey buluyor. Bu böyle kaldığı sürece, bunun gösterileceği her yerde modern menünün yerine klasik menü açılır.</value>
+    <comment>{0} is a key of the registry.</comment>
+  </data>
+  <data name="SwitchItOnce" xml:space="preserve">
+    <value>Düğmeyi bir kez değiştirin, sorun düzelir.</value>
+    <comment>Follows after ProblemBrokenSwitchFormat.</comment>
+  </data>
+  <data name="PutItRightInDetails" xml:space="preserve">
+    <value>Ayrıntılardaki “Düzelt” düğmesi bunu giderir.</value>
+    <comment>Follows after ProblemBrokenSwitchFormat, for what has PutRightButton in its details.</comment>
+  </data>
+  <data name="PutRightButton.Content" xml:space="preserve">
+    <value>Düzelt</value>
+  </data>
+  <data name="PutRightFormat" xml:space="preserve">
+    <value>Düzelt: “{0}”</value>
+    <comment>What a screen reader says of PutRightButton. {0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="IsPutRightFormat" xml:space="preserve">
+    <value>Düzeltildi: “{0}”</value>
+    <comment>{0} is a command, an app or a setting.</comment>
+  </data>
+  <data name="YourCommands" xml:space="preserve">
+    <value>Komutlarınız</value>
+  </data>
+  <data name="PlaceProblem.Title" xml:space="preserve">
+    <value>Modern menü açılamıyor</value>
+  </data>
+  <data name="OwnIsPutRight" xml:space="preserve">
+    <value>Komutlarınızın yeri düzeltildi</value>
+  </data>
+  <data name="SwitchShowExtensions" xml:space="preserve">
+    <value>Uygulama uzantıları alt menüsünü göster</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowExtensionsHint" xml:space="preserve">
+    <value>Ana menüde yer almayan uygulama komutlarını içerir. Bu olmadan onları görmezsiniz.</value>
+  </data>
+  <data name="SwitchShowMore" xml:space="preserve">
+    <value>Diğer seçenekleri göster</value>
+    <comment>The entry of the menu of Windows.</comment>
+  </data>
+  <data name="SwitchShowMoreHint" xml:space="preserve">
+    <value>Klasik menüyü açar. Bu olmadan, sağ tıklarken Shift tuşunu basılı tutun.</value>
+  </data>
+  <data name="SwitchDemoteTopBar" xml:space="preserve">
+    <value>Birincil eylemleri satır içinde düzenle</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchDemoteTopBarHint" xml:space="preserve">
+    <value>Kes, Kopyala, Yapıştır, Yeniden adlandır, Paylaş ve Sil bir simge satırı olarak değil, menüde metin olarak gösterilir.</value>
+  </data>
+  <data name="SwitchCloudStorageActions" xml:space="preserve">
+    <value>Bulut depolama eylemlerini kendi bölümünde tut</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchCloudStorageActionsHint" xml:space="preserve">
+    <value>OneDrive’ın veya benzeri bir hizmetin klasöründe. Bu kapalıyken bu eylemler uygulama uzantıları arasında yer alır.</value>
+  </data>
+  <data name="SwitchMoveProperties" xml:space="preserve">
+    <value>Özellikler’i bağlam menüsünün en altına taşı</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenu" xml:space="preserve">
+    <value>Bağlam menüsünde “Menüyü özelleştir” öğesini göster</value>
+    <comment>As the page Personalization &gt; Context menu of Windows says it.</comment>
+  </data>
+  <data name="SwitchShowCustomizeMenuHint" xml:space="preserve">
+    <value>Windows’un bu düğmelerin bulunduğu sayfasını açar.</value>
+  </data>
+  <data name="InMainMenu" xml:space="preserve">
+    <value>Ana menüde</value>
+    <comment>Where the modern menu has a command.</comment>
+  </data>
+  <data name="UnderAppExtensions" xml:space="preserve">
+    <value>“Uygulama uzantıları” altında</value>
+    <comment>Where the modern menu has a command. The submenu is one of Windows.</comment>
+  </data>
+  <data name="AppExtensions" xml:space="preserve">
+    <value>“Uygulama uzantıları”</value>
+    <comment>The submenu of Windows, as the place of a command in a list.</comment>
+  </data>
+  <data name="NotShownNow" xml:space="preserve">
+    <value>Şu anda gösterilmiyor</value>
+    <comment>Of a command of the modern menu, in the place of UnderAppExtensions.</comment>
+  </data>
+  <data name="OnlyInClassicMenuNow" xml:space="preserve">
+    <value>Şu anda yalnızca klasik menüde</value>
+    <comment>Of a command for both menus.</comment>
+  </data>
+  <data name="NotShownNowHint" xml:space="preserve">
+    <value>Açık, ancak modern menü şu anda bunu göstermiyor: “Uygulama uzantıları” alt menüsü kapalı.</value>
+  </data>
+  <data name="NotShownNowAdvice" xml:space="preserve">
+    <value>Bunu ana menüye taşıyın veya “Uygulama uzantıları alt menüsünü göster” düğmesini açın: Ayarlar › Modern menünün düzeni.</value>
+    <comment>Follows after NotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="MovesWithItFormat" xml:space="preserve">
+    <value>Uygulamanın diğer komutları da birlikte taşınır: {0}.</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OwnNotShownNowHint" xml:space="preserve">
+    <value>Modern menü şu anda komutlarınızı göstermiyor: “Uygulama uzantıları” alt menüsü kapalı.</value>
+  </data>
+  <data name="OwnNotShownNowAdvice" xml:space="preserve">
+    <value>Komutlarınızı ana menüye taşıyın veya “Uygulama uzantıları alt menüsünü göster” düğmesini açın: Ayarlar › Modern menünün düzeni.</value>
+    <comment>Follows after OwnNotShownNowHint. It names SwitchShowExtensions, SettingsTitle and ArrangeTitle.</comment>
+  </data>
+  <data name="OwnEasilyMissedHint" xml:space="preserve">
+    <value>Komutlarınız “Uygulama uzantıları” altında kolayca gözden kaçabilir. Ana menüde bir tıklama daha yakındadırlar.</value>
+  </data>
+  <data name="OwnMoveTogether" xml:space="preserve">
+    <value>Komutlarınızın hepsi birlikte taşınır.</value>
+  </data>
+  <data name="PlaceTitle.Text" xml:space="preserve">
+    <value>Modern menüdeki yeri</value>
+  </data>
+  <data name="PlaceBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Modern menüdeki yeri</value>
+  </data>
+  <data name="FieldLeadsTo" xml:space="preserve">
+    <value>Hedef</value>
+  </data>
+  <data name="FieldArguments" xml:space="preserve">
+    <value>Bağımsız değişkenler</value>
+  </data>
+  <data name="FieldFileOfMenu" xml:space="preserve">
+    <value>Menünün dosyası</value>
+  </data>
+  <data name="ShowMenuFile" xml:space="preserve">
+    <value>Menünün dosyasını göster</value>
+    <comment>Shows the shortcut or the file that makes the item.</comment>
+  </data>
+  <data name="SendToBroughtBack" xml:space="preserve">
+    <value>“Gönder” menüsünün varsayılan öğeleri geri geldi</value>
+  </data>
+  <data name="WinXBroughtBack" xml:space="preserve">
+    <value>Win+X menüsünün varsayılan öğeleri geri geldi</value>
+  </data>
+  <data name="DrivesHidden" xml:space="preserve">
+    <value>Sürücüler “Gönder” menüsünden çıkarıldı</value>
+  </data>
+  <data name="DrivesShown" xml:space="preserve">
+    <value>Sürücüler yeniden “Gönder” menüsünde</value>
+  </data>
+  <data name="StoreHidden" xml:space="preserve">
+    <value>“Birlikte aç” artık Store’u önermiyor</value>
+  </data>
+  <data name="StoreOffered" xml:space="preserve">
+    <value>“Birlikte aç” yeniden Store’u öneriyor</value>
+  </data>
+  <data name="HideDrivesTitle" xml:space="preserve">
+    <value>Sürücüler “Gönder” menüsünden çıkarılsın mı?</value>
+  </data>
+  <data name="ShowDrivesTitle" xml:space="preserve">
+    <value>Sürücüler “Gönder” menüsünde gösterilsin mi?</value>
+  </data>
+  <data name="HideStoreTitle" xml:space="preserve">
+    <value>Store’da aramak artık önerilmesin mi?</value>
+  </data>
+  <data name="OfferStoreTitle" xml:space="preserve">
+    <value>Store’da aramak önerilsin mi?</value>
+  </data>
+  <data name="NewGroupAtTop" xml:space="preserve">
+    <value>En üstte yeni bir grup</value>
+  </data>
+  <data name="ProgramIsThere" xml:space="preserve">
+    <value>Program zaten listede</value>
+  </data>
+  <data name="DefaultsButton.Label" xml:space="preserve">
+    <value>Varsayılanları geri yükle</value>
+  </data>
+  <data name="ShortcutNameBox.Header" xml:space="preserve">
+    <value>Menüdeki adı</value>
+  </data>
+  <data name="ShortcutFileBox.Header" xml:space="preserve">
+    <value>Hedef</value>
+  </data>
+  <data name="ChooseFileButton.Content" xml:space="preserve">
+    <value>Dosya seç…</value>
+  </data>
+  <data name="ChooseFolderButton.Content" xml:space="preserve">
+    <value>Klasör seç…</value>
+  </data>
+  <data name="ShortcutArgumentsBox.Header" xml:space="preserve">
+    <value>Bağımsız değişkenler</value>
+  </data>
+  <data name="SendToArgumentsHint.Text" xml:space="preserve">
+    <value>Windows dosyaların yollarını bunlardan sonra ekler.</value>
+  </data>
+  <data name="ShortcutIconBox.Header" xml:space="preserve">
+    <value>Simge</value>
+  </data>
+  <data name="ShortcutIconBox.PlaceholderText" xml:space="preserve">
+    <value>Dosyanın simgesi</value>
+  </data>
+  <data name="ShortcutAdministratorBox.Content" xml:space="preserve">
+    <value>Yönetici olarak çalıştır</value>
+  </data>
+  <data name="ShortcutAdministratorHint.Text" xml:space="preserve">
+    <value>Windows her seferinde izin ister.</value>
+  </data>
+  <data name="SendToBatchFileHint.Text" xml:space="preserve">
+    <value>“Gönder” menüsünde adları Windows’un kendisi iletir. Bir yolda &amp; varsa ama boşluk yoksa, .bat veya .cmd dosyası bu yolu, adın bir bölümü komut olarak çalışacak biçimde alır. Yönetici olarak çalıştırıldığında bu, boşluk olsa bile olur. Menüdeki kendi komutunuz ise, programı bu dosyanın kendisi olduğunda her adı bütün olarak iletir.</value>
+  </data>
+  <data name="WinXGroupBox.Header" xml:space="preserve">
+    <value>Grup</value>
+  </data>
+  <data name="ProblemFolderUnreadableFormat" xml:space="preserve">
+    <value>Bir menünün öğelerini içeren klasör okunamadı. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="ProgramIsThereHintFormat" xml:space="preserve">
+    <value>{0} olarak kayıtlı. Kapalıysa açın.</value>
+  </data>
+  <data name="AsAdministrator" xml:space="preserve">
+    <value>Yönetici olarak</value>
+  </data>
+  <data name="FactRights" xml:space="preserve">
+    <value>Haklar</value>
+  </data>
+  <data name="RunsAsAdministrator" xml:space="preserve">
+    <value>Yönetici olarak çalışır. Windows her seferinde izin ister.</value>
+  </data>
+  <data name="OneThing" xml:space="preserve">
+    <value>Bir dosya veya klasör</value>
+  </data>
+  <data name="OneThingHint" xml:space="preserve">
+    <value>Tek bir dosyanın, klasörün veya sürücünün sağ tıklama menüsündeki her şey ve bunların nereden geldiği</value>
+  </data>
+  <data name="DropTitle" xml:space="preserve">
+    <value>Buraya bir dosya, klasör veya sürücü bırakın</value>
+  </data>
+  <data name="DropHint" xml:space="preserve">
+    <value>Hangi sayfa açık olursa olsun, bu pencerenin herhangi bir yerine bırakabilirsiniz.</value>
+  </data>
+  <data name="DropCaption" xml:space="preserve">
+    <value>Menüsünü göster</value>
+  </data>
+  <data name="DropText.Text" xml:space="preserve">
+    <value>Sağ tıklama menüsünde neler olduğunu görmek için bırakın</value>
+  </data>
+  <data name="ChooseThingButton.Label" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="ChooseThingButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Neyin menüsünün gösterileceğini seç</value>
+  </data>
+  <data name="ChooseFileItem.Text" xml:space="preserve">
+    <value>Dosya…</value>
+  </data>
+  <data name="ChooseFolderItem.Text" xml:space="preserve">
+    <value>Klasör veya sürücü…</value>
+  </data>
+  <data name="ChooseFile" xml:space="preserve">
+    <value>Dosya seç…</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>Klasör veya sürücü seç…</value>
+  </data>
+  <data name="FromProgram" xml:space="preserve">
+    <value>Bunu açan program</value>
+  </data>
+  <data name="OnlyWithShift" xml:space="preserve">
+    <value>yalnızca Shift ile</value>
+  </data>
+  <data name="PrintableFiles" xml:space="preserve">
+    <value>Yazdırılabilen dosyalar</value>
+    <comment>Stands among kinds of files, such as TypeImage.</comment>
+  </data>
+  <data name="OnlyIfConditionHolds" xml:space="preserve">
+    <value>yalnızca koşulu karşılanırsa</value>
+  </data>
+  <data name="ShownByAnother" xml:space="preserve">
+    <value>bunun yerine aynı adlı başka bir komut gösterilir</value>
+  </data>
+  <data name="OfTarget" xml:space="preserve">
+    <value>Kısayolun hedefi</value>
+  </data>
+  <data name="OfTargetHint" xml:space="preserve">
+    <value>Windows bu komutları kısayolun menüsüne ekler</value>
+  </data>
+  <data name="ThingDecides" xml:space="preserve">
+    <value>Uzantılar ve uygulamalar, bunun için görünüp görünmeyeceklerine ve öğelerinde ne yazacağına kendi kodlarıyla karar verir; bu nedenle bunlardan bazıları görünmeyebilir. Kes, Kopyala ve Sil gibi Windows’un her menüye kendisinin koyduğu öğeler kapatılamaz ve listelenmez.</value>
+  </data>
+  <data name="ThingGuessed" xml:space="preserve">
+    <value>Disk veya sunucu zamanında yanıt vermedi; bu nedenle yalnızca ada bakıldı. Yeniden sormak için yenileyin.</value>
+  </data>
+  <data name="ThingIsDesktop" xml:space="preserve">
+    <value>Bu, klasörün menüsüdür. Masaüstünün boş alanının kendi menüsü var: Masaüstü sayfasına bakın.</value>
+  </data>
+  <data name="ThingLeadsToFormat" xml:space="preserve">
+    <value>Kısayolun hedefi: {0}</value>
+  </data>
+  <data name="ThingLeadsToGoneFormat" xml:space="preserve">
+    <value>Kısayolun hedefi bulunamadı: {0}. Komutları yalnızca ada göre belirlendi.</value>
+  </data>
+  <data name="NothingAt" xml:space="preserve">
+    <value>Orada bir şey yok</value>
+  </data>
+  <data name="NothingDropped" xml:space="preserve">
+    <value>Bunun diskte bir yeri yok</value>
+  </data>
+  <data name="NothingDroppedHint" xml:space="preserve">
+    <value>Uygulama dosyaların, klasörlerin ve sürücülerin menülerini gösterir. Bu Bilgisayar, Geri Dönüşüm Kutusu ve kitaplıkların kendi sayfaları vardır.</value>
+  </data>
+  <data name="FirstOfSeveralFormat" xml:space="preserve">
+    <value>Bu, {0} öğesinin menüsü</value>
+  </data>
+  <data name="FirstOfSeveralHint" xml:space="preserve">
+    <value>Birden çok şey bıraktınız. Birden çok öğe seçildiğinde Windows, tıkladığınız öğenin menüsünü gösterir; yalnızca tek öğeyle çalışan komutlar bunda yer almaz.</value>
+  </data>
+  <data name="LookingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Aranıyor</value>
+  </data>
+  <data name="Copies" xml:space="preserve">
+    <value>Kopyalar</value>
+  </data>
+  <data name="CopiesTitle.Text" xml:space="preserve">
+    <value>Kopyalar</value>
+  </data>
+  <data name="CopiesHint.Text" xml:space="preserve">
+    <value>Menülerinizdeki her şeyi tek bir dosyada saklayın ve burada ya da başka bir bilgisayarda geri yükleyin</value>
+  </data>
+  <data name="MakeCopyTitle.Text" xml:space="preserve">
+    <value>Kopya oluştur</value>
+  </data>
+  <data name="MakeCopyHint.Text" xml:space="preserve">
+    <value>Açık veya kapalı, tüm menülerin öğeleri; kendi komutlarınız, Yeni, Gönder, Win+X, Birlikte aç ve 7-Zip gibi uygulamaların öğeleri de dahil. Programlar ve dosyalarınızı hangi programın açtığı kopyada yer almaz.</value>
+  </data>
+  <data name="MakeCopyButton.Content" xml:space="preserve">
+    <value>Kopya oluştur…</value>
+  </data>
+  <data name="CompareCopyTitle.Text" xml:space="preserve">
+    <value>Bir kopyayla karşılaştır</value>
+  </data>
+  <data name="CompareCopyHint.Text" xml:space="preserve">
+    <value>Şu anda nelerin farklı olduğunu görün ve seçtiklerinizi geri yükleyin</value>
+  </data>
+  <data name="OpenCopyButton.Content" xml:space="preserve">
+    <value>Kopya aç…</value>
+  </data>
+  <data name="OpenOtherButton.Content" xml:space="preserve">
+    <value>Başka kopya aç…</value>
+  </data>
+  <data name="CloseCopyButton.Content" xml:space="preserve">
+    <value>Kopyayı kapat</value>
+  </data>
+  <data name="CopyFileKind" xml:space="preserve">
+    <value>Menülerin kopyası</value>
+  </data>
+  <data name="CopyFileNameFormat" xml:space="preserve">
+    <value>Menüler {0}</value>
+    <comment>The name of a file. {0} is a date.</comment>
+  </data>
+  <data name="CopyMade" xml:space="preserve">
+    <value>Kopya oluşturuldu</value>
+  </data>
+  <data name="CopyMadeHintFormat" xml:space="preserve">
+    <value>{1} dosyasında {0} öğe var</value>
+    <comment>{1} is a file. The forms go by {0}.</comment>
+  </data>
+  <data name="CopyLeftOutFormat" xml:space="preserve">
+    <value>Bunlar tam olarak okunamadı ve kopyada yok: {0}</value>
+  </data>
+  <data name="CopyNotMade" xml:space="preserve">
+    <value>Kopya oluşturulmadı</value>
+  </data>
+  <data name="CopyNotOpened" xml:space="preserve">
+    <value>Kopya açılmadı</value>
+  </data>
+  <data name="CopyNotRestored" xml:space="preserve">
+    <value>Hiçbir şey geri yüklenmedi</value>
+  </data>
+  <data name="CopyIsNone" xml:space="preserve">
+    <value>Bu dosya, menülerin bu uygulamayla oluşturulmuş bir kopyası değil.</value>
+  </data>
+  <data name="CopyIsNewer" xml:space="preserve">
+    <value>Bu kopyayı bu uygulamanın daha yeni bir sürümü oluşturmuş. Kopyayı açmak için uygulamayı güncelleştirin.</value>
+  </data>
+  <data name="CopyIsTooLarge" xml:space="preserve">
+    <value>Dosya, menülerin bir kopyası olamayacak kadar büyük.</value>
+  </data>
+  <data name="CopyIsDamaged" xml:space="preserve">
+    <value>Dosya bozuk: Bir bölümü eksik veya olması gerektiği gibi değil.</value>
+  </data>
+  <data name="CopyIsForeign" xml:space="preserve">
+    <value>Dosyada hiçbir menüye ait olmayan kayıt defteri anahtarları veya dosyalar belirtilmiş; bu nedenle içindeki hiçbir şey kullanılmıyor.</value>
+  </data>
+  <data name="ReadingMenus" xml:space="preserve">
+    <value>Tüm menüler okunuyor…</value>
+  </data>
+  <data name="ComparingMenus" xml:space="preserve">
+    <value>Karşılaştırılıyor…</value>
+  </data>
+  <data name="CopyDetailsFormat" xml:space="preserve">
+    <value>{0} · {1} sürümüyle oluşturuldu · {2} öğe olduğu gibi duruyor</value>
+    <comment>{0} is the version of Windows, {1} that of the app. The forms go by {2}.</comment>
+  </data>
+  <data name="CommandsDetailsFormat" xml:space="preserve">
+    <value>{0} · {1} sürümüyle oluşturuldu</value>
+    <comment>{0} is the version of Windows, {1} that of the app.</comment>
+  </data>
+  <data name="ForeignCopyBar.Title" xml:space="preserve">
+    <value>Bu kopyayı bu bilgisayarda siz oluşturmadınız</value>
+  </data>
+  <data name="ForeignCopyBar.Message" xml:space="preserve">
+    <value>Başka birinin komutlarını getirebilir. Seçmeden önce her öğenin neyi başlattığına bakın: Sizin için hiçbir şey seçilmedi.</value>
+  </data>
+  <data name="SinceTurnedOff" xml:space="preserve">
+    <value>O zamandan beri kapatılanlar</value>
+    <comment>The head of a list: these were turned off since the copy was made. So it is with the other texts that begin with Since.</comment>
+  </data>
+  <data name="SinceTurnedOffHint" xml:space="preserve">
+    <value>Geri yüklediğinizde yeniden açılırlar</value>
+  </data>
+  <data name="SinceTurnedOn" xml:space="preserve">
+    <value>O zamandan beri açılanlar</value>
+  </data>
+  <data name="SinceTurnedOnHint" xml:space="preserve">
+    <value>Geri yüklediğinizde yeniden kapatılırlar</value>
+  </data>
+  <data name="SinceChanged" xml:space="preserve">
+    <value>O zamandan beri değişenler</value>
+  </data>
+  <data name="SinceChangedHint" xml:space="preserve">
+    <value>Geri yüklediğinizde eski hallerine dönerler</value>
+  </data>
+  <data name="SinceGone" xml:space="preserve">
+    <value>O zamandan beri kaybolanlar</value>
+  </data>
+  <data name="SinceGoneHint" xml:space="preserve">
+    <value>Geri yüklediğinizde yerlerine konulurlar</value>
+  </data>
+  <data name="SinceNotHere" xml:space="preserve">
+    <value>Uygulaması bu bilgisayarda olmayanlar</value>
+  </data>
+  <data name="SinceNotHereHint" xml:space="preserve">
+    <value>Yerlerine konulsalar bile uygulamaları olmadan bir şey yapmazlar</value>
+  </data>
+  <data name="SinceNoSuchSwitch" xml:space="preserve">
+    <value>Bu bilgisayarda değiştirilemeyenler</value>
+  </data>
+  <data name="SinceNoSuchSwitchHint" xml:space="preserve">
+    <value>Windows’ta burada henüz böyle bir menü yok ya da Windows bunun yalnızca kendi ayarlarından değiştirilmesine izin veriyor</value>
+  </data>
+  <data name="SinceNew" xml:space="preserve">
+    <value>O zamandan beri eklenenler</value>
+  </data>
+  <data name="SinceNewHint" xml:space="preserve">
+    <value>Kopyada yok. Kapatmak istediklerinizi seçin; hiçbir şey silinmez</value>
+  </data>
+  <data name="PickAllButton.Content" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="PickNoneButton.Content" xml:space="preserve">
+    <value>Seçimi temizle</value>
+  </data>
+  <data name="PickedCountFormat" xml:space="preserve">
+    <value>{0}/{1} seçili</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="ShowOneByOneFormat" xml:space="preserve">
+    <value>“{0}” öğelerini tek tek göster</value>
+    <comment>A button of a line that stands for the same item in many places: each of these gets a line of its own. {0} is the item.</comment>
+  </data>
+  <data name="ShowInOneLineFormat" xml:space="preserve">
+    <value>“{0}” öğelerini tek satırda göster</value>
+    <comment>The way back from ShowOneByOneFormat.</comment>
+  </data>
+  <data name="PickBarRoot.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Seçilen öğelerle yapılacaklar</value>
+  </data>
+  <data name="PickAllBox.Content" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="PickTurnOnButton.Label" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="PickTurnOffButton.Label" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
+    <value>Tüm kullanıcılar için kapat</value>
+  </data>
+  <data name="PickDeleteButton.Label" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="PickEndButton.Label" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="RestoreButton.Content" xml:space="preserve">
+    <value>Geri yükle…</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>Geri yükle</value>
+  </data>
+  <data name="RestoreTitleFormat" xml:space="preserve">
+    <value>Seçtikleriniz ({0}) geri yüklensin mi?</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="RestoredFormat" xml:space="preserve">
+    <value>Kopyadan geri yüklendi ({1}): {0}</value>
+    <comment>{0} is how many there are, {1} a computer, or MyCommands, and a time.</comment>
+  </data>
+  <data name="PutIntoSubmenuFormat" xml:space="preserve">
+    <value>{0} öğeleri bir alt menüde</value>
+  </data>
+  <data name="TakenOutOfSubmenuFormat" xml:space="preserve">
+    <value>{0} öğeleri artık bir alt menüde değil</value>
+  </data>
+  <data name="SwitchedOnFormat" xml:space="preserve">
+    <value>Açıldı: “{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="SwitchedOffFormat" xml:space="preserve">
+    <value>Kapatıldı: “{0}”</value>
+    <comment>{0} is a setting such as SwitchShowMore.</comment>
+  </data>
+  <data name="PutIntoMainMenuFormat" xml:space="preserve">
+    <value>“{0}” ana menüde</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="PutUnderExtensionsFormat" xml:space="preserve">
+    <value>“{0}”, “Uygulama uzantıları” altında</value>
+    <comment>{0} is a command or an app.</comment>
+  </data>
+  <data name="OwnPutIntoMainMenu" xml:space="preserve">
+    <value>Komutlarınız ana menüde</value>
+  </data>
+  <data name="OwnGoIntoMainMenu" xml:space="preserve">
+    <value>Windows’ta “Uygulama uzantıları” alt menüsü kullanıma sunulduğunda komutlarınız ana menüye yerleştirilecek</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as Windows has no such submenu.</comment>
+  </data>
+  <data name="OwnToBeInMainMenu" xml:space="preserve">
+    <value>Komutlarınız ana menüye yerleştirilecek</value>
+    <comment>In the place of OwnPutIntoMainMenu as long as they are not let in, though Windows has such a submenu.</comment>
+  </data>
+  <data name="OwnTakenOutOfMainMenu" xml:space="preserve">
+    <value>Komutlarınız artık ana menüde değil</value>
+  </data>
+  <data name="OwnGoIntoMainMenuNoMore" xml:space="preserve">
+    <value>Komutlarınız ana menüye yerleştirilmeyecek</value>
+    <comment>In the place of OwnTakenOutOfMainMenu as long as Windows has no submenu “App extensions”.</comment>
+  </data>
+  <data name="NothingDifferentTitle.Text" xml:space="preserve">
+    <value>Hiçbir fark yok</value>
+  </data>
+  <data name="NothingDifferentText.Text" xml:space="preserve">
+    <value>Menülerdeki her şey bu kopyadaki gibi.</value>
+  </data>
+  <data name="StartsTitle" xml:space="preserve">
+    <value>Bunlar kopyadan geliyor ve bundan sonra çalışabilir</value>
+  </data>
+  <data name="StartsCommandFormat" xml:space="preserve">
+    <value>Şunu başlatır: {0}</value>
+  </data>
+  <data name="StartsAsAdministratorFormat" xml:space="preserve">
+    <value>Yönetici olarak başlatır: {0}</value>
+  </data>
+  <data name="StartsHiddenFormat" xml:space="preserve">
+    <value>Pencere göstermez. {0}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsInFolderFormat" xml:space="preserve">
+    <value>{0} · Şu klasörde: {1}</value>
+    <comment>{0} is a text such as StartsCommandFormat.</comment>
+  </data>
+  <data name="StartsClassFormat" xml:space="preserve">
+    <value>{0} sınıfının kodunu çalıştırır</value>
+  </data>
+  <data name="StartsFileFormat" xml:space="preserve">
+    <value>“Gönder” menüsünün içinde duran bir dosyadır: {0}</value>
+  </data>
+  <data name="MoreStepsFormat" xml:space="preserve">
+    <value>Diğer değişiklikler: {0}</value>
+  </data>
+  <data name="MoreStepsHint" xml:space="preserve">
+    <value>Bunların hepsi sonradan geçmişte listelenir.</value>
+  </data>
+  <data name="CopiedFirstMenu" xml:space="preserve">
+    <value>İlk açılan menü</value>
+  </data>
+  <data name="CopiedOrder" xml:space="preserve">
+    <value>“Yeni” menüsünün sırası</value>
+  </data>
+  <data name="CopiedOwnMenu" xml:space="preserve">
+    <value>Modern menüdeki alt menünüz</value>
+  </data>
+  <data name="CopiedOwnMenuHint" xml:space="preserve">
+    <value>Adı ve simgesi</value>
+  </data>
+  <data name="CopiedClassFormat" xml:space="preserve">
+    <value>Engellenen sınıf: {0}</value>
+  </data>
+  <data name="WasInCopyFormat" xml:space="preserve">
+    <value>Kopyada: {0}</value>
+    <comment>{0} is StateOn, StateOff, ModernMenu, ClassicMenu, OrderWasKept, OrderWasNotKept or EntriesCountFormat.</comment>
+  </data>
+  <data name="ClassNamedFormat" xml:space="preserve">
+    <value>{0} sınıfı</value>
+    <comment>{0} is the id of a class that stands behind nothing here.</comment>
+  </data>
+  <data name="NameInCopyFormat" xml:space="preserve">
+    <value>Kopyadaki adı: {0}</value>
+    <comment>{0} is what a copy calls something that has another name here, or none. The copy may be from anybody.</comment>
+  </data>
+  <data name="InSubmenuFormat" xml:space="preserve">
+    <value>Alt menüde: {0}</value>
+    <comment>{0} is the submenu that has the command among its entries, or several of them.</comment>
+  </data>
+  <data name="OrderWasKept" xml:space="preserve">
+    <value>ayarladığınız gibi korunuyordu</value>
+  </data>
+  <data name="OrderWasNotKept" xml:space="preserve">
+    <value>Windows’a bırakılmıştı</value>
+  </data>
+  <data name="CannotPutBack" xml:space="preserve">
+    <value>Yalnızca uygulamasıyla birlikte gelir</value>
+    <comment>Why something cannot be restored.</comment>
+  </data>
+  <data name="CannotWriteThere" xml:space="preserve">
+    <value>Uygulama, bunun ait olduğu yere yazmaz</value>
+  </data>
+  <data name="CannotKeepOrderYet" xml:space="preserve">
+    <value>Dosya Gezgini’nde Yeni menüsünü bir kez açın; ardından sıra geri yüklenebilir</value>
+  </data>
+  <data name="IsOffAlready" xml:space="preserve">
+    <value>Zaten kapalı</value>
+  </data>
+  <data name="CopyFromFormat" xml:space="preserve">
+    <value>Kopya: {0}, {1}</value>
+    <comment>{0} is a computer, {1} a time.</comment>
+  </data>
+  <data name="PickList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Farklı olanlar</value>
+  </data>
+  <data name="WorkingRing.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Çalışıyor</value>
+    <comment>A screen reader says it of the ring that turns.</comment>
+  </data>
+  <data name="UpdatesTitle.Text" xml:space="preserve">
+    <value>Güncelleştirmeler</value>
+  </data>
+  <data name="UpdatesHint.Text" xml:space="preserve">
+    <value>Uygulama GitHub’a en yeni sürümünü sorar ve bu sürümün sayfasını açar. Sizinle veya bu bilgisayarla ilgili hiçbir şey göndermez ve hiçbir şey indirmez.</value>
+  </data>
+  <data name="UpdateBox.Content" xml:space="preserve">
+    <value>Uygulama her başlatıldığında denetle</value>
+  </data>
+  <data name="AboutHint.Text" xml:space="preserve">
+    <value>© 2026 Qyperion. MIT Lisansı kapsamında ücretsizdir.</value>
+  </data>
+  <data name="PageLink.Content" xml:space="preserve">
+    <value>GitHub’daki proje</value>
+  </data>
+  <data name="LicenseLink.Content" xml:space="preserve">
+    <value>Lisans</value>
+  </data>
+  <data name="NoticesLink.Content" xml:space="preserve">
+    <value>Üçüncü taraf bileşenlerin lisansları</value>
+  </data>
+  <data name="UpdateAsking" xml:space="preserve">
+    <value>En yeni sürüm soruluyor…</value>
+  </data>
+  <data name="UpdateNotAsked" xml:space="preserve">
+    <value>Uygulama başlatıldığından beri denetlenmedi</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>Bu, en yeni sürüm</value>
+  </data>
+  <data name="UpdateNoRelease" xml:space="preserve">
+    <value>Henüz hiçbir sürüm yayımlanmadı</value>
+  </data>
+  <data name="UpdateUnknown" xml:space="preserve">
+    <value>GitHub yanıt vermedi. Daha sonra yeniden deneyin veya projenin sayfasına bakın.</value>
+  </data>
+  <data name="CheckForUpdates" xml:space="preserve">
+    <value>Şimdi denetle</value>
+  </data>
+  <data name="OpenReleasePage" xml:space="preserve">
+    <value>Sayfasını aç</value>
+  </data>
+  <data name="NewerVersionHint" xml:space="preserve">
+    <value>Yenilikler ve dosyalar sürümün sayfasında.</value>
+  </data>
+  <data name="NewerVersionFormat" xml:space="preserve">
+    <value>{0} sürümü yayımlandı</value>
+  </data>
+  <data name="AboutVersionFormat" xml:space="preserve">
+    <value>WinContextMenuEditor {0}</value>
+  </data>
+  <data name="RemovalReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Menüler okunuyor</value>
+  </data>
+  <data name="RemovalScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Kaldırılacaklar</value>
+  </data>
+  <data name="RemovalHint.Text" xml:space="preserve">
+    <value>Komutlarınız menülerden çıkar; değişikliklerin geçmişi, uygulamanın menüler hakkında hatırladıkları, ayarlar, modern menü paketi ve bildirim alanındaki simge silinir. Geçmiş olmadan artık hiçbir şey geri alınamaz. Menülerde kapattıklarınız ve sildikleriniz öyle kalır: Geri gelmelerini istiyorsanız önce Geçmiş sayfasında geri alın. Gönder ve Win⁠+⁠X içindeki kısayollar da kalır. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
+  </data>
+  <data name="RemovalCardTitle.Text" xml:space="preserve">
+    <value>Uygulamanın sakladıklarını kaldır</value>
+  </data>
+  <data name="RemovalCardHint.Text" xml:space="preserve">
+    <value>Uygulamadan vazgeçmeden veya baştan başlamadan önce: menülerdeki komutlarınız, değişikliklerin geçmişi, ayarlar, modern menü paketi ve bildirim alanındaki simge</value>
+  </data>
+  <data name="RemovalButton.Content" xml:space="preserve">
+    <value>Kaldır…</value>
+  </data>
+  <data name="UninstallTitle.Text" xml:space="preserve">
+    <value>WinContextMenuEditor kaldırılsın mı?</value>
+  </data>
+  <data name="UninstallHint.Text" xml:space="preserve">
+    <value>Bu işlem uygulamayı, hesabınızdan da uygulamanın modern menü paketini ve bildirim alanındaki simgesini kaldırır. Klasik menüdeki komutlarınız uygulama olmadan da çalışmaya devam eder; modern menüdekiler ancak uygulamayla birlikte geri gelir.</value>
+  </data>
+  <data name="UninstallKeepsHint.Text" xml:space="preserve">
+    <value>Menülerde kapattıklarınız ve sildikleriniz öyle kalır. Bu bilgisayarın diğer kullanıcılarının hesaplarında sakladıkları da yerinde kalır.</value>
+  </data>
+  <data name="UninstallDataBox.Content" xml:space="preserve">
+    <value>Komutlarımı, geçmişi ve ayarları da kaldır</value>
+  </data>
+  <data name="UninstallDataHint.Text" xml:space="preserve">
+    <value>Geçmiş olmadan, uygulamanın değiştirdiği hiçbir şey artık geri alınamaz. Menülerde bir şeyin geri gelmesini istiyorsanız önce uygulamada geri alın. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
+  </data>
+  <data name="UninstallButton.Content" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="RemovalTitle" xml:space="preserve">
+    <value>Uygulamanın sakladığı her şey kaldırılsın mı?</value>
+  </data>
+  <data name="RemoveData" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="DataRemoved" xml:space="preserve">
+    <value>Uygulamanın sakladıkları kaldırıldı</value>
+  </data>
+  <data name="DataRemovedInstalled" xml:space="preserve">
+    <value>Uygulamayı da kaldırmak için Windows ayarlarındaki Uygulamalar bölümünü kullanın.</value>
+  </data>
+  <data name="DataRemovedPortable" xml:space="preserve">
+    <value>Uygulamayı da silmek için onu kapatın ve klasörünü silin.</value>
+  </data>
+  <data name="DataStays" xml:space="preserve">
+    <value>Komutlarınız, geçmiş ve ayarlar kalıyor</value>
+  </data>
+  <data name="DataStaysHint" xml:space="preserve">
+    <value>Uygulama yönetici haklarıyla çalışıyor ve bu haklarla hesabınızda hiçbir şey silmez. Bunları da kaldırmak için uygulamayı yönetici hakları olmadan başlatın.</value>
+  </data>
+  <data name="DataStaysAtUninstallHint" xml:space="preserve">
+    <value>Uygulama yönetici haklarıyla başlatıldı ve bu haklarla hesabınızda hiçbir şey silmez. Bunları da kaldırmak için İptal’e basın, uygulamayı açın ve şuraya gidin: Ayarlar › Uygulamanın sakladıklarını kaldır. Ardından uygulamayı kaldırın.</value>
+    <comment>Follows after DataStays. It names CancelButton, RemovalCardTitle and SettingsTitle.</comment>
+  </data>
+  <data name="NothingInMenus" xml:space="preserve">
+    <value>Menülerde size ait komut yok.</value>
+  </data>
+  <data name="OtherWindowIsOpen" xml:space="preserve">
+    <value>Uygulama başka bir pencerede hâlâ açık. Önce onu kapatın.</value>
+  </data>
+  <data name="AppStays" xml:space="preserve">
+    <value>Uygulama hâlâ burada</value>
+  </data>
+  <data name="AppStaysHint" xml:space="preserve">
+    <value>Kaldırma programı başlatılamadı: Yönetici hakları gerekiyor. Yeniden denemek için Kaldır’a basın.</value>
+  </data>
+  <data name="HelperUnprotected" xml:space="preserve">
+    <value>Uygulama, yönetici haklarına sahip olmayan programların da yazabildiği bir klasörde duruyor. Bunlardan biri, Windows’un sorduğu dosyanın yerine kendi dosyasını koymuş olabilir. Yüklenmiş bir uygulama buna karşı güvendedir.</value>
+  </data>
+  <data name="RemoveForAllUsersFormat" xml:space="preserve">
+    <value>Bu bilgisayarın tüm kullanıcıları için oluşturulanlar da dahil: {0}. Bunun için yönetici hakları gerekir.</value>
+  </data>
+  <data name="RemovedFromMenusFormat" xml:space="preserve">
+    <value>Menülerden silinen: {0}</value>
+  </data>
+  <data name="News" xml:space="preserve">
+    <value>Yeni öğeler</value>
+  </data>
+  <data name="NewsHint" xml:space="preserve">
+    <value>Diğer programların menülere ekledikleri veya yeniden açtıkları. Siz bakana kadar listede kalır.</value>
+  </data>
+  <data name="NothingNew" xml:space="preserve">
+    <value>Yeni bir şey yok</value>
+  </data>
+  <data name="NothingNewHint" xml:space="preserve">
+    <value>Uygulama her başlatıldığında menüleri en son gördüğünüz halleriyle karşılaştırır. Diğer programların ekledikleri burada listelenir.</value>
+  </data>
+  <data name="NothingNewIgnoredHint" xml:space="preserve">
+    <value>Uygulama başlatıldığında yeni öğe aramıyor. Bunu Ayarlar’dan açabilirsiniz.</value>
+  </data>
+  <data name="ShowNews" xml:space="preserve">
+    <value>Göster</value>
+    <comment>A button: shows the new items.</comment>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>dün</value>
+    <comment>Stands in NewsSinceFormat and in DayAndTimeFormat.</comment>
+  </data>
+  <data name="ItemOnAgainFormat" xml:space="preserve">
+    <value>“{0}” öğesi menülerde yeniden açıldı</value>
+  </data>
+  <data name="ItemsOnAgainFormat" xml:space="preserve">
+    <value>Menülerde {0} öğe yeniden açıldı</value>
+  </data>
+  <data name="NewItemFormat" xml:space="preserve">
+    <value>“{0}” menülerde yeni</value>
+  </data>
+  <data name="NewItemsFormat" xml:space="preserve">
+    <value>Menülerde {0} yeni öğe var</value>
+  </data>
+  <data name="AppAddedItemFormat" xml:space="preserve">
+    <value>{0}, “{1}” öğesini ekledi</value>
+    <comment>{0} is an app, {1} an item. The name of an app may be of any gender.</comment>
+  </data>
+  <data name="AppAddedItemsFormat" xml:space="preserve">
+    <value>{0}, {1} öğe ekledi</value>
+    <comment>{0} is an app, whose name may be of any gender. The forms go by {1}.</comment>
+  </data>
+  <data name="TwoAppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} ve {1}, {2} öğe ekledi</value>
+    <comment>{0} and {1} are apps. The forms go by {2}.</comment>
+  </data>
+  <data name="AppsAddedItemsFormat" xml:space="preserve">
+    <value>{0} ve diğer {1} uygulama, {2} öğe ekledi</value>
+    <comment>{0} is an app, {1} how many more there are, at least 2. The forms go by {2}.</comment>
+  </data>
+  <data name="NewsSinceFormat" xml:space="preserve">
+    <value>{0} · önceki denetim: {1}</value>
+    <comment>{0} is a text such as AppAddedItemsFormat. {1} is when the app had looked before: “14:05”, “yesterday”, “Monday” or “24.12.2026”. It cannot be put into another case.</comment>
+  </data>
+  <data name="NamesAndMoreFormat" xml:space="preserve">
+    <value>{0} ve {1} öğe daha</value>
+    <comment>{0} are names, {1} is how many more there are.</comment>
+  </data>
+  <data name="OnAgainSinceFormat" xml:space="preserve">
+    <value>başka bir program tarafından açıldı, görüldüğü zaman: {0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="FirstSeenFormat" xml:space="preserve">
+    <value>ilk görüldüğü zaman: {0}</value>
+    <comment>{0} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case.</comment>
+  </data>
+  <data name="DayAndTimeFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+    <comment>{0} is Yesterday or a day of the week, {1} a time.</comment>
+  </data>
+  <data name="NewsCountFormat" xml:space="preserve">
+    <value>Henüz bakılmamış yeni öğe sayısı: {0}</value>
+  </data>
+  <data name="NewItemsTitle.Text" xml:space="preserve">
+    <value>Yeni öğeler</value>
+  </data>
+  <data name="NewItemsHint.Text" xml:space="preserve">
+    <value>Uygulama menülerde nelerin bulunduğunu hatırlar ve o zamandan beri diğer programların eklediklerini size bildirir. Bu bilgiler bu bilgisayarda kalır.</value>
+  </data>
+  <data name="NewsBox.Content" xml:space="preserve">
+    <value>Uygulama her başlatıldığında ara</value>
+  </data>
+  <data name="OpenApp" xml:space="preserve">
+    <value>Aç</value>
+    <comment>In the menu of the icon in the notification area: opens the window.</comment>
+  </data>
+  <data name="PauseWatching" xml:space="preserve">
+    <value>Duraklat</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="QuitIcon" xml:space="preserve">
+    <value>Çıkış</value>
+    <comment>In the menu of the icon in the notification area.</comment>
+  </data>
+  <data name="IconPaused" xml:space="preserve">
+    <value>WinContextMenuEditor duraklatıldı</value>
+  </data>
+  <data name="WatchIconBox.Content" xml:space="preserve">
+    <value>Bildirim alanındaki bir simgeyle hemen haber ver</value>
+  </data>
+  <data name="WatchIconHint.Text" xml:space="preserve">
+    <value>Oturum açtığınızda başlar ve menülerde bir şey değişene kadar bekler. Yalnızca sizin için kapatılabilen öğelerin bildiriminde bunun için bir düğme bulunur.</value>
+  </data>
+  <data name="NotStartedHint.Text" xml:space="preserve">
+    <value>Oturum açtığınızda Windows bunu başlatmıyor: Başlangıç uygulamaları altında kapatılmış.</value>
+  </data>
+  <data name="StartupSettingsLink.Content" xml:space="preserve">
+    <value>Windows ayarlarını aç</value>
+  </data>
+  <data name="LeaveItOn" xml:space="preserve">
+    <value>Açık bırak</value>
+  </data>
+  <data name="LeaveThemOn" xml:space="preserve">
+    <value>Açık bırak</value>
+  </data>
+  <data name="NewsTurnedOffFormat" xml:space="preserve">
+    <value>{0} · sizin için kapatıldı</value>
+    <comment>{0} is a text such as AppAddedItemsFormat.</comment>
+  </data>
+  <data name="SomeTurnedOffFormat" xml:space="preserve">
+    <value>{0} · sizin için kapatılanlar: {1}</value>
+    <comment>{0} are the names of all new items, {1} of those that are off.</comment>
+  </data>
+  <data name="EntriesTitleFormat" xml:space="preserve">
+    <value>{0} öğeleri</value>
+    <comment>{0} is an app such as 7-Zip.</comment>
+  </data>
+  <data name="EntriesHintFormat" xml:space="preserve">
+    <value>{0} uygulamasının neler ekleyeceğini seçin. Bu, yalnızca sizin için, {0} uygulamasının kendi ayarlarını değiştirir. Aynısını “{1}” altında bulursunuz.</value>
+    <comment>{0} is an app such as 7-Zip, {1} where its own settings are, in English.</comment>
+  </data>
+  <data name="EntriesCountFormat" xml:space="preserve">
+    <value>Açık: {0} / {1}</value>
+    <comment>{0} and {1} are numbers.</comment>
+  </data>
+  <data name="EntriesInSubmenu" xml:space="preserve">
+    <value>Bir alt menüde</value>
+  </data>
+  <data name="EntriesSubmenuHintFormat" xml:space="preserve">
+    <value>{1} uygulamasında bunun adı “{0}”.</value>
+    <comment>{0} is what the app calls the setting, in English, {1} the app.</comment>
+  </data>
+  <data name="EntriesOneCommandFormat" xml:space="preserve">
+    <value>Bu olmadan {0} uygulamasının modern menüde tek bir komutu olur. Onu uygulamanın kendisinde seçersiniz: Aşağıdaki düğmelerin orada bir etkisi yoktur.</value>
+  </data>
+  <data name="EntryGoneFormat" xml:space="preserve">
+    <value>{0} uygulamasında artık bu ayar yok ya da içeriği okunamıyor.</value>
+  </data>
+  <data name="TurnOffNewBox.Content" xml:space="preserve">
+    <value>Yeni öğeleri, ben izin verene kadar kapalı tut</value>
+  </data>
+  <data name="TurnOffNewHint.Text" xml:space="preserve">
+    <value>Yalnızca sizin için: Diğer kullanıcılarda açık kalırlar. Paketli uygulamaların öğelerine, Gönder ve Win⁠+⁠X içindeki dosyalara, Birlikte aç altındaki programlara ve yönetici hakları gerektiren hiçbir şeye dokunmaz. Bir programla sizi birbirinden ayırt etmez: Başka bir düzenleyiciyle eklediğiniz öğeler de kapatılır.</value>
+  </data>
+  <data name="LookTitle.Text" xml:space="preserve">
+    <value>Neler ekliyor</value>
+  </data>
+  <data name="LookAsk" xml:space="preserve">
+    <value>Neler eklediğini göster</value>
+  </data>
+  <data name="LookAskAgain" xml:space="preserve">
+    <value>Yeniden sor</value>
+  </data>
+  <data name="LookAsking.Text" xml:space="preserve">
+    <value>Soruluyor…</value>
+  </data>
+  <data name="LookHintFormat" xml:space="preserve">
+    <value>Bunu yalnızca kendi kodu bilir. Bu kod, bu uygulamadan ayrı çalışır ve ona şunun için sorulur: {0}. Hiçbir şey başlatılmaz veya değiştirilmez.</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookForFormat" xml:space="preserve">
+    <value>Şunun için soruldu: {0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="LookNothingFormat" xml:space="preserve">
+    <value>Şunun için hiçbir şey eklemiyor: {0}</value>
+    <comment>{0} is a text such as SampleText, or the name of a file.</comment>
+  </data>
+  <data name="SampleText" xml:space="preserve">
+    <value>küçük bir metin dosyası</value>
+    <comment>The texts that begin with Sample stand at the end of LookHintFormat, LookForFormat and LookNothingFormat.</comment>
+  </data>
+  <data name="SampleFileFormat" xml:space="preserve">
+    <value>küçük bir {0} dosyası</value>
+  </data>
+  <data name="SampleWithoutExtension" xml:space="preserve">
+    <value>uzantısı olmayan küçük bir dosya</value>
+  </data>
+  <data name="SampleShortcut" xml:space="preserve">
+    <value>küçük bir metin dosyasının kısayolu</value>
+  </data>
+  <data name="SampleProgram" xml:space="preserve">
+    <value>bu uygulamanın programı</value>
+  </data>
+  <data name="SampleFolder" xml:space="preserve">
+    <value>boş bir klasör</value>
+  </data>
+  <data name="SampleSpace" xml:space="preserve">
+    <value>bir klasördeki boş alan</value>
+  </data>
+  <data name="SampleDesktop" xml:space="preserve">
+    <value>masaüstündeki boş alan</value>
+  </data>
+  <data name="SampleDriveFormat" xml:space="preserve">
+    <value>{0} sürücüsü</value>
+  </data>
+  <data name="SampleLibrary" xml:space="preserve">
+    <value>kitaplıklarınızdan biri</value>
+  </data>
+  <data name="SampleLibrarySpace" xml:space="preserve">
+    <value>kitaplıklarınızdan birindeki boş alan</value>
+  </data>
+  <data name="LookCrashed" xml:space="preserve">
+    <value>Sorulduğunda çöktü; bu nedenle menü onsuz açılır. Bu, ara sıra veya her zaman böyle olabilir.</value>
+  </data>
+  <data name="LookCrashedInExplorer" xml:space="preserve">
+    <value>Sorulduğunda çöktü. Açık olduğu sürece Dosya Gezgini de onun kodunu çalıştırır; pencereler ve görev çubuğu kısa bir süre için kayboluyorsa nedeni bu olabilir.</value>
+  </data>
+  <data name="LookTimedOutFormat" xml:space="preserve">
+    <value>{0} saniye içinde yanıt vermedi ve sonlandırıldı. Açık olduğu sürece menü onu bu kadar veya daha uzun süre bekler.</value>
+    <comment>{0} is always 10.</comment>
+  </data>
+  <data name="LookNotLoadedFormat" xml:space="preserve">
+    <value>Windows onu yükleyemedi; bu nedenle hiçbir şey eklemiyor. {0}</value>
+    <comment>{0} is a sentence of Windows.</comment>
+  </data>
+  <data name="LookNothingThere" xml:space="preserve">
+    <value>Hakkında soru sorulacak şey artık yerinde değil.</value>
+  </data>
+  <data name="LookTimeFormat" xml:space="preserve">
+    <value>Menü onu her seferinde {0}, yüklenmesinin gerektiği ilk seferde ise {1} bekler.</value>
+    <comment>{0} and {1} are such as “12 ms”, “1.5 s” or UnderAMillisecond, here and in the texts after this one.</comment>
+  </data>
+  <data name="LookTimeAlwaysFormat" xml:space="preserve">
+    <value>Menü onu {0} bekler.</value>
+  </data>
+  <data name="LookTimeOfCommandFormat" xml:space="preserve">
+    <value>Menü onu, zaten çalışıyorsa {0}, Windows’un onu başlatması gerekiyorsa {1} bekler; bir aradan sonra yeniden başlatılması gerekir.</value>
+  </data>
+  <data name="LookTimeOffFormat" xml:space="preserve">
+    <value>Kapalı olduğundan şu anda hiçbir menü onu beklemez. Sorulduğunda {0}, yüklenmesinin gerektiği ilk seferde ise {1} sürdü.</value>
+  </data>
+  <data name="LookTimeAlwaysOffFormat" xml:space="preserve">
+    <value>Kapalı olduğundan şu anda hiçbir menü onu beklemez. Sorulduğunda {0} sürdü.</value>
+  </data>
+  <data name="LookLineDrawn" xml:space="preserve">
+    <value>Metni olmayan bir öğe: Kendi görünümünü kendisi çizer</value>
+  </data>
+  <data name="LookLineOpensFormat" xml:space="preserve">
+    <value>{0}, alt menü</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLineGrayFormat" xml:space="preserve">
+    <value>{0}, şu anda seçilemez</value>
+    <comment>A screen reader says it.</comment>
+  </data>
+  <data name="LookLinesLeftOutFormat" xml:space="preserve">
+    <value>ve {0} öğe daha</value>
+  </data>
+  <data name="UnderAMillisecond" xml:space="preserve">
+    <value>1 ms’den az</value>
+  </data>
+  <data name="MillisecondsFormat" xml:space="preserve">
+    <value>{0} ms</value>
+  </data>
+  <data name="SecondsFormat" xml:space="preserve">
+    <value>{0} sn</value>
+  </data>
+  <data name="LookCrashedShort" xml:space="preserve">
+    <value>çöktü</value>
+    <comment>Stands in a line of a list beside a time or in the place of one, as do the four after it.</comment>
+  </data>
+  <data name="LookTimedOutShort" xml:space="preserve">
+    <value>yanıt yok</value>
+  </data>
+  <data name="LookNotLoadedShort" xml:space="preserve">
+    <value>yüklenmedi</value>
+  </data>
+  <data name="LookNothingShort" xml:space="preserve">
+    <value>hiçbir şey eklemiyor</value>
+  </data>
+  <data name="LookNothingThereShort" xml:space="preserve">
+    <value>sorulmadı</value>
+  </data>
+  <data name="WithItsTarget" xml:space="preserve">
+    <value>hedefiyle birlikte</value>
+    <comment>Of a shortcut: the time is that of what it leads to as well.</comment>
+  </data>
+  <data name="FirstTimeFormat" xml:space="preserve">
+    <value>ilk seferde {0}</value>
+  </data>
+  <data name="SlowestShortFormat" xml:space="preserve">
+    <value>en yavaş: {0}</value>
+  </data>
+  <data name="Measure" xml:space="preserve">
+    <value>Menünün ne kadar beklediğini ölç</value>
+  </data>
+  <data name="MeasureAgain" xml:space="preserve">
+    <value>Yeniden ölç</value>
+  </data>
+  <data name="StopMeasuring" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="MeasuringItemFormat" xml:space="preserve">
+    <value>Soruluyor ({0} / {1}): {2}</value>
+    <comment>{0} and {1} are numbers, {2} is an item.</comment>
+  </data>
+  <data name="MeasureProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ölçülüyor</value>
+  </data>
+  <data name="ModernMenuWaitsFormat" xml:space="preserve">
+    <value>Modern menü: her seferinde {0}, ilk seferde {1}</value>
+  </data>
+  <data name="ClassicMenuWaitsFormat" xml:space="preserve">
+    <value>Klasik menü: her seferinde {0}, ilk seferde {1}</value>
+  </data>
+  <data name="NotMeasuredFormat" xml:space="preserve">
+    <value>Çöktükleri veya yanıt vermedikleri için sayılmayanlar: {0}</value>
+  </data>
+  <data name="ThingNotThere" xml:space="preserve">
+    <value>Eskiden bulunduğu yerde değil; bu nedenle hiçbir şey ölçülmedi. Yenilerseniz yeniden aranır.</value>
+  </data>
+  <data name="TargetNotThere" xml:space="preserve">
+    <value>Kısayolun hedefi yerinde değil; bu nedenle menüde onun için nelerin bulunduğu sorulamadı.</value>
+  </data>
+  <data name="NoneIsSlow.Text" xml:space="preserve">
+    <value>Hiçbiri uzun sürmüyor.</value>
+  </data>
+  <data name="SlowestEachTimeFormat" xml:space="preserve">
+    <value>Her seferinde en yavaş: {0}, {1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="SlowestFirstTimeFormat" xml:space="preserve">
+    <value>İlk seferde en yavaş: {0}, {1}</value>
+    <comment>{0} is an item, {1} such as “12 ms”.</comment>
+  </data>
+  <data name="MeasureMeaningButton.Content" xml:space="preserve">
+    <value>Sayılar ne anlama geliyor</value>
+  </data>
+  <data name="MeaningOfAgain.Text" xml:space="preserve">
+    <value>Her seferinde: Dosyaları zaten yüklüyken menünün uzantıları ve uygulamaları ne kadar beklediği. Sağ tıklamaların çoğu böyledir.</value>
+  </data>
+  <data name="MeaningOfFirst.Text" xml:space="preserve">
+    <value>İlk seferde: Yanıt verebilmeleri için önce dosyalarının yüklenmesi gerekir; örneğin oturum açtıktan sonra böyledir. Modern menüdekiler çoğunlukla Dosya Gezgini’nden ayrı çalışır ve bir süre hiçbir menüde gerekmezlerse Windows onları sonlandırır; bu nedenle onlar için her aradan sonra yeniden ilk sefer olur.</value>
+  </data>
+  <data name="MeaningOfNow.Text" xml:space="preserve">
+    <value>Bunların hepsi, ölçümü başlattığınızda birbiri ardına ölçüldü: Bilgisayar meşgulse sayılar yükselir. Windows’un bir menüyü açmak ve Kes ile Kopyala gibi her menüye koyduğu öğeler için harcadığı süre buna eklenir. “Hızlı erişime sabitle” gibi bir komutun yalnızca gösterilip gösterilmeyeceğine karar veren bir programın süresi de eklenir. Kapalı olanlar hiçbir menüyü bekletmez ve sayılmaz.</value>
+  </data>
+  <data name="TurnOffAgainBox.Content" xml:space="preserve">
+    <value>Kapattığım öğeler yeniden açılırsa onları yine kapat</value>
+  </data>
+  <data name="TurnOffAgainHint.Text" xml:space="preserve">
+    <value>Program güncelleştirmeleri öğeleri sık sık yeniden açar. Bu da yalnızca sizin içindir ve aynı öğelere dokunmaz. Bir gün içinde üçüncü kez geri gelen öğe açık bırakılır ve size bildirilir. Bir öğeyi kendi programının ayarlarında açarsanız bildirimdeki “Açık bırak” düğmesine basın.</value>
+  </data>
+  <data name="TurnOffAgain" xml:space="preserve">
+    <value>Yeniden kapat</value>
+  </data>
+  <data name="ItemBackTitleFormat" xml:space="preserve">
+    <value>“{0}” öğesi, kapatmış olmanıza rağmen yeniden açık</value>
+  </data>
+  <data name="ItemsBackTitleFormat" xml:space="preserve">
+    <value>{0} öğe, kapatmış olmanıza rağmen yeniden açık</value>
+  </data>
+  <data name="BackHint" xml:space="preserve">
+    <value>Program güncelleştirmeleri bunu sık sık yapar.</value>
+  </data>
+  <data name="TurnOffItemAgainFormat" xml:space="preserve">
+    <value>“{0}” öğesi yeniden kapatılsın mı?</value>
+  </data>
+  <data name="TurnOffItemsAgainFormat" xml:space="preserve">
+    <value>{0} öğe yeniden kapatılsın mı?</value>
+  </data>
+  <data name="ItemOffAgainFormat" xml:space="preserve">
+    <value>“{0}” öğesi yeniden kapatıldı</value>
+  </data>
+  <data name="ItemsOffAgainFormat" xml:space="preserve">
+    <value>{0} öğe yeniden kapatıldı</value>
+  </data>
+  <data name="ItemOffAgainForUserFormat" xml:space="preserve">
+    <value>“{0}” öğesi sizin için yeniden kapatıldı</value>
+  </data>
+  <data name="ItemsOffAgainForUserFormat" xml:space="preserve">
+    <value>{0} öğe sizin için yeniden kapatıldı</value>
+  </data>
+  <data name="ItemOffAgainForAllFormat" xml:space="preserve">
+    <value>“{0}” öğesi tüm kullanıcılar için yeniden kapatıldı</value>
+  </data>
+  <data name="ItemsOffAgainForAllFormat" xml:space="preserve">
+    <value>{0} öğe tüm kullanıcılar için yeniden kapatıldı</value>
+  </data>
+  <data name="ItemsNewOrOnAgainFormat" xml:space="preserve">
+    <value>{0} öğe yeni eklendi veya yeniden açıldı</value>
+  </data>
+  <data name="OtherTurnedItOn" xml:space="preserve">
+    <value>Bunu başka bir program açmıştı.</value>
+  </data>
+  <data name="OtherTurnedThemOnFormat" xml:space="preserve">
+    <value>Bunları başka bir program açmıştı: {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItComesBackFormat" xml:space="preserve">
+    <value>Bir gün içinde {0} kez açıldı; bu nedenle artık açık bırakılıyor. Her seferinde kapatmanın sonu gelmezdi.</value>
+    <comment>{0} is at least 3.</comment>
+  </data>
+  <data name="TheyComeBackFormat" xml:space="preserve">
+    <value>Her seferinde geri geldikleri için açık bırakılanlar: {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="ItMayBeYou" xml:space="preserve">
+    <value>Açık bırakıldı: Bunu siz açmış olabilirsiniz ya da bu, aynı adlı başka bir öğe olabilir.</value>
+  </data>
+  <data name="TheyMayBeYouFormat" xml:space="preserve">
+    <value>Açık bırakılanlar (bunları siz açmış olabilirsiniz ya da bunlar aynı adlı başka öğeler olabilir): {0}</value>
+    <comment>{0} are names.</comment>
+  </data>
+  <data name="OnAgainOftenFormat" xml:space="preserve">
+    <value>bir gün içinde başka bir program tarafından {0} kez açıldı, son görüldüğü zaman: {1}</value>
+    <comment>{1} is a time, or a day and a time: “14:05”, “yesterday 14:05”, “Monday 14:05”, “24.12.2026 14:05”. It cannot be put into another case. The forms go by {0}, which is at least 3.</comment>
+  </data>
+  <data name="Suggestions" xml:space="preserve">
+    <value>Öneriler</value>
+  </data>
+  <data name="SuggestionsTitle.Text" xml:space="preserve">
+    <value>Öneriler</value>
+  </data>
+  <data name="SuggestionsHint.Text" xml:space="preserve">
+    <value>Menülerinizde bulunanlar arasından, birçok kişinin kapattığı bilinen öğeler. Hiçbir şey silinmez ve her birini yeniden açabilirsiniz.</value>
+  </data>
+  <data name="SuggestionsReadingText.Text" xml:space="preserve">
+    <value>Menülere bakılıyor…</value>
+  </data>
+  <data name="SuggestionsWorkingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Menüler okunuyor</value>
+  </data>
+  <data name="SuggestionsAgainButton.Content" xml:space="preserve">
+    <value>Yeniden dene</value>
+  </data>
+  <data name="SuggestionsOffHint.Text" xml:space="preserve">
+    <value>Kim kapatmış olursa olsun, zaten kapalı olan bilinen öğeler</value>
+  </data>
+  <data name="SuggestionTurnOnButton.Content" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="SuggestionShield.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Tüm kullanıcılar için geçerlidir; bu nedenle Windows yönetici hakları ister.</value>
+  </data>
+  <data name="HardlyMissed" xml:space="preserve">
+    <value>Bunların eksikliğini neredeyse hiç kimse hissetmez</value>
+  </data>
+  <data name="HardlyMissedHint" xml:space="preserve">
+    <value>Kullandıklarınızın işaretini kaldırın, geri kalanları kapatın.</value>
+  </data>
+  <data name="OnlyIfUnused" xml:space="preserve">
+    <value>Yalnızca kullanmıyorsanız</value>
+  </data>
+  <data name="OnlyIfUnusedHint" xml:space="preserve">
+    <value>Bunları gerçekten kullanan çok kişi var. Her birinin altında, o olmadan ne yapacağınız yazıyor.</value>
+  </data>
+  <data name="NothingToSuggest" xml:space="preserve">
+    <value>Önerilecek bir şey yok</value>
+  </data>
+  <data name="NothingToSuggestHint" xml:space="preserve">
+    <value>Menülerinizde bu sayfanın kapatmanızı önereceği bir şey yok.</value>
+  </data>
+  <data name="AllSuggestedOff" xml:space="preserve">
+    <value>Kapatılacak bir şey kalmadı</value>
+  </data>
+  <data name="AllSuggestedOffHint" xml:space="preserve">
+    <value>Bu sayfanın size önereceği her şey kapalı. Bunlardan birinin eksikliğini hissederseniz onu aşağıdan yeniden açın.</value>
+  </data>
+  <data name="AlreadyOffFormat" xml:space="preserve">
+    <value>Zaten kapalı: {0}</value>
+    <comment>{0} is how many there are.</comment>
+  </data>
+  <data name="ShowItemsOfFormat" xml:space="preserve">
+    <value>“{0}” önerisinin öğelerini göster</value>
+  </data>
+  <data name="TurnOnNamedFormat" xml:space="preserve">
+    <value>“{0}” öğesini aç</value>
+  </data>
+  <data name="TurnOffManyFormat" xml:space="preserve">
+    <value>{0} öğeyi kapat</value>
+  </data>
+  <data name="StaysForFormat" xml:space="preserve">
+    <value>Bu uygulama onu her yerde kapatamaz. Kalacağı yerler: {0}.</value>
+    <comment>{0} are places such as PlaceDrive, with commas between them. They cannot be put into another case.</comment>
+  </data>
+  <data name="NameWithSubjectsFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>{0} is an item, {1} are places such as PlaceDrive.</comment>
+  </data>
+  <data name="PickAllOfFormat" xml:space="preserve">
+    <value>“{0}” önerisinin tümünü seç</value>
+  </data>
+  <data name="PickNoneOfFormat" xml:space="preserve">
+    <value>“{0}” önerisinin seçimini temizle</value>
+  </data>
+  <data name="SuggestedItemsHint" xml:space="preserve">
+    <value>Bu önerinin kapsadığı her şey. Menüde öğelerin adı farklı olabilir.</value>
+  </data>
+  <data name="SuggestedLockedHint" xml:space="preserve">
+    <value>Kilitli olanlar olduğu gibi kalır; nedeni ayrıntılarında yazar.</value>
+  </data>
+  <data name="BackToSuggestionsLink.Content" xml:space="preserve">
+    <value>Öneriler sayfasına dön</value>
+  </data>
+  <data name="MoreIsLost" xml:space="preserve">
+    <value>Bu, menü öğelerinden fazlasını götürür</value>
+  </data>
+  <data name="TurnOffInstead" xml:space="preserve">
+    <value>Yalnızca menüdeki öğeyi kaybetmek için onu engellemek yerine kapatın.</value>
+  </data>
+  <data name="LosesSharingTab" xml:space="preserve">
+    <value>Klasör özelliklerindeki “Paylaşım” sekmesi de onunla birlikte gider.</value>
+  </data>
+  <data name="LosesPreviousVersionsTab" xml:space="preserve">
+    <value>Dosya ve klasör özelliklerindeki “Önceki Sürümler” sekmesi de onunla birlikte gidebilir.</value>
+  </data>
+  <data name="LosesModernShare" xml:space="preserve">
+    <value>Dosya Gezgini’ndeki “Paylaş” düğmesi çalışmaz olur.</value>
+  </data>
+  <data name="LosesPhotoViewer" xml:space="preserve">
+    <value>Eski Windows Fotoğraf Görüntüleyicisi, resimleri göstermek ve yazdırmak için buna ihtiyaç duyar.</value>
+  </data>
+  <data name="LosesPinsOfStart" xml:space="preserve">
+    <value>Başlat menüsü de buna ihtiyaç duyar; bu nedenle artık oraya hiçbir şey sabitleyemeyebilirsiniz.</value>
+  </data>
+  <data name="LosesCopyPathButton" xml:space="preserve">
+    <value>Dosya Gezgini’ndeki “Yolu kopyala” düğmesi de onunla birlikte çalışmaz olur.</value>
+  </data>
+  <data name="LosesQuickAccess" xml:space="preserve">
+    <value>Dosya Gezgini artık Hızlı erişim’e bir şey sabitleyemez, sık kullanılanları işaretleyemez ve bunların hiçbirini kaldıramaz.</value>
+  </data>
+  <data name="LosesModernMenu" xml:space="preserve">
+    <value>Bundan sonra dosyalarda modern menünün yerine klasik menü açılabilir.</value>
+  </data>
+  <data name="SuggestedAskCopilot" xml:space="preserve">
+    <value>Copilot’a Sor</value>
+    <comment>The texts that begin with Suggested are what Windows or the app calls the item in its menu, but for those that end with Loss.</comment>
+  </data>
+  <data name="SuggestedAskCopilotLoss" xml:space="preserve">
+    <value>Artık sağ tıklayarak bir dosyayı Copilot’a veremezsiniz. Copilot’un kendisi çalışmaya devam eder.</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365Copilot" xml:space="preserve">
+    <value>Copilot’a Sor</value>
+  </data>
+  <data name="SuggestedAskMicrosoft365CopilotLoss" xml:space="preserve">
+    <value>Artık sağ tıklayarak bir belgeyi Microsoft 365 Copilot’a veremezsiniz. Uygulamanın kendisi çalışmaya devam eder.</value>
+  </data>
+  <data name="SuggestedClipchamp" xml:space="preserve">
+    <value>Clipchamp ile düzenle</value>
+  </data>
+  <data name="SuggestedClipchampLoss" xml:space="preserve">
+    <value>Bir videoyu düzenlemek için onu Clipchamp’in içinden açın.</value>
+  </data>
+  <data name="SuggestedPhotosDesigner" xml:space="preserve">
+    <value>Designer ile oluştur</value>
+  </data>
+  <data name="SuggestedPhotosDesignerLoss" xml:space="preserve">
+    <value>Designer’ı kullanmak için web’deki sayfasını ya da resmi Fotoğraflar’da açın.</value>
+  </data>
+  <data name="SuggestedPhotosErase" xml:space="preserve">
+    <value>Fotoğraflar ile nesneleri sil</value>
+  </data>
+  <data name="SuggestedPhotosEraseLoss" xml:space="preserve">
+    <value>Bir resimden bir şeyi çıkarmak için resmi Fotoğraflar’da açın ve Düzenle’yi seçin.</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearch" xml:space="preserve">
+    <value>Bing ile Görsel Arama</value>
+  </data>
+  <data name="SuggestedPhotosVisualSearchLoss" xml:space="preserve">
+    <value>Bir resimle arama yapmak için Bing’in sayfasını kullanın ya da resmi Fotoğraflar’da açın.</value>
+  </data>
+  <data name="SuggestedCastToDevice" xml:space="preserve">
+    <value>Cihaza Yayınla</value>
+  </data>
+  <data name="SuggestedCastToDeviceLoss" xml:space="preserve">
+    <value>Bir filmi televizyonda izlemek için oynatıcıdaki yayınlama düğmesini kullanın.</value>
+  </data>
+  <data name="SuggestedGiveAccess" xml:space="preserve">
+    <value>Erişim ver</value>
+  </data>
+  <data name="SuggestedGiveAccessLoss" xml:space="preserve">
+    <value>Ağınızda bir klasörü paylaşmak için klasörün özelliklerini açın ve Paylaşım sekmesine gidin.</value>
+  </data>
+  <data name="SuggestedIncludeInLibrary" xml:space="preserve">
+    <value>Kitaplığa ekle</value>
+  </data>
+  <data name="SuggestedIncludeInLibraryLoss" xml:space="preserve">
+    <value>Bir kitaplığa klasör eklemek için kitaplığın özelliklerini açın.</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibility" xml:space="preserve">
+    <value>Uyumluluk sorunlarını gider</value>
+  </data>
+  <data name="SuggestedTroubleshootCompatibilityLoss" xml:space="preserve">
+    <value>Eski programlar için sunulan yardım, programın özelliklerinde Uyumluluk sekmesinde de bulunur.</value>
+  </data>
+  <data name="SuggestedPaint3D" xml:space="preserve">
+    <value>Paint 3D ile düzenle</value>
+  </data>
+  <data name="SuggestedPaint3DLoss" xml:space="preserve">
+    <value>Microsoft, Paint 3D’yi sonlandırdı. Sizde hâlâ varsa resmi onun içinden açın.</value>
+  </data>
+  <data name="SuggestedSkype" xml:space="preserve">
+    <value>Skype ile paylaş</value>
+  </data>
+  <data name="SuggestedSkypeLoss" xml:space="preserve">
+    <value>Hiçbir şey kaybetmezsiniz: Microsoft, Skype’ı kapattı.</value>
+  </data>
+  <data name="SuggestedAmdSoftware" xml:space="preserve">
+    <value>AMD Software</value>
+  </data>
+  <data name="SuggestedAmdSoftwareLoss" xml:space="preserve">
+    <value>AMD Software’i Başlat menüsünden veya saatin yanındaki simgesinden açın.</value>
+  </data>
+  <data name="SuggestedNvidiaApp" xml:space="preserve">
+    <value>NVIDIA App</value>
+  </data>
+  <data name="SuggestedNvidiaAppLoss" xml:space="preserve">
+    <value>NVIDIA App’i Başlat menüsünden açın.</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanel" xml:space="preserve">
+    <value>NVIDIA Denetim Masası</value>
+  </data>
+  <data name="SuggestedNvidiaControlPanelLoss" xml:space="preserve">
+    <value>NVIDIA Denetim Masası’nı Başlat menüsünden açın.</value>
+  </data>
+  <data name="SuggestedIntelGraphics" xml:space="preserve">
+    <value>Intel Graphics</value>
+  </data>
+  <data name="SuggestedIntelGraphicsLoss" xml:space="preserve">
+    <value>Grafik ayarlarını Başlat menüsünden açın.</value>
+  </data>
+  <data name="SuggestedWorkFolders" xml:space="preserve">
+    <value>Çalışma Klasörleri</value>
+  </data>
+  <data name="SuggestedWorkFoldersLoss" xml:space="preserve">
+    <value>Böyle klasörler yalnızca şirketlerde bulunur. Evdeki bilgisayarlarda bu öğe neredeyse hiç görünmez.</value>
+  </data>
+  <data name="SuggestedEditInNotepad" xml:space="preserve">
+    <value>Not Defteri’nde düzenle</value>
+  </data>
+  <data name="SuggestedEditInNotepadLoss" xml:space="preserve">
+    <value>Herhangi bir dosyayı metin olarak açmak için önce Birlikte aç’ı, sonra Not Defteri’ni seçin.</value>
+  </data>
+  <data name="SuggestedEditWithPaint" xml:space="preserve">
+    <value>Paint ile düzenle</value>
+  </data>
+  <data name="SuggestedEditWithPaintLoss" xml:space="preserve">
+    <value>Bir resmi Paint’te açmak için önce Birlikte aç’ı, sonra Paint’i seçin.</value>
+  </data>
+  <data name="SuggestedEditWithPhotos" xml:space="preserve">
+    <value>Fotoğraflar ile düzenle</value>
+  </data>
+  <data name="SuggestedEditWithPhotosLoss" xml:space="preserve">
+    <value>Resmi Fotoğraflar’da açın ve orada Düzenle’yi seçin.</value>
+  </data>
+  <data name="SuggestedOneDrive" xml:space="preserve">
+    <value>OneDrive’a taşı</value>
+  </data>
+  <data name="SuggestedOneDriveLoss" xml:space="preserve">
+    <value>Dosyaları OneDrive’a taşımak için onları OneDrive klasörüne sürükleyin. Eskisi gibi eşitlenirler.</value>
+  </data>
+  <data name="SuggestedShare" xml:space="preserve">
+    <value>Paylaş</value>
+  </data>
+  <data name="SuggestedShareLoss" xml:space="preserve">
+    <value>Artık menüden bir uygulamaya veya yakındaki bir bilgisayara dosya gönderemezsiniz. Dosya Gezgini’ndeki “Paylaş” düğmesi bunu yapmaya devam eder.</value>
+  </data>
+  <data name="SuggestedSendToMyPhone" xml:space="preserve">
+    <value>Telefonuma gönder</value>
+  </data>
+  <data name="SuggestedSendToMyPhoneLoss" xml:space="preserve">
+    <value>Dosyaları telefonunuza Telefon Bağlantısı uygulamasından gönderin.</value>
+  </data>
+  <data name="SuggestedOpenInTerminal" xml:space="preserve">
+    <value>Terminalde Aç</value>
+  </data>
+  <data name="SuggestedOpenInTerminalLoss" xml:space="preserve">
+    <value>Artık doğrudan bir klasörde komut penceresi açamazsınız.</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersions" xml:space="preserve">
+    <value>Önceki sürümleri geri yükle</value>
+  </data>
+  <data name="SuggestedRestorePreviousVersionsLoss" xml:space="preserve">
+    <value>Bir dosyanın eski kopyaları, dosyanın özelliklerinde Önceki Sürümler sekmesinde de bulunur.</value>
+  </data>
+  <data name="SuggestedDefender" xml:space="preserve">
+    <value>Microsoft Defender ile tara...</value>
+  </data>
+  <data name="SuggestedDefenderLoss" xml:space="preserve">
+    <value>Artık tek bir dosyayı kendiniz tarayamazsınız. Koruma çalışmaya devam eder.</value>
+  </data>
+  <data name="SuggestedAddToFavorites" xml:space="preserve">
+    <value>Sık Kullanılanlara Ekle</value>
+  </data>
+  <data name="SuggestedAddToFavoritesLoss" xml:space="preserve">
+    <value>Artık bir dosyayı, Dosya Gezgini’nin Giriş sayfasında yer alacak şekilde işaretleyemezsiniz. İşaretli olanlar kalır.</value>
+  </data>
+  <data name="SuggestedPinToQuickAccess" xml:space="preserve">
+    <value>Hızlı erişime sabitle</value>
+  </data>
+  <data name="SuggestedPinToQuickAccessLoss" xml:space="preserve">
+    <value>Bir klasörü Dosya Gezgini’nin sol tarafında tutmak için onu oraya sürükleyin. Sabitlemeyi kaldıran da aynı öğedir.</value>
+  </data>
+  <data name="SuggestedPinToStart" xml:space="preserve">
+    <value>Başlangıç’a sabitle</value>
+  </data>
+  <data name="SuggestedPinToStartLoss" xml:space="preserve">
+    <value>Artık Dosya Gezgini’nden Başlat menüsüne klasör koyamazsınız.</value>
+  </data>
+  <data name="SuggestedSpotlight" xml:space="preserve">
+    <value>Arka planı keşfet, Sonraki arka plan</value>
+  </data>
+  <data name="SuggestedSpotlightLoss" xml:space="preserve">
+    <value>Windows masaüstündeki resmi değiştirdiğinde artık buradan resim hakkında bilgi alamaz veya sonraki resme geçemezsiniz.</value>
+  </data>
+  <data name="SuggestedBitLocker" xml:space="preserve">
+    <value>BitLocker’ı aç</value>
+  </data>
+  <data name="SuggestedBitLockerLoss" xml:space="preserve">
+    <value>Bir sürücüyü şifrelemek için Ayarlar’a veya Denetim Masası’na gidin.</value>
+  </data>
+  <data name="SuggestedPrint" xml:space="preserve">
+    <value>Yazdır</value>
+  </data>
+  <data name="SuggestedPrintLoss" xml:space="preserve">
+    <value>Dosyayı açan programdan yazdırın.</value>
+  </data>
+  <data name="SuggestedRotate" xml:space="preserve">
+    <value>Sağa döndür, Sola döndür</value>
+  </data>
+  <data name="SuggestedRotateLoss" xml:space="preserve">
+    <value>Resimleri Fotoğraflar’da döndürün.</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackground" xml:space="preserve">
+    <value>Masaüstü arka planı olarak ayarla</value>
+  </data>
+  <data name="SuggestedSetAsDesktopBackgroundLoss" xml:space="preserve">
+    <value>Resmi Ayarlar’da, Kişiselleştirme altında seçin.</value>
+  </data>
+  <data name="SuggestedExtractAll" xml:space="preserve">
+    <value>Tümünü Ayıkla...</value>
+  </data>
+  <data name="SuggestedExtractAllLoss" xml:space="preserve">
+    <value>Bu iş için menünüzde bulunan 7-Zip veya WinRAR gibi diğer programla ayıklayın.</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOffline" xml:space="preserve">
+    <value>Her zaman çevrimdışı kullanılabilir</value>
+  </data>
+  <data name="SuggestedAlwaysAvailableOfflineLoss" xml:space="preserve">
+    <value>Artık bir sunucudaki dosyaların bu bilgisayarda tutulmasını menüden sağlayamazsınız.</value>
+  </data>
+  <data name="SuggestedDropbox" xml:space="preserve">
+    <value>Dropbox</value>
+  </data>
+  <data name="SuggestedDropboxLoss" xml:space="preserve">
+    <value>Bağlantıları Dropbox uygulamasında veya web’de paylaşın ve kopyalayın.</value>
+  </data>
+  <data name="SuggestedGoogleDrive" xml:space="preserve">
+    <value>Google Drive</value>
+  </data>
+  <data name="SuggestedGoogleDriveLoss" xml:space="preserve">
+    <value>Bağlantıları kopyalamak ve nelerin çevrimdışı kalacağını seçmek için Drive uygulamasını veya web’i kullanın. Drive, öğelerini kısa süre içinde kendiliğinden geri koyar.</value>
+  </data>
+  <data name="SuggestedAcrobat" xml:space="preserve">
+    <value>Adobe PDF’ye dönüştür, Dosyaları Acrobat’ta birleştir</value>
+  </data>
+  <data name="SuggestedAcrobatLoss" xml:space="preserve">
+    <value>PDF’leri Acrobat’ın içinden veya yazdırarak oluşturun.</value>
+  </data>
+  <data name="SuggestedVisualStudio" xml:space="preserve">
+    <value>Visual Studio ile aç</value>
+  </data>
+  <data name="SuggestedVisualStudioLoss" xml:space="preserve">
+    <value>Klasörü Visual Studio’nun içinden açın.</value>
+  </data>
+  <data name="SuggestedGitGui" xml:space="preserve">
+    <value>Open Git GUI here</value>
+  </data>
+  <data name="SuggestedGitGuiLoss" xml:space="preserve">
+    <value>Git GUI’yi kendiniz başlatın ve klasörü orada seçin.</value>
+  </data>
+  <data name="SuggestedGitBash" xml:space="preserve">
+    <value>Open Git Bash here</value>
+  </data>
+  <data name="SuggestedGitBashLoss" xml:space="preserve">
+    <value>Git Bash’i kendiniz başlatın ve orada klasöre gidin.</value>
+  </data>
+  <data name="SuggestedVlc" xml:space="preserve">
+    <value>VLC ile oynat, VLC oynatma listesine ekle</value>
+  </data>
+  <data name="SuggestedVlcLoss" xml:space="preserve">
+    <value>Dosyaları ve klasörleri VLC’nin içinden ekleyin. Çift tıklama bir dosyayı yine oynatır.</value>
+  </data>
+  <data name="SuggestedMediaPlayerList" xml:space="preserve">
+    <value>Windows Media Player listesine ekle</value>
+  </data>
+  <data name="SuggestedMediaPlayerListLoss" xml:space="preserve">
+    <value>Listelerinizi oynatıcının içinde oluşturun.</value>
+  </data>
+  <data name="SuggestedNewBitmap" xml:space="preserve">
+    <value>Bit eşlem resmi</value>
+  </data>
+  <data name="SuggestedNewBitmapLoss" xml:space="preserve">
+    <value>Boş bir resmi Paint’te oluşturun.</value>
+  </data>
+  <data name="SuggestedNewRichText" xml:space="preserve">
+    <value>Zengin Metin Belgesi</value>
+  </data>
+  <data name="SuggestedNewRichTextLoss" xml:space="preserve">
+    <value>Böyle bir metni Word’de veya WordPad’de oluşturun.</value>
+  </data>
+  <data name="SuggestedNewZip" xml:space="preserve">
+    <value>Sıkıştırılmış (ziplenmiş) Klasör</value>
+  </data>
+  <data name="SuggestedNewZipLoss" xml:space="preserve">
+    <value>Bu, boş bir arşiv oluşturur. Dosyaları sıkıştırmak için onlara sağ tıklayın.</value>
+  </data>
+  <data name="SuggestedNewAccess" xml:space="preserve">
+    <value>Microsoft Access Veritabanı</value>
+  </data>
+  <data name="SuggestedNewAccessLoss" xml:space="preserve">
+    <value>Veritabanını Access’te oluşturun.</value>
+  </data>
+  <data name="SuggestedNewPublisher" xml:space="preserve">
+    <value>Microsoft Publisher Belgesi</value>
+  </data>
+  <data name="SuggestedNewPublisherLoss" xml:space="preserve">
+    <value>Böyle bir belgeyi Publisher’da oluşturun.</value>
+  </data>
+  <data name="SuggestedSendToMail" xml:space="preserve">
+    <value>Posta alıcısı</value>
+  </data>
+  <data name="SuggestedSendToMailLoss" xml:space="preserve">
+    <value>Dosyayı posta programınızda iletiye ekleyin.</value>
+  </data>
+  <data name="SuggestedSendToFax" xml:space="preserve">
+    <value>Faks alıcısı</value>
+  </data>
+  <data name="SuggestedSendToFaxLoss" xml:space="preserve">
+    <value>Artık menüden bir dosyayı faks olarak gönderemezsiniz.</value>
+  </data>
+  <data name="SuggestedSendToDocuments" xml:space="preserve">
+    <value>Belgeler</value>
+  </data>
+  <data name="SuggestedSendToDocumentsLoss" xml:space="preserve">
+    <value>Dosyayı Belgeler klasörüne kendiniz kopyalayın.</value>
+  </data>
+  <data name="SuggestedSendToBluetooth" xml:space="preserve">
+    <value>Bluetooth aygıtı</value>
+  </data>
+  <data name="SuggestedSendToBluetoothLoss" xml:space="preserve">
+    <value>Dosyaları Bluetooth ile Ayarlar’dan gönderin.</value>
+  </data>
+  <data name="NamedPinToTaskbar" xml:space="preserve">
+    <value>Görev çubuğuna sabitle</value>
+  </data>
+  <data name="NamedActions" xml:space="preserve">
+    <value>AI işlemleri</value>
+  </data>
+  <data name="NamedCopyAsPath" xml:space="preserve">
+    <value>Yol olarak kopyala</value>
+  </data>
+  <data name="NamedSendTo" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="NamedNew" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="NamedOpenWith" xml:space="preserve">
+    <value>Birlikte aç</value>
+  </data>
+  <data name="NamedOpenFileLocation" xml:space="preserve">
+    <value>Dosya konumunu aç</value>
+  </data>
+  <data name="NamedNextDesktopBackground" xml:space="preserve">
+    <value>Sonraki masaüstü arka planı</value>
+  </data>
+  <data name="NamedShowInNavigationPane" xml:space="preserve">
+    <value>Gezinti bölmesinde göster</value>
+  </data>
+  <data name="NamedBurnToDisc" xml:space="preserve">
+    <value>Diske yaz</value>
+  </data>
+  <data name="NamedEncrypt" xml:space="preserve">
+    <value>Şifrele, Şifresini çöz</value>
+  </data>
+  <data name="NamedEnhancedStorage" xml:space="preserve">
+    <value>Gelişmiş Depolama Aygıtı</value>
+  </data>
+  <data name="NamedMenuOfTarget" xml:space="preserve">
+    <value>Kısayolun hedefi</value>
+  </data>
+  <data name="NamedExtractDragged" xml:space="preserve">
+    <value>Ayıkla...</value>
+  </data>
+  <data name="NamedRemoveProperties" xml:space="preserve">
+    <value>Özellikleri kaldır</value>
+  </data>
+  <data name="NamedProperties" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="NamedSyncCenter" xml:space="preserve">
+    <value>Eşitleme Merkezi</value>
+  </data>
+  <data name="NamedExploreBackground" xml:space="preserve">
+    <value>Arka planı keşfet</value>
+  </data>
+  <data name="NamedNextBackground" xml:space="preserve">
+    <value>Sonraki arka plan</value>
+  </data>
+  <data name="NamedEditStickers" xml:space="preserve">
+    <value>Çıkartma ekle veya düzenle</value>
+  </data>
+  <data name="NamedMount" xml:space="preserve">
+    <value>Bağla</value>
+    <comment>What Windows calls the item that opens a disk image as a drive.</comment>
+  </data>
+  <data name="NamedOneDriveMenu" xml:space="preserve">
+    <value>OneDrive</value>
+  </data>
+  <data name="NamedPowerRename" xml:space="preserve">
+    <value>PowerRename</value>
+  </data>
+  <data name="NamedFileLocksmith" xml:space="preserve">
+    <value>File Locksmith</value>
+  </data>
+  <data name="NamedImageResizer" xml:space="preserve">
+    <value>Image Resizer</value>
+  </data>
+  <data name="NamedNewPlus" xml:space="preserve">
+    <value>New+</value>
+  </data>
+  <data name="NamedOpenWithCode" xml:space="preserve">
+    <value>Code İle Aç</value>
+  </data>
+  <data name="NamedRunWithGraphicsProcessor" xml:space="preserve">
+    <value>Grafik işlemciyle çalıştır</value>
+  </data>
+  <data name="NamedRenderOpenGl" xml:space="preserve">
+    <value>OpenGL’i şurada oluştur</value>
+  </data>
+  <data name="NamedMega" xml:space="preserve">
+    <value>MEGA</value>
+  </data>
+  <data name="NamedSevenZip" xml:space="preserve">
+    <value>7-Zip</value>
+  </data>
+  <data name="NamedBandizip" xml:space="preserve">
+    <value>Bandizip</value>
+  </data>
+  <data name="NamedEditWithNotepadPlusPlus" xml:space="preserve">
+    <value>Edit with Notepad++</value>
+  </data>
+  <data name="NamedConvertWithFoxit" xml:space="preserve">
+    <value>Foxit PDF Editor’da PDF’ye dönüştür</value>
+  </data>
+  <data name="NamedOpenInChatGpt" xml:space="preserve">
+    <value>Projeyi ChatGPT’de aç</value>
+  </data>
+  <data name="NamedPlayWithVlc" xml:space="preserve">
+    <value>VLC ile oynat</value>
+  </data>
+  <data name="NamedAddToVlcPlaylist" xml:space="preserve">
+    <value>VLC oynatma listesine ekle</value>
+  </data>
+</root>

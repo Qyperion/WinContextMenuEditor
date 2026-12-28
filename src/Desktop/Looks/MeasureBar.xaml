@@ -1,0 +1,49 @@
+﻿<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Looks.MeasureBar"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop"
+    IsTabStop="False">
+
+    <StackPanel Spacing="6">
+        <StackPanel x:Name="Results">
+            <TextBlock x:Name="GoneText" TextWrapping="Wrap" />
+            <TextBlock x:Name="ModernText" TextWrapping="Wrap" />
+            <TextBlock x:Name="ClassicText" TextWrapping="Wrap" />
+            <TextBlock x:Name="FailedText" TextWrapping="Wrap" />
+            <TextBlock x:Name="NoneText" x:Uid="NoneIsSlow" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+            <HyperlinkButton x:Name="SlowestButton" Margin="-8,0,0,0" Padding="8,3" Click="OnSlowClick">
+                <TextBlock x:Name="SlowestText" TextWrapping="Wrap" />
+            </HyperlinkButton>
+            <HyperlinkButton x:Name="SlowestFirstButton" Margin="-8,0,0,0" Padding="8,3" Click="OnSlowClick">
+                <TextBlock x:Name="SlowestFirstText" TextWrapping="Wrap" />
+            </HyperlinkButton>
+        </StackPanel>
+
+        <StackPanel x:Name="Progress" Spacing="6">
+            <TextBlock x:Name="ProgressText" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            <ProgressBar x:Name="Bar" x:Uid="MeasureProgress" />
+        </StackPanel>
+
+        <desktop:WrapPanel>
+            <Button x:Name="MeasureButton" Click="OnMeasureClick">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <FontIcon x:Name="MeasureIcon" FontSize="14" />
+                    <TextBlock x:Name="MeasureText" />
+                </StackPanel>
+            </Button>
+            <Button x:Name="MeaningButton" x:Uid="MeasureMeaningButton" Style="{StaticResource SubtleButtonStyle}">
+                <Button.Flyout>
+                    <Flyout>
+                        <StackPanel MaxWidth="360" Spacing="12">
+                            <TextBlock x:Uid="MeaningOfAgain" TextWrapping="Wrap" />
+                            <TextBlock x:Uid="MeaningOfFirst" TextWrapping="Wrap" />
+                            <TextBlock x:Uid="MeaningOfNow" TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Flyout>
+                </Button.Flyout>
+            </Button>
+        </desktop:WrapPanel>
+    </StackPanel>
+
+</UserControl>

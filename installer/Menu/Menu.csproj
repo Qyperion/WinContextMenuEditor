@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Windows puts no package together without the program its manifest names. That of the modern menu has only a library, so it gets
+       this one, which nobody starts. Loose files, taken in developer mode, do without it. -->
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Menu</AssemblyName>
+
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <EventSourceSupport>false</EventSourceSupport>
+    <StackTraceSupport>false</StackTraceSupport>
+
+    <AssemblyTitle>WinContextMenuEditor: package of the modern menu</AssemblyTitle>
+    <Product>WinContextMenuEditor</Product>
+    <Company>Qyperion</Company>
+    <Copyright>Copyright © 2026 Qyperion</Copyright>
+  </PropertyGroup>
+
+</Project>

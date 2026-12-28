@@ -1,0 +1,156 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Settings.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:arranging="using:WinContextMenuEditor.Desktop.Arranging"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop">
+
+    <UserControl.Resources>
+        <Style x:Key="Card" TargetType="Grid">
+            <Setter Property="Padding" Value="16" />
+            <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
+            <Setter Property="BorderBrush" Value="{ThemeResource CardStrokeColorDefaultBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="ColumnSpacing" Value="16" />
+            <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}" />
+        </Style>
+    </UserControl.Resources>
+
+    <ScrollViewer>
+        <StackPanel MaxWidth="1000" Margin="36,24" Spacing="16">
+            <TextBlock x:Uid="SettingsTitle" AutomationProperties.HeadingLevel="Level1" Style="{StaticResource TitleTextBlockStyle}" />
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE790;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="ThemeTitle" />
+                        <TextBlock x:Uid="ThemeHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" />
+                    </StackPanel>
+                    <!-- In the order of the themes in the settings. -->
+                    <ComboBox x:Name="ThemeBox" x:Uid="ThemeBox" MinWidth="160" VerticalAlignment="Center" SelectionChanged="OnThemeChanged">
+                        <ComboBoxItem x:Uid="ThemeSystem" />
+                        <ComboBoxItem x:Uid="ThemeLight" />
+                        <ComboBoxItem x:Uid="ThemeDark" />
+                    </ComboBox>
+                </desktop:TextWithAside>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE774;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="LanguageTitle" />
+                        <TextBlock x:Uid="LanguageHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <ComboBox x:Name="LanguageBox" x:Uid="LanguageBox" MinWidth="160" VerticalAlignment="Center" SelectionChanged="OnLanguageChanged" />
+                </desktop:TextWithAside>
+                <desktop:TextWithAside x:Name="LanguageWaits" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" Visibility="Collapsed">
+                    <TextBlock x:Uid="LanguageWaitsText" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <Button x:Name="RestartAppButton" x:Uid="RestartAppButton" MinWidth="160" VerticalAlignment="Center" Click="OnRestartAppClick" />
+                </desktop:TextWithAside>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE700;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="FirstMenuTitle" TextWrapping="Wrap" />
+                        <TextBlock x:Name="FirstMenuHint" x:Uid="FirstMenuHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" />
+                        <TextBlock x:Name="StartAllBackHint" x:Uid="StartAllBackHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" Visibility="Collapsed" />
+                    </StackPanel>
+                    <!-- In the order of the kinds of menus. -->
+                    <ComboBox x:Name="FirstMenuBox" x:Uid="FirstMenuBox" MinWidth="160" VerticalAlignment="Center" IsEnabled="False" SelectionChanged="OnFirstMenuChanged">
+                        <ComboBoxItem x:Uid="FirstMenuModern" />
+                        <ComboBoxItem x:Uid="FirstMenuClassic" />
+                    </ComboBox>
+                </desktop:TextWithAside>
+            </Grid>
+
+            <arranging:ArrangeCard x:Name="ArrangePart" Changed="OnArranged" />
+
+            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE710;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="PackageTitle" TextWrapping="Wrap" />
+                        <TextBlock x:Name="PackageText" AutomationProperties.LiveSetting="Polite" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Button x:Name="PackageButton" MinWidth="160" VerticalAlignment="Center" Click="OnPackageClick" />
+                </desktop:TextWithAside>
+                <arranging:PlaceChoice x:Name="OwnPlace" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" Changed="OnArranged" />
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE777;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="RestartTitle" TextWrapping="Wrap" />
+                        <TextBlock x:Name="RestartHint" x:Uid="RestartHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                        <TextBlock x:Name="RestartArrangedHint" x:Uid="RestartArrangedHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" Visibility="Collapsed" />
+                    </StackPanel>
+                    <Button x:Name="RestartButton" x:Uid="RestartButton" MinWidth="160" VerticalAlignment="Center" Click="OnRestartClick" />
+                </desktop:TextWithAside>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon VerticalAlignment="Top" Glyph="&#xEA8F;" />
+                <StackPanel Grid.Column="1">
+                    <TextBlock x:Uid="NewItemsTitle" TextWrapping="Wrap" />
+                    <TextBlock x:Uid="NewItemsHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <CheckBox x:Name="NewsBox" x:Uid="NewsBox" Margin="0,8,0,0" Click="OnNewsBoxClick" />
+                    <CheckBox x:Name="IconBox" x:Uid="WatchIconBox" Click="OnIconBoxClick" />
+                    <TextBlock x:Uid="WatchIconHint" Margin="28,0,0,0" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <StackPanel x:Name="NotStartedPart" Margin="28,4,0,0" Visibility="Collapsed">
+                        <TextBlock x:Uid="NotStartedHint" AutomationProperties.LiveSetting="Polite" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                        <HyperlinkButton x:Uid="StartupSettingsLink" Margin="-12,0,0,0" Click="OnStartupSettingsClick" />
+                    </StackPanel>
+                    <CheckBox x:Name="TurnOffBox" x:Uid="TurnOffNewBox" Margin="28,0,0,0" Click="OnTurnOffBoxClick" IsEnabled="False" />
+                    <TextBlock x:Uid="TurnOffNewHint" Margin="56,0,0,0" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <CheckBox x:Name="TurnOffAgainBox" x:Uid="TurnOffAgainBox" Margin="28,0,0,0" Click="OnTurnOffAgainBoxClick" IsEnabled="False" />
+                    <TextBlock x:Uid="TurnOffAgainHint" Margin="56,0,0,0" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                </StackPanel>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" RowSpacing="8" Style="{StaticResource Card}">
+                <FontIcon Grid.RowSpan="2" VerticalAlignment="Top" Glyph="&#xE895;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="UpdatesTitle" TextWrapping="Wrap" />
+                        <TextBlock x:Name="UpdateText" AutomationProperties.LiveSetting="Polite" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Button x:Name="UpdateButton" MinWidth="160" VerticalAlignment="Center" Click="OnUpdateClick" />
+                </desktop:TextWithAside>
+                <StackPanel Grid.Row="1" Grid.Column="1">
+                    <CheckBox x:Name="UpdateBox" x:Uid="UpdateBox" Click="OnUpdateBoxClick" />
+                    <TextBlock x:Uid="UpdatesHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                </StackPanel>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon Glyph="&#xE74D;" />
+                <desktop:TextWithAside Grid.Column="1">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Uid="RemovalCardTitle" TextWrapping="Wrap" />
+                        <TextBlock x:Uid="RemovalCardHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Button x:Uid="RemovalButton" MinWidth="160" VerticalAlignment="Center" Click="OnRemoveClick" />
+                </desktop:TextWithAside>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+                <FontIcon VerticalAlignment="Top" Glyph="&#xE946;" />
+                <StackPanel Grid.Column="1">
+                    <TextBlock x:Name="AboutText" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+                    <TextBlock x:Uid="AboutHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <StackPanel Margin="-12,4,0,-8">
+                        <HyperlinkButton x:Uid="PageLink" Click="OnPageLinkClick" />
+                        <HyperlinkButton x:Uid="LicenseLink" Click="OnLicenseLinkClick" />
+                        <HyperlinkButton x:Uid="NoticesLink" Click="OnNoticesLinkClick" />
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+
+</UserControl>

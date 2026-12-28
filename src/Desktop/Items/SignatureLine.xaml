@@ -1,0 +1,16 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Items.SignatureLine"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    IsTabStop="False"
+    Visibility="Collapsed">
+
+    <StackPanel>
+        <TextBlock x:Uid="SignatureLabel" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" />
+        <Grid ColumnDefinitions="Auto,*">
+            <FontIcon x:Name="WarningIcon" Margin="0,2,8,0" VerticalAlignment="Top" FontSize="16" Foreground="{ThemeResource SystemFillColorCautionBrush}" Glyph="&#xE7BA;" Visibility="Collapsed" />
+            <TextBlock x:Name="SignerText" Grid.Column="1" IsTabStop="False" IsTextSelectionEnabled="True" Style="{StaticResource BodyTextBlockStyle}" TextWrapping="Wrap" />
+        </Grid>
+    </StackPanel>
+
+</UserControl>

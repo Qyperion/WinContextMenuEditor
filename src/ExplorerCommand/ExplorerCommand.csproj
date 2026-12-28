@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(WindowsTargetFramework)</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
+
+    <!-- Windows loads it into a process of its own as any other library of a menu, so nothing of .NET may be needed around it. -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishAot>true</PublishAot>
+    <NativeLib>Shared</NativeLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!-- It is loaded while the user waits for a menu, and has no texts of its own. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <EventSourceSupport>false</EventSourceSupport>
+    <StackTraceSupport>false</StackTraceSupport>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+
+    <!-- The folder of the publish is what Windows registers, so there is nothing in it but the package. -->
+    <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
+    <AllowedReferenceRelatedFileExtensions>.xml</AllowedReferenceRelatedFileExtensions>
+
+    <AssemblyTitle>WinContextMenuEditor: commands of the modern menu</AssemblyTitle>
+    <Product>WinContextMenuEditor</Product>
+    <Company>Qyperion</Company>
+    <Copyright>Copyright © 2026 Qyperion</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Libraries of Windows come from its own folder only: this one lies where any program of the user may write. -->
+    <LinkerArg Include="/DEPENDENTLOADFLAG:0x800" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure.Windows\Infrastructure.Windows.csproj" />
+  </ItemGroup>
+
+  <!-- The package is the folder of the publish: the library, the manifest and a picture. -->
+  <Target Name="PublishPackage" AfterTargets="Publish">
+    <ItemGroup>
+      <PackageFile Include="Package\*.png" />
+    </ItemGroup>
+    <Copy SourceFiles="@(PackageFile)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    <WriteLinesToFile File="$(PublishDir)AppxManifest.xml" Overwrite="true" Lines="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\Package\AppxManifest.xml').Replace('0.0.0.0', '$(VersionPrefix).0'))" />
+  </Target>
+
+</Project>

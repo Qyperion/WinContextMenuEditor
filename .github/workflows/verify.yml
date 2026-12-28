@@ -1,0 +1,53 @@
+name: verify
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  # A release goes through the same.
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 45
+    env:
+      DOTNET_NOLOGO: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+      with:
+        global-json-file: global.json
+    - name: Install dependencies
+      run: dotnet restore
+    - name: Check whitespace and line endings
+      run: dotnet format whitespace WinContextMenuEditor.slnx --verify-no-changes --no-restore
+    - name: Check code style
+      run: dotnet format style WinContextMenuEditor.slnx --verify-no-changes --no-restore --severity warn
+    - name: Check analyzer rules
+      run: dotnet format analyzers WinContextMenuEditor.slnx --verify-no-changes --no-restore --severity warn
+    - name: Build
+      run: dotnet build --configuration Release --no-restore
+    - name: Test
+      run: dotnet test --project tests/UnitTests/UnitTests.csproj --no-build --configuration Release
+    - name: Test against Windows
+      run: dotnet test --project tests/IntegrationTests/IntegrationTests.csproj --no-build --configuration Release
+    # Both scripts are written for the PowerShell that comes with Windows.
+    - name: Make the files of a release
+      shell: powershell
+      run: ./scripts/release.ps1
+    - name: Start the app and look into it
+      shell: powershell
+      run: ./scripts/smoke.ps1 -Folder artifacts/release/work/WinContextMenuEditor

@@ -49,7 +49,7 @@ Copyright: Copyright (c) 2026 Qyperion
 ShortDescription: An editor for the right-click menus of Windows 11, the modern one, the classic one and the special ones.
 Description: |-
   Shows every item of the modern and the classic context menu, and of New, Send to, Open with and Win+X, in one window. Turns items on
-  and off, adds your own commands to both menus, keeps a history in which every change can be undone, and copies all menus to one file.
+  and off, adds your own commands to both menus, keeps a history in which changes can be undone, and copies all menus to one file.
 Tags:
 - context-menu
 - explorer

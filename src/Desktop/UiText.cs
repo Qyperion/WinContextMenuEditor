@@ -133,6 +133,9 @@ internal static class UiText
     public static string TurnOff => Get();
     public static string TurnOn => Get();
     public static string TurnOffForAllUsers => Get();
+    public static string ShowOnlyWithShift => Get();
+    public static string ShowAlways => Get();
+    public static string PickOnlyWithShift => Get();
     public static string Block => Get();
     public static string BlockForUser => Get();
     public static string BlockForAllUsers => Get();
@@ -742,6 +745,10 @@ internal static class UiText
     private static string SeveralTurnedOffForUserFormat => Get();
     private static string SeveralTurnedOffForAllFormat => Get();
     private static string SeveralTurnedOnFormat => Get();
+    private static string SeveralShownOnlyWithShiftFormat => Get();
+    private static string SeveralShownAlwaysFormat => Get();
+    private static string ShownOnlyWithShiftFormat => Get();
+    private static string ShownAlwaysFormat => Get();
     private static string SeveralDeletedFormat => Get();
     private static string StayAsTheyAreFormat => Get();
     private static string CameBackFormat => Get();
@@ -951,6 +958,14 @@ internal static class UiText
     public static string SeveralTurnedOffForAll(int items) => Counted(SeveralTurnedOffForAllFormat, items, items);
 
     public static string SeveralTurnedOn(int items) => Counted(SeveralTurnedOnFormat, items, items);
+
+    public static string ShownOnlyWithShift(string name) => Format(ShownOnlyWithShiftFormat, name);
+
+    public static string SeveralShownOnlyWithShift(int items) => Counted(SeveralShownOnlyWithShiftFormat, items, items);
+
+    public static string ShownAlways(string name) => Format(ShownAlwaysFormat, name);
+
+    public static string SeveralShownAlways(int items) => Counted(SeveralShownAlwaysFormat, items, items);
 
     public static string SeveralDeleted(int items) => Counted(SeveralDeletedFormat, items, items);
 

@@ -27,6 +27,8 @@
   [A few items](menus.md#for-you-or-for-all-users) are the exception.
 - **For all users,** if you want that: **Turn off for all users** in the details.
 - **Block in all menus for you** turns off the code behind an extension wherever it shows up.
+- **Only with Shift.** Keep a command you seldom need out of the way: it shows only while you hold down Shift.
+  [Which items can do that](menus.md#show-an-item-only-with-shift)
 - **Turned off by another program?** Turn the item on here like any other.
 - **Many at once.** Press **Select**, or click with Ctrl or Shift held down, or take all items of an app. It's one question, one entry in the
   history and one undo.

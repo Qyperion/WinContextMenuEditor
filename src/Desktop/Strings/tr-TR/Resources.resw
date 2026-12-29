@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Tüm kullanıcılar için kapat</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Yalnızca Shift ile göster</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Her zaman göster</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Engelle</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>“{0}” öğesi açıldı</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>“{0}” öğesi yalnızca Shift ile gösteriliyor</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>“{0}” öğesi yeniden Shift olmadan gösteriliyor</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>“{0}” öğesi sizin için engellendi</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>{0} öğe açıldı</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} öğe yalnızca Shift ile gösteriliyor</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} öğe yeniden Shift olmadan gösteriliyor</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>{0} öğe silindi</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Tüm kullanıcılar için kapat</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Yalnızca Shift ile</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Sil</value>

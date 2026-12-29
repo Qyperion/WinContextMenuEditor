@@ -2,6 +2,10 @@
 
 What is new for the people who use the app. The newest version comes first.
 
+## 1.1.0
+
+- Shows a command of the classic menu only while you hold down Shift, if you want that: for you alone, without administrator rights, and for several at once.
+
 ## 1.0.0
 
 The first release.

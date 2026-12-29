@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Disattiva per tutti gli utenti</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Mostra solo con Maiusc</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Mostra sempre</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Blocca</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>Voce “{0}” attivata</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Voce “{0}” mostrata solo con Maiusc</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>Voce “{0}” mostrata di nuovo senza Maiusc</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>Voce “{0}” bloccata per te</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>{0} voce attivata|{0} voci attivate</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} voce mostrata solo con Maiusc|{0} voci mostrate solo con Maiusc</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} voce mostrata di nuovo senza Maiusc|{0} voci mostrate di nuovo senza Maiusc</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>{0} voce eliminata|{0} voci eliminate</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Disattiva per tutti gli utenti</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Solo con Maiusc</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Elimina</value>

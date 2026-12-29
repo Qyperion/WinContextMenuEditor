@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Desativar para todos os usuários</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Mostrar somente com Shift</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Mostrar sempre</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Bloquear</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>“{0}” foi ativado</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>“{0}” aparece somente com Shift</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>“{0}” volta a aparecer sem Shift</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>“{0}” foi bloqueado para você</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>{0} item foi ativado|{0} itens foram ativados</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} item aparece somente com Shift|{0} itens aparecem somente com Shift</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} item volta a aparecer sem Shift|{0} itens voltam a aparecer sem Shift</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>{0} item foi excluído|{0} itens foram excluídos</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Desativar para todos os usuários</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Só com Shift</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Excluir</value>

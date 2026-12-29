@@ -1,13 +1,14 @@
 ﻿using WinContextMenuEditor.Application.Changes;
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
 
 namespace WinContextMenuEditor.Application.Catalog;
 
-/// <summary>What turns an item of all users off for this user alone: a key of theirs at the same path with a mark in it. Windows puts the keys of both
-/// hives together, and takes each value from that of the user first.</summary>
+/// <summary>What turns an item of all users off for this user alone, or has it shown only with Shift: a key of theirs at the same path with a mark in it. Windows
+/// puts the keys of both hives together, and takes each value from that of the user first.</summary>
 /// <remarks>A key with nothing else in it registers nothing, so it makes no item. It stays when the item is gone: should that come back with an update, it
-/// is off as before.</remarks>
+/// is off as before. The mark for Shift is another matter: seen on the real menu, a key with nothing but that is shown with Shift, by its name.</remarks>
 internal static class UserMarks
 {
     private const string Shell = "shell";
@@ -26,10 +27,14 @@ internal static class UserMarks
     public static bool Hides(RegistryLocation key, string name, RegistryValue? value) =>
         IsOfCommand(key) ? VerbMarks.Hides(name, value) : IsOfExtension(key) && name == Default && value is not null && ClassIds.Parse(value.Text) is null;
 
-    /// <summary>True when the key has nothing in it that Windows could make an item of.</summary>
+    /// <summary>True for the value that has a command shown only while Shift is held down. It alone does not keep it out of the menu.</summary>
+    /// <param name="key">See <see cref="Hides"/>.</param>
+    public static bool AsksForShift(RegistryLocation key, string name) => IsOfCommand(key) && string.Equals(name, CommandValues.Shift, StringComparison.OrdinalIgnoreCase);
+
+    /// <summary>True when the key has nothing in it but what says whether and when its item is shown.</summary>
     /// <param name="key">Where it is.</param>
     public static bool AreAll(RegistryLocation key, RegistryTree tree) => tree.SubKeys.Count == 0
-        && (IsOfCommand(key) ? tree.Values.All(value => VerbMarks.Names.Contains(value.Name, StringComparer.OrdinalIgnoreCase))
+        && (IsOfCommand(key) ? tree.Values.All(value => VerbMarks.Names.Contains(value.Name, StringComparer.OrdinalIgnoreCase) || AsksForShift(key, value.Name))
             : IsOfExtension(key) && tree.Values.All(value => Hides(key, value.Name, value.Value)));
 
     /// <summary>True for a key of the user that makes no item of its own.</summary>
@@ -65,8 +70,9 @@ internal static class UserMarks
 
     /// <summary>The keys of the user that hold a mark of the item and are none of its own.</summary>
     public static IEnumerable<RegistryLocation> KeysOf(ClassicMenuItem item) => item.DisableMarks
-        .Where(mark => mark is { Key.Hive: Hive.CurrentUser, Kind: not (DisableMarkKind.Blocked or DisableMarkKind.MovedAside) } && !mark.Key.IsSameAs(item.Key) && !mark.Key.IsSameAs(item.OtherHiveKey))
-        .Select(mark => mark.Key).DistinctBy(key => key.Path, StringComparer.OrdinalIgnoreCase);
+        .Where(mark => mark.Kind is not (DisableMarkKind.Blocked or DisableMarkKind.MovedAside)).Select(mark => mark.Key).Concat((item as ShellVerb)?.ShiftKeys ?? [])
+        .Where(key => key.Hive is Hive.CurrentUser && !key.IsSameAs(item.Key) && !key.IsSameAs(item.OtherHiveKey))
+        .DistinctBy(key => key.Path, StringComparer.OrdinalIgnoreCase);
 
     /// <summary>Turns an item off for the user, whichever hive has it.</summary>
     /// <param name="key">Its key where Windows looks, in either hive.</param>
@@ -78,6 +84,20 @@ internal static class UserMarks
             writes.Set(ofUser, Default, RegistryValue.OfText($"-{(classId is { } id ? ClassIds.Text(id) : "")}"));
         else
             writes.Set(ofUser, VerbMarks.ForPrograms, RegistryValue.OfText(""));
+    }
+
+    /// <summary>Has Windows show a command to the user only while Shift is held down, whichever hive has it.</summary>
+    public static void AskForShift(WriteList writes, RegistryLocation key) => writes.Set(key.In(Hive.CurrentUser), CommandValues.Shift, RegistryValue.OfText(""));
+
+    /// <summary>Has it shown always again, as far as the user has asked for the other. A key that was there for nothing else goes.</summary>
+    public static void AskForShiftNoMore(WriteList writes, RegistryLocation key)
+    {
+        var ofUser = key.In(Hive.CurrentUser);
+        var names = writes.Registry.Read(ofUser)?.Values.Keys.Where(name => AsksForShift(ofUser, name)).ToList() ?? [];
+        foreach (var name in names)
+            writes.Set(ofUser, name, value: null);
+        if (names.Count > 0)
+            DeleteEmpty(writes, ofUser);
     }
 
     /// <summary>The class that a mark was made for; null when it names none.</summary>
@@ -121,8 +141,11 @@ internal static class UserMarks
     {
         // An extension that was put aside may have been registered again since, and is hidden still.
         var active = HandlerFolder.ActiveKeyOf(key);
-        if (writes.Registry.Read(active) is null && AreAllAt(writes.Registry, active))
-            TakeAway(writes, active);
+        if (writes.Registry.Read(active) is not null || !AreAllAt(writes.Registry, active))
+            return;
+
+        TakeAway(writes, active);
+        AskForShiftNoMore(writes, active);
     }
 
     /// <summary>Deletes the key and those above it as far as there is nothing in them: they were made for the mark.</summary>

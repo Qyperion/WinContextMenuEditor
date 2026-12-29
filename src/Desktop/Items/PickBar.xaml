@@ -33,6 +33,11 @@
                     <FontIcon Glyph="&#xE733;" />
                 </AppBarButton.Icon>
             </AppBarButton>
+            <AppBarButton x:Name="ShiftButton" Click="OnShiftClick">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xE752;" />
+                </AppBarButton.Icon>
+            </AppBarButton>
             <AppBarButton x:Name="TurnOffForAllButton" x:Uid="PickTurnOffForAllButton" Click="OnTurnOffForAllClick">
                 <AppBarButton.Icon>
                     <FontIcon Glyph="&#xEA18;" />

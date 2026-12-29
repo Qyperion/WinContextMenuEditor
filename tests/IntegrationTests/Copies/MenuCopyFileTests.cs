@@ -114,6 +114,7 @@ public sealed class MenuCopyFileTests : IDisposable
     [InlineData("of the menu that can be arranged", 3)]
     [InlineData("with what the user has of locked items", 4)]
     [InlineData("with what could not be in it", 5)]
+    [InlineData("with a command of programs that the user has only with Shift", 6)]
     public void CopyTheFirstVersionCannotRead_SaysThatItIsNewer(string which, int version)
     {
         // Arrange
@@ -124,6 +125,11 @@ public sealed class MenuCopyFileTests : IDisposable
             "of the menu that can be arranged" => Copy() with { HasArrangedMenu = true },
             "with what the user has of locked items" => Copy() with { HasArrangedMenu = true, HasItemsLockedForAll = true, Items = [new CopiedClassic("exefile", "shell", "runas", [new CopiedPart(IsForAll: false, IsAside: false, new CopiedKey("", [], []))], [])] },
             "with what could not be in it" => Copy() with { LeftOut = [@"Classic\exefile\shell\Mine"] },
+            "with a command of programs that the user has only with Shift" => Copy() with
+            {
+                HasItemsLockedForAll = true,
+                Items = [new CopiedClassic("exefile", "shell", "runas", [new CopiedPart(IsForAll: false, IsAside: false, new CopiedKey("", [new CopiedValue("Extended", RegistryValueType.Text, "", Bytes: null)], []))], [])],
+            },
             "with a switch of the menu" => Copy() with { Items = [new CopiedMenuSwitch(@"verbs\sendto", IsOn: true, "Надіслати"), new CopiedMenuSwitch("ShowMore", IsOn: false, Name: null)] },
             _ => Copy() with { Items = [new CopiedAppMenu("7-Zip", [new CopiedSwitch("ContextMenu", 0xC0000000, IsOn: false)])] },
         };
@@ -156,7 +162,7 @@ public sealed class MenuCopyFileTests : IDisposable
     }
 
     [Theory]
-    [InlineData("a newer version", "\"version\": 1", "\"version\": 6, \"unknown\": {}", CopyFailure.Newer)]
+    [InlineData("a newer version", "\"version\": 1", "\"version\": 7, \"unknown\": {}", CopyFailure.Newer)]
     [InlineData("something nobody knows", "\"kind\": \"classic\"", "\"kind\": \"service\"", CopyFailure.Damaged)]
     [InlineData("a property nobody knows", "\"kind\": \"classic\",", "\"kind\": \"classic\", \"run\": true,", CopyFailure.Damaged)]
     [InlineData("a property twice", "\"place\": \"*\",", "\"place\": \"*\", \"place\": \"Drive\",", CopyFailure.Damaged)]

@@ -1,4 +1,5 @@
 ﻿using WinContextMenuEditor.Application.Changes;
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
 
@@ -13,7 +14,6 @@ internal static class DoubleClick
     public const string Open = "open";
 
     private const string Never = "NeverDefault";
-    private const string OnlyWithShift = "Extended";
 
     /// <summary>What turns a command off that a class makes: see <see cref="StoredCommand"/>.</summary>
     private static readonly string[] WhatTurnsOff = [VerbMarks.Handler, VerbMarks.HideByFeature];
@@ -137,10 +137,11 @@ internal static class DoubleClick
         }
     }
 
-    /// <summary>True for a write that turns a command of all users off for this one. One that something else has hidden may come back.</summary>
+    /// <summary>True for a write that turns a command of all users off for this one, or has it shown only with Shift: a double-click passes over it either way. One that
+    /// something else has hidden may come back.</summary>
     private static bool HidesForUser(IRegistry registry, ChangeWrite write, RegistryLocation shell) =>
         write is ValueWrite { Key: { Hive: Hive.CurrentUser } key } value && string.Equals(key.Parent?.Path, shell.Path, StringComparison.OrdinalIgnoreCase)
-        && UserMarks.Hides(key, value.Name, value.After) && registry.Read(key.In(Hive.LocalMachine)) is not null;
+        && (UserMarks.Hides(key, value.Name, value.After) || (value.After is not null && UserMarks.AsksForShift(key, value.Name))) && registry.Read(key.In(Hive.LocalMachine)) is not null;
 
     /// <summary>The class whose commands the files of a class have. Where that one names its current version, Windows takes them from there, but only when there are some: seen on
     /// its menu.</summary>
@@ -189,7 +190,7 @@ internal static class DoubleClick
     private static bool IsShown(IRegistry registry, IReadOnlyList<RegistryLocation> shells, string command)
     {
         var values = shells.Select(shell => registry.Read(shell.Child(command))?.Values).OfType<IReadOnlyDictionary<string, RegistryValue>>().ToList();
-        return !values.Exists(all => all.ContainsKey(OnlyWithShift)) && !VerbMarks.AreIn(name => values.Select(all => all.GetValueOrDefault(name)).FirstOrDefault(value => value is not null));
+        return !values.Exists(all => all.ContainsKey(CommandValues.Shift)) && !VerbMarks.AreIn(name => values.Select(all => all.GetValueOrDefault(name)).FirstOrDefault(value => value is not null));
     }
 
     private static RegistryValue? ValueOf(IRegistry registry, IReadOnlyList<RegistryLocation> shells, string command, string name) =>

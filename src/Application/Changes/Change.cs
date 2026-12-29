@@ -65,6 +65,10 @@ public enum ChangeKind
 
     /// <summary>What kept the modern menu from opening is gone. Everything is switched as before.</summary>
     PutRight,
+
+    /// <summary>Commands of the classic menu are shown to the user only while Shift is held down from now on, or always again.</summary>
+    ShowOnlyWithShift,
+    ShowAlways,
 }
 
 public enum ChangeState
@@ -92,7 +96,7 @@ public sealed record ChangePlan(
 
     /// <summary>True when the same is done to several items: whoever asks for that wants to see which they are first, and not the keys of each. What comes
     /// from a copy is another matter.</summary>
-    public bool IsOfSeveral => Items.Count > 1 && Kind is ChangeKind.TurnOn or ChangeKind.TurnOff or ChangeKind.TurnOffForAllUsers or ChangeKind.TurnOffAgain or ChangeKind.Delete;
+    public bool IsOfSeveral => Items.Count > 1 && Kind is ChangeKind.TurnOn or ChangeKind.TurnOff or ChangeKind.TurnOffForAllUsers or ChangeKind.TurnOffAgain or ChangeKind.Delete or ChangeKind.ShowOnlyWithShift or ChangeKind.ShowAlways;
 
     /// <summary>True when a file says what is written, and not the user.</summary>
     public bool IsFromCopy { get; init; }

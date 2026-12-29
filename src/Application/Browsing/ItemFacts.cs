@@ -128,6 +128,14 @@ public static class ItemFacts
         public bool CanBeSwitched => item.Lock is null || (item is ShellVerb or ShellExtension && item.Lock is ItemLock.RunsPrograms or ItemLock.OfAllUsers
             && (item.State is MenuItemState.Disabled ? item.DisableMarks.All(mark => mark.Key.Hive is Hive.CurrentUser || mark.Kind is DisableMarkKind.Blocked) : item.IsHiddenByMark));
 
+        /// <summary>True for a command that this app can have shown to the user only while Shift is held down, whoever it belongs to. An extension and the item of a
+        /// package decide that by their own code, and for a command made with this app it is one of its settings.</summary>
+        public bool CanBeShownOnlyWithShift => item is ShellVerb { IsOwn: false, NeedsShift: false } && item is { CanBeSwitched: true, State: not MenuItemState.Disabled };
+
+        /// <summary>True for one that needs Shift, and does so for nobody else. What a program has asked for in the key of all users stays.</summary>
+        public bool CanBeShownAlways => item is ShellVerb { IsOwn: false, IsOnlyMark: false, NeedsShift: true } verb && verb.ShiftKeys.All(key => key.Hive is Hive.CurrentUser)
+            && item is { CanBeSwitched: true, State: not MenuItemState.Disabled };
+
         /// <summary>True when something keeps it from the menus of all users.</summary>
         public bool IsOffForAll => item.Parts.All(part => part.DisableMarks.Any(mark => mark.Key.Hive is Hive.LocalMachine && mark.Kind is not DisableMarkKind.OffByDefault));
 

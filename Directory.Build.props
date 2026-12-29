@@ -11,7 +11,7 @@
     <WarningsAsErrors>$(WarningsAsErrors);nullable</WarningsAsErrors>
 
     <!-- The version of the app, of its package for the modern menu and of a release. -->
-    <VersionPrefix>1.0.0</VersionPrefix>
+    <VersionPrefix>1.1.0</VersionPrefix>
 
     <AssemblyName>WinContextMenuEditor.$(MSBuildProjectName)</AssemblyName>
     <RootNamespace>WinContextMenuEditor.$(MSBuildProjectName)</RootNamespace>

@@ -35,6 +35,9 @@ internal static class CopyScenes
         ["command for all that was off for the user turned off for all"] = (system => Make(system, planner => planner.ForSeveral(ChangeKind.TurnOffForAllUsers, [Item(system, "Aside for me")])), "Changed Aside for me"),
         ["command of programs turned off for the user"] = (system => Make(system, planner => planner.TurnOff([OfPrograms(system, "runas")], "runas")), "TurnedOff Run as"),
         ["command of programs turned on for the user"] = (system => Make(system, planner => planner.TurnOn([OfPrograms(system, "pin")], "pin")), "TurnedOn Pin"),
+        ["command for all shown only with Shift"] = (system => Make(system, planner => planner.ForSeveral(ChangeKind.ShowOnlyWithShift, [Item(system, "Tool")])), "Changed Tool"),
+        ["command of programs shown only with Shift"] = (system => Make(system, planner => planner.ForSeveral(ChangeKind.ShowOnlyWithShift, [OfPrograms(system, "runas")])), "Changed Run as"),
+        ["command with Shift shown always"] = (system => Make(system, planner => planner.ForSeveral(ChangeKind.ShowAlways, [Item(system, "Rare for me")])), "Changed Rare for me"),
         ["extension of programs hidden from the user"] = (system => Make(system, planner => planner.TurnOff([OfPrograms(system, "Compatibility")], "Compatibility")), "TurnedOff Compatibility"),
         ["extension for all turned off for all"] = (system => Make(system, planner => planner.ForSeveral(ChangeKind.TurnOffForAllUsers, [Item(system, "Extension")])), "TurnedOff Extension"),
         ["extension of both turned off for the user"] = (system => Make(system, planner => planner.TurnOff([Item(system, "OfBoth")], "OfBoth")), "TurnedOff OfBoth"),
@@ -93,7 +96,7 @@ internal static class CopyScenes
             {
                 foreach (var name in system.Registry.Read(new RegistryLocation(Hive.CurrentUser, "Software"))!.SubKeys)
                     Remove(system, new RegistryLocation(Hive.CurrentUser, $@"Software\{name}"));
-            }, "TurnedOn Aside for me, TurnedOn OffForMe, TurnedOn Pin, Gone Both, Gone Both, Gone Mine, Gone Mine file, Gone OfUser, Gone Off, Gone Viewer, Changed , Changed , Changed , Changed , Changed Hidden, Changed OfBoth"),
+            }, "TurnedOn Aside for me, TurnedOn OffForMe, TurnedOn Pin, Gone Both, Gone Both, Gone Mine, Gone Mine file, Gone OfUser, Gone Off, Gone Viewer, Changed , Changed , Changed , Changed , Changed Hidden, Changed OfBoth, Changed Rare for me"),
     };
 
     public static FakeSystem Full()
@@ -140,6 +143,7 @@ internal static class CopyScenes
     {
         system.WithFileType(".exe", "exefile").Registry
             .Add($@"HKLM\{Classes}\Drive\shell", ("", "none")).Add($@"HKLM\{Classes}\Drive\shell\Aside", ("", "Aside for me")).Add($@"HKLM\{Classes}\Drive\shell\Aside\command", ("", @"C:\tool.exe %1")).Add($@"HKCU\{Classes}\Drive\shell\Aside", ("ProgrammaticAccessOnly", ""))
+            .Add($@"HKLM\{Classes}\Drive\shell\Rare", ("", "Rare for me")).Add($@"HKLM\{Classes}\Drive\shell\Rare\command", ("", @"C:\tool.exe %1")).Add($@"HKCU\{Classes}\Drive\shell\Rare", ("Extended", ""))
             .Add($@"HKLM\{Classes}\.exe", ("", "exefile")).Add($@"HKLM\{Classes}\exefile\shell\open\command", ("", @"""%1"" %*"))
             .Add($@"HKLM\{Classes}\exefile\shell\runas", ("", "Run as")).Add($@"HKLM\{Classes}\exefile\shell\runas\command", ("", @"C:\tool.exe %1"))
             .Add($@"HKLM\{Classes}\exefile\shell\pin", ("", "Pin")).Add($@"HKLM\{Classes}\exefile\shell\pin\command", ("", @"C:\tool.exe %1")).Add($@"HKCU\{Classes}\exefile\shell\pin", ("LegacyDisable", ""))

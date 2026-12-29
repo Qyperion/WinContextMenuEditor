@@ -4,7 +4,7 @@
 applies to.
 
 **On this page:** [One file](#the-menu-of-one-file) · [What makes it slow](#find-what-makes-the-menu-slow) ·
-[For you or for all](#for-you-or-for-all-users) · [File types](#file-types) · [New](#new) · [Send to and Win+X](#send-to-and-winx) ·
+[For you or for all](#for-you-or-for-all-users) · [Only with Shift](#show-an-item-only-with-shift) · [File types](#file-types) · [New](#new) · [Send to and Win+X](#send-to-and-winx) ·
 [Open with](#open-with)
 
 ## The menu of one file
@@ -60,6 +60,17 @@ change them for others, and doesn't edit or delete them.
 | “Share with” and “Send to My Phone” in the modern menu | It's all users or nobody. [The menu you can arrange](features.md#arrange-the-modern-menu) has neither |
 | An item of New or Open with that is there for all users | It's all users or nobody |
 | Something that is off for all users already | No. Turning it on again applies to all users, you included |
+
+## Show an item only with Shift
+
+**Show only with Shift** in the details of a command keeps it out of the menu until you hold down Shift while you right-click. It applies to you alone, needs no
+administrator rights, and **Show always** takes it back. For several commands at once press **Select**.
+
+- **Holding Shift opens the classic menu,** so that's where you find the command then. It's gone from both menus otherwise.
+- **Only commands can do that.** Extensions and the items of packaged apps decide by their own code when they show. The button isn't there for them.
+- **Some commands need Shift anyway,** because their program says so for all users. That can't be taken back for you alone.
+- **For your own commands** it's a box in the form, under **More options**.
+- **Once its program is gone,** Windows goes on to show such a command by an odd name when you hold Shift. The page **Leftovers** lists it, and deletes it.
 
 ## File types
 

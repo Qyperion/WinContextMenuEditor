@@ -63,7 +63,7 @@ public sealed class ChangePlanner(IRegistry registry, IMenuFiles files, IShortcu
 
     /// <summary>Does the same to several items as a single change. Those it cannot be done to are only named in the plan: one of them must not
     /// keep all the others from it.</summary>
-    /// <param name="kind">To turn them on or off, for this user or for all, or to delete them.</param>
+    /// <param name="kind">To turn them on or off, for this user or for all, to have them shown only with Shift or always, or to delete them.</param>
     /// <param name="items">Of a command of the user a part is enough. What is on or off already, or gone, is left out. One that was a leftover when
     /// it was read, and is none in the catalog, is left alone: its app was only being updated then.</param>
     /// <param name="app">The app all of them belong to; null when they have nothing in common but that the user has picked them.</param>
@@ -81,6 +81,8 @@ public sealed class ChangePlanner(IRegistry registry, IMenuFiles files, IShortcu
             // One that only this user has is off for everybody once it is off for them.
             ChangeKind.TurnOffForAllUsers => item.State is not MenuItemState.Disabled || item.CanBeTurnedOffForAll,
             ChangeKind.TurnOn => item.State is MenuItemState.Disabled,
+            ChangeKind.ShowOnlyWithShift => item.State is not MenuItemState.Disabled && item is not ShellVerb { NeedsShift: true },
+            ChangeKind.ShowAlways => item is ShellVerb { NeedsShift: true },
             ChangeKind.Delete => true,
             _ => throw new ArgumentOutOfRangeException(nameof(wish), kind, message: null),
         }).ToList();
@@ -88,7 +90,7 @@ public sealed class ChangePlanner(IRegistry registry, IMenuFiles files, IShortcu
         List<MenuItem> changed = [], left = [];
         foreach (var item in asked)
         {
-            if (kind is ChangeKind.Delete ? !item.CanBeDeleted || OpensFiles(item) : wish.Of(item) is ChangeKind.TurnOffForAllUsers ? item.Lock is not null || item.HasLockedHalf : !item.CanBeSwitched)
+            if (!MayBe(wish.Of(item), item))
                 left.Add(item);
             else if (asked.Count == 1 && !(kind is ChangeKind.Delete && ChangesDoubleClick(wish, item)))
                 changed.Add(item); // what keeps it from being changed is told as for any other, but nobody is asked whether to delete what stays
@@ -123,6 +125,16 @@ public sealed class ChangePlanner(IRegistry registry, IMenuFiles files, IShortcu
                 || (kind is ChangeKind.Delete && OpensFiles(item)) || ChangesDoubleClick(wish, item)),
         };
     }
+
+    /// <summary>False when this app does not do that to the item.</summary>
+    private bool MayBe(ChangeKind kind, MenuItem item) => kind switch
+    {
+        ChangeKind.Delete => item.CanBeDeleted && !OpensFiles(item),
+        ChangeKind.TurnOffForAllUsers => item.Lock is null && !item.HasLockedHalf,
+        ChangeKind.ShowOnlyWithShift => item.CanBeShownOnlyWithShift,
+        ChangeKind.ShowAlways => item.CanBeShownAlways,
+        _ => item.CanBeSwitched,
+    };
 
     /// <summary>The items that were leftovers when they were read, and are none now.</summary>
     /// <returns>Those that work again, and those of which that cannot be told.</returns>
@@ -182,6 +194,15 @@ public sealed class ChangePlanner(IRegistry registry, IMenuFiles files, IShortcu
                 break;
             case ChangeKind.TurnOn:
                 TurnOn(writes, items);
+                break;
+            case ChangeKind.ShowOnlyWithShift:
+                // One that is gone by now would leave nothing but the mark.
+                foreach (var verb in items.OfType<ShellVerb>().Where(verb => registry.Read(verb.Key) is not null))
+                    UserMarks.AskForShift(writes, verb.Key);
+                break;
+            case ChangeKind.ShowAlways:
+                foreach (var verb in items.OfType<ShellVerb>())
+                    UserMarks.AskForShiftNoMore(writes, verb.Key);
                 break;
             default:
                 Delete(writes, items);

@@ -126,6 +126,8 @@ internal static class ChangeWording
         ChangeKind.PutIntoMainMenu => UiText.PutIntoMainMenu(change.Subject),
         ChangeKind.PutUnderExtensions when change.Subject.Length == 0 => arrangement is null ? UiText.OwnGoIntoMainMenuNoMore : UiText.OwnTakenOutOfMainMenu,
         ChangeKind.PutUnderExtensions => UiText.PutUnderExtensions(change.Subject),
+        ChangeKind.ShowOnlyWithShift => change.ItemCount > 1 ? UiText.SeveralShownOnlyWithShift(change.ItemCount) : UiText.ShownOnlyWithShift(change.Subject),
+        ChangeKind.ShowAlways => change.ItemCount > 1 ? UiText.SeveralShownAlways(change.ItemCount) : UiText.ShownAlways(change.Subject),
         ChangeKind.PutRight when change.Subject.Length == 0 => UiText.OwnIsPutRight,
         ChangeKind.PutRight => UiText.IsPutRight(NameOfSwitch(change.Subject)),
         _ => throw new ArgumentOutOfRangeException(nameof(change), change.Kind, message: null),
@@ -158,6 +160,7 @@ internal static class ChangeWording
         ChangeKind.Restore => "\uE74E",
         ChangeKind.PutIntoSubmenu or ChangeKind.TakeOutOfSubmenu or ChangeKind.PutIntoMainMenu or ChangeKind.PutUnderExtensions => "\uE8FD",
         ChangeKind.SwitchOn or ChangeKind.PutRight => "\uE73E",
+        ChangeKind.ShowOnlyWithShift or ChangeKind.ShowAlways => ChangeActions.ShiftGlyph,
         _ => "\uE733",
     };
 

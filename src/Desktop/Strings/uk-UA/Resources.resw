@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Вимкнути для всіх користувачів</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Показувати лише з клавішею Shift</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Показувати завжди</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Заблокувати</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>Пункт «{0}» увімкнуто</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Пункт «{0}» тепер видно лише з клавішею Shift</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>Пункт «{0}» знову видно без клавіші Shift</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>Пункт «{0}» заблоковано для вас</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>Увімкнуто {0} пункт|Увімкнуто {0} пункти|Увімкнуто {0} пунктів</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Лише з клавішею Shift видно {0} пункт|Лише з клавішею Shift видно {0} пункти|Лише з клавішею Shift видно {0} пунктів</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>Знову без клавіші Shift видно {0} пункт|Знову без клавіші Shift видно {0} пункти|Знову без клавіші Shift видно {0} пунктів</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>Видалено {0} пункт|Видалено {0} пункти|Видалено {0} пунктів</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Вимкнути для всіх користувачів</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Лише з Shift</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Видалити</value>

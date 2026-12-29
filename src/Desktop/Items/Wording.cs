@@ -190,6 +190,7 @@ internal static class Wording
         SwitchedCommand { Files: SwitchedFor.Pictures } => UiText.TypeImage,
         SwitchedCommand { Files: SwitchedFor.Printable } => UiText.PrintableFiles,
         _ when item.Places.Contains(MenuPlace.AllFiles) && item.Parts.All(part => part is ModernVerb { NamePattern: not null }) => $"{PlacesOf(item.Places, isWhole)} · {UiText.OnlyIfConditionHolds}",
+        _ when item.Parts.All(part => part is ShellVerb { NeedsShift: true }) => $"{PlacesOf(item.NarrowedPlaces, isWhole)} · {UiText.OnlyWithShift}",
         _ => PlacesOf(item.NarrowedPlaces, isWhole),
     };
 

@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Отключить для всех пользователей</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Показывать только с клавишей Shift</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Показывать всегда</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Заблокировать</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>Пункт «{0}» включен</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Пункт «{0}» виден только с клавишей Shift</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>Пункт «{0}» снова виден без клавиши Shift</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>Пункт «{0}» заблокирован для вас</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>Включен {0} пункт|Включено {0} пункта|Включено {0} пунктов</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Только с клавишей Shift виден {0} пункт|Только с клавишей Shift видны {0} пункта|Только с клавишей Shift видно {0} пунктов</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>Снова без клавиши Shift виден {0} пункт|Снова без клавиши Shift видны {0} пункта|Снова без клавиши Shift видно {0} пунктов</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>Удален {0} пункт|Удалено {0} пункта|Удалено {0} пунктов</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Отключить для всех пользователей</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Только с Shift</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Удалить</value>

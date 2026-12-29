@@ -351,9 +351,10 @@ public sealed class MenuNews(MenuCatalogReader reader, IRegistry registry, IMenu
     }
 
     /// <summary>What a double-click does cannot be turned off, and every program that opens files brings one. A program the user has picked
-    /// under "Choose an app on your PC" is no program's doing either: Windows itself registers it then.</summary>
+    /// under "Choose an app on your PC" is no program's doing either: Windows itself registers it then. And what this app had written for the user shows only once the
+    /// program is gone.</summary>
     private bool IsNoNews(MenuItem item) =>
-        item.Lock is ItemLock.OpensFiles || (item is OpenWithItem program && OpenWithPrograms.IsPickedByUser(registry, program));
+        item is { Lock: ItemLock.OpensFiles } or ShellVerb { IsOnlyMark: true } || (item is OpenWithItem program && OpenWithPrograms.IsPickedByUser(registry, program));
 
     private static IReadOnlyList<PresentItem> ItemsOf(MenuCatalog catalog) =>
     [

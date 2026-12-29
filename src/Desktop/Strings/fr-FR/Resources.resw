@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Désactiver pour tous les utilisateurs</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Afficher uniquement avec Maj</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Toujours afficher</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Bloquer</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>« {0} » est activé</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>« {0} » s’affiche uniquement avec Maj</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>« {0} » s’affiche à nouveau sans Maj</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>« {0} » est bloqué pour vous</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>{0} élément est activé|{0} éléments sont activés</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} élément s’affiche uniquement avec Maj|{0} éléments s’affichent uniquement avec Maj</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} élément s’affiche à nouveau sans Maj|{0} éléments s’affichent à nouveau sans Maj</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>{0} élément est supprimé|{0} éléments sont supprimés</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Désactiver pour tous les utilisateurs</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Avec Maj seulement</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Supprimer</value>

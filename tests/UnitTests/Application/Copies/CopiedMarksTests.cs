@@ -105,6 +105,8 @@ public class CopiedMarksTests
     [InlineData("HideBasedOnVelocityId", null, 0x639bc8, true)]
     [InlineData("HideBasedOnVelocityId", null, 0, false)] // it would show what is hidden for all users
     [InlineData("CommandFlags", 0x20, null, false)]
+    [InlineData("Extended", null, "", true)]
+    [InlineData("Extended", "", null, true)]
     [InlineData("Icon", null, "", false)]
     [InlineData("", null, "Evil", false)]
     public void ValueOfACommandOfPrograms_IsWritten_OnlyWhenItHidesIt(string name, object? before, object? after, bool isAllowed)

@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Desactivar para todos los usuarios</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Mostrar solo con Mayús</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Mostrar siempre</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Bloquear</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>Se ha activado “{0}”</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>“{0}” se muestra solo con Mayús</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>“{0}” vuelve a mostrarse sin Mayús</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>Se ha bloqueado “{0}” para ti</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>Se ha activado {0} elemento|Se han activado {0} elementos</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Se muestra {0} elemento solo con Mayús|Se muestran {0} elementos solo con Mayús</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>Vuelve a mostrarse {0} elemento sin Mayús|Vuelven a mostrarse {0} elementos sin Mayús</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>Se ha eliminado {0} elemento|Se han eliminado {0} elementos</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Desactivar para todos los usuarios</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Solo con Mayús</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Eliminar</value>

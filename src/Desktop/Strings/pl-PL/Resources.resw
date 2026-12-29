@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>Wyłącz dla wszystkich</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Pokazuj tylko z klawiszem Shift</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>Pokazuj zawsze</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>Zablokuj</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>Włączono „{0}”</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>Element „{0}” widać tylko z klawiszem Shift</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>Element „{0}” znów widać bez klawisza Shift</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>Zablokowano „{0}” dla Ciebie</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>Włączono {0} element|Włączono {0} elementy|Włączono {0} elementów</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} element widać tylko z klawiszem Shift|{0} elementy widać tylko z klawiszem Shift|{0} elementów widać tylko z klawiszem Shift</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} element znów widać bez klawisza Shift|{0} elementy znów widać bez klawisza Shift|{0} elementów znów widać bez klawisza Shift</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>Usunięto {0} element|Usunięto {0} elementy|Usunięto {0} elementów</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>Wyłącz dla wszystkich</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Tylko z Shift</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>Usuń</value>

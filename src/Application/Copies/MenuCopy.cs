@@ -77,7 +77,8 @@ public sealed record CopiedClassic(string Place, string Folder, string Name, IRe
 
     /// <summary>True when it brings nothing but that the item is off for the user.</summary>
     [JsonIgnore]
-    public bool IsOnlyMark => Parts is [{ IsForAll: false, IsAside: false, Key: { Values.Count: > 0 } key }] && CopyKeys.AreMarks(KeyOf(isForAll: false, isAside: false), key);
+    public bool IsOnlyMark => Parts is [{ IsForAll: false, IsAside: false, Key: { Values.Count: > 0 } key }] && KeyOf(isForAll: false, isAside: false) is var place
+        && CopyKeys.AreMarks(place, key) && !key.Values.All(value => UserMarks.AsksForShift(place, value.Name));
 
     /// <summary>Where a part of it lies.</summary>
     internal RegistryLocation KeyOf(bool isForAll, bool isAside) => new(

@@ -116,14 +116,16 @@ internal sealed class CopyRestorer(WriteList writes, CopyForm form, IReadOnlyLis
             StoredCommand.TurnOn(writes, key, classId);
     }
 
-    /// <summary>Brings back what the user had of an item of all users: a mark that turned it off, or none.</summary>
+    /// <summary>Brings back what the user had of an item of all users: a mark that turned it off or had it shown only with Shift, or none.</summary>
     /// <param name="wanted">Null or empty for none.</param>
     private void Mark(RegistryLocation key, CopiedKey? wanted)
     {
         if (wanted is null or { Values.Count: 0 })
         {
-            // One that turns it off was made since.
+            // One was made since.
             UserMarks.TakeAway(writes, key);
+            if (UserMarks.AreAllAt(writes.Registry, key))
+                UserMarks.AskForShiftNoMore(writes, key);
             return;
         }
 

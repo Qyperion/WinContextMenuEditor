@@ -7,7 +7,7 @@ using WinContextMenuEditor.Application.Changes;
 
 namespace WinContextMenuEditor.Desktop.Items;
 
-/// <param name="kind">To turn the picked items on or off, for this user or for all, or to delete them.</param>
+/// <param name="kind">See <see cref="ChangePlanner.ForSeveral(ChangeKind, IReadOnlyList{Domain.MenuItem}, string?)"/>.</param>
 internal sealed class PickedActionEventArgs(ChangeKind kind) : EventArgs
 {
     public ChangeKind Kind => kind;
@@ -24,6 +24,7 @@ internal sealed partial class PickBar
     private const double RoomToCount = 24;
 
     private bool _isAllPicked;
+    private bool _showsAlways;
 
     public PickBar() => InitializeComponent();
 
@@ -50,6 +51,12 @@ internal sealed partial class PickBar
         TurnOnButton.IsEnabled = picked.CanBeTurnedOn;
         TurnOffButton.IsEnabled = picked.CanBeTurnedOff;
         TurnOffForAllButton.IsEnabled = picked.CanBeTurnedOffForAll;
+
+        // It says what it would do, and goes the other way once all of them need Shift.
+        _showsAlways = picked is { CanBeShownOnlyWithShift: false, CanBeShownAlways: true };
+        ShiftButton.IsEnabled = picked.CanBeShownOnlyWithShift || _showsAlways;
+        ShiftButton.Label = _showsAlways ? UiText.ShowAlways : UiText.PickOnlyWithShift;
+        FitLabels(ActualWidth);
         DeleteButton.IsEnabled = picked.CanBeDeleted;
     }
 
@@ -58,6 +65,8 @@ internal sealed partial class PickBar
     private void OnTurnOnClick(object sender, RoutedEventArgs e) => Request(ChangeKind.TurnOn);
 
     private void OnTurnOffClick(object sender, RoutedEventArgs e) => Request(ChangeKind.TurnOff);
+
+    private void OnShiftClick(object sender, RoutedEventArgs e) => Request(_showsAlways ? ChangeKind.ShowAlways : ChangeKind.ShowOnlyWithShift);
 
     private void OnTurnOffForAllClick(object sender, RoutedEventArgs e) => Request(ChangeKind.TurnOffForAllUsers);
 
@@ -74,18 +83,20 @@ internal sealed partial class PickBar
             EndRequested?.Invoke(this, EventArgs.Empty);
     }
 
-    private void OnSizeChanged(object sender, SizeChangedEventArgs e)
+    private void OnSizeChanged(object sender, SizeChangedEventArgs e) => FitLabels(e.NewSize.Width);
+
+    private void FitLabels(double room)
     {
         // How wide the labels are depends on the language, and is only known once they are there.
         ShowLabels(true);
         var others = VisualTree.WidthOf(AllBox) + VisualTree.WidthOf(CountText) + RoomToCount + (2 * Root.ColumnSpacing) + Root.Padding.Left + Root.Padding.Right;
-        ShowLabels(e.NewSize.Width >= others + VisualTree.WidthOf(Commands));
+        ShowLabels(room >= others + VisualTree.WidthOf(Commands));
 
         void ShowLabels(bool areShown)
         {
             Root.ColumnSpacing = areShown ? Spacing : SpacingWithoutLabels;
             Commands.DefaultLabelPosition = areShown ? CommandBarDefaultLabelPosition.Right : CommandBarDefaultLabelPosition.Collapsed;
-            foreach (var button in new[] { TurnOnButton, TurnOffButton, TurnOffForAllButton, DeleteButton, EndButton })
+            foreach (var button in new[] { TurnOnButton, TurnOffButton, ShiftButton, TurnOffForAllButton, DeleteButton, EndButton })
             {
                 button.Width = areShown ? double.NaN : WidthWithoutLabel;
                 ToolTipService.SetToolTip(button, areShown ? null : button.Label);

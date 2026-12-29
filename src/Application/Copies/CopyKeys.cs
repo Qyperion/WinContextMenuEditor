@@ -46,7 +46,7 @@ internal static class CopyKeys
         return key.Hive is Hive.CurrentUser && Array.TrueForAll(names, MenuKeys.IsKeyName) && MenuKeys.IsItemOfFiles(names);
     }
 
-    /// <summary>True when there is nothing in the key but what turns its item off, or nothing at all.</summary>
+    /// <summary>True when there is nothing in the key but what turns its item off or has it shown only with Shift, or nothing at all.</summary>
     public static bool AreMarks(RegistryLocation key, CopiedKey copied) => copied.Keys.Count == 0
         && UserMarks.AreAll(key, new RegistryTree([.. copied.Values.Select(value => new NamedValue(value.Name, value.Text is { } text ? RegistryValue.OfText(text, value.Type) : new RegistryValue(value.Type, value.Bytes ?? [])))], []));
 
@@ -74,8 +74,8 @@ internal static class CopyKeys
         };
     }
 
-    /// <summary>True for a write that only turns an item off for the user or lets it be shown again. A value that another program has there for anything else
-    /// is neither written nor taken away.</summary>
+    /// <summary>True for a write that only turns an item off for the user, has it shown to them only with Shift, or lets it be shown again. A value that another program
+    /// has there for anything else is neither written nor taken away.</summary>
     private static bool IsMark(RegistryWrite write)
     {
         return HoldsMark(write.Key) && write switch
@@ -85,9 +85,9 @@ internal static class CopyKeys
             _ => false,
         };
 
-        bool IsNoneOrHides(string name, RegistryValue? value) => value is null || UserMarks.Hides(write.Key, name, value);
+        bool IsNoneOrHides(string name, RegistryValue? value) => value is null || UserMarks.Hides(write.Key, name, value) || UserMarks.AsksForShift(write.Key, name);
 
-        bool IsEmptyOrHides(RegistryTree? tree) => tree is null || (UserMarks.AreAll(write.Key, tree) && tree.Values.All(value => UserMarks.Hides(write.Key, value.Name, value.Value)));
+        bool IsEmptyOrHides(RegistryTree? tree) => tree is null || (UserMarks.AreAll(write.Key, tree) && tree.Values.All(value => IsNoneOrHides(value.Name, value.Value)));
     }
 
     private static bool IsOfMenu(IRegistry registry, ValueWrite write, string[] names)

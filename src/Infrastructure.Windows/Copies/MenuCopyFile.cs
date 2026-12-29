@@ -22,7 +22,8 @@ public static class MenuCopyFile
     private const int VersionBeforeSwitches = 2;
     private const int VersionBeforeLocked = 3;
     private const int VersionBeforeLeftOut = 4;
-    private const int Version = 5;
+    private const int VersionBeforeShift = 5;
+    private const int Version = 6;
 
     private const long Longest = 64 * 1024 * 1024;
 
@@ -111,7 +112,8 @@ public static class MenuCopyFile
     }
 
     private static int VersionOf(MenuCopy copy) =>
-        copy.LeftOut is not null ? Version
+        copy.Items.Any(CopyCheck.AsksForShiftOfLocked) ? Version
+        : copy.LeftOut is not null ? VersionBeforeShift
         : copy.HasItemsLockedForAll ? VersionBeforeLeftOut
         : copy.HasArrangedMenu || copy.Items.Any(item => item is CopiedMenuSwitch) ? VersionBeforeLocked
         : copy.IsPartial || copy.Items.Any(item => item is CopiedAppMenu) ? VersionBeforeSwitches

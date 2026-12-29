@@ -12,6 +12,12 @@ public sealed record PickedItems(IReadOnlyList<MenuItem> Items)
     /// <inheritdoc cref="ItemFacts.CanBeTurnedOffForAll"/>
     public bool CanBeTurnedOffForAll => Items.Any(item => item.CanBeTurnedOffForAll);
 
+    /// <inheritdoc cref="ItemFacts.CanBeShownOnlyWithShift"/>
+    public bool CanBeShownOnlyWithShift => Items.Any(item => item.CanBeShownOnlyWithShift);
+
+    /// <inheritdoc cref="ItemFacts.CanBeShownAlways"/>
+    public bool CanBeShownAlways => Items.Any(item => item.CanBeShownAlways);
+
     /// <summary>True when that is so for one of them: the change names the others.</summary>
     public bool CanBeDeleted => Items.Any(item => item.CanBeDeleted);
 

@@ -138,6 +138,13 @@ public sealed record ShellVerb : ClassicMenuItem, IKeyedCommand
     /// <summary>Shown only when Shift is held down.</summary>
     public bool NeedsShift { get; init; }
 
+    /// <summary>The keys that say so. It takes only one, and it is one of the user alone where they have asked this app for it.</summary>
+    public IReadOnlyList<RegistryLocation> ShiftKeys { get; init; } = [];
+
+    /// <summary>True for what is left of a command of all users that this one had shown only with Shift, once its program is gone: Windows goes on to show the
+    /// key by its name then.</summary>
+    public bool IsOnlyMark { get; init; }
+
     public bool IsOwn => Key.Name.StartsWith(OwnCommand.KeyPrefix, StringComparison.OrdinalIgnoreCase);
 
     /// <summary>Its key under <c>Software\Classes</c>, the same whichever hive it is in.</summary>

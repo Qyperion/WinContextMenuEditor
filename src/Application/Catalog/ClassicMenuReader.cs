@@ -37,6 +37,7 @@ internal sealed class ClassicMenuReader(IRegistry registry, ComClasses classes, 
         var explorerCommand = StoredCommand.ClassIn(verb.Text(VerbMarks.Handler));
         var (handlerId, handler, program, problem, startsNothing) = BehindOf(verb);
         var nothing = startsNothing ? new ReadProblem(ReadProblemKind.NoAction, key.Location.ToString()) : null;
+        var shiftKeys = verb.All(CommandValues.Shift).Select(stored => stored.Key).ToList();
 
         return new ShellVerb
         {
@@ -58,7 +59,9 @@ internal sealed class ClassicMenuReader(IRegistry registry, ComClasses classes, 
             OpensSubmenu = OpensSubmenu(verb),
             AsAdministrator = !OpensSubmenu(verb) && CommandLine.Parse(command.Text("") ?? "").AsAdministrator,
             Condition = verb.Text(CommandValues.Condition),
-            NeedsShift = verb.Has(CommandValues.Shift),
+            NeedsShift = shiftKeys.Count > 0,
+            ShiftKeys = shiftKeys,
+            IsOnlyMark = key.OtherHive is null && shiftKeys.Contains(key.Location) && UserMarks.AreAllAt(registry, key.Location) && key.Location.Hive is Hive.CurrentUser,
             DisableMarks = VerbMarks.Of(verb),
             AreMarksComplete = verb.Problems.Count == 0,
             WorksAlone = problem is not null && BehindOf(MergedKey.Read(registry, key.Location.Path, key.Location.Hive), OnlyFor(key.Location)) is { Problem: null, StartsNothing: false },

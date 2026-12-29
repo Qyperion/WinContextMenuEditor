@@ -36,6 +36,7 @@ internal sealed class ChangeActions(
 {
     /// <summary>A copy may bring back hundreds of items, and nobody reads more than this before they answer.</summary>
     private const int MostLines = 200;
+    public const string ShiftGlyph = "\uE752";
 
     /// <summary>One change at a time: the next would be planned for what the first is about to change.</summary>
     private readonly SemaphoreSlim _turn = new(1);
@@ -240,7 +241,7 @@ internal sealed class ChangeActions(
         MakeAsync(planner => planner.ForSeveral(isOn ? ChangeKind.TurnOn : ChangeKind.TurnOff, items, app));
 
     /// <summary>Does the same to all of the items the user has picked.</summary>
-    /// <param name="kind">To turn them on or off, for this user or for all, or to delete them.</param>
+    /// <param name="kind">See <see cref="ChangePlanner.ForSeveral(ChangeKind, IReadOnlyList{MenuItem}, string?)"/>.</param>
     /// <returns>See <see cref="MakeAsync"/>.</returns>
     public Task<bool> ChangeSeveralAsync(ChangeKind kind, IReadOnlyList<MenuItem> items) =>
         // The list may be hours old, or from the middle of an update that had taken the program away.
@@ -255,6 +256,11 @@ internal sealed class ChangeActions(
     /// <summary>What else can be done with an item than to turn it on or off.</summary>
     public IEnumerable<ItemAction> For(MenuItem item)
     {
+        if (item.CanBeShownOnlyWithShift)
+            yield return new ItemAction(UiText.ShowOnlyWithShift, ShiftGlyph, () => ChangeSeveralAsync(ChangeKind.ShowOnlyWithShift, new[] { item }));
+        if (item.CanBeShownAlways)
+            yield return new ItemAction(UiText.ShowAlways, ShiftGlyph, () => ChangeSeveralAsync(ChangeKind.ShowAlways, new[] { item }));
+
         if (item.CanBeTurnedOffForAll)
             yield return new ItemAction(UiText.TurnOffForAllUsers, "\uEA18", () => ChangeSeveralAsync(ChangeKind.TurnOffForAllUsers, new[] { item }));
 

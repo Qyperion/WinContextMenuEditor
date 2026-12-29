@@ -591,6 +591,12 @@
   <data name="TurnOffForAllUsers" xml:space="preserve">
     <value>すべてのユーザーでオフにする</value>
   </data>
+  <data name="ShowOnlyWithShift" xml:space="preserve">
+    <value>Shift キーを押したときだけ表示</value>
+  </data>
+  <data name="ShowAlways" xml:space="preserve">
+    <value>常に表示</value>
+  </data>
   <data name="Block" xml:space="preserve">
     <value>ブロック</value>
   </data>
@@ -786,6 +792,12 @@
   <data name="TurnedOnFormat" xml:space="preserve">
     <value>「{0}」をオンにしました</value>
   </data>
+  <data name="ShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>「{0}」を Shift キーを押したときだけ表示します</value>
+  </data>
+  <data name="ShownAlwaysFormat" xml:space="preserve">
+    <value>「{0}」を再び Shift キーなしで表示します</value>
+  </data>
   <data name="BlockedFormat" xml:space="preserve">
     <value>「{0}」を現在のユーザーに対してブロックしました</value>
   </data>
@@ -822,6 +834,12 @@
   </data>
   <data name="SeveralTurnedOnFormat" xml:space="preserve">
     <value>{0} 個の項目をオンにしました</value>
+  </data>
+  <data name="SeveralShownOnlyWithShiftFormat" xml:space="preserve">
+    <value>{0} 個の項目を Shift キーを押したときだけ表示します</value>
+  </data>
+  <data name="SeveralShownAlwaysFormat" xml:space="preserve">
+    <value>{0} 個の項目を再び Shift キーなしで表示します</value>
   </data>
   <data name="SeveralDeletedFormat" xml:space="preserve">
     <value>{0} 個の項目を削除しました</value>
@@ -3042,6 +3060,9 @@
   </data>
   <data name="PickTurnOffForAllButton.Label" xml:space="preserve">
     <value>すべてのユーザーでオフにする</value>
+  </data>
+  <data name="PickOnlyWithShift" xml:space="preserve">
+    <value>Shift キーのみ</value>
   </data>
   <data name="PickDeleteButton.Label" xml:space="preserve">
     <value>削除</value>

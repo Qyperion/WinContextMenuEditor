@@ -134,6 +134,10 @@ public static class CopyCheck
     internal static bool IsLockedForAll(CopiedClassic item) => item.Parts is [{ IsForAll: false, IsAside: false, Key: var key }] && item.KeyOf(isForAll: false, isAside: false) is var place
         && !CopyKeys.HoldsItem(place.Path) && CopyKeys.AreMarks(place, key);
 
+    /// <summary>True for a command of programs and shortcuts that the user has only with Shift. Older versions of this app take no such copy.</summary>
+    public static bool AsksForShiftOfLocked(CopiedItem item) => item is CopiedClassic { Folder: "shell" } classic
+        && IsLockedForAll(classic) && classic.Parts[0].Key.Values.Any(value => UserMarks.AsksForShift(classic.KeyOf(isForAll: false, isAside: false), value.Name));
+
     /// <summary>The classes the extension names, by its key or in it.</summary>
     internal static IReadOnlyList<Guid> ClassesOf(CopiedClassic item) => item.Folder is "shell" ? [] :
     [

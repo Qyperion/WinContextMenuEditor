@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>“{0}” bir dosyaya kaydedildi</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>{0} komut bir dosyaya kaydedildi</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>Başka bir bilgisayarda bunu Yeni › Dosyadan ile açın. Dosyada bilgisayarınızın adı yer almaz; yollar ve bağımsız değişkenler yer alır.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Klasik menü</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Aradığınız yok mu?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Git, 7-Zip ve diğer programlar için komut setleri vardır. Birini indirin, Yeni › Dosyadan ile açın ve istediklerinizi seçin.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>GitHub’da daha fazla komut</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Modern menüdeki komutlarınız</value>

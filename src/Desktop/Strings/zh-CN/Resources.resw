@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>已将“{0}”保存到文件</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>已将 {0} 个命令保存到文件</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>在另一台电脑上，可以通过“新建 › 从文件”打开它。其中不包含你的电脑名称，但包含路径和参数。</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>经典菜单</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>没有你需要的命令？</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>有适用于 Git、7-Zip 和其他程序的命令集。下载一个，通过“新建 › 从文件”打开，然后选择需要的命令。</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>GitHub 上的更多命令</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>你在现代菜单中的命令</value>

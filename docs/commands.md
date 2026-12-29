@@ -21,7 +21,8 @@ Later you find it under **My commands**:
 <a href="images/my-commands-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/my-commands-dark.webp"><img src="images/my-commands-light.webp" width="830" alt="The page My commands with five commands and submenus for both menus and one for the classic menu"></picture></a>
 
 - **Edit…** changes it, and **Duplicate…** makes a second one from it.
-- **Save to a file…** is for another computer. Open the file there with **New › From a file…**.
+- **Save to a file…** is for another computer. Open the file there with **New › From a file…**. For several commands in one file press **Select** first.
+- **Others have made some too:** there are [sets of commands](../commands/README.md) for Git, 7-Zip and other programs.
 
 ## Try it before you save
 

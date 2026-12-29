@@ -7,6 +7,9 @@ public static class OwnRepository
 
     public static readonly Uri Page = new($"https://github.com/{Name}");
 
+    /// <summary>Sets of commands that anybody may add to and take from.</summary>
+    public static readonly Uri Commands = new($"{Page.AbsoluteUri}/tree/main/commands");
+
     /// <summary>Tells of the newest release that is neither a draft nor a preview.</summary>
     public static readonly Uri LatestRelease = new($"https://api.github.com/repos/{Name}/releases/latest");
 

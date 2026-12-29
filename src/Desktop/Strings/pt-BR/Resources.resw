@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>“{0}” foi salvo em um arquivo</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>{0} comando foi salvo em um arquivo|{0} comandos foram salvos em um arquivo</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>Em outro computador, abra-o com Novo › De um arquivo. O nome do seu computador não está nele; os caminhos e argumentos, sim.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Menu clássico</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Não é o que você precisa?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Há conjuntos de comandos para o Git, o 7-Zip e outros programas. Baixe um, abra-o com Novo › De um arquivo e escolha o que quiser.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>Mais comandos no GitHub</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Seus comandos no menu moderno</value>

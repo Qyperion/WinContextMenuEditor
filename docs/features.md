@@ -46,7 +46,8 @@
 - **Ready-made commands** to add with one press: open a terminal here, copy a path without quotation marks, file hashes, block a program in the
   firewall, and more.
 - **From the classic menu.** Copy a command of another app, such as “Open Git Bash here”, into the modern menu.
-- **Duplicate** a command, or save it to a file for another computer.
+- **Duplicate** a command, or save one or several to a file for another computer.
+- **Take a set** that others have made, for [Git, 7-Zip and other programs](../commands/README.md).
 
 More on the page [Your own commands](commands.md), also on [file names that look like commands](commands.md#file-names-that-look-like-commands).
 

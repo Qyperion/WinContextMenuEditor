@@ -753,6 +753,7 @@ internal static class UiText
     private static string SeveralTurnedOnFormat => Get();
     private static string SeveralShownOnlyWithShiftFormat => Get();
     private static string SeveralShownAlwaysFormat => Get();
+    private static string CommandsSavedFormat => Get();
     private static string ShownOnlyWithShiftFormat => Get();
     private static string ShownAlwaysFormat => Get();
     private static string SeveralDeletedFormat => Get();
@@ -970,6 +971,8 @@ internal static class UiText
     public static string SeveralShownOnlyWithShift(int items) => Counted(SeveralShownOnlyWithShiftFormat, items, items);
 
     public static string ShownAlways(string name) => Format(ShownAlwaysFormat, name);
+
+    public static string CommandsSaved(int commands) => Counted(CommandsSavedFormat, commands, commands);
 
     public static string SeveralShownAlways(int items) => Counted(SeveralShownAlwaysFormat, items, items);
 

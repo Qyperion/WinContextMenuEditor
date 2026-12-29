@@ -43,6 +43,11 @@
                     <FontIcon Glyph="&#xEA18;" />
                 </AppBarButton.Icon>
             </AppBarButton>
+            <AppBarButton x:Name="SaveButton" Click="OnSaveClick" Visibility="Collapsed">
+                <AppBarButton.Icon>
+                    <FontIcon Glyph="&#xE74E;" />
+                </AppBarButton.Icon>
+            </AppBarButton>
             <AppBarButton x:Name="DeleteButton" x:Uid="PickDeleteButton" Click="OnDeleteClick">
                 <AppBarButton.Icon>
                     <FontIcon Glyph="&#xE74D;" />

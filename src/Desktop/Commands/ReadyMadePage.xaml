@@ -23,42 +23,49 @@
         </Grid>
 
         <ScrollViewer x:Name="Scroller" Grid.Row="1" IsTabStop="False" Padding="36,0,36,24">
-            <!-- The list is short, and whole for a screen reader. -->
-            <ItemsControl x:Name="Groups" MaxWidth="1000" HorizontalAlignment="Stretch" IsTabStop="False">
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate x:DataType="commands:ReadyMadeRows">
-                        <StackPanel Margin="0,8,0,12" Spacing="4">
-                            <TextBlock Margin="0,0,0,4" AutomationProperties.HeadingLevel="Level2" Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind Title}" />
-                            <ItemsControl IsTabStop="False" ItemsSource="{x:Bind Rows}">
-                                <ItemsControl.ItemTemplate>
-                                    <DataTemplate x:DataType="commands:ReadyMadeRow">
-                                        <Grid
-                                            Margin="0,0,0,4"
-                                            Padding="16,12"
-                                            Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
-                                            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
-                                            BorderThickness="1"
-                                            ColumnDefinitions="Auto,*,Auto"
-                                            ColumnSpacing="14"
-                                            CornerRadius="{ThemeResource ControlCornerRadius}">
-                                            <Grid Width="24" Height="24">
-                                                <FontIcon FontSize="20" Glyph="&#xE770;" Visibility="{x:Bind HasNoIcon, Mode=OneWay}" />
-                                                <Image Source="{x:Bind Icon, Mode=OneWay}" />
+            <StackPanel MaxWidth="1000" HorizontalAlignment="Stretch">
+                <!-- The list is short, and whole for a screen reader. -->
+                <ItemsControl x:Name="Groups" HorizontalAlignment="Stretch" IsTabStop="False">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="commands:ReadyMadeRows">
+                            <StackPanel Margin="0,8,0,12" Spacing="4">
+                                <TextBlock Margin="0,0,0,4" AutomationProperties.HeadingLevel="Level2" Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind Title}" />
+                                <ItemsControl IsTabStop="False" ItemsSource="{x:Bind Rows}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate x:DataType="commands:ReadyMadeRow">
+                                            <Grid
+                                                Margin="0,0,0,4"
+                                                Padding="16,12"
+                                                Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                                                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                                                BorderThickness="1"
+                                                ColumnDefinitions="Auto,*,Auto"
+                                                ColumnSpacing="14"
+                                                CornerRadius="{ThemeResource ControlCornerRadius}">
+                                                <Grid Width="24" Height="24">
+                                                    <FontIcon FontSize="20" Glyph="&#xE770;" Visibility="{x:Bind HasNoIcon, Mode=OneWay}" />
+                                                    <Image Source="{x:Bind Icon, Mode=OneWay}" />
+                                                </Grid>
+                                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                    <TextBlock Text="{x:Bind Name}" TextWrapping="Wrap" />
+                                                    <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Hint}" TextWrapping="Wrap" />
+                                                    <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Note}" TextWrapping="Wrap" />
+                                                </StackPanel>
+                                                <Button Grid.Column="2" MinWidth="88" VerticalAlignment="Center" AutomationProperties.Name="{x:Bind ActionName}" Click="OnActionClick" Content="{x:Bind Action}" IsEnabled="{x:Bind IsAvailable}" Tag="{x:Bind}" />
                                             </Grid>
-                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
-                                                <TextBlock Text="{x:Bind Name}" TextWrapping="Wrap" />
-                                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Hint}" TextWrapping="Wrap" />
-                                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Note}" TextWrapping="Wrap" />
-                                            </StackPanel>
-                                            <Button Grid.Column="2" MinWidth="88" VerticalAlignment="Center" AutomationProperties.Name="{x:Bind ActionName}" Click="OnActionClick" Content="{x:Bind Action}" IsEnabled="{x:Bind IsAvailable}" Tag="{x:Bind}" />
-                                        </Grid>
-                                    </DataTemplate>
-                                </ItemsControl.ItemTemplate>
-                            </ItemsControl>
-                        </StackPanel>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <StackPanel x:Name="MorePanel" Margin="0,8,0,0" Spacing="4">
+                    <TextBlock x:Uid="MoreCommandsTitle" AutomationProperties.HeadingLevel="Level2" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                    <TextBlock x:Uid="MoreCommandsHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+                    <HyperlinkButton x:Uid="MoreCommandsLink" Margin="-12,0,0,0" Click="OnMoreClick" />
+                </StackPanel>
+            </StackPanel>
         </ScrollViewer>
     </Grid>
 

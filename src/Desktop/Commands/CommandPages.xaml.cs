@@ -180,6 +180,9 @@ internal sealed partial class CommandPages : ICommandPages
             OpenForm(new CommandTask(Details: null, taken.IsSubmenu, IsInSubmenu: false, Menus: CommandMenus.Modern, Taken: taken));
     }
 
+    public async Task<bool> SaveAsync(IReadOnlyList<MenuItem> commands) =>
+        _tools is { } tools && commands.OfType<OwnCommand>().ToList() is [_, ..] own && await tools.Copies.SaveAsync(own);
+
     private IEnumerable<ItemAction> ForSettings(MenuItem item)
     {
         if (!item.CanBeEdited)

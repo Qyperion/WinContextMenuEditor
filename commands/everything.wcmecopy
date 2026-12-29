@@ -1,0 +1,195 @@
+{
+  "format": "WinContextMenuEditor copy of the menus",
+  "version": 2,
+  "copy": {
+    "origin": {
+      "time": "2026-12-29T12:00:00+00:00",
+      "computer": "",
+      "windows": "Windows 11",
+      "app": "1.1.0"
+    },
+    "items": [
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Everything.Search",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Search here with Everything"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\Everything\\Everything.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\Everything\\Everything.exe\" -path \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory\\Background",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Everything.Search",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Search here with Everything"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\Everything\\Everything.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\Everything\\Everything.exe\" -path \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Drive",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Everything.Search",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Search here with Everything"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\Everything\\Everything.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\Everything\\Everything.exe\" -path \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.Everything.Search",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Search here with Everything"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\Everything\\Everything.exe"
+            },
+            {
+              "name": "MultiSelectModel",
+              "type": "Text",
+              "text": "Single"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "Directory|Directory\\Background|Drive"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "CgAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\Everything\\Everything.exe\" -path \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      }
+    ],
+    "isPartial": true
+  }
+}

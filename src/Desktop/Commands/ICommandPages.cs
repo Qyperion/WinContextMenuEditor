@@ -29,6 +29,10 @@ internal interface ICommandPages
     /// <summary>Lets the user choose a file with commands, and shows what is in it.</summary>
     Task OpenFileAsync();
 
+    /// <summary>Lets the user choose a file and writes commands of theirs to it.</summary>
+    /// <returns>False when that was not done.</returns>
+    Task<bool> SaveAsync(IReadOnlyList<MenuItem> commands);
+
     /// <summary>Lets the user choose a command of another app in the classic menu, and opens the form with a copy of it for the modern one.</summary>
     Task OpenClassicAsync();
 

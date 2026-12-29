@@ -70,19 +70,23 @@ internal sealed class CopyActions(
     }
 
     /// <summary>Writes commands of the user to a file for others, or for another computer.</summary>
-    public async Task SaveAsync(IReadOnlyList<OwnCommand> commands)
+    /// <returns>False when the user chose no file, or was told why there is none.</returns>
+    public async Task<bool> SaveAsync(IReadOnlyList<OwnCommand> commands)
     {
-        if (await PickNewAsync(string.Concat(commands[0].Name.Split(Path.GetInvalidFileNameChars()))) is not { } path)
-            return;
+        var name = commands.Count > 1 ? UiText.MyCommands : commands[0].Name;
+        if (await PickNewAsync(string.Concat(name.Split(Path.GetInvalidFileNameChars()))) is not { } path)
+            return false;
 
         try
         {
             await Task.Run(() => MenuCopyFile.Write(path, new CopyMaker(registry, files, shortcuts, appMenus, ThisComputer.Profile).MakeOf(commands, ThisComputer.Origin(TimeProvider.System))));
-            notify(new Notice(InfoBarSeverity.Success, UiText.CommandSaved(commands[0].Name), UiText.CommandSavedHint, new ItemAction(UiText.ShowInFolder, "", () => ShowInFolderAsync(path))));
+            notify(new Notice(InfoBarSeverity.Success, commands.Count > 1 ? UiText.CommandsSaved(commands.Count) : UiText.CommandSaved(commands[0].Name), UiText.CommandSavedHint, new ItemAction(UiText.ShowInFolder, "", () => ShowInFolderAsync(path))));
+            return true;
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
             notify(ItemActions.Failure(exception));
+            return false;
         }
     }
 

@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>Zapisano „{0}” do pliku</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>Zapisano {0} polecenie do pliku|Zapisano {0} polecenia do pliku|Zapisano {0} poleceń do pliku</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>Na innym komputerze otwórz ten plik, wybierając Nowe › Z pliku. Nie ma w nim nazwy Twojego komputera, ale są ścieżki i argumenty.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Klasyczne menu</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Nie ma tego, czego potrzebujesz?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Dostępne są zestawy poleceń dla programów Git, 7-Zip i innych. Pobierz jeden z nich, otwórz go, wybierając Nowe › Z pliku, i zaznacz to, czego potrzebujesz.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>Więcej poleceń w serwisie GitHub</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Twoje polecenia w nowoczesnym menu</value>

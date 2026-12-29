@@ -34,6 +34,11 @@ internal sealed class Picking
         bar.AllRequested += (_, _) => Pick(row => true);
         bar.NoneRequested += (_, _) => Pick(row => false);
         bar.EndRequested += (_, _) => End();
+        bar.SaveRequested += async (_, _) =>
+        {
+            if (Save is { } save && await save(Picked))
+                End();
+        };
         bar.ActionRequested += async (_, e) =>
         {
             if (Change is { } change && await change(e.Kind, Picked))
@@ -46,6 +51,9 @@ internal sealed class Picking
 
     /// <summary>Changes the picked items. It tells whether that was done.</summary>
     public Func<ChangeKind, IReadOnlyList<MenuItem>, Task<bool>>? Change { get; set; }
+
+    /// <summary>Writes the picked commands of the user to a file. It tells whether that was done.</summary>
+    public Func<IReadOnlyList<MenuItem>, Task<bool>>? Save { get; set; }
 
     public bool IsOn { get; private set; }
 

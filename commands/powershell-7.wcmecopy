@@ -1,0 +1,395 @@
+{
+  "format": "WinContextMenuEditor copy of the menus",
+  "version": 2,
+  "copy": {
+    "origin": {
+      "time": "2026-12-29T12:00:00+00:00",
+      "computer": "",
+      "windows": "Windows 11",
+      "app": "1.1.0"
+    },
+    "items": [
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.Pwsh",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory\\Background",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.Pwsh",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Drive",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.Pwsh",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.Powershell-7.Pwsh",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Open PowerShell 7 here"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+            },
+            {
+              "name": "MultiSelectModel",
+              "type": "Text",
+              "text": "Single"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "Directory|Directory\\Background|Drive"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "CgAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      },
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.PwshAdmin",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here as administrator"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                },
+                {
+                  "name": "HasLUAShield",
+                  "type": "Text",
+                  "text": ""
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -WindowStyle Hidden -Command \"$l=[Environment]::CommandLine;$l=$l.Substring($l.IndexOf(' #'+': ')+4);$b=$l.IndexOf('|');$p=$l.Substring(3,$b-3);$f=$l.Substring($b+2);$q=$f.IndexOf([char]34);$n=[IO.Path]::GetFileName($p.TrimEnd('\\'));$e='';if(!$n-and$p){$n=$p.Substring(0,1)};if(![IO.Directory]::Exists($p)){$e=[IO.Path]::GetExtension($n)};$a=$f.Substring($q+1).Replace('<:n>',$n).Replace('<:b>',$n.Substring(0,$n.Length-$e.Length)).Replace('<:e>',$e);$i=[Diagnostics.ProcessStartInfo]@{FileName=$f.Substring(0,$q);Arguments=$a.Trim();WindowStyle=[int]$l.Substring(1,1);WorkingDirectory=[Environment]::CurrentDirectory};if($l[0]-eq'A'){$i.Verb='RunAs'};[void][Diagnostics.Process]::Start($i)\" #: A0 |\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory\\Background",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.PwshAdmin",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here as administrator"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                },
+                {
+                  "name": "HasLUAShield",
+                  "type": "Text",
+                  "text": ""
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -WindowStyle Hidden -Command \"$l=[Environment]::CommandLine;$l=$l.Substring($l.IndexOf(' #'+': ')+4);$b=$l.IndexOf('|');$p=$l.Substring(3,$b-3);$f=$l.Substring($b+2);$q=$f.IndexOf([char]34);$n=[IO.Path]::GetFileName($p.TrimEnd('\\'));$e='';if(!$n-and$p){$n=$p.Substring(0,1)};if(![IO.Directory]::Exists($p)){$e=[IO.Path]::GetExtension($n)};$a=$f.Substring($q+1).Replace('<:n>',$n).Replace('<:b>',$n.Substring(0,$n.Length-$e.Length)).Replace('<:e>',$e);$i=[Diagnostics.ProcessStartInfo]@{FileName=$f.Substring(0,$q);Arguments=$a.Trim();WindowStyle=[int]$l.Substring(1,1);WorkingDirectory=[Environment]::CurrentDirectory};if($l[0]-eq'A'){$i.Verb='RunAs'};[void][Diagnostics.Process]::Start($i)\" #: A0 |\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Drive",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Powershell-7.PwshAdmin",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open PowerShell 7 here as administrator"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                },
+                {
+                  "name": "HasLUAShield",
+                  "type": "Text",
+                  "text": ""
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -WindowStyle Hidden -Command \"$l=[Environment]::CommandLine;$l=$l.Substring($l.IndexOf(' #'+': ')+4);$b=$l.IndexOf('|');$p=$l.Substring(3,$b-3);$f=$l.Substring($b+2);$q=$f.IndexOf([char]34);$n=[IO.Path]::GetFileName($p.TrimEnd('\\'));$e='';if(!$n-and$p){$n=$p.Substring(0,1)};if(![IO.Directory]::Exists($p)){$e=[IO.Path]::GetExtension($n)};$a=$f.Substring($q+1).Replace('<:n>',$n).Replace('<:b>',$n.Substring(0,$n.Length-$e.Length)).Replace('<:e>',$e);$i=[Diagnostics.ProcessStartInfo]@{FileName=$f.Substring(0,$q);Arguments=$a.Trim();WindowStyle=[int]$l.Substring(1,1);WorkingDirectory=[Environment]::CurrentDirectory};if($l[0]-eq'A'){$i.Verb='RunAs'};[void][Diagnostics.Process]::Start($i)\" #: A0 |\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.Powershell-7.PwshAdmin",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Open PowerShell 7 here as administrator"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\PowerShell\\7\\pwsh.exe"
+            },
+            {
+              "name": "MultiSelectModel",
+              "type": "Text",
+              "text": "Single"
+            },
+            {
+              "name": "AsAdministrator",
+              "type": "Text",
+              "text": ""
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "Directory|Directory\\Background|Drive"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "FAAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\PowerShell\\7\\pwsh.exe\" -NoExit -WorkingDirectory \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      }
+    ],
+    "isPartial": true
+  }
+}

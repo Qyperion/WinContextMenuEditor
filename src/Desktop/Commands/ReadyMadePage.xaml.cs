@@ -90,7 +90,7 @@ internal sealed partial class ReadyMadePage
         (TitleText.Text, HintText.Text) = submenu is null
             ? (UiText.ReadyMadeCommands, UiText.ReadyMadeCommandsHint)
             : (UiText.AddReadyMadeCommand, UiText.AddReadyMadeCommandHint);
-        MenusBox.Visibility = submenu is null ? Visibility.Visible : Visibility.Collapsed;
+        MorePanel.Visibility = MenusBox.Visibility = submenu is null ? Visibility.Visible : Visibility.Collapsed;
         MenusBox.SelectedIndex = Array.IndexOf(Choices, _menus ?? _tools?.Package.UsualMenus ?? CommandMenus.Classic);
         await RefreshAsync();
     }
@@ -226,6 +226,21 @@ internal sealed partial class ReadyMadePage
     }
 
     private void OnActualThemeChanged(FrameworkElement sender, object args) => LoadIcons();
+
+    private void OnMoreClick(object sender, RoutedEventArgs e)
+    {
+        if (_tools is not { } tools)
+            return;
+
+        try
+        {
+            tools.Shell.OpenLink(OwnRepository.Commands);
+        }
+        catch (IOException exception)
+        {
+            tools.Changes.Tell(UiText.ActionFailed, ErrorWording.Of(exception));
+        }
+    }
 
     private void OnBackClick(object sender, RoutedEventArgs e) => Closed?.Invoke(this, EventArgs.Empty);
 }

@@ -125,7 +125,7 @@ internal sealed partial class ItemsPage
         ApplyDensity();
         changes.Switched += OnSwitched;
         changes.AppMenusChanged += OnAppMenusChanged;
-        _picking.Change = changes.ChangeSeveralAsync;
+        (_picking.Change, _picking.Save) = (changes.ChangeSeveralAsync, pages.SaveAsync);
         preferences.Changed += (_, _) =>
         {
             ApplyDensity();
@@ -157,6 +157,7 @@ internal sealed partial class ItemsPage
                 _last = null;
         }
 
+        PickBar.CanSave = page is OwnPage;
         _page = page;
         if (page is TypePage { Type: var type })
             ShowType(type);

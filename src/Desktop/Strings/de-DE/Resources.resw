@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>„{0}“ ist in einer Datei gespeichert</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>{0} Befehl ist in einer Datei gespeichert|{0} Befehle sind in einer Datei gespeichert</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>Öffnen Sie sie auf einem anderen Computer mit Neu › Aus einer Datei. Der Name Ihres Computers steht nicht darin, Pfade und Argumente aber schon.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Klassisches Menü</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Nicht das Richtige dabei?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Es gibt Sammlungen von Befehlen für Git, 7-Zip und andere Programme. Laden Sie eine herunter, öffnen Sie sie mit Neu › Aus einer Datei und wählen Sie aus, was Sie möchten.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>Weitere Befehle auf GitHub</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Ihre Befehle im modernen Menü</value>

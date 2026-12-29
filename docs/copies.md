@@ -55,7 +55,7 @@ Good to know:
 > Your name can still be in it, for example in a script you keep in Send to, or in a shortcut to another computer. Look through a copy before
 > you give it away.
 
-To pass on a single command, use **Save to a file…** in its details instead. That file has no computer name in it.
+To pass on a single command, use **Save to a file…** in its details instead, or pick several under **My commands**. That file has no computer name in it.
 
 ## A copy from somebody else
 

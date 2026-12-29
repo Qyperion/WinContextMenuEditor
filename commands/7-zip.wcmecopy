@@ -1,0 +1,459 @@
+{
+  "format": "WinContextMenuEditor copy of the menus",
+  "version": 2,
+  "copy": {
+    "origin": {
+      "time": "2026-12-29T12:00:00+00:00",
+      "computer": "",
+      "windows": "Windows 11",
+      "app": "1.1.0"
+    },
+    "items": [
+      {
+        "kind": "classic",
+        "place": "*",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.ExtractHere",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Extract to a folder of its own"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                },
+                {
+                  "name": "AppliesTo",
+                  "type": "Text",
+                  "text": "System.FileExtension:=\".7z\" OR System.FileExtension:=\".zip\" OR System.FileExtension:=\".rar\" OR System.FileExtension:=\".tar\" OR System.FileExtension:=\".gz\" OR System.FileExtension:=\".xz\" OR System.FileExtension:=\".iso\""
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" -NoProfile -NonInteractive -WindowStyle Hidden -Command \"$l=[Environment]::CommandLine;$l=$l.Substring($l.IndexOf(' #'+': ')+4);$b=$l.IndexOf('|');$p=$l.Substring(3,$b-3);$f=$l.Substring($b+2);$q=$f.IndexOf([char]34);$n=[IO.Path]::GetFileName($p.TrimEnd('\\'));$e='';if(!$n-and$p){$n=$p.Substring(0,1)};if(![IO.Directory]::Exists($p)){$e=[IO.Path]::GetExtension($n)};$a=$f.Substring($q+1).Replace('<:n>',$n).Replace('<:b>',$n.Substring(0,$n.Length-$e.Length)).Replace('<:e>',$e);$i=[Diagnostics.ProcessStartInfo]@{FileName=$f.Substring(0,$q);Arguments=$a.Trim();WindowStyle=[int]$l.Substring(1,1);WorkingDirectory=[Environment]::CurrentDirectory};if($l[0]-eq'A'){$i.Verb='RunAs'};[void][Diagnostics.Process]::Start($i)\" #: -0 %V|\"%ProgramFiles%\\7-Zip\\7zG.exe\" x \"%V\" \"-o%W\\<:b>\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.7-zip.ExtractHere",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Extract to a folder of its own"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+            },
+            {
+              "name": "Extensions",
+              "type": "Text",
+              "text": ".7z, .zip, .rar, .tar, .gz, .xz, .iso"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "*"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "CgAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" x \"%V\" \"-o%W\\%BaseName%\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      },
+      {
+        "kind": "classic",
+        "place": "*",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.Pack7z",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Pack into a .7z"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.7z\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.Pack7z",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Pack into a .7z"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.7z\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.7-zip.Pack7z",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Pack into a .7z"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "*|Directory"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "FAAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.7z\" \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      },
+      {
+        "kind": "classic",
+        "place": "*",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.PackZip",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Pack into a .zip"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.zip\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.PackZip",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Pack into a .zip"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.zip\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.7-zip.PackZip",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Pack into a .zip"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "*|Directory"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "HgAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" a \"%V.zip\" \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      },
+      {
+        "kind": "classic",
+        "place": "*",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.7-zip.Test",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Test the archive"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+                },
+                {
+                  "name": "MultiSelectModel",
+                  "type": "Text",
+                  "text": "Single"
+                },
+                {
+                  "name": "AppliesTo",
+                  "type": "Text",
+                  "text": "System.FileExtension:=\".7z\" OR System.FileExtension:=\".zip\" OR System.FileExtension:=\".rar\" OR System.FileExtension:=\".tar\" OR System.FileExtension:=\".gz\" OR System.FileExtension:=\".xz\" OR System.FileExtension:=\".iso\""
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" t \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.7-zip.Test",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Test the archive"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%ProgramFiles%\\7-Zip\\7zG.exe"
+            },
+            {
+              "name": "Extensions",
+              "type": "Text",
+              "text": ".7z, .zip, .rar, .tar, .gz, .xz, .iso"
+            },
+            {
+              "name": "MultiSelectModel",
+              "type": "Text",
+              "text": "Single"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "*"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "KAAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%ProgramFiles%\\7-Zip\\7zG.exe\" t \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      }
+    ],
+    "isPartial": true
+  }
+}

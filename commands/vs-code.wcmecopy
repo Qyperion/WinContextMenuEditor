@@ -1,0 +1,180 @@
+{
+  "format": "WinContextMenuEditor copy of the menus",
+  "version": 2,
+  "copy": {
+    "origin": {
+      "time": "2026-12-29T12:00:00+00:00",
+      "computer": "",
+      "windows": "Windows 11",
+      "app": "1.1.0"
+    },
+    "items": [
+      {
+        "kind": "classic",
+        "place": "*",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Vs-code.Code",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open with VS Code"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Vs-code.Code",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open with VS Code"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "classic",
+        "place": "Directory\\Background",
+        "folder": "shell",
+        "name": "WinContextMenuEditor.Set.Vs-code.Code",
+        "parts": [
+          {
+            "isForAll": false,
+            "isAside": false,
+            "key": {
+              "name": "",
+              "values": [
+                {
+                  "name": "MUIVerb",
+                  "type": "Text",
+                  "text": "Open with VS Code"
+                },
+                {
+                  "name": "Icon",
+                  "type": "ExpandableText",
+                  "text": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe"
+                }
+              ],
+              "keys": [
+                {
+                  "name": "command",
+                  "values": [
+                    {
+                      "name": "",
+                      "type": "ExpandableText",
+                      "text": "\"%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\\.\""
+                    }
+                  ],
+                  "keys": []
+                }
+              ]
+            }
+          }
+        ],
+        "blocked": []
+      },
+      {
+        "kind": "modern",
+        "name": "WinContextMenuEditor.Set.Vs-code.Code",
+        "key": {
+          "name": "",
+          "values": [
+            {
+              "name": "MUIVerb",
+              "type": "Text",
+              "text": "Open with VS Code"
+            },
+            {
+              "name": "Icon",
+              "type": "ExpandableText",
+              "text": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe"
+            },
+            {
+              "name": "Places",
+              "type": "Text",
+              "text": "*|Directory|Directory\\Background"
+            },
+            {
+              "name": "Order",
+              "type": "Number",
+              "bytes": "CgAAAA=="
+            }
+          ],
+          "keys": [
+            {
+              "name": "command",
+              "values": [
+                {
+                  "name": "",
+                  "type": "ExpandableText",
+                  "text": "\"%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
+                }
+              ],
+              "keys": []
+            }
+          ]
+        }
+      }
+    ],
+    "isPartial": true
+  }
+}

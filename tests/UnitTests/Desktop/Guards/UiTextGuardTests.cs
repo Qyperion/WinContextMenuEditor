@@ -148,15 +148,15 @@ public class UiTextGuardTests
         // Arrange
         var words = new Dictionary<string, string[][]>(StringComparer.Ordinal)
         {
-            [English] = [["item", "items"], ["byte", "bytes"], ["time", "times"]],
-            ["de-DE"] = [["Eintrag", "Einträge"], ["Byte", "Bytes"], ["Mal", "Mal"]],
-            ["es-ES"] = [["elemento", "elementos"], ["byte", "bytes"], ["vez", "veces"]],
-            ["fr-FR"] = [["élément", "éléments"], ["octet", "octets"], ["fois", "fois"]],
-            ["it-IT"] = [["voce", "voci"], ["byte", "byte"], ["volta", "volte"]],
-            ["pl-PL"] = [["element", "elementy", "elementów"], ["bajt", "bajty", "bajtów"], ["raz", "razy", "razy"]],
-            ["pt-BR"] = [["item", "itens"], ["byte", "bytes"], ["vez", "vezes"]],
-            ["ru-RU"] = [["пункт", "пункта", "пунктов"], ["байт", "байта", "байт"], ["раз", "раза", "раз"]],
-            ["uk-UA"] = [["пункт", "пункти", "пунктів"], ["байт", "байти", "байтів"], ["раз", "рази", "разів"]],
+            [English] = [["item", "items"], ["byte", "bytes"], ["time", "times"], ["command", "commands"]],
+            ["de-DE"] = [["Eintrag", "Einträge"], ["Byte", "Bytes"], ["Mal", "Mal"], ["Befehl", "Befehle"]],
+            ["es-ES"] = [["elemento", "elementos"], ["byte", "bytes"], ["vez", "veces"], ["comando", "comandos"]],
+            ["fr-FR"] = [["élément", "éléments"], ["octet", "octets"], ["fois", "fois"], ["commande", "commandes"]],
+            ["it-IT"] = [["voce", "voci"], ["byte", "byte"], ["volta", "volte"], ["comando", "comandi"]],
+            ["pl-PL"] = [["element", "elementy", "elementów"], ["bajt", "bajty", "bajtów"], ["raz", "razy", "razy"], ["polecenie", "polecenia", "poleceń"]],
+            ["pt-BR"] = [["item", "itens"], ["byte", "bytes"], ["vez", "vezes"], ["comando", "comandos"]],
+            ["ru-RU"] = [["пункт", "пункта", "пунктов"], ["байт", "байта", "байт"], ["раз", "раза", "раз"], ["команда", "команды", "команд"]],
+            ["uk-UA"] = [["пункт", "пункти", "пунктів"], ["байт", "байти", "байтів"], ["раз", "рази", "разів"], ["команду", "команди", "команд"]],
         };
 
         // Act

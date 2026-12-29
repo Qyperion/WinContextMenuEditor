@@ -45,6 +45,10 @@ A file `settings.json` in it with `{ "Language": "en-US" }` starts the app in En
 - Texts are never written in the code: they're in `src/Desktop/Strings`, in every language. `UiTextGuardTests` fails on one that isn't.
 - A commit message is one short line in English.
 
+## Offer commands
+
+Commands that others could use too go into the folder [commands](commands/README.md#add-yours), as files the app itself has written.
+
 ## Translate
 
 ### Correct a word

@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>« {0} » est enregistré dans un fichier</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>{0} commande est enregistrée dans un fichier|{0} commandes sont enregistrées dans un fichier</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>Sur un autre ordinateur, ouvrez-le avec Nouveau › À partir d’un fichier. Le nom de votre ordinateur n’y figure pas ; les chemins et les arguments, si.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Menu classique</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Vous ne trouvez pas ce qu’il vous faut ?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Il existe des ensembles de commandes pour Git, 7-Zip et d’autres programmes. Téléchargez-en un, ouvrez-le avec Nouveau › À partir d’un fichier et choisissez ce que vous voulez.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>Plus de commandes sur GitHub</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Vos commandes dans le menu moderne</value>

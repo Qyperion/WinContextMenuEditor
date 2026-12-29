@@ -39,7 +39,23 @@ internal sealed partial class PickBar
 
     public event EventHandler<PickedActionEventArgs>? ActionRequested;
 
+    /// <summary>The user wants the picked commands in a file.</summary>
+    public event EventHandler? SaveRequested;
+
     public event EventHandler? EndRequested;
+
+    /// <summary>True where all there is to pick are commands of the user.</summary>
+    public bool CanSave
+    {
+        get => SaveButton.Visibility is Visibility.Visible;
+        set
+        {
+            SaveButton.Visibility = value ? Visibility.Visible : Visibility.Collapsed;
+
+            // These have it in their settings, and are there for all users only where the user has said so.
+            ShiftButton.Visibility = value ? Visibility.Collapsed : Visibility.Visible;
+        }
+    }
 
     /// <param name="possible">How many of the listed items can be picked.</param>
     public void Show(PickedItems picked, int possible)
@@ -55,6 +71,7 @@ internal sealed partial class PickBar
         // It says what it would do, and goes the other way once all of them need Shift.
         _showsAlways = picked is { CanBeShownOnlyWithShift: false, CanBeShownAlways: true };
         ShiftButton.IsEnabled = picked.CanBeShownOnlyWithShift || _showsAlways;
+        (SaveButton.Label, SaveButton.IsEnabled) = (UiText.SaveCommand, picked.Items.Count > 0);
         ShiftButton.Label = _showsAlways ? UiText.ShowAlways : UiText.PickOnlyWithShift;
         FitLabels(ActualWidth);
         DeleteButton.IsEnabled = picked.CanBeDeleted;
@@ -67,6 +84,8 @@ internal sealed partial class PickBar
     private void OnTurnOffClick(object sender, RoutedEventArgs e) => Request(ChangeKind.TurnOff);
 
     private void OnShiftClick(object sender, RoutedEventArgs e) => Request(_showsAlways ? ChangeKind.ShowAlways : ChangeKind.ShowOnlyWithShift);
+
+    private void OnSaveClick(object sender, RoutedEventArgs e) => SaveRequested?.Invoke(this, EventArgs.Empty);
 
     private void OnTurnOffForAllClick(object sender, RoutedEventArgs e) => Request(ChangeKind.TurnOffForAllUsers);
 
@@ -96,7 +115,7 @@ internal sealed partial class PickBar
         {
             Root.ColumnSpacing = areShown ? Spacing : SpacingWithoutLabels;
             Commands.DefaultLabelPosition = areShown ? CommandBarDefaultLabelPosition.Right : CommandBarDefaultLabelPosition.Collapsed;
-            foreach (var button in new[] { TurnOnButton, TurnOffButton, ShiftButton, TurnOffForAllButton, DeleteButton, EndButton })
+            foreach (var button in new[] { TurnOnButton, TurnOffButton, ShiftButton, TurnOffForAllButton, SaveButton, DeleteButton, EndButton })
             {
                 button.Width = areShown ? double.NaN : WidthWithoutLabel;
                 ToolTipService.SetToolTip(button, areShown ? null : button.Label);

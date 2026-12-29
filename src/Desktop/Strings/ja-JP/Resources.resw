@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>「{0}」をファイルに保存しました</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>{0} 個のコマンドをファイルに保存しました</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>別のコンピューターでは「新規作成 › ファイルから」で開きます。このコンピューターの名前は含まれませんが、パスと引数は含まれます。</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>クラシック メニュー</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>必要なものが見つかりませんか？</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Git や 7-Zip などのプログラム用のコマンド集があります。ダウンロードして「新規作成 › ファイルから」で開き、必要なものを選んでください。</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>GitHub でその他のコマンドを見る</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>モダン メニューの自分のコマンド</value>

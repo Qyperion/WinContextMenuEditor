@@ -1009,6 +1009,9 @@
   <data name="CommandSavedFormat" xml:space="preserve">
     <value>Пункт «{0}» збережено у файл</value>
   </data>
+  <data name="CommandsSavedFormat" xml:space="preserve">
+    <value>У файл збережено {0} команду|У файл збережено {0} команди|У файл збережено {0} команд</value>
+  </data>
   <data name="CommandSavedHint" xml:space="preserve">
     <value>На іншому комп’ютері відкрийте файл так: Створити › З файлу. Назви вашого комп’ютера в ньому немає, а шляхи й аргументи є.</value>
   </data>
@@ -2181,6 +2184,15 @@
   </data>
   <data name="ReadyMadeInClassic.Content" xml:space="preserve">
     <value>Класичне меню</value>
+  </data>
+  <data name="MoreCommandsTitle.Text" xml:space="preserve">
+    <value>Немає потрібної?</value>
+  </data>
+  <data name="MoreCommandsHint.Text" xml:space="preserve">
+    <value>Є набори команд для Git, 7-Zip та інших програм. Завантажте набір, відкрийте його так: Створити › З файлу, і позначте потрібне.</value>
+  </data>
+  <data name="MoreCommandsLink.Content" xml:space="preserve">
+    <value>Більше команд на GitHub</value>
   </data>
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Ваші команди в сучасному меню</value>

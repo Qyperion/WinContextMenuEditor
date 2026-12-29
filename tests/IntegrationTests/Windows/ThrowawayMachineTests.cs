@@ -1,5 +1,6 @@
 ﻿using AwesomeAssertions;
 
+using System.Diagnostics;
 using System.Runtime.InteropServices;
 
 using WinContextMenuEditor.Application.Catalog;
@@ -59,6 +60,16 @@ public sealed partial class ThrowawayMachineTests : IDisposable
             {
                 without = await OpenedMenu.OfThisComputerAsync(clicked);
                 state = Find().State;
+                if (without.Length == before.Length)
+                {
+                    TestContext.Current.TestOutputHelper!.WriteLine($"{change.Kind} takes nothing away at once");
+                    await Task.Delay(TimeSpan.FromSeconds(20), TestContext.Current.CancellationToken);
+                    without = await OpenedMenu.OfThisComputerAsync(clicked);
+                    TestContext.Current.TestOutputHelper!.WriteLine($"after 20 seconds: {string.Join(", ", before.Except(without))}");
+                    StopHosts(TestContext.Current.TestOutputHelper!);
+                    without = await OpenedMenu.OfThisComputerAsync(clicked);
+                    TestContext.Current.TestOutputHelper!.WriteLine($"without the hosts: {string.Join(", ", before.Except(without))}");
+                }
             }
             finally
             {
@@ -73,6 +84,57 @@ public sealed partial class ThrowawayMachineTests : IDisposable
             without.Should().NotBeEmpty().And.BeSubsetOf(before);
             before.Except(without).Should().NotBeEmpty("{0} has turned off {1}", change.Kind, item.Name);
             again.Should().Equal(before);
+        }
+    }
+
+    /// <summary>What the app makes of all extensions that are there, for whoever reads the log: nobody has such a computer at hand.</summary>
+    [Fact]
+    public async Task ExtensionsOfThisComputer_AreTold()
+    {
+        // Arrange
+        Assert.SkipWhen(string.IsNullOrEmpty(Extension), $"{Variable} is not set");
+        var output = TestContext.Current.TestOutputHelper!;
+        var clicked = _folder.PathOf("clicked.txt");
+        await File.WriteAllTextAsync(clicked, "x", TestContext.Current.CancellationToken);
+
+        // Act
+        foreach (var item in Read().Items.OfType<ShellExtension>())
+            output.WriteLine($"{item.Key}: {item.Name} | {item.RegisteredName} | {item.ClassId:B} | {item.Owner.Name} | {item.Owner.File} | {item.Fit} | {item.State} {item.Lock} | {string.Join(", ", item.Problems)}");
+
+        using (var classes = Microsoft.Win32.Registry.LocalMachine.OpenSubKey(@"Software\Classes\CLSID")!)
+        {
+            foreach (var name in classes.GetSubKeyNames())
+            {
+                using var server = classes.OpenSubKey($@"{name}\InprocServer32");
+                if (server?.GetValue("") is string file && file.Contains("OOPContextMenu", StringComparison.OrdinalIgnoreCase))
+                    output.WriteLine($"go-between: {name} {file}");
+            }
+        }
+
+        // The class of the extension for this user without its library for 64-bit programs: what is left is the one for 32-bit programs.
+        var item32 = Find();
+        using (var key = Microsoft.Win32.Registry.CurrentUser.CreateSubKey($@"Software\Classes\CLSID\{item32.ClassId:B}\InprocServer32"))
+            key.SetValue("", "");
+        try
+        {
+            StopHosts(output);
+            var left = Find();
+            output.WriteLine($"32-bit alone: {left.Owner.File} {left.Fit} {string.Join(", ", left.Problems)}");
+            output.WriteLine($"32-bit alone: {string.Join(" | ", await OpenedMenu.OfThisComputerAsync(clicked))}");
+        }
+        finally
+        {
+            Microsoft.Win32.Registry.CurrentUser.DeleteSubKeyTree($@"Software\Classes\CLSID\{item32.ClassId:B}");
+        }
+    }
+
+    private static void StopHosts(ITestOutputHelper output)
+    {
+        foreach (var host in Process.GetProcessesByName("dllhost"))
+        {
+            output.WriteLine($"dllhost {host.Id} since {(DateTime.Now - host.StartTime).TotalSeconds:0} s");
+            host.Kill();
+            host.WaitForExit(5000);
         }
     }
 

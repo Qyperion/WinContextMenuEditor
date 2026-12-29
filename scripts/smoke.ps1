@@ -1,5 +1,5 @@
 # Publishes the app as a release does, starts it and looks into its window for the texts, the items of the menus with their
-# switches, the details of one of them, the page for one file, the menus of a file type and "Send to", the suggestions, the page for leftovers, the
+# switches, the details of one of them, the page for one file, the menus of a file type and "Send to", the suggestions, how long all menus wait, the page for leftovers, the
 # ready-made commands, the form of a new command, the page for new items, the history, the page for copies and the settings, and starts it once more meanwhile: a publish without the compiled XAML,
 # the resources or the code behind a binding builds without an error and fails only here. All that is in English, whatever Windows speaks, and
 # after it the window opens once in every other language there are texts in, and in that of Windows when the user has chosen none. Then the icon
@@ -114,6 +114,11 @@ try {
     # Every Windows has something of its own that some have no use for.
     (Find-Named $texts.Suggestions).GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
     [void](Wait-For 'the suggestions' { (Find-Named $texts.OnlyIfUnused) -and (Find-Named $texts.SuggestedPrint) })
+
+    # Whatever is installed, each menu asks something of Windows itself.
+    (Find-Named $texts.Speed).GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
+    (Wait-For 'the page for the speed' { Find-Named $texts.MeasureMenus }).GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke()
+    foreach ($try in 1..4) { try { [void](Wait-For 'how long the menus wait' { Find-Named $texts.'SurveyedMenusTitle.Text' }); break } catch { if ($try -eq 4) { throw } } }
 
     (Find-Named $texts.Leftovers).GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
     [void](Wait-For 'the page for leftovers' { (Find-Named $texts.LeftoversHint) -and (Find-Named $texts.ShowTypes) })

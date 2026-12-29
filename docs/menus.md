@@ -39,7 +39,13 @@ If one of them takes long and you can do without it, turn it off.
 
 **See what it adds** in the details of an item asks only that one, and shows its texts, icons and submenus.
 
-Both are harmless. Each item is asked in a process of its own, so one that crashes or never answers affects neither the app nor Explorer. Nothing is
+**All menus at once:** the page **Speed** asks for a picture, a document, an archive, a folder, the empty space in one and the desktop, one after another. That takes a few seconds, or longer with many
+extensions. You read what takes the longest, pick what you can do without and turn it off, and see how long each menu waits. It uses small files and a folder made for it, so with a large file
+of yours it may take longer: drop that on the window instead.
+
+**New items** can be measured too, before you decide whether to keep them: press the same button on the page **New items**.
+
+All of it is harmless. Each item is asked in a process of its own, so one that crashes or never answers affects neither the app nor Explorer. Nothing is
 started or changed.
 
 ## For you or for all users

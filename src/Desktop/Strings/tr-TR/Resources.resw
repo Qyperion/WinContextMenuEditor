@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Menünün ne kadar beklediğini ölç</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Tüm menüleri ölç</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>En uzun süren öğeler</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Onsuz yapabileceklerinizi seçin ve kapatın. Hiçbir şey silinmez.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Hiçbiri uzun sürmüyor: her biri 20 milisaniyeden az.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>Her seferinde {0}, ilk seferinde {1}</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Her menünün ne kadar beklediği</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Bunun için oluşturulan küçük dosyalar ve bir klasörle ölçüldü. Büyük bir dosyanız daha uzun sürebilir: Menüsüne Bir dosya veya klasör sayfasından bakın.</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Yeniden ölç</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Öneriler</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Öneriler</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Menülerinizin uzantıları ve uygulamaları ne kadar beklediği ve bunların hangilerinin en yavaş olduğu. Hiçbir şey başlatılmaz veya değiştirilmez.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Menülerinizde bulunanlar arasından, birçok kişinin kapattığı bilinen öğeler. Hiçbir şey silinmez ve her birini yeniden açabilirsiniz.</value>

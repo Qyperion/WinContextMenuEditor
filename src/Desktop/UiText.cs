@@ -537,6 +537,10 @@ internal static class UiText
     public static string AsAdministrator => Get();
     public static string LookAsk => Get();
     public static string LookAskAgain => Get();
+    public static string Speed => Get();
+    public static string MeasureMenus => Get();
+    public static string SlowItemsHint => Get();
+    public static string NoSlowItems => Get();
     public static string TryOnFile => Get();
     public static string TryOnFolder => Get();
     public static string TrialRefused => Get();
@@ -694,6 +698,7 @@ internal static class UiText
     private static string LookForFormat => Get();
     private static string LookNothingFormat => Get();
     private static string SampleFileFormat => Get();
+    private static string SlowItemWaitsFormat => Get();
     private static string TriedFormat => Get();
     private static string TrialEndedFormat => Get();
     private static string TrialFailedFormat => Get();
@@ -1275,6 +1280,8 @@ internal static class UiText
     public static string LookNothing(string subject) => Format(LookNothingFormat, subject);
 
     public static string SampleFile(string extension) => Format(SampleFileFormat, extension);
+
+    public static string SlowItemWaits(string again, string first) => Format(SlowItemWaitsFormat, again, first);
 
     /// <param name="subject">What it was tried on.</param>
     public static string Tried(string subject) => Format(TriedFormat, subject);

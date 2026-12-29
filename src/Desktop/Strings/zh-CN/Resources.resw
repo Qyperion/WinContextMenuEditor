@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>测量菜单等待的时间</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>测量所有菜单</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>耗时最长的项目</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>选择你不需要的项目并将其关闭。不会删除任何内容。</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>没有耗时较长的项目：每个都不到 20 毫秒。</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>每次 {0}，首次 {1}</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>每个菜单的等待时间</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>使用为此创建的小文件和文件夹测量。你的大文件可能需要更长时间：请在“单个文件或文件夹”中查看其菜单。</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>重新测量</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>建议</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>建议</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>你的菜单等待扩展和应用的时间，以及其中最慢的是哪些。不会启动或更改任何内容。</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>许多人会禁用的已知菜单项，仅列出你的菜单中有的。不会删除任何内容，你可以重新启用其中的每一项。</value>

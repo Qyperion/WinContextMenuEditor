@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>メニューの待ち時間を測定</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>すべてのメニューを測定</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>最も時間がかかっているもの</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>なくてもよいものを選んでオフにします。何も削除されません。</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>時間がかかるものはありません：それぞれ 20 ミリ秒未満です。</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>毎回 {0}、初回 {1}</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>各メニューの待ち時間</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>このために作成した小さなファイルとフォルダーで測定しました。大きなファイルではもっと時間がかかることがあります。そのメニューは「1 つのファイル/フォルダー」で確認できます。</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>もう一度測定</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>アドバイス</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>アドバイス</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>メニューが拡張機能やアプリをどれだけ待っているか、どれが最も遅いかを調べます。何も起動されず、何も変更されません。</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>多くの人がオフにしている既知の項目のうち、自分のメニューにあるものです。何も削除されず、どの項目も再びオンにできます。</value>

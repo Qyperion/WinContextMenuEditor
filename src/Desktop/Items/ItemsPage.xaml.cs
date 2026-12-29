@@ -138,6 +138,7 @@ internal sealed partial class ItemsPage
     {
         (_looker, _notify) = (looker, notify);
         Waits.Initialize(looker, notify);
+        NewsWaits.Initialize(looker, notify);
     }
 
     /// <summary>The user wants to know everything anew.</summary>
@@ -316,16 +317,24 @@ internal sealed partial class ItemsPage
         foreach (var row in groups.SelectMany(group => group))
             (row.Wanted, row.IsPicking) = (_changes?.WantedOf(row.Item), _picking.IsOn);
         ShowWaits(groups);
+        NewsWaits.Show(_page is NewsPage news ? AskedOf(news, groups, catalog) : new List<(MenuItem, LookQuestion)>());
         return groups;
     }
+
+    /// <summary>What there is to ask of what is new. No menu waits for what is off.</summary>
+    private static List<(MenuItem Item, LookQuestion Question)> AskedOf(NewsPage page, List<RowGroup> groups, MenuCatalog catalog) =>
+    [
+        .. groups.SelectMany(group => group).Where(row => row.Item.State is not MenuItemState.Disabled).Select(row => (row.Item, Question: page.QuestionOf(row.Item, catalog)))
+            .Where(asked => asked.Question is not null).Select(asked => (asked.Item, asked.Question!)),
+    ];
 
     /// <summary>Puts beside each item how long the menu waits for it, as far as that was measured.</summary>
     private void ShowWaits(IEnumerable<RowGroup> groups)
     {
-        if (_page is not ThingPage page || _catalog is not { } catalog || _looker is not { } looker)
+        if (_page is not (ThingPage or NewsPage) || _page is not { } page || _catalog is not { } catalog || _looker is not { } looker)
             return;
 
-        var totals = Waits.Totals;
+        var totals = page is ThingPage ? Waits.Totals : null;
         foreach (var row in groups.SelectMany(group => group))
             row.ShowWait(page.QuestionOf(row.Item, catalog) is { } question ? looker.Known(question) : null, totals);
     }

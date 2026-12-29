@@ -9,6 +9,7 @@ Each time the app starts, it compares the menus with what you saw last. If other
 
 <a href="images/new-items-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/new-items-dark.webp"><img src="images/new-items-light.webp" width="830" alt="The page New items: six items of Git, and one of Notepad++ that is on again, with a button to turn it off again"></picture></a>
 
+- Press **Measure how long the menu waits** to see what the new items cost you.
 - The very first start has nothing to compare with, so it tells nothing.
 - To turn this off, clear **Settings › New items › Look each time the app starts**.
 - All of it stays on this computer.

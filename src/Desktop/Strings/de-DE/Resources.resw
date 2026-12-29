@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Messen, wie lange das Menü wartet</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Alle Menüs messen</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>Was am längsten dauert</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Wählen Sie aus, worauf Sie verzichten können, und deaktivieren Sie es. Nichts wird gelöscht.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Nichts dauert lange: jeweils weniger als 20 Millisekunden.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>{0} jedes Mal, {1} beim ersten Mal</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Wie lange jedes Menü wartet</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Gemessen mit kleinen Dateien und einem Ordner, die dafür erstellt wurden. Eine große Datei von Ihnen kann länger dauern: Sehen Sie sich ihr Menü unter „Eine Datei, ein Ordner“ an.</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Erneut messen</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Vorschläge</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Geschwindigkeit</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Vorschläge</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Geschwindigkeit</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Wie lange Ihre Menüs auf Erweiterungen und Apps warten und welche davon am langsamsten sind. Nichts wird gestartet oder geändert.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Bekannte Einträge, die viele Menschen deaktivieren, soweit sie in Ihren Menüs stehen. Gelöscht wird nichts, und Sie können jeden davon wieder aktivieren.</value>

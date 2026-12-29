@@ -8,6 +8,7 @@
     xmlns:copies="using:WinContextMenuEditor.Desktop.Copies"
     xmlns:desktop="using:WinContextMenuEditor.Desktop"
     xmlns:items="using:WinContextMenuEditor.Desktop.Items"
+    xmlns:looks="using:WinContextMenuEditor.Desktop.Looks"
     xmlns:settings="using:WinContextMenuEditor.Desktop.Settings"
     Activated="OnActivated">
 
@@ -56,6 +57,7 @@
                 <items:ItemsPage x:Name="Items" BackRequested="OnBackToSuggestionsRequested" BottomChanged="OnBottomChanged" PageRequested="OnPageRequested" ClearSearchRequested="OnClearSearchRequested" RefreshRequested="OnRefreshRequested" ThingRequested="OnThingRequested" TypeRequested="OnTypeRequested" TypesRequested="OnTypesRequested" />
                 <ProgressBar x:Name="LookingBar" x:Uid="LookingBar" VerticalAlignment="Top" IsIndeterminate="True" Visibility="Collapsed" />
                 <advice:SuggestionsPage x:Name="Suggestions" BottomChanged="OnBottomChanged" ItemsRequested="OnSuggestedItemsRequested" RefreshRequested="OnRefreshRequested" Shown="OnPageShown" Visibility="Collapsed" />
+                <looks:SpeedPage x:Name="Speed" BottomChanged="OnBottomChanged" Visibility="Collapsed" />
                 <commands:ReadyMadePage x:Name="ReadyMade" Visibility="Collapsed" />
                 <changes:HistoryPage x:Name="History" Visibility="Collapsed" />
                 <copies:CopiesPage x:Name="Copies" BottomChanged="OnBottomChanged" Visibility="Collapsed" />

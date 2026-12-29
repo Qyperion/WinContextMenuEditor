@@ -1,0 +1,137 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Looks.SpeedPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop"
+    xmlns:looks="using:WinContextMenuEditor.Desktop.Looks"
+    ActualThemeChanged="OnActualThemeChanged">
+
+    <UserControl.Resources>
+        <Style x:Key="Card" TargetType="Grid">
+            <Setter Property="Margin" Value="0,0,0,4" />
+            <Setter Property="Padding" Value="16,8" />
+            <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
+            <Setter Property="BorderBrush" Value="{ThemeResource CardStrokeColorDefaultBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="ColumnSpacing" Value="12" />
+            <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}" />
+        </Style>
+
+        <Style x:Key="SecondLine" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+    </UserControl.Resources>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <StackPanel Padding="36,24,36,8">
+            <TextBlock x:Uid="SpeedTitle" AutomationProperties.HeadingLevel="Level1" Style="{StaticResource TitleTextBlockStyle}" />
+            <TextBlock x:Uid="SpeedHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+        </StackPanel>
+
+        <ScrollViewer x:Name="Scroller" Grid.Row="1" Padding="36,0,36,24" IsTabStop="False">
+            <StackPanel MaxWidth="1000" HorizontalAlignment="Stretch">
+                <desktop:WrapPanel Margin="0,8,0,8">
+                    <Button x:Name="MeasureButton" Click="OnMeasureClick">
+                        <StackPanel Orientation="Horizontal" Spacing="10">
+                            <FontIcon x:Name="MeasureIcon" FontSize="14" />
+                            <TextBlock x:Name="MeasureText" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="MeaningButton" x:Uid="MeasureMeaningButton" Style="{StaticResource SubtleButtonStyle}">
+                        <Button.Flyout>
+                            <Flyout>
+                                <StackPanel MaxWidth="360" Spacing="12">
+                                    <TextBlock x:Uid="MeaningOfAgain" TextWrapping="Wrap" />
+                                    <TextBlock x:Uid="MeaningOfFirst" TextWrapping="Wrap" />
+                                    <TextBlock x:Uid="MeaningOfNow" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Flyout>
+                        </Button.Flyout>
+                    </Button>
+                </desktop:WrapPanel>
+
+                <StackPanel x:Name="Progress" Margin="0,0,0,8" Spacing="6" Visibility="Collapsed">
+                    <TextBlock x:Name="ProgressText" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                    <ProgressBar x:Name="Bar" x:Uid="MeasureProgress" />
+                </StackPanel>
+
+                <StackPanel x:Name="Results" Visibility="Collapsed">
+                    <TextBlock x:Uid="SlowItemsTitle" Margin="0,8,0,0" AutomationProperties.HeadingLevel="Level2" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                    <TextBlock x:Name="SlowHint" Margin="0,0,0,8" Style="{StaticResource SecondLine}" />
+                    <!-- The list is short, and whole for a screen reader. -->
+                    <ItemsControl x:Name="SlowList" IsTabStop="False">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="looks:SlowRow">
+                                <Grid ColumnDefinitions="*,Auto" Style="{StaticResource Card}">
+                                    <CheckBox
+                                        HorizontalAlignment="Stretch"
+                                        HorizontalContentAlignment="Stretch"
+                                        AutomationProperties.AutomationId="{x:Bind Id}"
+                                        AutomationProperties.Name="{x:Bind FullName}"
+                                        Click="OnTickClick"
+                                        IsChecked="{x:Bind IsTicked, Mode=OneWay}"
+                                        IsEnabled="{x:Bind CanBeTicked}"
+                                        Tag="{x:Bind}">
+                                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
+                                            <Grid Width="24" Height="24" Margin="4,0,0,0" VerticalAlignment="Top">
+                                                <FontIcon FontSize="20" Glyph="{x:Bind Glyph}" Visibility="{x:Bind HasNoIcon, Mode=OneWay}" />
+                                                <Image Source="{x:Bind Icon, Mode=OneWay}" />
+                                            </Grid>
+                                            <StackPanel Grid.Column="1">
+                                                <TextBlock Text="{x:Bind Name}" TextWrapping="Wrap" />
+                                                <TextBlock Style="{StaticResource SecondLine}" Text="{x:Bind Description}" />
+                                                <TextBlock Margin="0,4,0,0" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Wait}" TextWrapping="Wrap" />
+                                                <TextBlock Margin="0,4,0,0" Style="{StaticResource SecondLine}" Text="{x:Bind Lock}" Visibility="{x:Bind HasLock}" />
+                                            </StackPanel>
+                                        </Grid>
+                                    </CheckBox>
+                                    <FontIcon
+                                        x:Uid="SuggestionShield"
+                                        Grid.Column="1"
+                                        VerticalAlignment="Center"
+                                        FontSize="16"
+                                        Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                        Glyph="&#xEA18;"
+                                        Visibility="{x:Bind NeedsAdministrator}" />
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock x:Name="FailedText" Margin="0,4,0,0" Style="{StaticResource SecondLine}" />
+
+                    <TextBlock x:Uid="SurveyedMenusTitle" Margin="0,16,0,0" AutomationProperties.HeadingLevel="Level2" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                    <TextBlock x:Uid="SurveyedMenusHint" Margin="0,0,0,8" Style="{StaticResource SecondLine}" />
+                    <ItemsControl x:Name="MenuList" IsTabStop="False">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate x:DataType="looks:SurveyRow">
+                                <Grid AutomationProperties.Name="{x:Bind FullName}" Style="{StaticResource Card}">
+                                    <StackPanel>
+                                        <TextBlock Text="{x:Bind Name}" TextWrapping="Wrap" />
+                                        <TextBlock Style="{StaticResource SecondLine}" Text="{x:Bind Waits}" />
+                                    </StackPanel>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Grid
+            x:Name="Bottom"
+            Grid.Row="2"
+            Height="64"
+            Padding="36,0"
+            Background="{ThemeResource LayerFillColorDefaultBrush}"
+            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+            BorderThickness="0,1,0,0"
+            ColumnDefinitions="*,Auto"
+            ColumnSpacing="16"
+            Visibility="Collapsed">
+            <TextBlock x:Name="TickedText" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" />
+            <Button x:Name="TurnOffButton" Grid.Column="1" MinWidth="140" VerticalAlignment="Center" Click="OnTurnOffClick" Style="{StaticResource AccentButtonStyle}" />
+        </Grid>
+    </Grid>
+
+</UserControl>

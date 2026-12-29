@@ -25,6 +25,7 @@ using WinContextMenuEditor.Desktop.Changes;
 using WinContextMenuEditor.Desktop.Commands;
 using WinContextMenuEditor.Desktop.Copies;
 using WinContextMenuEditor.Desktop.Items;
+using WinContextMenuEditor.Desktop.Looks;
 using WinContextMenuEditor.Desktop.News;
 using WinContextMenuEditor.Desktop.Removal;
 using WinContextMenuEditor.Desktop.Settings;
@@ -75,6 +76,7 @@ public sealed partial class MainWindow
     private readonly MenuWatch _watch;
     private WindowCalls _calls;
     private readonly NavigationViewItem _readyMadeItem = new() { Content = UiText.ReadyMadeCommands, Icon = new FontIcon { Glyph = "\uE90F" } };
+    private readonly NavigationViewItem _speedItem = new() { Content = UiText.Speed, Icon = new FontIcon { Glyph = MeasureBar.MeasureGlyph } };
     private readonly NavigationViewItem _suggestionsItem = new() { Content = UiText.Suggestions, Icon = new FontIcon { Glyph = "\uEA80" } };
     private readonly NavigationViewItem _historyItem = new() { Content = UiText.History, Icon = new FontIcon { Glyph = "\uE81C" } };
 
@@ -147,12 +149,18 @@ public sealed partial class MainWindow
         Closed += (_, _) => looker.Dispose();
         Items.Watch(looker, Show);
         Items.Initialize(new ListActions(parts.Reader, shell, AppWindow.Id, Show));
-        Suggestions.Initialize(_changes, images, () => WorkComputer.IsThis);
+        InitializeAdvice(images, parts.Reader, looker);
         History.Initialize(_changes, parts.Log);
         Copies.Initialize(copies, images);
         Settings.Initialize(_preferences, _changes, _package, new IconActions(parts.Icon, shell, Show), _updates, new RemovalActions(parts.OwnData, parts.Uninstaller, _changes, _preferences, Show, ShowChangedAsync), RestartAsync);
         Navigation.SelectedItem = ItemOf(_page);
         WatchDrops();
+    }
+
+    private void InitializeAdvice(IconImages images, MenuCatalogReader reader, Looker looker)
+    {
+        Suggestions.Initialize(_changes, images, () => WorkComputer.IsThis);
+        Speed.Initialize(_changes, images, reader, looker, Show);
     }
 
     /// <summary>Shows the window as the user has left it the last time.</summary>
@@ -288,6 +296,7 @@ public sealed partial class MainWindow
         _changes.Catalog = catalog;
         Items.ShowCatalog(catalog, _firstMenu);
         Suggestions.ShowCatalog(catalog);
+        Speed.ShowCatalog(catalog);
     }
 
     /// <summary>Reads what has to be read beside the common places. The rest stays as it is.</summary>
@@ -353,6 +362,7 @@ public sealed partial class MainWindow
         Navigation.MenuItems.Add(new NavigationViewItemSeparator());
         Navigation.MenuItems.Add(NavigationItem(new AppsPage(), "\uE71D"));
         Navigation.MenuItems.Add(_suggestionsItem);
+        Navigation.MenuItems.Add(_speedItem);
         Navigation.MenuItems.Add(NavigationItem(new LeftoversPage(), "\uEA99"));
         Navigation.MenuItems.Add(_newsItem);
         Navigation.MenuItems.Add(_historyItem);
@@ -476,6 +486,11 @@ public sealed partial class MainWindow
             ShowOnly(Suggestions);
             await Suggestions.ShowAsync();
             await ShowTypesAsync();
+        }
+        else if (args.SelectedItemContainer == _speedItem)
+        {
+            ShowOnly(Speed);
+            await Speed.ShowAsync();
         }
         else if (args.SelectedItemContainer == _historyItem)
         {
@@ -844,7 +859,7 @@ public sealed partial class MainWindow
     /// <summary>The pages of commands lie over the others.</summary>
     private void ShowPage()
     {
-        foreach (var page in new UIElement[] { Items, Suggestions, ReadyMade, History, Copies, Settings })
+        foreach (var page in new UIElement[] { Items, Suggestions, Speed, ReadyMade, History, Copies, Settings })
             page.Visibility = page == _shown && !Commands.IsOpen ? Visibility.Visible : Visibility.Collapsed;
         SearchBox.IsEnabled = !Commands.IsOpen;
         PlaceNotice();
@@ -853,7 +868,7 @@ public sealed partial class MainWindow
     /// <summary>The bar must not lie over the buttons at the bottom of a page.</summary>
     private void PlaceNotice()
     {
-        var taken = Commands.IsFormOpen ? CommandForm.ButtonsHeight : object.Equals(_shown, Copies) ? Copies.BottomHeight : object.Equals(_shown, Suggestions) ? Suggestions.BottomHeight : object.Equals(_shown, Items) ? Items.BottomHeight : 0;
+        var taken = Commands.IsFormOpen ? CommandForm.ButtonsHeight : object.Equals(_shown, Copies) ? Copies.BottomHeight : object.Equals(_shown, Suggestions) ? Suggestions.BottomHeight : object.Equals(_shown, Speed) ? Speed.BottomHeight : object.Equals(_shown, Items) ? Items.BottomHeight : 0;
         NoticeBar.Margin = new Thickness(NoticeMargin, NoticeMargin, NoticeMargin, NoticeMargin + taken);
     }
 

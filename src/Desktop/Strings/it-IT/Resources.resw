@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Misura quanto attende il menu</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Misura tutti i menu</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>Che cosa richiede più tempo</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Scegli ciò di cui puoi fare a meno e disattivalo. Nulla viene eliminato.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Nessuna richiede molto tempo: meno di 20 millisecondi ciascuna.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>{0} ogni volta, {1} la prima volta</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Quanto aspetta ogni menu</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Misurato con piccoli file e una cartella creati apposta. Un tuo file grande può richiedere più tempo: guarda il suo menu in Un file o una cartella.</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Misura di nuovo</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Consigli</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Velocità</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Consigli</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Velocità</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Quanto i tuoi menu aspettano le estensioni e le app, e quali sono le più lente. Nulla viene avviato o modificato.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Voci note che molti disattivano, se presenti nei tuoi menu. Non viene eliminato nulla e puoi riattivarle una per una.</value>

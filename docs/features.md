@@ -18,7 +18,8 @@
   searched when you ask for it, since that takes a few seconds.
 - **Details.** Why an item is off, what's wrong with it, who signed its program, and which keys and files it comes from.
 - **See what it adds.** The texts, icons and submenus an extension or app puts into the menu.
-- **Measure how long the menu waits** for each item of a file, and see [which one is the slowest](menus.md#find-what-makes-the-menu-slow).
+- **Measure how long the menu waits** for each item of a file, or let the page **Speed** measure all menus at once, and see
+  [which item is the slowest](menus.md#find-what-makes-the-menu-slow).
 - **Jump to it.** Open an item in the Registry Editor, export it as a `.reg` file, or open its file, app settings or Store page.
 
 ## Turn off and on
@@ -79,6 +80,7 @@ Where Windows accepts these changes only from its own page, the app shows the sw
 
 - **Suggestions.** Known items that many people turn off, as far as they're in your menus. Each says what you'd miss or how to do the same without it.
   Those hardly anyone misses are picked already. One press turns off what's picked, in both menus and for all file types.
+- **Speed.** What makes a right-click slow, whatever you click, to be turned off with one press.
 - **Leftovers.** What removed apps left behind, and what is missing for it to work. **Delete all** clears it. Items of Windows itself aren't listed, nor
   is what may only be out of reach, such as a program on a drive that isn't connected.
 - **New items.** What other programs [added or turned on again](new-items.md) since you looked last, when the app starts or at once.

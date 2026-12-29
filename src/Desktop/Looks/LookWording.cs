@@ -48,6 +48,17 @@ internal static class LookWording
         _ => UiText.SampleFolder,
     };
 
+    /// <summary>What a thing is called that stands for all of its sort.</summary>
+    public static string Of(SurveyedThing thing) => thing switch
+    {
+        SurveyedThing.Photo => UiText.TypeImage,
+        SurveyedThing.Document => UiText.TypeDocument,
+        SurveyedThing.Archive => UiText.TypeCompressed,
+        SurveyedThing.Folder => UiText.Folders,
+        SurveyedThing.FolderSpace => UiText.FolderBackground,
+        _ => UiText.Desktop,
+    };
+
     /// <summary>What went wrong; null when nothing did.</summary>
     /// <param name="code">A command of a package does not run in Explorer itself.</param>
     public static string? TroubleOf(Look look, LookedCode code, TimeSpan timeToAnswer) => look.Outcome switch

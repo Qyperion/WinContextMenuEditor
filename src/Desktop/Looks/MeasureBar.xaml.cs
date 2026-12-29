@@ -17,15 +17,16 @@ internal sealed class ItemRequestedEventArgs(MenuItem item) : EventArgs
 }
 
 /// <summary>Finds out how long the extensions and apps in the menu of a single thing keep it waiting, one after another, and says which is the
-/// slowest. Each time stands in the line of its item too.</summary>
+/// slowest. Each time stands in the line of its item too, and there alone where the items are of no single thing.</summary>
 internal sealed partial class MeasureBar
 {
-    private const string MeasureGlyph = "\uE916"; // a stopwatch
-    private const string StopGlyph = "\uE71A";
+    public const string MeasureGlyph = "\uE916"; // a stopwatch
+    public const string StopGlyph = "\uE71A";
 
     private Looker? _looker;
     private Action<Notice>? _notify;
     private ClickedMenu? _menu;
+    private IReadOnlyList<(MenuItem Item, LookQuestion Question)> _asked = new List<(MenuItem, LookQuestion)>();
     private CancellationTokenSource? _measuring;
 
     public MeasureBar() => InitializeComponent();
@@ -47,7 +48,18 @@ internal sealed partial class MeasureBar
         if (menu?.Thing != _menu?.Thing)
             _measuring?.Cancel();
 
-        _menu = menu;
+        (_menu, _asked) = (menu, menu is null ? new List<(MenuItem, LookQuestion)>() : LookTotals.QuestionsOf(menu));
+        ShowState();
+    }
+
+    /// <summary>The same for items of several menus.</summary>
+    /// <param name="asked">None when there is nothing to ask.</param>
+    public void Show(IReadOnlyList<(MenuItem Item, LookQuestion Question)> asked)
+    {
+        if (!asked.Select(entry => entry.Question).SequenceEqual(_asked.Select(entry => entry.Question)))
+            _measuring?.Cancel();
+
+        (_menu, _asked) = (null, asked);
         ShowState();
     }
 
@@ -68,13 +80,14 @@ internal sealed partial class MeasureBar
 
     private void ShowState()
     {
-        Visibility = _menu is { } menu && LookTotals.QuestionsOf(menu).Count > 0 ? Visibility.Visible : Visibility.Collapsed;
+        Visibility = _asked.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
 
         var isMeasuring = _measuring is not null;
         Progress.Visibility = isMeasuring ? Visibility.Visible : Visibility.Collapsed;
         var totals = isMeasuring ? null : Totals;
         MeasureIcon.Glyph = isMeasuring ? StopGlyph : MeasureGlyph;
-        MeasureText.Text = isMeasuring ? UiText.StopMeasuring : totals is null ? UiText.Measure : UiText.MeasureAgain;
+        var isKnown = totals is not null || (_menu is null && _asked.All(entry => _looker?.Known(entry.Question) is not null));
+        MeasureText.Text = isMeasuring ? UiText.StopMeasuring : isKnown ? UiText.MeasureAgain : UiText.Measure;
         AutomationProperties.SetName(MeasureButton, MeasureText.Text);
 
         Results.Visibility = totals is null ? Visibility.Collapsed : Visibility.Visible;
@@ -113,13 +126,13 @@ internal sealed partial class MeasureBar
             return;
         }
 
-        if (_looker is null || _menu is not { } menu)
+        if (_looker is null || _asked.Count == 0)
             return;
 
         using var measuring = _measuring = new CancellationTokenSource();
         try
         {
-            await MeasureAsync(_looker, menu, measuring.Token);
+            await MeasureAsync(_looker, measuring.Token);
         }
         catch (OperationCanceledException)
         {
@@ -137,18 +150,20 @@ internal sealed partial class MeasureBar
         Looked?.Invoke(this, EventArgs.Empty);
     }
 
-    private async Task MeasureAsync(Looker looker, ClickedMenu menu, CancellationToken cancellation)
+    private async Task MeasureAsync(Looker looker, CancellationToken cancellation)
     {
-        var asked = LookTotals.QuestionsOf(menu);
+        var (menu, asked) = (_menu, _asked);
         (Bar.Maximum, Bar.Value) = (asked.Count, 0);
         ProgressText.Text = "";
         ShowState();
-        await looker.AskAllAsync(menu, index =>
+        await (menu is null ? looker.AskAllAsync(asked.Select(entry => entry.Question).ToList(), Show, cancellation) : looker.AskAllAsync(menu, Show, cancellation));
+
+        void Show(int index)
         {
             ProgressText.Text = UiText.MeasuringItem(index + 1, asked.Count, asked[index].Item.Name);
             Bar.Value = index;
             Looked?.Invoke(this, EventArgs.Empty);
-        }, cancellation);
+        }
     }
 
     [DynamicWindowsRuntimeCast(typeof(HyperlinkButton))]

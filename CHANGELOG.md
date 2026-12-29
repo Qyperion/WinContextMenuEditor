@@ -6,6 +6,7 @@ What is new for the people who use the app. The newest version comes first.
 
 - Shows a command of the classic menu only while you hold down Shift, if you want that: for you alone, without administrator rights, and for several at once.
 - Tries a command from its form before it is saved, with a file or folder that is made for it or with one of yours, and tells whether it started and how it ended.
+- Measures all menus at once on the new page Speed, names what takes the longest, and turns off what you pick. What is new in the menus can be measured on its page too.
 - Saves several of your commands to one file, and leads to sets of commands for Git, 7-Zip, Visual Studio Code and other programs that anybody can take and add to.
 - Shows what a command for the files of one type gets for `%Extension%`: the preview left that empty.
 

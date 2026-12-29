@@ -301,7 +301,10 @@
 
             <HyperlinkButton x:Name="BackLink" x:Uid="BackToSuggestionsLink" Grid.Row="1" Margin="24,0,36,4" Click="OnBackLinkClick" Visibility="Collapsed" />
             <HyperlinkButton x:Name="TypesLink" Grid.Row="1" Margin="24,0,36,4" Click="OnTypesLinkClick" Visibility="Collapsed" />
-            <news:OnAgainBar x:Name="OnAgain" Grid.Row="1" Margin="36,0,36,8" Visibility="Collapsed" />
+            <StackPanel Grid.Row="1" Margin="36,0,36,0">
+                <news:OnAgainBar x:Name="OnAgain" Margin="0,0,0,8" Visibility="Collapsed" />
+                <looks:MeasureBar x:Name="NewsWaits" Margin="0,0,0,8" Looked="OnLooked" Visibility="Collapsed" />
+            </StackPanel>
 
             <InfoBar x:Name="GapBar" x:Uid="GapBar" Grid.Row="2" Margin="36,0,36,8" Severity="Warning">
                 <InfoBar.Content>

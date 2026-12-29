@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Измерить, сколько ждет меню</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Измерить все меню</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>Что занимает больше всего времени</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Отметьте то, без чего можно обойтись, и выключите. Ничего не удаляется.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Долго не ждёт ни одно меню: на каждый пункт уходит меньше 20 мс.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>{0} каждый раз, {1} в первый раз</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Сколько ждёт каждое меню</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Измерено на небольших файлах и папке, созданных для этого. С вашим большим файлом может быть дольше: посмотрите его меню на странице «Один файл или папка».</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Измерить снова</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Советы</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Советы</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Сколько ваши меню ждут расширения и приложения и какие из них самые медленные. Ничего не запускается и не изменяется.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Известные пункты ваших меню, которые многие отключают. Ничего не удаляется, и каждый из них можно снова включить.</value>

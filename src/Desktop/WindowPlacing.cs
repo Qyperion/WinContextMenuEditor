@@ -19,7 +19,7 @@ internal static unsafe partial class WindowPlacing
     private const uint RestoresToMaximized = 2; // WPF_RESTORETOMAXIMIZED
     private const double Unit = 96;
 
-    private static readonly Size AtFirst = new(1200, 980);
+    private static readonly Size AtFirst = new(1200, 1010);
     private static readonly Size Smallest = new(480, 400);
 
     /// <summary>To be called before the window is shown: afterwards it would move before the eyes.</summary>

@@ -58,14 +58,29 @@ public sealed class Looker(ILookPrograms programs, ILookSamples samples, TimeSpa
         if (menu.Thing.LeadsTo is { IsGuessed: true, Path: var target })
             gone.Add(target);
 
-        var asked = LookTotals.QuestionsOf(menu);
+        await AskAllAsync([.. LookTotals.QuestionsOf(menu).Select(asked => asked.Question)], next, gone, cancellation).ConfigureAwait(true);
+    }
+
+    /// <summary>Asks one after another, whatever menus they are about.</summary>
+    /// <inheritdoc cref="AskAllAsync(ClickedMenu, Action{int}, CancellationToken)"/>
+    public Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, CancellationToken cancellation)
+    {
+        ArgumentNullException.ThrowIfNull(asked);
+        ArgumentNullException.ThrowIfNull(next);
+
+        return AskAllAsync(asked, next, new HashSet<string?>(StringComparer.OrdinalIgnoreCase), cancellation);
+    }
+
+    /// <param name="gone">What is not there to be asked about. What turns out to be so is added.</param>
+    private async Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, HashSet<string?> gone, CancellationToken cancellation)
+    {
         for (var index = 0; index < asked.Count; index++)
         {
             next(index);
-            var question = asked[index].Question;
+            var question = asked[index];
             if (gone.Contains(question.Path))
                 Remember(question, new Look(LookOutcome.NothingThere, Answer: null));
-            else if ((await AskAsync(question, cancellation).ConfigureAwait(true)).Outcome is LookOutcome.NothingThere)
+            else if ((await AskAsync(question, cancellation).ConfigureAwait(true)).Outcome is LookOutcome.NothingThere && question.Path is not null)
                 gone.Add(question.Path);
         }
     }

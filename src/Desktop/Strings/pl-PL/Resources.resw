@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Zmierz, jak długo czeka menu</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Zmierz wszystkie menu</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>Co trwa najdłużej</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Zaznacz to, bez czego możesz się obejść, i wyłącz. Nic nie jest usuwane.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Żaden nie trwa długo: każdy poniżej 20 milisekund.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>{0} za każdym razem, {1} za pierwszym razem</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Jak długo czeka każde menu</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Zmierzono na małych plikach i folderze utworzonych do tego celu. Twój duży plik może wymagać więcej czasu: zobacz jego menu na stronie Jeden plik lub folder.</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Zmierz ponownie</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Sugestie</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Szybkość</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Sugestie</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Szybkość</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Jak długo Twoje menu czekają na rozszerzenia i aplikacje oraz które z nich są najwolniejsze. Nic nie jest uruchamiane ani zmieniane.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Znane elementy, które wiele osób wyłącza, o ile są w Twoich menu. Nic nie jest usuwane i każdy z nich możesz znów włączyć.</value>

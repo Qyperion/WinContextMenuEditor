@@ -36,12 +36,13 @@ public sealed record LookTotals(
 
         return
         [
-            .. menu.Items.Concat(menu.OfTarget).Where(IsAsked).Select(entry => (entry.Item, Question: LookQuestion.For(entry.Item, menu)))
+            .. menu.Items.Concat(menu.OfTarget).Where(entry => entry.CoveredBy is null && IsAsked(entry.Item)).Select(entry => (entry.Item, Question: LookQuestion.For(entry.Item, menu)))
                 .Where(found => found.Question is not null).Select(found => (found.Item, found.Question!)).DistinctBy(found => found.Item2),
         ];
-
-        static bool IsAsked(ClickedItem entry) => entry is { CoveredBy: null, Item.State: not MenuItemState.Disabled } and not { Item: ShellVerb { NeedsShift: true } };
     }
+
+    /// <summary>False for what no menu waits for: it is off, or shown only with Shift.</summary>
+    internal static bool IsAsked(MenuItem item) => item is { State: not MenuItemState.Disabled } and not ShellVerb { NeedsShift: true };
 
     /// <param name="known">The answer to a question; null while there is none.</param>
     /// <returns>Null while one of them is missing.</returns>
@@ -63,8 +64,8 @@ public sealed record LookTotals(
         // Nobody can turn that one off to have a faster menu, but the slow one among those it asks.
         var single = times.FindAll(entry => entry.Item != withTarget);
         return new LookTotals(
-            SumOf(times.FindAll(entry => entry.Item.Menu is MenuKind.Modern)),
-            SumOf(times.FindAll(entry => withTarget is null || !IsOfTarget(entry.Question))),
+            SumOf(times.Where(entry => entry.Item.Menu is MenuKind.Modern).Select(entry => entry.Time)),
+            SumOf(times.Where(entry => withTarget is null || !IsOfTarget(entry.Question)).Select(entry => entry.Time)),
             SlowestOf(single.ConvertAll(entry => new SlowItem(entry.Item, entry.Time.Again))),
             SlowestOf(single.ConvertAll(entry => new SlowItem(entry.Item, entry.Time.First))),
             [.. looks.Where(entry => entry.Look!.Outcome is LookOutcome.Crashed or LookOutcome.TimedOut).Select(entry => entry.Item)],
@@ -74,8 +75,9 @@ public sealed record LookTotals(
         bool IsOfTarget(LookQuestion question) => question.Path != menu.Thing.Path;
     }
 
-    private static MenuWait? SumOf(List<(MenuItem Item, LookQuestion Question, MenuWait Time)> times) =>
-        times.Count == 0 ? null : new MenuWait(times.Sum(entry => entry.Time.Again), times.Sum(entry => entry.Time.First));
+    /// <returns>Null for none at all.</returns>
+    internal static MenuWait? SumOf(IEnumerable<MenuWait> times) =>
+        times.ToList() is { Count: > 0 } all ? new MenuWait(all.Sum(time => time.Again), all.Sum(time => time.First)) : null;
 
     private static SlowItem? SlowestOf(List<SlowItem> items) => items.MaxBy(item => item.Time) is { Time: >= Long } slowest ? slowest : null;
 }

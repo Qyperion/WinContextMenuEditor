@@ -3687,6 +3687,27 @@
   <data name="Measure" xml:space="preserve">
     <value>Mesurer l’attente du menu</value>
   </data>
+  <data name="MeasureMenus" xml:space="preserve">
+    <value>Mesurer tous les menus</value>
+  </data>
+  <data name="SlowItemsTitle.Text" xml:space="preserve">
+    <value>Ce qui prend le plus de temps</value>
+  </data>
+  <data name="SlowItemsHint" xml:space="preserve">
+    <value>Choisissez ce dont vous pouvez vous passer et désactivez-le. Rien n’est supprimé.</value>
+  </data>
+  <data name="NoSlowItems" xml:space="preserve">
+    <value>Aucun ne prend longtemps : moins de 20 millisecondes chacun.</value>
+  </data>
+  <data name="SlowItemWaitsFormat" xml:space="preserve">
+    <value>{0} à chaque fois, {1} la première fois</value>
+  </data>
+  <data name="SurveyedMenusTitle.Text" xml:space="preserve">
+    <value>Combien de temps chaque menu attend</value>
+  </data>
+  <data name="SurveyedMenusHint.Text" xml:space="preserve">
+    <value>Mesuré avec de petits fichiers et un dossier créés pour cela. Un gros fichier à vous peut prendre plus de temps : regardez son menu sous Un fichier ou dossier.</value>
+  </data>
   <data name="MeasureAgain" xml:space="preserve">
     <value>Mesurer de nouveau</value>
   </data>
@@ -3812,8 +3833,17 @@
   <data name="Suggestions" xml:space="preserve">
     <value>Conseils</value>
   </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Vitesse</value>
+  </data>
   <data name="SuggestionsTitle.Text" xml:space="preserve">
     <value>Conseils</value>
+  </data>
+  <data name="SpeedTitle.Text" xml:space="preserve">
+    <value>Vitesse</value>
+  </data>
+  <data name="SpeedHint.Text" xml:space="preserve">
+    <value>Combien de temps vos menus attendent les extensions et les applications, et lesquelles sont les plus lentes. Rien n’est démarré ni modifié.</value>
   </data>
   <data name="SuggestionsHint.Text" xml:space="preserve">
     <value>Des éléments connus que beaucoup de gens désactivent, dans la mesure où ils sont dans vos menus. Rien n’est supprimé, et vous pouvez réactiver chacun d’eux.</value>

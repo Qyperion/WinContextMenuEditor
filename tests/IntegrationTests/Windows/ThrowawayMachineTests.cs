@@ -46,6 +46,7 @@ public sealed partial class ThrowawayMachineTests : IDisposable
         if (RuntimeInformation.OSArchitecture is Architecture.Arm64)
             item.Fit.Should().Be(LibraryFit.EmulatedX64, "it is about the extensions Explorer cannot load itself: name another one");
         var before = await OpenedMenu.OfThisComputerAsync(clicked);
+        TestContext.Current.TestOutputHelper!.WriteLine($"The menu: {string.Join(" | ", before)}");
 
         foreach (var plan in new Func<ChangePlanner, ShellExtension, ChangePlan>[] { (planner, now) => planner.TurnOff([now], now.Name), (planner, now) => planner.Block(now, Hive.CurrentUser) })
         {

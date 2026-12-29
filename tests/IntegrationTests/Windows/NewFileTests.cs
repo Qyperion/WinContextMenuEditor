@@ -22,6 +22,9 @@ public sealed class NewFileTests : IDisposable
     private readonly TemporaryRegistry _registry = new();
     private readonly string _folder = Directory.CreateTempSubdirectory("WinContextMenuEditor.Tests.").FullName;
 
+    /// <summary>What Windows adds here from packages, such as those of Paint and Notepad, whatever the registry of the test has.</summary>
+    private readonly List<string> _ofPackages;
+
     public NewFileTests()
     {
         // An app of the user has all of its keys in their hive, and there the app writes as well.
@@ -35,6 +38,7 @@ public sealed class NewFileTests : IDisposable
         _registry.Write(Class("Folder"), ("", "Folder", RegistryValueKind.String));
         _registry.Write(Class(@"Folder\ShellNew"), ("Directory", "", RegistryValueKind.String));
         _registry.Write(Class(@".wbb\ShellNew\Config"), ("BeforeSeparator", "", RegistryValueKind.String));
+        _ofPackages = [.. Menus.ReaderOf(_registry, new UserPackages()).Read().Items.OfType<PackagedNewFile>().Select(item => item.Name)];
     }
 
     public void Dispose()
@@ -101,12 +105,12 @@ public sealed class NewFileTests : IDisposable
     {
         var shown = await OpenedMenu.OfNewFilesAsync(_registry, Hive.CurrentUser, _folder);
         // Once in a while Windows leaves out an item that was made a moment ago, when the computer is busy.
-        if (string.Join(", ", shown) != expected)
+        if (string.Join(", ", shown.Where(name => !_ofPackages.Contains(name))) != expected)
             shown = await OpenedMenu.OfNewFilesAsync(_registry, Hive.CurrentUser, _folder);
 
         var parts = CatalogPage.OfNewFiles(Read(), hidesTurnedOff: true).Groups.Cast<NewFileGroup>().Select(part => string.Join(", ", part.Items.Select(item => item.Name)));
 
-        string.Join(", ", shown).Should().Be(expected);
+        string.Join(", ", shown.Where(name => !_ofPackages.Contains(name))).Should().Be(expected);
         string.Join(", , ", parts).Should().Be(expected, "the app shows the submenu as Windows does");
     }
 }

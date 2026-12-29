@@ -48,7 +48,7 @@ jobs:
     - name: Turn off an extension and register the package
       env:
         WINCONTEXTMENUEDITOR_THROWAWAY: '*\7-Zip'
-      run: dotnet test --project tests/IntegrationTests/IntegrationTests.csproj --no-build --configuration Release -- --filter-class "*ThrowawayMachineTests" --show-live-output on
+      run: ./tests/IntegrationTests/bin/Release/net11.0-windows10.0.26100.0/WinContextMenuEditor.IntegrationTests.exe --filter-class "*ThrowawayMachineTests" --output Detailed --no-ansi
     # Both scripts are written for the PowerShell that comes with Windows.
     - name: Make the files of a release
       shell: powershell
@@ -86,14 +86,18 @@ jobs:
       run: dotnet test --project tests/UnitTests/UnitTests.csproj --no-build --configuration Release
     - name: Test against Windows
       run: dotnet test --project tests/IntegrationTests/IntegrationTests.csproj --no-build --configuration Release
+    # Nobody has such a computer at hand, so the rest is tried even when a test has failed.
     # Most extensions here are for x64. Windows brings them into the menu by way of another process, and the app has to be able to turn those off as well.
     - name: Turn off an extension and register the package
+      if: ${{ !cancelled() }}
       env:
         WINCONTEXTMENUEDITOR_THROWAWAY: '*\7-Zip'
-      run: dotnet test --project tests/IntegrationTests/IntegrationTests.csproj --no-build --configuration Release -- --filter-class "*ThrowawayMachineTests" --show-live-output on
+      run: ./tests/IntegrationTests/bin/Release/net11.0-windows10.0.26100.0/WinContextMenuEditor.IntegrationTests.exe --filter-class "*ThrowawayMachineTests" --output Detailed --no-ansi
     - name: Make the files of a release
+      if: ${{ !cancelled() }}
       shell: powershell
       run: ./scripts/release.ps1 -Architecture arm64
     - name: Start the app and look into it
+      if: ${{ !cancelled() }}
       shell: powershell
       run: ./scripts/smoke.ps1 -Folder artifacts/release/work/arm64/WinContextMenuEditor

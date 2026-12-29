@@ -220,22 +220,26 @@ public class ModernCommandTests
         stored.SubKeys.Should().Contain("Inner");
     }
 
-    [Fact]
-    public void PackageOfTheApp_IsNoItem_ButItsAbsenceIsAProblem()
+    [Theory]
+    [InlineData(LibraryFit.Fits, false)]
+    [InlineData(LibraryFit.EmulatedX64, true)]
+    public void PackageOfTheApp_IsNoItem_ButItsAbsenceIsAProblem(LibraryFit fit, bool isAsGoodAsAbsent)
     {
         // Arrange
+        const string library = @"C:\Own\WinContextMenuEditor.ExplorerCommand.dll";
         Add(CommandMenus.Modern, MenuPlace.AllFiles);
         var before = _system.ReadCatalog().OwnCommands.Single();
 
         // Act
-        _system.WithPackage(
-            new InstalledPackage { FullName = "Own_1", FamilyName = "Own_x", DisplayName = "Own" }, File.ReadAllText(RepositoryFiles.PathOf("src/ExplorerCommand/Package/AppxManifest.xml")));
+        _system.WithFile(library).WithPackage(
+            new InstalledPackage { FullName = "Own_1", FamilyName = "Own_x", DisplayName = "Own", InstallPath = @"C:\Own", ContentPath = @"C:\Own" },
+            File.ReadAllText(RepositoryFiles.PathOf("src/ExplorerCommand/Package/AppxManifest.xml"))).Fits[library] = fit;
         var catalog = _system.ReadCatalog();
 
         // Assert
         before.Problems.Select(problem => problem.Kind).Should().Contain(ReadProblemKind.NotInModernMenu);
         catalog.Items.OfType<PackagedCommand>().Should().BeEmpty();
-        catalog.OwnCommands.Single().Problems.Select(problem => problem.Kind).Should().NotContain(ReadProblemKind.NotInModernMenu);
+        catalog.OwnCommands.Single().Problems.Any(problem => problem.Kind is ReadProblemKind.NotInModernMenu).Should().Be(isAsGoodAsAbsent);
     }
 
     /// <summary>What is said to be missing is not brought to another computer either.</summary>

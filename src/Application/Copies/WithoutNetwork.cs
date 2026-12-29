@@ -1,4 +1,5 @@
 ﻿using WinContextMenuEditor.Application.SystemAccess;
+using WinContextMenuEditor.Domain;
 
 namespace WinContextMenuEditor.Application.Copies;
 
@@ -44,6 +45,8 @@ internal sealed class WithoutNetwork(IFiles files, ITextResources texts, bool an
     public byte[]? ReadSmall(string path) => IsElsewhere(path) ? null : files.ReadSmall(path);
 
     public FileDetails? Describe(string path) => IsElsewhere(path) ? null : files.Describe(path);
+
+    public LibraryFit FitOf(string path) => IsElsewhere(path) ? LibraryFit.Fits : files.FitOf(path);
 
     public bool IsNetworkDrive(char letter) => files.IsNetworkDrive(letter);
 

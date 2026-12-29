@@ -1,17 +1,20 @@
 ﻿; The installer: for all users, into Program Files, where only administrators can write. That is what keeps the elevated helper safe.
 ; scripts/release.ps1 compiles it and gives it these:
-;   App      the folder of the publish
-;   Version  such as 1.2.3
-;   Terms    the text the user agrees to
-;   Output   the folder and the name of the installer
-;   List     where to list what was put into it
-;   Signed   there when the compiler has a sign tool named "sign"
+;   App        the folder of the publish
+;   Version    such as 1.2.3
+;   Processor  what the programs are for: x64 or arm64
+;   Terms      the text the user agrees to
+;   Output     the folder and the name of the installer
+;   List       where to list what was put into it
+;   Signed     there when the compiler has a sign tool named "sign"
 
 #define Name "WinContextMenuEditor"
 #define Exe Name + ".exe"
 #define Page "https://github.com/Qyperion/WinContextMenuEditor"
 ; Never to be changed: by it Windows and the next installer find the app again.
 #define Id "{7E0C1F5B-3C0E-4C57-9B0B-6B1B2D8E4A61}"
+; The edition for the other computers.
+#define Other Processor == "arm64" ? "x64" : "arm64"
 
 [Setup]
 AppId={{#Id}
@@ -29,6 +32,8 @@ DisableProgramGroupPage=yes
 DisableDirPage=yes
 PrivilegesRequired=admin
 MinVersion=10.0.22000
+; Inno Setup has no installer of its own for ARM64. That for x64 runs there too, and finds the same folder and the same registry, so one edition takes the place of
+; the other. Which computer an edition is for is decided in InitializeSetup.
 SetupArchitecture=x64
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
@@ -78,6 +83,18 @@ pt.StillOpen=O %1 ainda está aberto. Feche-o para continuar.
 ru.StillOpen=Приложение %1 еще открыто. Закройте его, чтобы продолжить.
 es.StillOpen=%1 sigue abierto. Ciérrelo para continuar.
 tr.StillOpen=%1 hâlâ açık. Devam etmek için onu kapatın.
+en.OtherProcessor=This installer is not for the processor of this computer. Download this file instead:%n%n%1%n%n%2
+uk.OtherProcessor=Цей інсталятор не для процесора цього комп’ютера. Завантажте натомість цей файл:%n%n%1%n%n%2
+zh.OtherProcessor=此安装程序不适用于这台计算机的处理器。请改为下载以下文件：%n%n%1%n%n%2
+fr.OtherProcessor=Ce programme d’installation ne convient pas au processeur de cet ordinateur. Téléchargez plutôt ce fichier :%n%n%1%n%n%2
+de.OtherProcessor=Dieses Installationsprogramm ist nicht für den Prozessor dieses Computers bestimmt. Laden Sie stattdessen diese Datei herunter:%n%n%1%n%n%2
+it.OtherProcessor=Questo programma di installazione non è adatto al processore di questo computer. Scarica invece questo file:%n%n%1%n%n%2
+ja.OtherProcessor=このインストーラーは、このコンピューターのプロセッサには対応していません。代わりに次のファイルをダウンロードしてください。%n%n%1%n%n%2
+pl.OtherProcessor=Ten instalator nie jest przeznaczony dla procesora tego komputera. Pobierz zamiast niego ten plik:%n%n%1%n%n%2
+pt.OtherProcessor=Este instalador não é para o processador deste computador. Em vez dele, baixe este arquivo:%n%n%1%n%n%2
+ru.OtherProcessor=Этот установщик не подходит для процессора этого компьютера. Скачайте вместо него этот файл:%n%n%1%n%n%2
+es.OtherProcessor=Este instalador no es para el procesador de este equipo. Descargue en su lugar este archivo:%n%n%1%n%n%2
+tr.OtherProcessor=Bu yükleyici, bu bilgisayarın işlemcisi için değil. Bunun yerine şu dosyayı indirin:%n%n%1%n%n%2
 
 [Messages]
 ; That of Inno Setup says nothing of a window that waits for an answer.
@@ -121,6 +138,15 @@ var
   IsInstalled: Boolean;
   IsGivenUp: Boolean;
   InstalledExe: String;
+
+{ ArchitecturesAllowed would say only that this version of Windows is not supported, as it does of one that is too old. The address is shown and not opened: this program has
+  administrator rights, and a browser must not get them. }
+function InitializeSetup: Boolean;
+begin
+  Result := IsArm64 = ('{#Processor}' = 'arm64');
+  if not Result then
+    SuppressibleMsgBox(FmtMessage(CustomMessage('OtherProcessor'), ['{#Name}-{#Version}-{#Other}-setup.exe', '{#Page}/releases/tag/v{#Version}']), mbCriticalError, MB_OK, IDOK);
+end;
 
 procedure RunApp(Parameters: String);
 var
@@ -192,7 +218,8 @@ end;
 
 function IsAppOpen: Boolean;
 begin
-  Result := IsInUse(ExpandConstant('{app}\{#Exe}')) or IsInUse(ExpandConstant('{app}\{#Name}.Elevation.exe')) or IsInUse(ExpandConstant('{app}\{#Name}.Look.exe'));
+  Result := IsInUse(ExpandConstant('{app}\{#Exe}')) or IsInUse(ExpandConstant('{app}\{#Name}.Elevation.exe')) or IsInUse(ExpandConstant('{app}\{#Name}.Look.exe'))
+    or IsInUse(ExpandConstant('{app}\{#Name}.Look.x64.exe'));
 end;
 
 { Waits for it to end, and then asks for that. }

@@ -167,6 +167,11 @@ public static class ItemFacts
         public bool LacksItsProgram => item.Problems.Any(problem => problem.Kind is ReadProblemKind.FileMissing or ReadProblemKind.FileOutOfReach
             or ReadProblemKind.ClassNotRegistered or ReadProblemKind.ClassOutOfReach or ReadProblemKind.NoAction);
 
+        /// <summary>True for what is registered for a menu and is in none: Windows shows the item of a package in its place, or Explorer cannot load the library that is
+        /// all there is of it.</summary>
+        public bool IsInNoMenu => item is NewFileItem { IsTakenByPackage: true }
+            || (item is ShellExtension or PackagedCommand && item.Problems.Any(problem => problem.Kind is ReadProblemKind.FileForOtherProcessor));
+
         /// <summary>The only extensions of the files it is shown for; none when it is for files of any, and for a condition that nobody but Windows understands.</summary>
         public IReadOnlyList<string> OnlyExtensions => item switch
         {

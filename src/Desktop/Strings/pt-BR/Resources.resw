@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Só programas de 32 bits mostram este item, nas janelas de abrir e salvar arquivos. O Explorador de Arquivos não: a classe {0} não está registrada para ele.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>O Explorador de Arquivos não consegue carregar {0}, de que este item precisa: o arquivo é para programas de 32 bits ou para outro tipo de processador. Talvez o aplicativo dele tenha uma versão para este computador.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>O comando não inicia nada: {0} não indica nenhum programa, classe ou submenu.</value>
   </data>
@@ -2044,6 +2047,15 @@
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Esta cópia do aplicativo não tem a parte para o menu moderno.</value>
+  </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Esta edição do aplicativo é para outro tipo de processador. O Windows só mostra seus comandos no menu moderno com a edição para este computador.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Esta edição do aplicativo é para outro tipo de processador</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Ela não consegue mostrar seus comandos no menu moderno, e o que diz sobre extensões pode estar errado. Baixe os arquivos com arm64 no nome.</value>
   </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>O Windows só aceita comandos de um aplicativo sem assinatura no Modo de Desenvolvedor, e ele está desativado.</value>

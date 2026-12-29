@@ -26,7 +26,7 @@ public sealed partial class MenuWatch(Func<RegistryLocation, RegistryLocation> k
     /// <summary>What lies among the classes and has no items of a menu in it.</summary>
     private static readonly HashSet<string> Unrelated = new(StringComparer.OrdinalIgnoreCase)
     {
-        "Local Settings", "ActivatableClasses", "AppID", "AppUserModelId", "Extensions", "Installer", "Interface", "PackagedCom", "TypeLib", "Wow6432Node",
+        "Local Settings", "ActivatableClasses", "AppID", "AppUserModelId", "Extensions", "Installer", "Interface", "PackagedCom", "TypeLib", "Wow6432Node", "WowAA32Node",
     };
 
     /// <summary>An installer writes thousands of things, and one word of it is enough for a while.</summary>

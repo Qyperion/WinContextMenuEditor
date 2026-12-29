@@ -3,6 +3,7 @@
 using WinContextMenuEditor.Application.Browsing;
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Changes;
+using WinContextMenuEditor.Application.Looks;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
 using WinContextMenuEditor.UnitTests.TestSupport;
@@ -16,6 +17,7 @@ public class LeftoversTests
 {
     private const string Classes = @"HKLM\Software\Classes";
     private const string ClassId = "{ABCDEF01-2222-3333-4444-555555555555}";
+    private const string Archiver = @"C:\Archiver\ext.dll";
     private const string Program = @"C:\Program Files\Player\bin\player.exe";
     private const string Windows = "O:S-1-5-80-956008885-3418522649-1831038044-1853292631-2271478464G:SYD:AI";
 
@@ -130,6 +132,148 @@ public class LeftoversTests
         item.Problems.Should().Equal(new ReadProblem(ReadProblemKind.ClassOnlyFor32Bit, ClassId));
         Leftovers.ReasonOf(item).Should().BeNull();
         Leftovers.ReasonOf(later)!.Detail.Should().Be(@"C:\Archiver\ext32.dll", "its library is gone as any other");
+    }
+
+    [Fact]
+    public void ExtensionForAnotherProcessor_IsThatOfItsApp_AndNoLeftover()
+    {
+        // Arrange
+        AddLibrary(LibraryFit.Foreign);
+        AddExtension("*", "Archiver");
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+        _system.WithoutFile(Archiver);
+        var later = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        (item.Name, item.Owner.Name, item.State, item.Icon).Should().Be(("Archiver menu", "Archiver", MenuItemState.Enabled, new ModuleIcon(Archiver, 0)));
+        item.Problems.Should().Equal(new ReadProblem(ReadProblemKind.FileForOtherProcessor, Archiver));
+        item.IsInNoMenu.Should().BeTrue();
+        Leftovers.ReasonOf(item).Should().BeNull();
+        LookQuestion.For(item).Should().BeNull("no menu waits for it");
+        Leftovers.ReasonOf(later)!.Detail.Should().Be(Archiver, "once it is gone it is gone");
+    }
+
+    /// <summary>Windows for ARM64 shows what extensions for x64 add. Of those for 32-bit programs it was not seen, so nothing is said.</summary>
+    [Theory]
+    [InlineData(LibraryFit.EmulatedX64, true)]
+    [InlineData(LibraryFit.EmulatedX86, false)]
+    public void ExtensionThatIsEmulated_IsInTheMenu(LibraryFit fit, bool isAsked)
+    {
+        // Arrange
+        AddLibrary(fit);
+        AddExtension("*", "Archiver");
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        item.Problems.Should().BeEmpty();
+        item.IsInNoMenu.Should().BeFalse();
+        LookQuestion.For(item)?.IsEmulated.Should().BeTrue("only a program for x64 can load it");
+        (LookQuestion.For(item) is not null).Should().Be(isAsked);
+    }
+
+    [Theory]
+    [InlineData(LibraryFit.Foreign, 1)]
+    [InlineData(LibraryFit.EmulatedX86, 0)]
+    public void ExtensionRegisteredFor32BitProgramsAlone_IsOnlyKnownNotToShow_WhereNoneIsEmulated(LibraryFit fit, int problems)
+    {
+        // Arrange
+        _system.WithFile(Archiver, new FileDetails("Archiver", null, null)).Fits[Archiver] = fit;
+        AddExtension("*", "Archiver");
+        _system.Registry.Add($@"{Classes}\WOW6432Node\CLSID\{ClassId}\InprocServer32", ("", Archiver));
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        item.Problems.Count(problem => problem.Kind is ReadProblemKind.ClassOnlyFor32Bit).Should().Be(problems);
+        item.Problems.Should().HaveCount(problems);
+    }
+
+    /// <summary>What is emulated extends menus. The class of a command Explorer makes itself, and without one that works it runs the command line.</summary>
+    [Fact]
+    public void CommandWithAClassFor32BitProgramsAlone_IsToldOfOnWindowsForArm64Too()
+    {
+        // Arrange
+        _system.WithFile(Archiver, new FileDetails("Archiver", null, null)).Fits[Archiver] = LibraryFit.EmulatedX86;
+        _system.Registry.Add($@"{Classes}\WOW6432Node\CLSID\{ClassId}\InprocServer32", ("", Archiver));
+        _system.Registry.Add($@"{Classes}\*\shell\Pack\command", ("DelegateExecute", ClassId));
+        _system.Registry.Add($@"{Classes}\*\shell\Unpack\DropTarget", ("CLSID", ClassId)).Add($@"{Classes}\*\shell\Unpack\command", ("", @"C:\Gone\tool.exe"));
+
+        // Act
+        var items = _system.ReadCatalog().Items;
+
+        // Assert
+        items.Select(item => (((ClassicMenuItem)item).Key.Name, item.Problems.Single().Kind)).Should().BeEquivalentTo([("Pack", ReadProblemKind.ClassOnlyFor32Bit), ("Unpack", ReadProblemKind.FileMissing)]);
+    }
+
+    /// <summary>A library of .NET does not say that it is for 32-bit programs: where it is registered does.</summary>
+    [Theory]
+    [InlineData(LibraryFit.Foreign, 1)]
+    [InlineData(LibraryFit.EmulatedX86, 0)]
+    public void ExtensionOfNetFor32BitProgramsAlone_IsAsAnyOther(LibraryFit ofLoader, int problems)
+    {
+        // Arrange
+        const string loader = @"C:\Windows\SysWOW64\mscoree.dll";
+        _system.WithFile(Archiver, new FileDetails("Archiver", null, null)).WithFile(loader).Fits[loader] = ofLoader;
+        AddExtension("*", "Archiver");
+        _system.Registry.Add($@"{Classes}\WOW6432Node\CLSID\{ClassId}\InprocServer32", ("", "mscoree.dll"), ("CodeBase", "file:///C:/Archiver/ext.dll"));
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        item.Owner.Name.Should().Be("Archiver");
+        item.Problems.Count(problem => problem.Kind is ReadProblemKind.ClassOnlyFor32Bit).Should().Be(problems);
+    }
+
+    /// <summary>Explorer makes the class of a command itself, unless a program can do that for it.</summary>
+    [Theory]
+    [InlineData(LibraryFit.Foreign, "", "", "", 1)]
+    [InlineData(LibraryFit.EmulatedX64, "", "", "", 1)]
+    [InlineData(LibraryFit.Fits, "", "", "", 0)]
+    [InlineData(LibraryFit.Foreign, @"\LocalServer32", "", @"C:\Archiver\tool.exe", 0)]
+    [InlineData(LibraryFit.EmulatedX64, "", "AppID", "{ABCDEF01-0000-0000-0000-000000000000}", 0)]
+    public void ClassOfACommand_IsOfNoUseForAnotherProcessor_UnlessItRunsApart(LibraryFit fit, string key, string value, string data, int problems)
+    {
+        // Arrange
+        AddLibrary(fit);
+        _system.Registry.Add($@"{Classes}\*\shell\Unpack\command", ("DelegateExecute", ClassId)).Add($@"{Classes}\AppID\{{ABCDEF01-0000-0000-0000-000000000000}}", ("DllSurrogate", ""));
+        if (data.Length > 0)
+            _system.Registry.Add($@"{Classes}\CLSID\{ClassId}{key}", (value, data));
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        item.Problems.Count(problem => problem.Kind is ReadProblemKind.FileForOtherProcessor).Should().Be(problems);
+        item.IsInNoMenu.Should().BeFalse("Windows shows a command whose class it cannot make");
+    }
+
+    /// <summary>.NET finds its own way to its libraries. Only one that is for x64 alone tells something, and its loader has the number of x64 on every Windows.</summary>
+    [Theory]
+    [InlineData(LibraryFit.Foreign, true, false)]
+    [InlineData(LibraryFit.EmulatedX86, true, false)]
+    [InlineData(LibraryFit.EmulatedX64, true, true)]
+    [InlineData(LibraryFit.EmulatedX64, false, false)]
+    public void ExtensionOfNet_IsEmulatedOnlyWhenItSaysSo(LibraryFit fit, bool hasCodeBase, bool isEmulated)
+    {
+        // Arrange
+        const string loader = @"C:\Windows\System32\mscoree.dll";
+        _system.WithFile(Archiver, new FileDetails("Archiver", null, null)).WithFile(loader).Fits[Archiver] = fit;
+        _system.Fits[loader] = LibraryFit.EmulatedX64;
+        AddExtension("*", "Archiver");
+        _system.Registry.Add($@"{Classes}\CLSID\{ClassId}\InprocServer32", [("", loader), .. hasCodeBase ? [("CodeBase", "file:///C:/Archiver/ext.dll")] : Array.Empty<(string, string)>()]);
+
+        // Act
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        item.Problems.Should().BeEmpty();
+        LookQuestion.For(item)!.IsEmulated.Should().Be(isEmulated);
     }
 
     [Theory]
@@ -462,6 +606,12 @@ public class LeftoversTests
     private List<LeftoverGroup> Read() => [.. CatalogPage.OfLeftovers(_system.ReadCatalog(), hasTypes: false).Groups.Cast<LeftoverGroup>()];
 
     private void AddVerb(string place, string name, string command) => _system.Registry.Add($@"{Classes}\{place}\shell\{name}\command", ("", command));
+
+    private void AddLibrary(LibraryFit fit)
+    {
+        _system.WithFile(Archiver, new FileDetails("Archiver", null, null)).Fits[Archiver] = fit;
+        _system.Registry.Add($@"{Classes}\CLSID\{ClassId}", ("", "Archiver menu")).Add($@"{Classes}\CLSID\{ClassId}\InprocServer32", ("", Archiver));
+    }
 
     private void AddExtension(string place, string name) => _system.Registry.Add($@"{Classes}\{place}\shellex\ContextMenuHandlers\{name}", ("", ClassId));
 }

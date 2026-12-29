@@ -5,7 +5,7 @@
     <SupportedOSPlatformVersion>10.0.22000.0</SupportedOSPlatformVersion>
 
     <!-- Windows loads it into a process of its own as any other library of a menu, so nothing of .NET may be needed around it. -->
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <RuntimeIdentifier>$(AppRuntime)</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
     <PublishAot>true</PublishAot>
     <NativeLib>Shared</NativeLib>
@@ -43,7 +43,7 @@
       <PackageFile Include="Package\*.png" />
     </ItemGroup>
     <Copy SourceFiles="@(PackageFile)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
-    <WriteLinesToFile File="$(PublishDir)AppxManifest.xml" Overwrite="true" Lines="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\Package\AppxManifest.xml').Replace('0.0.0.0', '$(VersionPrefix).0'))" />
+    <WriteLinesToFile File="$(PublishDir)AppxManifest.xml" Overwrite="true" Lines="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\Package\AppxManifest.xml').Replace('0.0.0.0', '$(VersionPrefix).0').Replace('=&quot;x64&quot;', '=&quot;$(AppProcessor)&quot;'))" />
   </Target>
 
 </Project>

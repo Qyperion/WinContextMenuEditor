@@ -21,7 +21,8 @@ public enum LookedCode
 /// <param name="Place">What the class is registered for. Where that is an empty space, the path is that of the folder around it.</param>
 /// <param name="Path">A path, or the name by which Windows knows something that has none, such as the Recycle Bin.</param>
 /// <param name="Verb">The name of the key of a <see cref="LookedCode.Verb"/>: one class may stand behind several. Empty for anything else.</param>
-public sealed record LookRequest(Guid ClassId, LookedCode Code, MenuPlace Place, string Path, string Verb = "")
+/// <param name="IsEmulated">True when only a program for x64 can ask it, on a Windows for ARM64. It is that program which is started, and it is not told.</param>
+public sealed record LookRequest(Guid ClassId, LookedCode Code, MenuPlace Place, string Path, string Verb = "", bool IsEmulated = false)
 {
     private const string OfExtension = "extension";
     private const string OfCommand = "command";

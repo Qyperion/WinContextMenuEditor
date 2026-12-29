@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>この項目は、32 ビット プログラムの「開く」と「保存」の画面にのみ表示されます。クラス {0} がエクスプローラー用に登録されていないため、エクスプローラーには表示されません。</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>この項目に必要な {0} は 32 ビット プログラム用か、別の種類のプロセッサ用のため、エクスプローラーで読み込めません。この項目のアプリには、このコンピューターに対応したバージョンがあるかもしれません。</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>このコマンドは何も起動しません。{0} にプログラム、クラス、サブメニューのどれも指定されていません。</value>
   </data>
@@ -2044,6 +2047,15 @@
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>このアプリには、モダン メニュー用の部分が含まれていません。</value>
+  </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>これは別の種類のプロセッサ用のエディションです。Windows のモダン メニューにコマンドを表示するには、このコンピューター用のエディションが必要です。</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>これは別の種類のプロセッサ用のエディションです</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>モダン メニューにコマンドを表示できず、拡張機能についての情報が正しくない場合があります。名前に arm64 が付くファイルを入手してください。</value>
   </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>署名のないアプリのコマンドを Windows が受け入れるのは、開発者モードがオンのときだけです。現在はオフになっています。</value>

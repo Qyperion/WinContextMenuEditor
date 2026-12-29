@@ -1,4 +1,6 @@
-﻿namespace WinContextMenuEditor.Application.SystemAccess;
+﻿using WinContextMenuEditor.Domain;
+
+namespace WinContextMenuEditor.Application.SystemAccess;
 
 public interface IFiles
 {
@@ -23,6 +25,9 @@ public interface IFiles
 
     /// <returns>What the file tells of itself; null when it has no version information.</returns>
     FileDetails? Describe(string path);
+
+    /// <param name="path">A full path of a library.</param>
+    LibraryFit FitOf(string path);
 
     /// <summary>True for a drive that stands for a folder on another computer. That one is not asked: it may be off.</summary>
     bool IsNetworkDrive(char letter);

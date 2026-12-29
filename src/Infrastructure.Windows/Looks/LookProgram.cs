@@ -15,6 +15,10 @@ public static unsafe partial class LookProgram
 {
     public const string File = "WinContextMenuEditor.Look.exe";
 
+    /// <summary>The same program for x64, which the edition for ARM64 has beside its own: Windows shows there what extensions for x64 add too, and only such a program can
+    /// load them.</summary>
+    public const string FileForX64 = "WinContextMenuEditor.Look.x64.exe";
+
     private const uint NoMessages = 0x8003; // SEM_FAILCRITICALERRORS, SEM_NOGPFAULTERRORBOX, SEM_NOOPENFILEERRORBOX
     private const uint Inherited = 1; // HANDLE_FLAG_INHERIT
     private const int StandardOutput = -11;

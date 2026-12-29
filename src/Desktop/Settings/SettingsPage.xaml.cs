@@ -118,7 +118,7 @@ internal sealed partial class SettingsPage
             { State: MenuPackageState.NeedsDeveloperMode } => UiText.OpenDeveloperSettings,
             _ => UiText.RegisterPackage,
         };
-        PackageButton.Visibility = package.State is MenuPackageState.NotIncluded ? Visibility.Collapsed : Visibility.Visible;
+        PackageButton.Visibility = package.State is MenuPackageState.NotIncluded or MenuPackageState.ForOtherProcessor ? Visibility.Collapsed : Visibility.Visible;
     }
 
     private async void OnArranged(object? sender, EventArgs e) => await ShowAsync();

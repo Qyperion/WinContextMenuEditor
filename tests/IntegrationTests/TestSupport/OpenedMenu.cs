@@ -10,7 +10,7 @@ namespace WinContextMenuEditor.IntegrationTests.TestSupport;
 /// it, and those of Windows itself.</summary>
 internal static class OpenedMenu
 {
-    private static readonly TimeSpan TimeToAnswer = TimeSpan.FromSeconds(30);
+    private static readonly TimeSpan TimeToAnswer = TimeSpan.FromMinutes(1);
 
     public static string Library => Path.Combine(AppContext.BaseDirectory, "ModernMenu", OwnPackage.Library);
 
@@ -37,6 +37,9 @@ internal static class OpenedMenu
         var lines = await RunAsync(["--classic", $@"{KeyOf(registry, Hive.LocalMachine)}\{RegistryLocation.Classes}", path]);
         return (lines[0].Split('|')[0], lines[0].Split('|')[1], [.. lines[1..]]);
     }
+
+    /// <summary>The classic menu of a file or folder as it is on this computer, submenus closed.</summary>
+    public static Task<string[]> OfThisComputerAsync(string path) => RunAsync(["--classic", path]);
 
     /// <summary>The submenu for new files, as Windows puts it together from the classes in one of the hives of the test. The line in it is
     /// an empty text.</summary>

@@ -20,6 +20,7 @@ Each time the app starts, it compares the menus with what you saw last. If other
 |---|---|
 | An item that wasn't there before | Yes |
 | An item that was off and that another program has turned on | Yes. **Turn off again** undoes that |
+| An extension that Explorer can't load | Not until it can |
 | The same item with another command, file or version after an update | No |
 | An item its program took away for less than a week | No |
 | An item registered under another key of the same menu, by the same name | No |

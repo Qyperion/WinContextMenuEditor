@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Ten element pokazują tylko programy 32-bitowe w swoich oknach otwierania i zapisywania plików. Eksplorator go nie pokazuje: klasa {0} nie jest dla niego zarejestrowana.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Eksplorator nie może załadować pliku {0}, którego potrzebuje ten element: jest on przeznaczony dla programów 32-bitowych lub dla innego typu procesora. Być może istnieje wersja jego aplikacji dla tego komputera.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Polecenie niczego nie uruchamia: {0} nie wskazuje programu, klasy ani podmenu.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>W tym egzemplarzu aplikacji nie ma części dla nowoczesnego menu.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>To wydanie aplikacji jest przeznaczone dla innego typu procesora. Windows pokaże Twoje polecenia w nowoczesnym menu tylko z wydaniem dla tego komputera.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>To wydanie aplikacji jest przeznaczone dla innego typu procesora</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Nie pokaże Twoich poleceń w nowoczesnym menu, a to, co mówi o rozszerzeniach, może być błędne. Pobierz pliki z arm64 w nazwie.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>System Windows przyjmuje polecenia aplikacji bez podpisu tylko w trybie dewelopera, a ten jest wyłączony.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Sprawdź teraz</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Otwórz jej stronę</value>
+    <value>Otwórz stronę</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>Na jej stronie znajdziesz opis nowości i pliki.</value>

@@ -89,14 +89,14 @@ internal sealed class ClassicMenuReader(IRegistry registry, ComClasses classes, 
 
         // What would run a command is of no use to a submenu, and Windows does not ask for it. It asks the class that is all of the item.
         // Without the class of its drop target Windows runs the command line. Without one of the others the command does nothing.
-        var handler = handlerId is { } id ? classes.Read(id, classesOnly) : null;
+        var handler = handlerId is { } id ? classes.Read(id, classesOnly, isOfCommand: true) : null;
         if (handler is { Problem: not null } && explorerCommand is null && (opensSubmenu || (ownHandler is null && hasCommandLine)))
             handler = null;
         var program = handler is null && hasCommandLine ? owners.OfCommand(commandLine!) : null;
         if (opensSubmenu && program is { Problem: not null })
             program = null;
 
-        var problem = handler?.Problem ?? program?.Problem ?? (stateHandler is { } state ? classes.Read(state, classesOnly).Problem : null); // no command is shown without it
+        var problem = handler?.Problem ?? program?.Problem ?? (stateHandler is { } state ? classes.Read(state, classesOnly, isOfCommand: true).Problem : null); // no command is shown without it
         var startsNothing = handler is null && !opensSubmenu && !hasCommandLine && verb.Problems.Count == 0 && command.Problems.Count == 0;
         return new Behind(handlerId, handler, program, problem, startsNothing);
     }
@@ -129,6 +129,7 @@ internal sealed class ClassicMenuReader(IRegistry registry, ComClasses classes, 
             Owner = KeyMaker.OwnerOf(registry, [key.Location, key.OtherHive], comClass?.App ?? OwnerApp.Unknown, comClass?.Problem),
             Icon = comClass?.Icon,
             ClassId = classId,
+            Fit = comClass?.Fit ?? LibraryFit.Fits,
             DisableMarks =
             [
                 .. isMovedAside ? [new DisableMark(DisableMarkKind.MovedAside, key.Location, ValueName: null)] : Array.Empty<DisableMark>(),

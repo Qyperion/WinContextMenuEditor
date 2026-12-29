@@ -2,6 +2,8 @@
 
 using Microsoft.Win32;
 
+using System.Runtime.InteropServices;
+
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
@@ -64,7 +66,15 @@ public sealed class MenuCatalogTests : IDisposable
 
         // Assert
         new WindowsFiles().Find(file).Should().BeNull("Explorer finds none there");
-        item.Problems.Should().Equal(new ReadProblem(ReadProblemKind.ClassOnlyFor32Bit, classId));
+        if (RuntimeInformation.OSArchitecture is Architecture.Arm64)
+        {
+            item.Problems.Should().BeEmpty("nobody has seen what the menu makes of it there");
+            ((ShellExtension)item).Fit.Should().Be(LibraryFit.EmulatedX86);
+        }
+        else
+        {
+            item.Problems.Should().Equal(new ReadProblem(ReadProblemKind.ClassOnlyFor32Bit, classId));
+        }
     }
 
     [Fact]

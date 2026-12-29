@@ -27,7 +27,7 @@ internal sealed class PackagedMenuReader(PackageManifests manifests, FileOwners 
             Verbs = [.. verbs],
             DisableMarks = blocked.MarksOf(verbs.Key),
             AreMarksComplete = blocked.IsComplete,
-            Problems = server.Problem is { } problem ? [problem] : [],
+            Problems = server.Problem is { } problem ? [problem] : server is { Fit: LibraryFit.EmulatedX64, App.File: { } file } ? [new ReadProblem(ReadProblemKind.FileForOtherProcessor, file)] : [],
         });
 
     public IEnumerable<PackagedExtension> Extensions() =>
@@ -43,6 +43,7 @@ internal sealed class PackagedMenuReader(PackageManifests manifests, FileOwners 
             ClassId = places.Key.ClassId,
             HandledPlaces = [.. places.Distinct()],
             IsForDragging = places.Key.IsForDragging,
+            Fit = server.Fit,
             DisableMarks = blocked.MarksOf(places.Key.ClassId),
             AreMarksComplete = blocked.IsComplete,
             Problems = server.Problem is { } problem ? [problem] : [],

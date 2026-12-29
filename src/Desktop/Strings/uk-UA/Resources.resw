@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Цей пункт показують лише 32-розрядні програми у своїх вікнах відкриття та збереження файлів. Провідник його не показує: клас {0} для нього не зареєстровано.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Провідник не може завантажити {0}, потрібний цьому пункту: файл створено для 32-розрядних програм або для іншого типу процесора. Можливо, програма цього пункту має версію для цього комп’ютера.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Команда нічого не запускає: у розділі {0} не вказано ні програми, ні класу, ні підменю.</value>
   </data>
@@ -2044,6 +2047,15 @@
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>У цьому примірнику програми немає частини для сучасного меню.</value>
+  </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Це видання програми — для іншого типу процесора. У сучасному меню Windows покаже ваші команди лише з виданням для цього комп’ютера.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Це видання програми — для іншого типу процесора</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Воно не покаже ваших команд у сучасному меню й може помилятися щодо розширень. Візьміть файли, у назві яких є arm64.</value>
   </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Команди програми без підпису Windows приймає лише в режимі розробника, а його вимкнуто.</value>

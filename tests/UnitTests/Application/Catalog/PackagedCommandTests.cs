@@ -1,6 +1,7 @@
 ﻿using AwesomeAssertions;
 
 using WinContextMenuEditor.Application.Browsing;
+using WinContextMenuEditor.Application.Looks;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
 using WinContextMenuEditor.UnitTests.TestSupport;
@@ -90,6 +91,31 @@ public class PackagedCommandTests
         item.State.Should().Be(MenuItemState.Disabled);
     }
 
+    /// <summary>The modern menu of Windows for ARM64 shows nothing of a library for x64, though the package is taken without an error. A program may be for x64 all the same.</summary>
+    [Theory]
+    [InlineData("SurrogateServer", "Path", "menu.dll", LibraryFit.EmulatedX64, 1)]
+    [InlineData("SurrogateServer", "Path", "menu.dll", LibraryFit.EmulatedX86, 0)]
+    [InlineData("SurrogateServer", "Path", "menu.dll", LibraryFit.Foreign, 0)]
+    [InlineData("SurrogateServer", "Path", "menu.dll", LibraryFit.Fits, 0)]
+    [InlineData("ExeServer", "Executable", "menu.exe", LibraryFit.EmulatedX64, 0)]
+    public void CommandOfALibraryForX64_IsInNoMenuOfWindowsForArm64(string server, string attribute, string file, LibraryFit fit, int problems)
+    {
+        // Arrange
+        var path = $@"C:\Tools\menu\{file}";
+        var (onServer, onClass) = attribute is "Path" ? ("", $"Path=\"menu/{file}\"") : ($"{attribute}=\"menu/{file}\"", "");
+        _system.WithFile(path, new FileDetails("Menu", null, null)).Fits[path] = fit;
+        _system.WithPackage(Package, Manifest(Menu(("*", "OpenTool")), $"""<com:{server} DisplayName="Tool" {onServer}><com:Class Id="{ClassId}" {onClass} /></com:{server}>"""));
+
+        // Act
+        var command = ReadCommand();
+
+        // Assert
+        command.Owner.File.Should().Be(path);
+        command.Problems.Should().BeEquivalentTo(Enumerable.Repeat(new ReadProblem(ReadProblemKind.FileForOtherProcessor, path), problems));
+        command.IsInNoMenu.Should().Be(problems > 0);
+        (LookQuestion.For(command) is null).Should().Be(problems > 0);
+    }
+
     [Fact]
     public void ExtensionOfTheClassicMenu_IsReadFromTheManifest()
     {
@@ -114,6 +140,28 @@ public class PackagedCommandTests
         });
         item.Menu.Should().Be(MenuKind.Classic);
         item.State.Should().Be(MenuItemState.Enabled);
+    }
+
+    /// <summary>Whether the classic menu of Windows for ARM64 has it is not known, so nobody is told that it is not there, nor what it adds.</summary>
+    [Fact]
+    public void ExtensionOfAPackageForX64_IsNotAskedOnWindowsForArm64()
+    {
+        // Arrange
+        const string file = @"C:\Tools\menu\menu.dll";
+        _system.WithFile(file).WithPackage(Package, Manifest(
+            "",
+            $"""<com:SurrogateServer DisplayName="Tool menu"><com:Class Id="{ClassId}" Path="menu/menu.dll" ThreadingModel="STA" /></com:SurrogateServer>""",
+            Handlers("*")));
+        var before = _system.ReadCatalog().Items.Single();
+
+        // Act
+        _system.Fits[file] = LibraryFit.EmulatedX64;
+        var item = _system.ReadCatalog().Items.Single();
+
+        // Assert
+        LookQuestion.For(before).Should().NotBeNull();
+        LookQuestion.For(item).Should().BeNull();
+        item.Problems.Should().BeEmpty();
     }
 
     [Fact]

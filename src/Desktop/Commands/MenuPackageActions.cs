@@ -33,7 +33,7 @@ internal sealed class MenuPackageActions(OwnMenuPackage package, string version,
     /// <summary>True when Windows shows the commands of the user in the modern menu, those of an older version of the app too.</summary>
     public bool IsLetIn => State is MenuPackageState.Registered or MenuPackageState.Outdated;
 
-    public bool CanBeRegistered => State is not (MenuPackageState.NotIncluded or MenuPackageState.NeedsDeveloperMode);
+    public bool CanBeRegistered => State is not (MenuPackageState.NotIncluded or MenuPackageState.ForOtherProcessor or MenuPackageState.NeedsDeveloperMode);
 
     /// <summary>The menus a new command is for unless the user says otherwise.</summary>
     public CommandMenus UsualMenus => CanBeRegistered ? CommandMenus.Both : CommandMenus.Classic;
@@ -41,6 +41,7 @@ internal sealed class MenuPackageActions(OwnMenuPackage package, string version,
     public string StateText => State switch
     {
         MenuPackageState.NotIncluded => UiText.MenuPackageNotIncluded,
+        MenuPackageState.ForOtherProcessor => UiText.MenuPackageForOtherProcessor,
         MenuPackageState.NeedsDeveloperMode => UiText.MenuPackageNeedsDeveloperMode,
         _ when _opensClassicFirst => UiText.Sentences(IsLetIn ? UiText.MenuPackageRegistered : UiText.MenuPackageNotRegistered, UiText.ClassicMenuOpensInstead),
         _ => IsLetIn ? UiText.MenuPackageRegistered : UiText.MenuPackageNotRegistered,

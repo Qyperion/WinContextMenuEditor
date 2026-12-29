@@ -91,12 +91,14 @@
 
 ## 🚀 Встановлення
 
-Потрібна Windows 11 на 64-розрядному процесорі Intel або AMD, і більше нічого. Візьміть один із двох файлів [останньої версії](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
+Потрібна Windows 11, і більше нічого. Візьміть файл [останньої версії](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
 
 | Файл | Коли його брати |
 |---|---|
 | 📦 `WinContextMenuEditor-…-setup.exe` | Якщо вагаєтеся. Встановлює програму, як і будь-яку іншу |
 | 🗜️ `WinContextMenuEditor-…-portable.zip` | Якщо не хочете нічого встановлювати. Розпакуйте й запустіть `WinContextMenuEditor.exe` |
+
+Кожен файл є у двох виданнях: з `x64` у назві — для процесорів Intel та AMD, з `arm64` — для Windows на ARM. [Який у мене?](docs/install.md#what-you-need) (англійською)
 
 <details>
 <summary><b>Windows каже, що «захистила ваш комп’ютер»</b></summary>
@@ -150,7 +152,7 @@
 | Готові команди | 67 | понад 70 | близько 80 | 22 | близько 50 |
 | Мови | 12 | 3 | 10 | 1, інші файлами | 34 |
 | Windows 10 | ➖ | ✅ | ✅ | ➖ | ✅ |
-| Версія для Windows на ARM | ➖ | ✅ | ➖ | ✅ | ➖ |
+| Версія для Windows на ARM | ✅ | ✅ | ➖ | ✅ | ➖ |
 | Як отримати | інсталятор, zip | winget, інсталятор, один&nbsp;файл | один&nbsp;файл | Microsoft Store | zip |
 | Ліцензія | MIT | GPL-3.0 | GPL-3.0 | LGPL-3.0 | закрита, безкоштовна |
 | Остання версія | 1.0.0 | 1.9.1, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |

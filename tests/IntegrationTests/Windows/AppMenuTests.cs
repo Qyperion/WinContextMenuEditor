@@ -189,6 +189,7 @@ public sealed class AppMenuTests : IDisposable
         {
             var library = Registry.GetValue($@"HKEY_LOCAL_MACHINE\{RegistryLocation.Classes}\CLSID\{_menu.Classes[0]:B}\InprocServer32", valueName: null, defaultValue: null) as string;
             Assert.SkipUnless(File.Exists(library), "WinRAR is not installed.");
+            Assert.SkipUnless(new WindowsFiles().FitOf(library!) is LibraryFit.Fits, "WinRAR is for another processor, and only a program for that one can load it.");
             return library!;
         }
     }

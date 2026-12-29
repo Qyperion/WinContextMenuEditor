@@ -1,5 +1,7 @@
 ﻿using AwesomeAssertions;
 
+using System.Runtime.InteropServices;
+
 using WinContextMenuEditor.Application.ModernMenu;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
@@ -12,9 +14,9 @@ namespace WinContextMenuEditor.IntegrationTests.Windows;
 /// <summary>What is found of the package beside the app. Nothing is registered.</summary>
 public sealed class MenuPackageTests : IDisposable
 {
-    private const string Manifest = """
+    private static readonly string Manifest = $"""
         <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10">
-          <Identity Name="WinContextMenuEditor" Publisher="CN=Somebody, O=&quot;A, B&quot;" Version="1.2.3.0" ProcessorArchitecture="x64" />
+          <Identity Name="WinContextMenuEditor" Publisher="CN=Somebody, O=&quot;A, B&quot;" Version="1.2.3.0" ProcessorArchitecture="{RuntimeInformation.OSArchitecture.ToString().ToLowerInvariant()}" />
         </Package>
         """;
 
@@ -40,6 +42,22 @@ public sealed class MenuPackageTests : IDisposable
 
         // Assert
         included.Should().Be(new IncludedPackage(new Version(1, 2, 3, 0), "CN=Somebody, O=\"A, B\"", isSigned));
+    }
+
+    [Theory]
+    [InlineData("x64", Architecture.X64)]
+    [InlineData("arm64", Architecture.Arm64)]
+    public void PackageForAnotherProcessor_IsKnownByItsManifest(string processor, Architecture ofWindows)
+    {
+        // Arrange
+        Write(OwnPackage.Library, "");
+        Write("AppxManifest.xml", $"""<Package><Identity Name="WinContextMenuEditor" Publisher="CN=Somebody" Version="1.2.3.0" ProcessorArchitecture="{processor}" /></Package>""");
+
+        // Act
+        var included = Package.Included;
+
+        // Assert
+        included!.IsForOtherProcessor.Should().Be(RuntimeInformation.OSArchitecture != ofWindows);
     }
 
     [Fact]

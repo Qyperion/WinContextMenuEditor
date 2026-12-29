@@ -224,6 +224,8 @@ public sealed record ShellExtension : ClassicMenuItem
     /// <summary>True for one from <c>shellex\DragDropHandlers</c>, which adds to the menu that opens where something is dropped that was
     /// dragged with the right button.</summary>
     public bool IsForDragging { get; init; }
+
+    public LibraryFit Fit { get; init; }
 }
 
 /// <summary>An item that comes with a package, so that its app is the way to it.</summary>
@@ -285,6 +287,8 @@ public sealed record PackagedExtension : PackagedItem
 
     /// <summary>See <see cref="ShellExtension.IsForDragging"/>.</summary>
     public bool IsForDragging { get; init; }
+
+    public LibraryFit Fit { get; init; }
 
     public override IReadOnlyList<MenuPlace> Places => HandledPlaces;
 }

@@ -29,7 +29,8 @@ public sealed class ReadyMadeScriptTests : IDisposable
     private const string Message = "[void][Windows.Forms.MessageBox]::Show($e -join [char]10)";
     private const string ThemeKey = @"HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize";
 
-    private static readonly TimeSpan Patience = TimeSpan.FromMinutes(1);
+    // PowerShell was seen to take longer than 20 seconds on a server that builds, and these scripts load more than that.
+    private static readonly TimeSpan Patience = TimeSpan.FromMinutes(2);
 
     private readonly string _folder = Directory.CreateTempSubdirectory("WinContextMenuEditor.Tests. a & b.").FullName;
 

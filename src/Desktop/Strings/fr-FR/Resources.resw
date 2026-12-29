@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Seuls les programmes 32 bits affichent cet élément, dans leurs fenêtres d’ouverture et d’enregistrement de fichiers. L’Explorateur ne l’affiche pas : la classe {0} n’est pas inscrite pour lui.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>L’Explorateur ne peut pas charger {0}, dont cet élément a besoin : ce fichier est destiné aux programmes 32 bits ou à un autre type de processeur. Son application existe peut-être dans une version pour cet ordinateur.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>La commande ne lance rien : {0} n’indique ni programme, ni classe, ni sous-menu.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Cette copie de l’application n’a pas la partie destinée au menu moderne.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Cette édition de l’application est destinée à un autre type de processeur. Windows n’affiche vos commandes dans le menu moderne qu’avec l’édition pour cet ordinateur.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Cette édition de l’application est destinée à un autre type de processeur</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Elle ne peut pas afficher vos commandes dans le menu moderne, et ce qu’elle dit des extensions peut être faux. Prenez les fichiers dont le nom contient arm64.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Windows n’accepte les commandes d’une application sans signature qu’en mode développeur, et celui-ci est désactivé.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Vérifier maintenant</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Ouvrir sa page</value>
+    <value>Ouvrir la page</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>Sa page indique ce qui est nouveau et contient les fichiers.</value>

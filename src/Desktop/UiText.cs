@@ -353,6 +353,9 @@ internal static class UiText
     public static string OnlyInClassicMenu => Get();
     public static string OnlyInModernMenu => Get();
     public static string MenuPackageNotIncluded => Get();
+    public static string MenuPackageForOtherProcessor => Get();
+    public static string EditionForOtherProcessor => Get();
+    public static string EditionForOtherProcessorHint => Get();
     public static string MenuPackageNeedsDeveloperMode => Get();
     public static string MenuPackageRegistered => Get();
     public static string ClassicMenuOpensInstead => Get();
@@ -827,6 +830,7 @@ internal static class UiText
     private static string ProblemFileOutOfReachFormat => Get();
     private static string ProblemClassOutOfReachFormat => Get();
     private static string ProblemClassOnlyFor32BitFormat => Get();
+    private static string ProblemFileForOtherProcessorFormat => Get();
     private static string ProblemNoActionFormat => Get();
     private static string ProblemPackageUnreadableFormat => Get();
     private static string ThingLeadsToFormat => Get();
@@ -1120,6 +1124,8 @@ internal static class UiText
     public static string ProblemClassOutOfReach(string classId) => Format(ProblemClassOutOfReachFormat, classId);
 
     public static string ProblemClassOnlyFor32Bit(string classId) => Format(ProblemClassOnlyFor32BitFormat, classId);
+
+    public static string ProblemFileForOtherProcessor(string file) => Format(ProblemFileForOtherProcessorFormat, file);
 
     public static string ProblemNoAction(string key) => Format(ProblemNoActionFormat, key);
 

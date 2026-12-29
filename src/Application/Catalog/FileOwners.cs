@@ -18,8 +18,18 @@ internal sealed class FileOwners(IFiles files)
 
     private readonly Dictionary<string, FileOwner> _known = new(StringComparer.OrdinalIgnoreCase);
     private readonly Dictionary<string, FileOwner> _missing = new(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, LibraryFit> _fits = new(StringComparer.OrdinalIgnoreCase);
 
     public FileOwner OfFile(string name) => files.Find(name) is { } path ? Found(path) : Missing(name);
+
+    /// <summary>Tells of the library behind a class whether Explorer can load it.</summary>
+    public LibraryFit FitOf(FileOwner library)
+    {
+        if (library is not { Problem: null, App.File: { } path })
+            return LibraryFit.Fits;
+
+        return _fits.TryGetValue(path, out var known) ? known : _fits[path] = files.FitOf(path);
+    }
 
     /// <summary>The folder of Explorer belongs to nobody but its icon.</summary>
     /// <returns>Null when the path is that of no folder.</returns>

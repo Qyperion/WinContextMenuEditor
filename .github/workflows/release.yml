@@ -70,7 +70,7 @@ jobs:
         }
     - name: Start the app and look into it
       shell: powershell
-      run: ./scripts/smoke.ps1 -Folder artifacts/release/work/WinContextMenuEditor
+      run: ./scripts/smoke.ps1 -Folder artifacts/release/work/x64/WinContextMenuEditor
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: release
@@ -85,11 +85,40 @@ jobs:
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: symbols
-        path: artifacts/release/work/symbols/
+        path: artifacts/release/work/*/symbols/
         if-no-files-found: error
 
-  draft:
+  # The files for ARM64 are made on a computer that cannot start them.
+  try-arm64:
     needs: build
+    runs-on: windows-11-arm
+    timeout-minutes: 30
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: release
+        path: release
+    - name: Start the app and look into it
+      shell: powershell
+      run: |
+        Expand-Archive (Get-Item release/*-arm64-portable.zip) unpacked
+        ./scripts/smoke.ps1 -Folder unpacked/WinContextMenuEditor
+    # This computer is thrown away afterwards.
+    - name: Run the installers
+      shell: powershell
+      run: |
+        function Install([string]$processor) { (Start-Process (Get-Item "release/*-$processor-setup.exe").FullName '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART' -PassThru -Wait).ExitCode }
+        $app = "$env:ProgramFiles\WinContextMenuEditor"
+        if (($code = Install 'x64') -ne 1 -or (Test-Path $app)) { throw "The installer for x64 should have refused, and ended with $code" }
+        if (($code = Install 'arm64') -ne 0) { throw "The installer for ARM64 ended with $code" }
+        ./scripts/smoke.ps1 -Folder $app
+
+  draft:
+    needs: [ build, try-arm64 ]
     if: github.event_name == 'push' && github.ref_type == 'tag'
     runs-on: ubuntu-24.04
     timeout-minutes: 10

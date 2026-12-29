@@ -121,7 +121,7 @@ public sealed class Looker(ILookPrograms programs, ILookSamples samples, TimeSpa
     {
         using var sample = question.Sample is { } wanted ? samples.Make(wanted) : null;
         return (question.Path ?? sample?.Path) is { } path
-            ? await _runner.LookAsync(new LookRequest(question.ClassId, question.Code, question.Place, path, question.Verb), cancellation).ConfigureAwait(false)
+            ? await _runner.LookAsync(new LookRequest(question.ClassId, question.Code, question.Place, path, question.Verb, question.IsEmulated), cancellation).ConfigureAwait(false)
             : new Look(LookOutcome.NothingThere, Answer: null);
     }
 }

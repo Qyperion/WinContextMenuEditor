@@ -91,6 +91,18 @@ public class PackageVersionsTests
         PackageVersions.Compare(Signed, SameSigned with { HasLibrary = false }, isDeveloperModeOn).Should().Be(MenuPackageState.Stale);
     }
 
+    /// <summary>Windows takes the package of an edition it only emulates, and shows nothing of it: no error tells.</summary>
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void EditionForAnotherProcessor_LeavesTheRightOneAlone_AndBringsNothing(bool isDeveloperModeOn)
+    {
+        var other = Loose with { IsForOtherProcessor = true };
+        PackageVersions.Compare(other, installed: null, isDeveloperModeOn).Should().Be(MenuPackageState.ForOtherProcessor);
+        PackageVersions.Compare(other, SameLoose with { HasLibrary = false, HasSameLibrary = false }, isDeveloperModeOn).Should().Be(MenuPackageState.ForOtherProcessor);
+        PackageVersions.Compare(other, SameLoose with { Version = new Version(1, 1, 0, 0), HasSameLibrary = false }, isDeveloperModeOn).Should().Be(MenuPackageState.Registered);
+    }
+
     [Fact]
     public void AppWithoutAPackage_LeavesTheOneThatIsThere()
     {

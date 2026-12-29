@@ -320,6 +320,25 @@ public class MenuNewsTests
     }
 
     [Fact]
+    public void ExtensionThatExplorerCannotLoad_IsNewsOnceItCan()
+    {
+        // Arrange
+        const string library = @"C:\7-Zip\7-zip.dll", classId = "{ABCDEF01-2222-3333-4444-999999999999}";
+        Look();
+        _system.WithFile(library, new FileDetails("7-Zip", null, null)).Fits[library] = LibraryFit.Foreign;
+        _system.Registry.Add(@"HKLM\Software\Classes\*\shellex\ContextMenuHandlers\7-Zip", ("", classId)).Add($@"HKLM\Software\Classes\CLSID\{classId}\InprocServer32", ("", library));
+
+        // Act
+        var early = News.Look(waitsForPrograms: true);
+        _system.Fits.Clear();
+        var late = Look();
+
+        // Assert
+        (early.HasUnfinished, early.News.Count).Should().Be((false, 0), "no menu has it, and nothing more is to come");
+        late.Untold.Should().ContainSingle().Which.App.Should().Be("7-Zip");
+    }
+
+    [Fact]
     public void ItemThatWasTurnedOff_IsNotForgotten_WhileItsProgramIsMissing()
     {
         // Arrange

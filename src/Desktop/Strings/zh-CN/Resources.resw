@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>只有 32 位程序会在其打开和保存文件的窗口中显示此菜单项。文件资源管理器不会显示：类 {0} 没有为它注册。</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>文件资源管理器无法加载此菜单项所需的 {0}：它是为 32 位程序或其他类型的处理器制作的。所属应用可能有适用于这台电脑的版本。</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>该命令不会启动任何内容：{0} 没有指定程序、类或子菜单。</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>你使用的这份应用程序不包含用于现代菜单的组件。</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>此版本的应用适用于其他类型的处理器。只有使用适用于这台电脑的版本，Windows 才会在现代菜单中显示你的命令。</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>此版本的应用适用于其他类型的处理器</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>它无法在现代菜单中显示你的命令，关于扩展的信息也可能不正确。请获取名称中带有 arm64 的文件。</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>对于没有签名的应用，Windows 仅在开发人员模式下接受其命令，而该模式目前未启用。</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>立即检查</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>打开该版本的页面</value>
+    <value>打开页面</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>该版本的页面介绍了新增内容，并提供相关文件。</value>

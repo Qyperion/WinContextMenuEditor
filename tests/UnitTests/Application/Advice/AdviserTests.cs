@@ -189,6 +189,26 @@ public class AdviserTests
         suggestions.Select(suggestion => suggestion.Known.Id).Should().Equal(isSuggested ? ["ExtractAll"] : []);
     }
 
+    /// <summary>It would be the only way left to unpack.</summary>
+    [Fact]
+    public void ExtractAll_IsNotSuggestedBesideOneThatExplorerCannotLoad()
+    {
+        // Arrange
+        const string library = @"C:\7-Zip\7-zip.dll", classId = "{23170F69-40C1-278A-1000-000100020000}";
+        ExtractAll.PutInto(_system);
+        new MenuFact("extension", "*", "7-Zip", classId).PutInto(_system);
+        _system.WithFile(library).Registry.Add($@"HKLM\Software\Classes\CLSID\{classId}\InprocServer32", ("", library));
+
+        // Act
+        var before = Suggestions();
+        _system.Fits[library] = LibraryFit.Foreign;
+        var after = Suggestions();
+
+        // Assert
+        before.Select(suggestion => suggestion.Known.Id).Should().Equal("ExtractAll");
+        after.Should().BeEmpty();
+    }
+
     [Fact]
     public void ExtractAll_IsNotSuggestedBesideOneThatIsOff_ButCanBeTurnedOnWithoutAny()
     {

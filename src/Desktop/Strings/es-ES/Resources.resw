@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Solo los programas de 32 bits muestran este elemento, en sus ventanas para abrir y guardar archivos. El Explorador no: la clase {0} no está registrada para él.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>El Explorador no puede cargar {0}, que este elemento necesita: es para programas de 32 bits o para otro tipo de procesador. Quizá su aplicación tenga una versión para este equipo.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>El comando no inicia nada: {0} no indica ningún programa, clase ni submenú.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>A esta copia de la aplicación le falta la parte para el menú moderno.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Esta edición de la aplicación es para otro tipo de procesador. Windows muestra tus comandos en el menú moderno solo con la edición para este equipo.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Esta edición de la aplicación es para otro tipo de procesador</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>No puede mostrar tus comandos en el menú moderno, y lo que dice de las extensiones puede ser incorrecto. Descarga los archivos con arm64 en el nombre.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Windows solo acepta comandos de una aplicación sin firma en el modo de desarrollador, que está desactivado.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Comprobar ahora</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Abrir su página</value>
+    <value>Abrir la página</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>Su página explica las novedades y tiene los archivos.</value>

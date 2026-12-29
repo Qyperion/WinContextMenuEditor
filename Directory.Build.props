@@ -3,6 +3,11 @@
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <WindowsTargetFramework>net11.0-windows10.0.26100.0</WindowsTargetFramework>
+
+    <!-- The processor that the programs are for: win-x64 or win-arm64. Explorer loads no library of another one, so there is an edition
+         for each. Unless one is named, it is that of the computer. -->
+    <AppRuntime Condition="'$(AppRuntime)' == ''">win-$([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString().ToLowerInvariant())</AppRuntime>
+    <AppProcessor>$(AppRuntime.Substring(4))</AppProcessor>
     <LangVersion>15.0</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
 

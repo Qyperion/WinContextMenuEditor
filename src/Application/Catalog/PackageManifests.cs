@@ -70,7 +70,9 @@ internal sealed class PackageManifests(IPackages packages, IReadOnlyList<(Instal
             new OwnerApp(package.DisplayName, package.Publisher, file?.App.File),
             file?.Description,
             IconOf(package, manifest) ?? (IconSource?)file?.Icon,
-            file?.Problem);
+            file?.Problem,
+            // It may be a program, and those run on any Windows that takes the package.
+            file is null || declared.File!.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) ? LibraryFit.Fits : owners.FitOf(file));
     }
 
     /// <summary>Where Windows finds a text of the manifest: most often that is only the name of one among the resources of the package.</summary>

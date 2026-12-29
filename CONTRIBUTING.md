@@ -9,7 +9,8 @@ menus or a screenshot may show your user name and what is installed: look throug
 
 - Windows 11
 - The .NET 11 SDK (`global.json` names the version)
-- The Visual Studio C++ build tools. A publish and the integration tests compile ahead of time. The app alone builds without them.
+- The Visual Studio C++ build tools. A publish and the integration tests compile ahead of time. The app alone builds without them. To make the edition for ARM64 on
+  another computer, you also need their component “MSVC C++ ARM64/ARM64EC build tools”.
 - Git Bash for `scripts/*.sh`, and Windows PowerShell for `scripts/*.ps1`
 
 ## Build, run and test
@@ -20,9 +21,10 @@ menus or a screenshot may show your user name and what is installed: look throug
 | `scripts/build.sh [project]` | Builds the solution, or one project, and prints only errors and warnings |
 | `scripts/test.sh [Class …]` | Unit and integration tests, or only the named classes |
 | `scripts/smoke.ps1` | Publishes the app, starts it and checks its pages, the icon, the helper and the library for the modern menu. Then it opens the window once in every language |
-| `scripts/release.ps1` | Makes the files of a release in `artifacts/release` |
+| `scripts/release.ps1` | Makes the files of a release in `artifacts/release`, for x64 and ARM64, or only for one with `-Architecture x64` |
 
-- **The tests are safe to run.** The integration tests write only to a temporary key of their own under `HKCU\Software`.
+- **The tests are safe to run.** The integration tests write only to a temporary key of their own under `HKCU\Software`. Only `ThrowawayMachineTests` change the real
+  menus and the package. They're skipped unless `WINCONTEXTMENUEDITOR_THROWAWAY` is set, as in the CI, on a computer that is thrown away.
 - **`smoke.ps1` opens the window on your screen,** once for each language. It changes and registers nothing. Run it after a change to `Desktop.csproj`, to
   resources or to anything found by reflection: Native AOT breaks only in a publish.
 - **The menus are the real ones** when you run the app from source. What you switch there is switched.
@@ -38,8 +40,12 @@ dotnet run --project src/Desktop
 
 A file `settings.json` in it with `{ "Language": "en-US" }` starts the app in English, whatever language Windows has.
 
+Everything is built for the processor of your computer. For the other one add `-p:AppRuntime=win-arm64` or `-p:AppRuntime=win-x64` to `dotnet publish`, not `-r`: that doesn't
+reach the helper and the library.
+
 ## Before a commit
 
+- Work in `develop`, and open pull requests against it. `main` is what was released last.
 - Run `dotnet format WinContextMenuEditor.slnx`. The CI fails on what it would change.
 - Nullable warnings fail the build.
 - Texts are never written in the code: they're in `src/Desktop/Strings`, in every language. `UiTextGuardTests` fails on one that isn't.
@@ -91,13 +97,13 @@ A text with a count is there once for each form that words take after a number, 
 ## Release
 
 1. Set `VersionPrefix` in `Directory.Build.props`, and write in `CHANGELOG.md` what is new under that version.
-2. Push the commit. Once its checks have passed, push the tag `v` with the version, such as `v1.0.0`. The CI checks it again, makes the files and puts
-   them into a draft of a release.
+2. Bring `develop` into `main` and push it. Once its checks have passed, push the tag `v` with the version, such as `v1.0.0`. The CI checks it again, makes the
+   files, tries those for ARM64 on such a computer and puts all of them into a draft of a release.
 3. Try the files of the draft and publish it. Only then does the app find it.
 4. Send the manifests to [winget-pkgs](https://github.com/microsoft/winget-pkgs). They're in the artifact `release` of the run, in the folder `winget`.
    Once they are accepted, winget finds the app too.
 
-`scripts/release.ps1` makes the same files on your computer: the archive, the installer, `SHA256SUMS.txt`, the manifests and the notes. It installs and
+`scripts/release.ps1` makes the same files on your computer: the archives, the installers, `SHA256SUMS.txt`, the manifests and the notes. It installs and
 sends nothing. It fails if [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) doesn't name everything that gets into a release.
 
 ### Sign it

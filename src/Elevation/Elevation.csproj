@@ -7,7 +7,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
 
     <!-- It lies beside the window and starts where no .NET is installed, as the window does. -->
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <RuntimeIdentifier>$(AppRuntime)</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
     <PublishAot>true</PublishAot>
     <InvariantGlobalization>true</InvariantGlobalization>

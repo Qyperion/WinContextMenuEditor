@@ -82,7 +82,8 @@ Where Windows accepts these changes only from its own page, the app shows the sw
   Those hardly anyone misses are picked already. One press turns off what's picked, in both menus and for all file types.
 - **Speed.** What makes a right-click slow, whatever you click, to be turned off with one press.
 - **Leftovers.** What removed apps left behind, and what is missing for it to work. **Delete all** clears it. Items of Windows itself aren't listed, nor
-  is what may only be out of reach, such as a program on a drive that isn't connected.
+  is what may only be out of reach, such as a program on a drive that isn't connected, or what Explorer can't load, since it's made for 32-bit programs or for
+  another kind of processor.
 - **New items.** What other programs [added or turned on again](new-items.md) since you looked last, when the app starts or at once.
 
 <a href="images/leftovers-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/leftovers-dark.webp"><img src="images/leftovers-light.webp" width="830" alt="The page Leftovers: items of 7-Zip and VLC whose files are gone"></picture></a>

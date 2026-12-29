@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Bu öğeyi yalnızca 32 bit programlar, dosya açma ve kaydetme pencerelerinde gösterir. Dosya Gezgini göstermez: {0} sınıfı onun için kayıtlı değil.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Dosya Gezgini, bu öğenin gereksinim duyduğu {0} dosyasını yükleyemiyor: 32 bit programlar veya başka tür bir işlemci için yapılmış. Uygulamasının bu bilgisayar için bir sürümü olabilir.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Komut hiçbir şey başlatmıyor: {0} anahtarında program, sınıf veya alt menü belirtilmemiş.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Uygulamanın bu kopyasında modern menüye ait bölüm yok.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Uygulamanın bu sürümü başka tür bir işlemci içindir. Windows, komutlarınızı modern menüde yalnızca bu bilgisayara uygun sürümle gösterir.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Uygulamanın bu sürümü başka tür bir işlemci için</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Komutlarınızı modern menüde gösteremez ve uzantılar hakkında söyledikleri yanlış olabilir. Adında arm64 geçen dosyaları alın.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Windows, imzası olmayan bir uygulamanın komutlarını yalnızca geliştirici modunda kabul eder; bu mod ise kapalı.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Şimdi denetle</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Sayfasını aç</value>
+    <value>Sayfayı aç</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>Yenilikler ve dosyalar sürümün sayfasında.</value>

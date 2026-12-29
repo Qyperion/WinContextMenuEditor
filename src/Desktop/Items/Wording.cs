@@ -331,6 +331,7 @@ internal static class Wording
         ReadProblemKind.ClassOnlyFor32Bit => UiText.ProblemClassOnlyFor32Bit(problem.Detail),
         ReadProblemKind.FileMissing => UiText.ProblemFileMissing(problem.Detail),
         ReadProblemKind.FileOutOfReach => UiText.ProblemFileOutOfReach(problem.Detail),
+        ReadProblemKind.FileForOtherProcessor => UiText.ProblemFileForOtherProcessor(problem.Detail),
         ReadProblemKind.NoAction => UiText.ProblemNoAction(problem.Detail),
         ReadProblemKind.NotInModernMenu => UiText.ProblemNotInModernMenu,
         ReadProblemKind.TextMissing => UiText.ProblemTextMissing(problem.Detail),

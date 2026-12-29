@@ -7,17 +7,30 @@
 
 ## What you need
 
-- Windows 11 on a 64-bit Intel or AMD processor. The app was tried on versions 24H2 and 26H2, but not on Windows on ARM.
+- Windows 11. The app was tried on versions 24H2 and 26H2.
 - Nothing else. The app brings everything it needs, .NET included.
+
+The app comes in two editions, one for each kind of processor. Look in the settings of Windows under **System › About › System type**:
+
+| It says | Take the files with |
+|---|---|
+| x64-based processor, that is Intel or AMD | `x64` in their names |
+| ARM-based processor, such as a Snapdragon | `arm64` in their names |
+
+> [!NOTE]
+> The edition for ARM is new. So far only automatic checks have tried it on such a computer, nobody by hand. If something looks wrong to you, please
+> [tell us](https://github.com/Qyperion/WinContextMenuEditor/issues).
 
 ## Get the app
 
-Download one of the two files from the [newest release](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
+Download one of these from the [newest release](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
 
 | File | Choose it if |
 |---|---|
 | `WinContextMenuEditor-…-setup.exe` | You're not sure. It installs the app for all users into `C:\Program Files`, which takes administrator rights |
 | `WinContextMenuEditor-…-portable.zip` | You don't want to install anything. Unpack it anywhere and start `WinContextMenuEditor.exe` |
+
+The installer tells you if it isn't the one for your computer, and which file to take instead.
 
 It's the same app in both. The one from the archive also keeps its settings and history [in your account](privacy-and-security.md#what-is-stored-where),
 not in its own folder.
@@ -33,7 +46,7 @@ are signed. For an unsigned one:
 1. Get the checksum of your file in PowerShell:
 
    ```powershell
-   Get-FileHash .\WinContextMenuEditor-1.0.0-x64-setup.exe
+   Get-FileHash .\WinContextMenuEditor-1.1.0-x64-setup.exe
    ```
 
 2. Compare it with the line for that file in `SHA256SUMS.txt` of the same release. Upper and lower case don't matter.
@@ -73,6 +86,7 @@ page. It downloads and installs nothing by itself.
 - **Installed:** run the new installer. It replaces the old version.
 - **Archive:** close the app, and choose **Quit** in the menu of its icon if you turned that on. Replace the folder with the new one and start the app
   once.
+- **Version 1.0.0 on Windows on ARM:** take the files with `arm64` now. They replace the others.
 
 Your settings, commands and history stay either way.
 

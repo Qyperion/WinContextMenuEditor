@@ -24,6 +24,11 @@
     <ProjectReference Include="..\..\src\ExplorerCommand\ExplorerCommand.csproj" ReferenceOutputAssembly="false" Private="false" />
   </ItemGroup>
 
+  <!-- The tests load the library below, and that of the helper, into processes that are for the processor of the SDK. -->
+  <Target Name="CheckProcessor" BeforeTargets="Build">
+    <Error Condition="'$(NETCoreSdkRuntimeIdentifier)' != '$(AppRuntime)'" Text="The tests are for $(NETCoreSdkRuntimeIdentifier), and the programs they try would be for $(AppRuntime)." />
+  </Target>
+
   <!-- The library as Explorer gets it: what is wrong with one compiled ahead of time is not seen in any other. -->
   <Target Name="PublishModernMenu" AfterTargets="Build">
     <MSBuild Projects="..\..\src\ExplorerCommand\ExplorerCommand.csproj" Targets="Publish" Properties="Configuration=Release;PublishDir=$([System.IO.Path]::GetFullPath($(OutDir)))ModernMenu\" />

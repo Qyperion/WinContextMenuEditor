@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Solo i programmi a 32 bit mostrano questa voce, nelle loro finestre per aprire e salvare file. Esplora file no: per Esplora file la classe {0} non è registrata.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Esplora file non può caricare {0}, di cui questa voce ha bisogno: è per programmi a 32 bit o per un altro tipo di processore. Forse esiste una versione della sua app per questo computer.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Il comando non avvia nulla: {0} non indica alcun programma, classe o sottomenu.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Questa copia dell’app non contiene la parte per il menu moderno.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Questa edizione dell’app è per un altro tipo di processore. Windows mostra i tuoi comandi nel menu moderno solo con l’edizione per questo computer.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Questa edizione dell’app è per un altro tipo di processore</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Non può mostrare i tuoi comandi nel menu moderno e ciò che dice delle estensioni può essere sbagliato. Scarica i file con arm64 nel nome.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Windows accetta i comandi di un’app senza firma solo in modalità sviluppatore, che è disattivata.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Controlla ora</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Apri la sua pagina</value>
+    <value>Apri la pagina</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>La sua pagina spiega che cosa c’è di nuovo e contiene i file.</value>

@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Only 32-bit programs show this item, in their windows for opening and saving files. Explorer does not: the class {0} is not registered for it.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Explorer cannot load {0}, which this item needs: it is made for 32-bit programs or for another kind of processor. Its app may have a version for this computer.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>The command starts nothing: {0} names no program, class or submenu.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>This copy of the app has no part for the modern menu.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>This edition of the app is for another kind of processor. Windows shows your commands in the modern menu only with the edition for this computer.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>This edition of the app is for another kind of processor</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>It cannot show your commands in the modern menu, and what it says about extensions may be wrong. Get the files with arm64 in their names.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Windows takes commands of an app without a signature only in developer mode, and that is off.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Check now</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Open its page</value>
+    <value>Open the page</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>Its page tells what is new and has the files.</value>

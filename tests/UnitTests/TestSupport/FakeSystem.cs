@@ -40,6 +40,9 @@ internal sealed class FakeSystem : ITextResources, IFiles, IPackages, IFileTypes
     /// <summary>The parts of Windows that are switched on, by their numbers.</summary>
     public HashSet<int> FeaturesOn { get; } = [];
 
+    /// <summary>The libraries that are for another processor than this Windows.</summary>
+    public Dictionary<string, LibraryFit> Fits { get; } = new(StringComparer.OrdinalIgnoreCase);
+
     /// <summary>The regions that Windows knows.</summary>
     public Dictionary<int, string> Regions { get; } = [];
 
@@ -132,6 +135,8 @@ internal sealed class FakeSystem : ITextResources, IFiles, IPackages, IFileTypes
     byte[]? IFiles.ReadSmall(string path) => _onDisk.TryGetValue(path, out var found) ? Encoding.UTF8.GetBytes(found.Text) : null;
 
     FileDetails? IFiles.Describe(string path) => _files.GetValueOrDefault(path);
+
+    LibraryFit IFiles.FitOf(string path) => Fits.GetValueOrDefault(path);
 
     bool IFiles.IsNetworkDrive(char letter) => char.ToUpperInvariant(letter) == NetworkDrive;
 

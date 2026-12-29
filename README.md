@@ -89,12 +89,14 @@ Undo any change in the history, in any order, even weeks later. A [copy](docs/co
 
 ## 🚀 Install
 
-You need Windows 11 on a 64-bit Intel or AMD processor, and nothing else. Get one of the two files from the [newest release](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
+You need Windows 11, and nothing else. Get a file from the [newest release](https://github.com/Qyperion/WinContextMenuEditor/releases/latest):
 
 | File | Choose it if |
 |---|---|
 | 📦 `WinContextMenuEditor-…-setup.exe` | You're not sure. It installs the app like any other |
 | 🗜️ `WinContextMenuEditor-…-portable.zip` | You don't want to install anything. Unpack it and start `WinContextMenuEditor.exe` |
+
+Each comes twice: with `x64` in its name for an Intel or AMD processor, and with `arm64` for Windows on ARM. [Which one do I have?](docs/install.md#what-you-need)
 
 <details>
 <summary><b>Windows says it “protected your PC”</b></summary>
@@ -148,7 +150,7 @@ There are other good editors, and one of them may suit you better. The table is 
 | Ready-made commands | 67 | 70+ | about 80 | 22 | about 50 |
 | Languages | 12 | 3 | 10 | 1, others as files | 34 |
 | Windows 10 | ➖ | ✅ | ✅ | ➖ | ✅ |
-| Version for Windows on ARM | ➖ | ✅ | ➖ | ✅ | ➖ |
+| Version for Windows on ARM | ✅ | ✅ | ➖ | ✅ | ➖ |
 | How you get it | installer, zip | winget, installer, one&nbsp;file | one&nbsp;file | Microsoft Store | zip |
 | License | MIT | GPL-3.0 | GPL-3.0 | LGPL-3.0 | closed, free |
 | Newest version | 1.0.0 | 1.9.1, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |

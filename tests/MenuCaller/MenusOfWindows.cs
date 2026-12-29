@@ -34,7 +34,12 @@ internal static unsafe partial class MenusOfWindows
 
         var types = new FileTypes();
         Console.WriteLine($"{types.ClassOf(Path.GetExtension(path))}|{types.KindOf(Path.GetExtension(path))}");
+        WriteOfThisComputer(path);
+    }
 
+    /// <summary>The lines of the classic menu of a file or folder, as Windows shows it to anybody.</summary>
+    public static void WriteOfThisComputer(string path)
+    {
         var folder = FolderOf(path, out var item);
         nint source;
         fixed (Guid* type = &ContextMenu)

@@ -5,6 +5,9 @@ public enum MenuPackageState
     /// <summary>This copy of the app was built without it.</summary>
     NotIncluded,
 
+    /// <summary>This is the edition of the app for another processor than that of the computer.</summary>
+    ForOtherProcessor,
+
     /// <summary>Windows would refuse it: the package has no signature, so that it takes developer mode, and that is off.</summary>
     NeedsDeveloperMode,
     NotRegistered,

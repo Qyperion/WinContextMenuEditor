@@ -63,7 +63,7 @@ internal sealed class SystemCommandReader(IRegistry registry, ComClasses classes
             // One that is turned off has the class with a dash before it, and one that somebody has taken it from had this one.
             var named = key.Text(VerbMarks.Handler);
             var inKey = StoredCommand.ClassIn(named);
-            var handler = classes.Read(inKey ?? classId);
+            var handler = classes.Read(inKey ?? classId, isOfCommand: true);
             var brings = name is Share ? share : null;
             var command = new SystemCommand
             {

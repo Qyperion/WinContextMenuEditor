@@ -185,6 +185,17 @@ public sealed partial class MainWindow
         var isTold = await _package.RenewAsync();
         await RepairIconAsync();
 
+        // Of an x64 program on Windows for ARM64: the other way round Windows starts none. It can load only those extensions that Explorer cannot.
+        if (AppParts.IsEmulated)
+        {
+            Show(new Notice(InfoBarSeverity.Warning, UiText.EditionForOtherProcessor, UiText.EditionForOtherProcessorHint, new ItemAction(UiText.OpenReleasePage, "", () =>
+            {
+                _updates.Open(OwnRepository.Downloads);
+                return Task.CompletedTask;
+            })));
+            isTold = true;
+        }
+
         // There is room for one notice, and that one does not come again.
         if (isTold)
             await NoticeIsReadAsync();
@@ -427,6 +438,9 @@ public sealed partial class MainWindow
             DispatcherQueue.TryEnqueue(() => Show(notice));
             return;
         }
+
+        if (_isClosed)
+            return;
 
         // Opened anew, the bar is read out again: what it says now is another thing.
         NoticeBar.IsOpen = false;

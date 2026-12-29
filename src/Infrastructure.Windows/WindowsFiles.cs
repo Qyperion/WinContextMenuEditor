@@ -106,6 +106,8 @@ public sealed partial class WindowsFiles : IFiles
         }
     }
 
+    public LibraryFit FitOf(string path) => Processors.FitOf(path, RuntimeInformation.OSArchitecture);
+
     private static bool IsBareName(string name) => name.Length > 0 && Path.GetFileName(name) == name;
 
     /// <summary>Where a program says it is. Windows looks there for the program of a command after all folders.</summary>

@@ -1,4 +1,5 @@
-﻿using System.ComponentModel;
+﻿using System.Collections.Concurrent;
+using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
@@ -13,7 +14,7 @@ public sealed unsafe partial class MessageWindow : IDisposable
     private const nint MessageOnly = -3; // HWND_MESSAGE
     private const uint Allow = 1; // MSGFLT_ALLOW
 
-    private static readonly Dictionary<nint, MessageWindow> Windows = [];
+    private static readonly ConcurrentDictionary<nint, MessageWindow> Windows = [];
 
     [ThreadStatic]
     private static MessageWindow? _beingMade;
@@ -78,7 +79,7 @@ public sealed unsafe partial class MessageWindow : IDisposable
         var window = Handle;
         Handle = 0;
         DestroyWindow(window);
-        Windows.Remove(window);
+        Windows.TryRemove(window, out _);
     }
 
     [UnmanagedCallersOnly(CallConvs = [typeof(CallConvStdcall)])]

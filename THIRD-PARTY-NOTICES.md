@@ -5,7 +5,7 @@ stays under the license of its owner. The long texts are in the folder `licenses
 
 | Part | Version | Where it is in a release | License |
 |---|---|---|---|
-| .NET, with the libraries it is made of | that of the build | compiled into `WinContextMenuEditor.exe`, `WinContextMenuEditor.Elevation.exe`, `WinContextMenuEditor.Look.exe` and the library in `ModernMenu`; in a signed release also into `Menu.exe` in the package there | MIT, below; the parts of others in `licenses/dotnet-notices.txt` |
+| .NET, with the libraries it is made of | that of the build | compiled into `WinContextMenuEditor.exe`, `WinContextMenuEditor.Elevation.exe`, `WinContextMenuEditor.Look.exe`, in the edition for ARM64 also `WinContextMenuEditor.Look.x64.exe`, and the library in `ModernMenu`; in a signed release also into `Menu.exe` in the package there | MIT, below; the parts of others in `licenses/dotnet-notices.txt` |
 | C#/WinRT | that of the build | compiled into the same files | MIT, below |
 | Windows SDK, its description of Windows for .NET | that of the build | compiled into the same files | [Microsoft Software License Terms](https://aka.ms/WinSDKLicenseURL) |
 | Microsoft.WindowsAppSDK.Base | 2.7.2 | the files whose names start with `Microsoft.` and `WinUI`, `RestartAgent.exe`, the other libraries beside the app, and the folders named after languages | Microsoft Software License Terms, `licenses/windows-app-sdk-license.txt`; the parts of others in `licenses/windows-app-sdk-notices.txt` |

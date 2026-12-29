@@ -50,8 +50,8 @@ public static class Adviser
         return [.. ItemsOf(catalog).Where(known.Fits)];
     }
 
-    /// <summary>Without those that are in no menu: Windows shows the item of a package in their place, and to turn them off changes nothing.</summary>
-    private static IEnumerable<MenuItem> ItemsOf(MenuCatalog catalog) => catalog.AllItems.Where(item => item is not NewFileItem { IsTakenByPackage: true });
+    /// <summary>Without those that are in no menu: to turn them off changes nothing, and nothing else is of no use beside them.</summary>
+    private static IEnumerable<MenuItem> ItemsOf(MenuCatalog catalog) => catalog.AllItems.Where(item => !item.IsInNoMenu);
 
     /// <summary>Turns all that the suggestions stand for on or off, as a single change.</summary>
     /// <param name="nameOf">What the user reads of a known item: that is what they are asked about, and what the history keeps.</param>

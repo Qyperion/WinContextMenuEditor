@@ -358,8 +358,8 @@ public sealed class MenuNews(MenuCatalogReader reader, IRegistry registry, IMenu
 
     private static IReadOnlyList<PresentItem> ItemsOf(MenuCatalog catalog) =>
     [
-        // Windows shows the item of a package in the place of some, and they are in no menu.
-        .. catalog.AllItems.Where(item => item is not NewFileItem { IsTakenByPackage: true }).Select(item => (Id: NewsIds.Of(item), Item: item)).Where(entry => entry.Id is not null)
+        // What is in no menu is news once it is in one.
+        .. catalog.AllItems.Where(item => !item.IsInNoMenu).Select(item => (Id: NewsIds.Of(item), Item: item)).Where(entry => entry.Id is not null)
             .GroupBy(entry => entry.Id!, entry => entry.Item, StringComparer.OrdinalIgnoreCase)
             .Select(halves => new PresentItem(halves.Key, [.. halves])),
     ];

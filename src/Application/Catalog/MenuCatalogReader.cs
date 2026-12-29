@@ -83,7 +83,7 @@ public sealed class MenuCatalogReader(
         var extensions = ReadExtensions();
         var order = Try(() => NewFileOrder.Read(registry), new NewFileOrder([], IsKept: false, IsThere: false), NewFileOrder.Key.ToString(), gaps);
         var ofFiles = new FileItemReader(registry, menuFiles, shortcuts, sources.Texts, sources.Owners);
-        var own = new ModernMenuReader(registry, sources.Owners, sources.Blocked, hasPackage: commands[true].Any());
+        var own = new ModernMenuReader(registry, sources.Owners, sources.Blocked, hasPackage: commands[true].Any(command => !command.IsInNoMenu));
         var (arrangement, ofApps, ofWindows) = Try(
             () => ReadArranged(sources, [.. commands[false]], commands[true].FirstOrDefault()?.Package.FamilyName), (null, [.. commands[false]], []), ArrangedMenu.Key.ToString(), gaps);
         _last = sources;

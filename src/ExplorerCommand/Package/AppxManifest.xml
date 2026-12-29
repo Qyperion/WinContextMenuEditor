@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Windows shows commands in its modern menu only for a package. This one holds nothing but the library, so it works wherever the app
-     lies, and without it. The publish puts in the version of the app. -->
+     lies, and without it. The publish puts in the version of the app and its processor. -->
 <Package
   xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"

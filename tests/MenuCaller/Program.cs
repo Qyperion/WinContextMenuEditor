@@ -16,7 +16,7 @@ using WinContextMenuEditor.MenuCaller;
 // Tells the lines of the menu: "title | icon", those of the submenu after a tab. Nothing when there is no line.
 // --on-desktop: what is clicked lies on the desktop. --empty: for an empty space there is an array with nothing in it. "archive" is the space in an archive that is
 // open. --message: waits for what Windows says when the line is chosen, on a desktop that nobody sees, and tells the title of the window it belongs to.
-// MenuCaller --classic <key for the classes under HKCU> <path>
+// MenuCaller --classic [<key for the classes under HKCU>] <path>
 // MenuCaller --open-with <key for the classes under HKCU> <extension>
 // MenuCaller --extension <library> <class> <key for HKCU itself> [--into <folder>] <path> ...
 // MenuCaller --command <library> <key under HKCU> <place> <path>: what the app finds out about a command of this library.
@@ -33,6 +33,9 @@ switch (args)
 {
     case ["--classic", var classes, var path]:
         RunInApartment(() => MenusOfWindows.WriteClassic(classes, path));
+        return 0;
+    case ["--classic", var path]:
+        RunInApartment(() => MenusOfWindows.WriteOfThisComputer(path));
         return 0;
     case ["--command", var library, var user, var place, var path]:
         RunInApartment(() => WriteCommand(library, user, new MenuPlace(place), path));

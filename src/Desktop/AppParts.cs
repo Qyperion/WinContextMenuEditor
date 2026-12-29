@@ -1,4 +1,6 @@
-﻿using WinContextMenuEditor.Application.AppMenus;
+﻿using System.Runtime.InteropServices;
+
+using WinContextMenuEditor.Application.AppMenus;
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Changes;
 using WinContextMenuEditor.Application.Commands;
@@ -29,6 +31,9 @@ internal sealed class AppParts
 
         OwnData = new OwnData(Reader, Registry, MenuFiles, Runner, Log, Seen, Settings, AppIcons, Package, Icon);
     }
+
+    /// <summary>True for the edition for another processor than that of Windows, which runs it all the same.</summary>
+    public static bool IsEmulated { get; } = RuntimeInformation.ProcessArchitecture != RuntimeInformation.OSArchitecture;
 
     public IRegistry Registry { get; } = new WindowsRegistry();
 

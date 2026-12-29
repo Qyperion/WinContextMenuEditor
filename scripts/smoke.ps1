@@ -20,6 +20,12 @@ if (-not $NoPublish -and -not $Folder) {
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
+# An edition can only be tried on the Windows it is for, by a PowerShell for the same processor: that one loads the library for the modern menu.
+[xml]$manifest = Get-Content "$output\ModernMenu\AppxManifest.xml" -Encoding UTF8
+$processor = $manifest.Package.Identity.ProcessorArchitecture
+$own = @{ AMD64 = 'x64'; ARM64 = 'arm64' }[$env:PROCESSOR_ARCHITECTURE]
+if ($processor -ne $own) { throw "$output is for $processor, and this is a process for $own" }
+
 function Get-Texts([string]$language) {
     [xml]$resources = Get-Content "$repo\src\Desktop\Strings\$language\Resources.resw" -Encoding UTF8
     $found = @{}
@@ -221,13 +227,40 @@ if ($checksIcon) {
     }
 }
 
-# The program that the window has run the code of extensions: "New" of Windows itself, which is only looked at. It stays for as long as nobody
-# reads what it writes.
-$look = [Diagnostics.ProcessStartInfo]::new("$output\WinContextMenuEditor.Look.exe", ('extension {{D969A300-E7FF-11D0-A93B-00A0C90F2719}} Directory\Background "{0}"' -f $env:SystemRoot))
-$look.UseShellExecute = $false
-$look.RedirectStandardInput = $look.RedirectStandardOutput = $true
-$look.StandardOutputEncoding = [Text.Encoding]::UTF8
-$looking = [Diagnostics.Process]::Start($look)
+# The program that the window has run the code of extensions.
+function Start-Look([string]$file, [string]$question) {
+    $look = [Diagnostics.ProcessStartInfo]::new("$output\$file", "extension $question")
+    $look.UseShellExecute = $false
+    $look.RedirectStandardInput = $look.RedirectStandardOutput = $true
+    $look.StandardOutputEncoding = [Text.Encoding]::UTF8
+    [Diagnostics.Process]::Start($look)
+}
+
+# It ends without an error also when it could load nothing, and says so.
+function Read-Look([Diagnostics.Process]$looking) {
+    $answer = $looking.StandardOutput.ReadToEndAsync()
+    if (-not $looking.WaitForExit(30000)) { $looking.Kill(); throw 'The program for looks did not tell what an extension adds within 30 seconds' }
+    $lines = @($answer.Result -split "`n" | Where-Object { $_ })
+    if ($looking.ExitCode -ne 0 -or -not $lines) { throw ('The program for looks ended with 0x{0:X8}' -f $looking.ExitCode) }
+    $told = $lines[-1] | ConvertFrom-Json
+    if ($told.Error -or -not @($told.Lines | Where-Object Text)) { throw "The program for looks found nothing of an extension: $($lines[-1])" }
+    $told.Lines
+}
+
+# "New" of Windows itself, which is only looked at. The program stays for as long as nobody reads what it writes.
+$new = '{{D969A300-E7FF-11D0-A93B-00A0C90F2719}} Directory\Background "{0}"' -f $env:SystemRoot
+$looking = Start-Look 'WinContextMenuEditor.Look.exe' $new
+
+# On Windows for ARM64 there is another one, for the extensions of programs for x64. That of 7-Zip can be loaded by no other, where it is there.
+if ($processor -eq 'arm64') {
+    [void](Read-Look (Start-Look 'WinContextMenuEditor.Look.x64.exe' $new))
+    $class = (Get-ItemProperty -LiteralPath 'HKLM:\SOFTWARE\Classes\*\shellex\ContextMenuHandlers\7-Zip' -ErrorAction SilentlyContinue).'(default)'
+    $library = if ($class) { (Get-ItemProperty -LiteralPath "HKLM:\SOFTWARE\Classes\CLSID\$class\InprocServer32" -ErrorAction SilentlyContinue).'(default)' }
+    if ($library -and (Test-Path -LiteralPath $library)) {
+        $bytes = [IO.File]::ReadAllBytes($library)
+        if ([BitConverter]::ToUInt16($bytes, [BitConverter]::ToInt32($bytes, 60) + 4) -eq 0x8664) { [void](Read-Look (Start-Look 'WinContextMenuEditor.Look.x64.exe' "$class * `"$PSCommandPath`"")) }
+    }
+}
 
 # The helper answers to nobody but the window beside it. Whatever runs the code of others is refused like any other program.
 $helper = "$output\WinContextMenuEditor.Elevation.exe"
@@ -240,12 +273,7 @@ if ($checksHelper) {
     if ($looking.HasExited) { throw 'The program for looks was gone before the helper could refuse it' }
 }
 
-$answer = $looking.StandardOutput.ReadToEndAsync()
-if (-not $looking.WaitForExit(30000)) { $looking.Kill(); throw 'The program for looks did not tell what an extension adds within 30 seconds' }
-$lines = @($answer.Result -split "`n" | Where-Object { $_ })
-if ($looking.ExitCode -ne 0 -or -not $lines) { throw ('The program for looks ended with 0x{0:X8}' -f $looking.ExitCode) }
-$added = @(($lines[-1] | ConvertFrom-Json).Lines)
-if (-not ($added | Where-Object { $_.Text -and @($_.Entries).Count -gt 0 })) { throw "The program for looks did not find the entries of the submenu for new files: $($lines[-1])" }
+if (-not (Read-Look $looking | Where-Object { $_.Text -and @($_.Entries).Count -gt 0 })) { throw 'The program for looks did not find the entries of the submenu for new files' }
 
 if ($checksHelper) {
     $code = (Start-Process "$output\WinContextMenuEditor.exe" '--check-helper' -PassThru -Wait).ExitCode
@@ -255,7 +283,6 @@ if ($checksHelper) {
 
 # The package for the modern menu, not registered: the library alone answers that there is nothing to show where nothing is clicked.
 $package = "$output\ModernMenu"
-[xml]$manifest = Get-Content "$package\AppxManifest.xml" -Encoding UTF8
 $class = $manifest.GetElementsByTagName('com:Class')[0]
 $version = [version]$manifest.Package.Identity.Version
 $shown = [Diagnostics.FileVersionInfo]::GetVersionInfo("$output\WinContextMenuEditor.exe").FileVersion

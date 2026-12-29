@@ -11,7 +11,8 @@ namespace WinContextMenuEditor.Application.Looks;
 /// <param name="Path">The thing the user has chosen; null for a sample.</param>
 /// <param name="Sample">Null for a thing the user has chosen.</param>
 /// <param name="Verb">See <see cref="LookRequest"/>.</param>
-public sealed record LookQuestion(Guid ClassId, LookedCode Code, MenuPlace Place, string? Path, LookSample? Sample, string Verb = "")
+/// <param name="IsEmulated">See <see cref="LookRequest"/>.</param>
+public sealed record LookQuestion(Guid ClassId, LookedCode Code, MenuPlace Place, string? Path, LookSample? Sample, string Verb = "", bool IsEmulated = false)
 {
     /// <summary>For an item in the menu of a single thing.</summary>
     /// <returns>Null when nobody's code says what the item adds, or it is not in that menu.</returns>
@@ -60,18 +61,21 @@ public sealed record LookQuestion(Guid ClassId, LookedCode Code, MenuPlace Place
             ? Of(asked, place, path: null, sample)
             : null;
 
-    private static LookQuestion Of(Asked asked, MenuPlace place, string? path, LookSample? sample) => new(asked.ClassId, asked.Code, place, path, sample, asked.Verb);
+    private static LookQuestion Of(Asked asked, MenuPlace place, string? path, LookSample? sample) => new(asked.ClassId, asked.Code, place, path, sample, asked.Verb, asked.IsEmulated);
 
     /// <summary>What is dragged needs a second place to be dropped at, and is not asked about. Nor is a class that only says whether a command is
-    /// shown: what that adds is known without it.</summary>
+    /// shown: what that adds is known without it. What Explorer cannot load adds nothing. On Windows for ARM64 nobody here can load what is for 32-bit programs, and whether the
+    /// menu has the extension of a package for x64 is not known.</summary>
     private static Asked? AskedOf(MenuItem item) => item switch
     {
+        ShellExtension { Fit: LibraryFit.EmulatedX86 } or PackagedExtension { Fit: LibraryFit.EmulatedX64 } => null,
+        _ when item.Problems.Any(problem => problem.Kind is ReadProblemKind.FileForOtherProcessor) => null,
         PackagedCommand command => new Asked(command.ClassId, LookedCode.Command),
         PackagedExtension { IsForDragging: false } extension => new Asked(extension.ClassId, LookedCode.Extension),
-        ShellExtension { IsForDragging: false, ClassId: { } id } => new Asked(id, LookedCode.Extension),
+        ShellExtension { IsForDragging: false, ClassId: { } id, Fit: var fit } => new Asked(id, LookedCode.Extension, IsEmulated: fit is LibraryFit.EmulatedX64),
         ShellVerb { IsNamedByCode: true, HandlerClassId: { } id, Key.Name: var name } => new Asked(id, LookedCode.Verb, name),
         _ => null,
     };
 
-    private readonly record struct Asked(Guid ClassId, LookedCode Code, string Verb = "");
+    private readonly record struct Asked(Guid ClassId, LookedCode Code, string Verb = "", bool IsEmulated = false);
 }

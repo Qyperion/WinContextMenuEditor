@@ -54,7 +54,7 @@ public static class MenuKeys
     /// <summary>Keys beside the classes of files that are none.</summary>
     private static readonly HashSet<string> NoTypes = new(StringComparer.OrdinalIgnoreCase)
     {
-        "CLSID", "Interface", "AppID", "TypeLib", "WOW6432Node", "Wow64", "Applications", "Local Settings", "Component Categories", "Installer", "Record", "MIME",
+        "CLSID", "Interface", "AppID", "TypeLib", "WOW6432Node", "WowAA32Node", "Wow64", "Applications", "Local Settings", "Component Categories", "Installer", "Record", "MIME",
         "PROTOCOLS", "Media Type", "MediaFoundation", "DirectShow", "ActivatableClasses", "Extensions", "PackagedCom", "PackageRepository", "AppX", "AudioCD", "DVD", "Network",
         FileType.Associations,
     };

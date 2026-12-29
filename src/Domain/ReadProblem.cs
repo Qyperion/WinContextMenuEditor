@@ -24,6 +24,10 @@ public enum ReadProblemKind
     /// user may not look.</summary>
     FileOutOfReach,
 
+    /// <summary>The library behind the item is there, but for another processor than Explorer, which cannot load it. Most items are not shown then; a command may be, and does
+    /// nothing.</summary>
+    FileForOtherProcessor,
+
     /// <summary>The command starts nothing: no program, no handler, no submenu.</summary>
     NoAction,
 

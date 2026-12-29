@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Nur 32-Bit-Programme zeigen diesen Eintrag, und zwar in ihren Fenstern zum Öffnen und Speichern von Dateien. Der Explorer zeigt ihn nicht, denn für ihn ist die Klasse {0} nicht registriert.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Der Explorer kann die Datei {0} nicht laden, die dieser Eintrag benötigt: Sie ist für 32-Bit-Programme oder für eine andere Art von Prozessor. Vielleicht gibt es die zugehörige App in einer Version für diesen Computer.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Der Befehl startet nichts: {0} nennt kein Programm, keine Klasse und kein Untermenü.</value>
   </data>
@@ -2044,6 +2047,15 @@
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Dieser Kopie der App fehlt der Teil für das moderne Menü.</value>
+  </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Diese Ausgabe der App ist für eine andere Art von Prozessor. Windows zeigt Ihre Befehle im modernen Menü nur mit der Ausgabe für diesen Computer.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Diese Ausgabe der App ist für eine andere Art von Prozessor</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Sie kann Ihre Befehle nicht im modernen Menü zeigen, und was sie über Erweiterungen sagt, kann falsch sein. Laden Sie die Dateien mit arm64 im Namen herunter.</value>
   </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Befehle einer App ohne Signatur nimmt Windows nur im Entwicklermodus an, und der ist deaktiviert.</value>

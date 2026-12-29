@@ -50,7 +50,7 @@ public sealed record Leftover(MenuItem Item, ReadProblem Reason);
 public sealed record LeftoverGroup(string? Folder, IReadOnlyList<Leftover> Leftovers) : ItemGroup([.. Leftovers.Select(leftover => leftover.Item)])
 {
     /// <summary>Folders inside that of an app, whose names tell nothing of it.</summary>
-    private static readonly HashSet<string> Inner = new(StringComparer.OrdinalIgnoreCase) { "app", "bin", "lib", "shell", "win32", "win64", "x64", "x86" };
+    private static readonly HashSet<string> Inner = new(StringComparer.OrdinalIgnoreCase) { "app", "bin", "lib", "shell", "win32", "win64", "x64", "x86", "arm64" };
 
     /// <summary>What the folder is called, which is most often the name of the app.</summary>
     public string? Name

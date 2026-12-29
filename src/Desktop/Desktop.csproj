@@ -16,7 +16,7 @@
     <AssemblyName>WinContextMenuEditor</AssemblyName>
 
     <!-- The app has to start on a machine with neither .NET nor the Windows App SDK installed. -->
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <RuntimeIdentifier>$(AppRuntime)</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
     <WindowsPackageType>None</WindowsPackageType>
     <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
@@ -81,6 +81,18 @@
 
   <Target Name="PublishHelpers" AfterTargets="Publish">
     <MSBuild Projects="@(Helper)" Targets="Publish" Properties="PublishDir=$([System.IO.Path]::GetFullPath($(PublishDir)))" />
+  </Target>
+
+  <!-- Windows for ARM64 shows what extensions for x64 add to the classic menu too, and only a program for x64 can load them. -->
+  <Target Name="PublishLookForX64" AfterTargets="Publish" Condition="'$(AppProcessor)' == 'arm64'">
+    <PropertyGroup>
+      <_LookForX64>$([System.IO.Path]::GetFullPath('$(IntermediateOutputPath)look-x64\'))</_LookForX64>
+    </PropertyGroup>
+    <MSBuild Projects="..\Look\Look.csproj" Targets="Publish" Properties="AppRuntime=win-x64;PublishDir=$(_LookForX64)" />
+    <ItemGroup>
+      <_LookForX64File Include="$(_LookForX64)WinContextMenuEditor.Look.exe;$(_LookForX64)WinContextMenuEditor.Look.pdb" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_LookForX64File)" DestinationFiles="@(_LookForX64File->'$(PublishDir)%(Filename).x64%(Extension)')" />
   </Target>
 
   <!-- The licenses that are too long for THIRD-PARTY-NOTICES.md, from the packages this publish is made of. -->

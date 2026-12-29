@@ -90,6 +90,8 @@ public class MenuKeysTests
     [InlineData(@"Software\Classes\Interface\shell\Tool", "")]
     [InlineData(@"Software\Classes\AppID\shell\Tool", "")]
     [InlineData(@"Software\Classes\TypeLib\shell\Tool", "")]
+    [InlineData(@"Software\Classes\WOW6432Node\shell\Tool", "")]
+    [InlineData(@"Software\Classes\WowAA32Node\shell\Tool", "")]
     [InlineData(@"Software\Classes\Applications\shell\Tool", "")]
     [InlineData(@"Software\Classes\Applications\tool.exe\shell\edit", "LegacyDisable")]
     [InlineData(@"Software\Classes\WOW6432Node\txtfile\shell\print", "LegacyDisable")]

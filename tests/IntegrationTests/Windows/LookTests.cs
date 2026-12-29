@@ -110,12 +110,14 @@ public sealed partial class LookTests : IDisposable
         var silent = await new LookRunner(new LookPrograms(Path.Combine(system, "cmd.exe")), TimeSpan.FromSeconds(1)).LookAsync(request, Cancellation); // it waits for what somebody types
         var ended = await new LookRunner(new LookPrograms(Path.Combine(system, "where.exe")), Long).LookAsync(request, Cancellation);
         var missing = () => new LookRunner(new LookPrograms(Path.Combine(_root, "none.exe")), Long).LookAsync(request, Cancellation);
+        var emulated = await new LookRunner(new LookPrograms(Path.Combine(_root, "none.exe"), Path.Combine(system, "where.exe")), Long).LookAsync(request with { IsEmulated = true }, Cancellation);
 
         // Assert
         silent.Outcome.Should().Be(LookOutcome.TimedOut);
         ended.Should().Be(new Look(LookOutcome.Crashed, Answer: null));
         clock.Elapsed.Should().BeLessThan(TimeSpan.FromSeconds(30));
         await missing.Should().ThrowAsync<IOException>();
+        emulated.Should().Be(ended, "that is what the other program is for");
     }
 
     [Fact]

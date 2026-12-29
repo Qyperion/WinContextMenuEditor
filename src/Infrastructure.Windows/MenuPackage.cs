@@ -74,7 +74,7 @@ public sealed class MenuPackage(string source, string target, bool isRaised = fa
             {
                 var identity = XDocument.Load(Path.Combine(source, Manifest)).Root?.Elements().FirstOrDefault(element => element.Name.LocalName == "Identity");
                 return Version.TryParse((string?)identity?.Attribute("Version"), out var version) && (string?)identity?.Attribute("Publisher") is { } publisher
-                    ? new IncludedPackage(version, publisher, isSigned)
+                    ? new IncludedPackage(version, publisher, isSigned, IsForOtherProcessor((string?)identity.Attribute("ProcessorArchitecture")))
                     : null;
             }
             catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or XmlException)
@@ -84,9 +84,12 @@ public sealed class MenuPackage(string source, string target, bool isRaised = fa
         }
     }
 
+    /// <param name="processor">As a manifest calls it.</param>
+    internal static bool IsForOtherProcessor(string? processor) => processor is not null && !string.Equals(processor, RuntimeInformation.OSArchitecture.ToString(), StringComparison.OrdinalIgnoreCase);
+
     private InstalledMenuPackage Describe(Package package)
     {
-        var library = LibraryOf(package);
+        var library = IsForOtherProcessor(package.Id.Architecture.ToString()) ? null : LibraryOf(package);
         return new InstalledMenuPackage(
             VersionOf(package), package.Id.Publisher, IsSigned: !package.IsDevelopmentMode,
             HasLibrary: library is not null, HasSameLibrary: library is not null && HaveSameContent(library, Path.Combine(source, OwnPackage.Library)));

@@ -8,7 +8,7 @@
     <OutputType>WinExe</OutputType>
     <AssemblyName>Menu</AssemblyName>
 
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <RuntimeIdentifier>$(AppRuntime)</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
     <PublishAot>true</PublishAot>
     <OptimizationPreference>Size</OptimizationPreference>

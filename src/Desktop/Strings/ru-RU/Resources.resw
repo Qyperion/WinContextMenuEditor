@@ -482,6 +482,9 @@
   <data name="ProblemClassOnlyFor32BitFormat" xml:space="preserve">
     <value>Этот пункт показывают только 32-разрядные программы в своих окнах открытия и сохранения файлов. Проводник его не показывает: класс {0} для него не зарегистрирован.</value>
   </data>
+  <data name="ProblemFileForOtherProcessorFormat" xml:space="preserve">
+    <value>Проводник не может загрузить {0}, который нужен этому пункту: файл создан для 32-разрядных программ или для другого типа процессора. Возможно, у приложения этого пункта есть версия для этого компьютера.</value>
+  </data>
   <data name="ProblemNoActionFormat" xml:space="preserve">
     <value>Команда ничего не запускает: в разделе {0} не указаны ни программа, ни класс, ни подменю.</value>
   </data>
@@ -2045,6 +2048,15 @@
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>В этом экземпляре приложения нет части для современного меню.</value>
   </data>
+  <data name="MenuPackageForOtherProcessor" xml:space="preserve">
+    <value>Это издание приложения — для другого типа процессора. В современном меню Windows покажет ваши команды только с изданием для этого компьютера.</value>
+  </data>
+  <data name="EditionForOtherProcessor" xml:space="preserve">
+    <value>Это издание приложения — для другого типа процессора</value>
+  </data>
+  <data name="EditionForOtherProcessorHint" xml:space="preserve">
+    <value>Оно не покажет ваши команды в современном меню и может ошибаться насчёт расширений. Возьмите файлы, в имени которых есть arm64.</value>
+  </data>
   <data name="MenuPackageNeedsDeveloperMode" xml:space="preserve">
     <value>Команды приложения без подписи Windows принимает только в режиме разработчика, а он отключен.</value>
   </data>
@@ -3350,7 +3362,7 @@
     <value>Проверить сейчас</value>
   </data>
   <data name="OpenReleasePage" xml:space="preserve">
-    <value>Открыть ее страницу</value>
+    <value>Открыть страницу</value>
   </data>
   <data name="NewerVersionHint" xml:space="preserve">
     <value>На ее странице сказано, что нового, и есть файлы.</value>

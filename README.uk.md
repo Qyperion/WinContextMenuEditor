@@ -57,9 +57,9 @@
 
 Сторінка **Швидкість** вимірює всі меню відразу: зображень, документів, архівів, папок і робочого стола. Вона каже, що триває найдовше, а ви вимикаєте те, без чого обійдетеся.
 
-Або перетягніть у вікно свій файл. Побачите саме його меню, звідки взявся кожен пункт і скільки меню на нього чекає:
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="Сторінка «Швидкість»: найдовше триває Open in Terminal, 107 мс першого разу, далі ще чотири пункти. Кожен можна позначити й вимкнути"></picture></a>
 
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/measure-dark.webp"><img src="docs/images/measure-light.webp" width="830" alt="Виміряне меню однієї фотографії: найповільніший пункт — Edit with Clipchamp, 118 мс першого разу"></picture></a>
+Або перетягніть у вікно свій файл. Побачите саме його меню, звідки взявся кожен пункт і скільки меню на нього чекає.
 
 ### ➕ Додайте власні команди
 

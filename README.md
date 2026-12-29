@@ -55,9 +55,9 @@ Need a command only now and then? Let the classic menu show it [only while you h
 
 The page **Speed** measures all menus at once: of pictures, documents, archives, folders and the desktop. It names what takes the longest, and you turn off what you can do without.
 
-Or drop a file of your own on the window. You see its menu, where each item comes from, and how long the menu waits for it:
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="The page Speed: Open in Terminal takes the longest, 107 ms the first time, then Edit with Clipchamp, Edit in Notepad, Edit with Notepad++ and Scan with Microsoft Defender, each with a box to pick it"></picture></a>
 
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/measure-dark.webp"><img src="docs/images/measure-light.webp" width="830" alt="The menu of one photo, measured: the slowest item is Edit with Clipchamp, 118 ms the first time"></picture></a>
+Or drop a file of your own on the window. You see its menu, where each item comes from, and how long the menu waits for it.
 
 ### ➕ Add commands of your own
 

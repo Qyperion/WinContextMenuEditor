@@ -43,6 +43,8 @@ If one of them takes long and you can do without it, turn it off.
 extensions. You read what takes the longest, pick what you can do without and turn it off, and see how long each menu waits. It uses small files and a folder made for it, so with a large file
 of yours it may take longer: drop that on the window instead.
 
+<a href="images/speed-light.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/speed-dark.webp"><img src="images/speed-light.webp" width="830" alt="The page Speed: what takes the longest in all menus, each with its two times and a box to pick it"></picture></a>
+
 **New items** can be measured too, before you decide whether to keep them: press the same button on the page **New items**.
 
 All of it is harmless. Each item is asked in a process of its own, so one that crashes or never answers affects neither the app nor Explorer. Nothing is

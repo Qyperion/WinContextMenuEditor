@@ -44,6 +44,9 @@ public static class KnownNames
         new("Encrypt", [], Extension("A470F8CF-A1E8-4F65-8335-227475AA5C46")),
         new("EnhancedStorage", ["@EhStorShell.dll,-101"], Extension("2854F705-3548-414C-A113-93E27C808C85")),
 
+        // Only Windows for ARM64 has it, by the name of its library. All extensions whose libraries are for x64 come into the menu through this one.
+        new("ExtensionsForX64", [], Extension("C228D7C0-BC1C-48EC-852D-4B09615E2674")),
+
         // All that the menu of a shortcut has of the thing it leads to comes from this one.
         new("MenuOfTarget", [], new ExtensionSign(new Guid("00021401-0000-0000-C000-000000000046"))),
         new("ExtractDragged", ["@zipfldr.dll,-10095"], Dragged("BD472F60-27FA-11CF-B8B4-444553540000"), Dragged("D12E3394-DE4B-4777-93E9-DF0AC88F8584")),

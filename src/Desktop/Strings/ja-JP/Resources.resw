@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>ショートカットのリンク先</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>x64 用アプリのすべての拡張機能</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>展開...</value>
   </data>

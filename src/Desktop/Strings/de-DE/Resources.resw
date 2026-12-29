@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>Ziel der Verknüpfung</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>Alle Erweiterungen von Apps für x64</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>Extrahieren...</value>
   </data>

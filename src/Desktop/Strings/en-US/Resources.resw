@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>What the shortcut leads to</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>All extensions of apps for x64</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>Extract...</value>
   </data>

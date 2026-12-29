@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>Cible du raccourci</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>Toutes les extensions des applications pour x64</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>Extraire...</value>
   </data>

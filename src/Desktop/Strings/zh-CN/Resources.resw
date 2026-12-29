@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>快捷方式指向的内容</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>适用于 x64 的应用的所有扩展</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>解压缩...</value>
   </data>

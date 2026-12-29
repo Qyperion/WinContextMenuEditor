@@ -38,6 +38,7 @@ public class KnownNamesTests
         ("Encrypt", new("extension", "*", "Open With EncryptionMenu", "{A470F8CF-A1E8-4f65-8335-227475AA5C46}")),
         ("Encrypt", new("extension", "Directory", "EncryptionMenu", "{A470F8CF-A1E8-4f65-8335-227475AA5C46}")),
         ("EnhancedStorage", new("extension", "Drive", "EnhancedStorageShell", "{2854F705-3548-414C-A113-93E27C808C85}")),
+        ("ExtensionsForX64", new("extension", "*", "{C228D7C0-BC1C-48EC-852D-4B09615E2674}")),
         ("MenuOfTarget", new("extension", "lnkfile", "{00021401-0000-0000-C000-000000000046}")),
         ("ExtractDragged", new("extension of dragging", "Folder", "{BD472F60-27FA-11cf-B8B4-444553540000}")),
         ("ExtractDragged", new("extension of dragging", "Folder", "{D12E3394-DE4B-4777-93E9-DF0AC88F8584}")),
@@ -144,7 +145,7 @@ public class KnownNamesTests
     public void IdsOfTheHistory_AreStillThere() => KnownNames.All.Select(known => known.Id).Should().Contain(
     [
         "Defender", "CastToDevice", "GiveAccess", "IncludeInLibrary", "TroubleshootCompatibility", "RestorePreviousVersions", "Rotate", "ExtractAll", "AlwaysAvailableOffline", "WorkFolders", "Share", "PinToStart",
-        "PinToTaskbar", "CopyAsPath", "SendTo", "New", "OpenWith", "OpenFileLocation", "NextDesktopBackground", "ShowInNavigationPane", "BurnToDisc", "Encrypt", "EnhancedStorage", "MenuOfTarget", "ExtractDragged",
+        "PinToTaskbar", "CopyAsPath", "SendTo", "New", "OpenWith", "OpenFileLocation", "NextDesktopBackground", "ShowInNavigationPane", "BurnToDisc", "Encrypt", "EnhancedStorage", "ExtensionsForX64", "MenuOfTarget", "ExtractDragged",
         "RemoveProperties", "Properties", "SyncCenter", "ExploreBackground", "NextBackground", "EditStickers", "AskCopilot", "AskMicrosoft365Copilot", "Clipchamp", "PhotosDesigner", "PhotosErase", "PhotosVisualSearch",
         "EditWithPhotos", "EditInNotepad", "EditWithPaint", "OpenInTerminal", "Skype", "OneDriveMenu", "PowerRename", "FileLocksmith", "ImageResizer", "NewPlus", "OpenWithCode", "AmdSoftware", "NvidiaApp",
         "NvidiaControlPanel", "IntelGraphics", "RunWithGraphicsProcessor", "RenderOpenGl", "Dropbox", "GoogleDrive", "Acrobat", "Mega", "SevenZip", "Bandizip", "EditWithNotepadPlusPlus", "ConvertWithFoxit", "OpenInChatGpt",

@@ -4380,6 +4380,9 @@
   <data name="NamedMenuOfTarget" xml:space="preserve">
     <value>Kısayolun hedefi</value>
   </data>
+  <data name="NamedExtensionsForX64" xml:space="preserve">
+    <value>x64 uygulamalarının tüm uzantıları</value>
+  </data>
   <data name="NamedExtractDragged" xml:space="preserve">
     <value>Ayıkla...</value>
   </data>

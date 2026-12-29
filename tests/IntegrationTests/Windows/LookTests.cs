@@ -386,6 +386,31 @@ public sealed partial class LookTests : IDisposable
         isFound.Should().BeTrue();
     }
 
+    /// <summary>What a program is let loose on is nothing that anybody has: not this app, and no drive.</summary>
+    [Theory]
+    [InlineData(LookSampleKind.File, ".jpg", "Sample.jpg")]
+    [InlineData(LookSampleKind.Folder, "", "Sample")]
+    [InlineData(LookSampleKind.Shortcut, "", "Sample.lnk")]
+    [InlineData(LookSampleKind.Program, "", "Sample.exe")]
+    [InlineData(LookSampleKind.Drive, "", null)]
+    [InlineData(LookSampleKind.Desktop, "", null)]
+    [InlineData(LookSampleKind.Library, "", null)]
+    [InlineData(LookSampleKind.RecycleBin, "", null)]
+    public void SampleToSpare_IsMadeInAFolderOfItsOwn_AndGoneAfterwards(LookSampleKind kind, string extension, string? name)
+    {
+        // Act
+        var made = Samples().MakeToSpare(new LookSample(kind, extension));
+        var path = made?.Path;
+        var isThere = Path.Exists(path);
+        made?.Dispose();
+
+        // Assert
+        Path.GetFileName(path).Should().Be(name);
+        isThere.Should().Be(name is not null);
+        Path.Exists(path).Should().BeFalse();
+        Directory.GetDirectories(_root).Should().BeEmpty();
+    }
+
     private LookSamples Samples() => new(new Shortcuts(), _root, Path.Combine(_root, "Libraries"));
 
     private static Task<Look> LookAsync(Guid classId, MenuPlace place, string path, LookedCode code = LookedCode.Extension) =>

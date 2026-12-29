@@ -40,6 +40,7 @@
 
 - **In the modern menu, the classic one or both.** A command in both is one: you edit, turn off, delete and undo it once.
 - **Start anything:** a program, a script, an installed app, a link, a file or a folder. As administrator, if you like.
+- **Try it first.** Start the command from the form, with a file made for it or one of yours, before anything is saved.
 - **Decide when it shows:** for which places, which file extensions or names, and for how many selected files.
 - **Submenus** of several levels, with separators, in your order.
 - **Ready-made commands** to add with one press: open a terminal here, copy a path without quotation marks, file hashes, block a program in the

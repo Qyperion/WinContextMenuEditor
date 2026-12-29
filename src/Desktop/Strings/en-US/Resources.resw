@@ -1421,6 +1421,30 @@
   <data name="ClassicPreviewLabel.Text" xml:space="preserve">
     <value>In the classic menu, which gets the same path written another way</value>
   </data>
+  <data name="TryText.Text" xml:space="preserve">
+    <value>Try it</value>
+  </data>
+  <data name="TryOnFile" xml:space="preserve">
+    <value>Try with a file…</value>
+  </data>
+  <data name="TryOnFolder" xml:space="preserve">
+    <value>Try with a folder…</value>
+  </data>
+  <data name="TryHint.Text" xml:space="preserve">
+    <value>Starts it now as it stands here. Nothing is saved or added to a menu.</value>
+  </data>
+  <data name="TriedFormat" xml:space="preserve">
+    <value>Started with: {0}</value>
+  </data>
+  <data name="TrialEndedFormat" xml:space="preserve">
+    <value>It has ended with code {0}. For most programs 0 means that all went well.</value>
+  </data>
+  <data name="TrialRefused" xml:space="preserve">
+    <value>Not started: Windows was not allowed to start it as administrator.</value>
+  </data>
+  <data name="TrialFailedFormat" xml:space="preserve">
+    <value>Not started: {0}</value>
+  </data>
   <data name="PreviewForFormat" xml:space="preserve">
     <value>For {0}</value>
     <comment>{0} is the name of a file or a folder.</comment>

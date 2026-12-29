@@ -6,9 +6,12 @@ using Microsoft.UI.Xaml.Input;
 using Microsoft.Windows.Storage.Pickers;
 
 using WinContextMenuEditor.Application.Commands;
+using WinContextMenuEditor.Application.Looks;
+using WinContextMenuEditor.Application.ModernMenu;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Desktop.Changes;
 using WinContextMenuEditor.Desktop.Items;
+using WinContextMenuEditor.Desktop.Looks;
 using WinContextMenuEditor.Domain;
 
 using WinRT;
@@ -23,8 +26,13 @@ internal sealed partial class CommandForm
 
     private const int IconSize = 24;
 
+    /// <summary>How long to wait for the end of a program that is tried: most of those that only do something are done by then.</summary>
+    private static readonly TimeSpan TimeToEnd = TimeSpan.FromSeconds(3);
+
     private CommandTools? _tools;
     private bool _isSaving;
+    private bool _isTrying;
+    private ISampleThing? _sample;
     private bool _hasCursor;
 
     public CommandForm() => InitializeComponent();
@@ -133,6 +141,94 @@ internal sealed partial class CommandForm
         }
     }
 
+    private async void OnTryClick(object sender, RoutedEventArgs e)
+    {
+        if (Model is not { TrialSubject.Sample: { } sample } || _tools is not { } tools)
+            return;
+
+        await TryAsync(async () =>
+        {
+            _sample = await Task.Run(() => tools.Samples.MakeToSpare(sample));
+            return _sample is null ? null : (new[] { _sample.Path }, LookWording.SubjectOf(sample));
+        });
+    }
+
+    private async void OnTryOwnClick(object sender, RoutedEventArgs e)
+    {
+        if (Model is not { TrialSubject: { } subject } model || _tools is not { } tools)
+            return;
+
+        await TryAsync(async () =>
+        {
+            IReadOnlyList<string> paths =
+                subject.TakesFolder ? await new FolderPicker(tools.Window).PickSingleFolderAsync() is { Path: var folder } ? new[] { folder } : []
+                : model.Settings.SelectionLimit is SelectionLimit.Together ? (await new FileOpenPicker(tools.Window).PickMultipleFilesAsync()).Select(file => file.Path).ToList()
+                : await new FileOpenPicker(tools.Window).PickSingleFileAsync() is { Path: var file } ? new[] { file } : [];
+            return paths.Count == 0 ? null : (paths, UiText.Listed(paths.Select(path => Path.GetFileName(path) is { Length: > 0 } name ? name : path)));
+        });
+    }
+
+    /// <summary>Starts the command as it stands in the form. Nothing of it is saved.</summary>
+    /// <param name="choose">Gives what it is tried on, and what the user calls that; null when there is nothing.</param>
+    private async Task TryAsync(Func<Task<(IReadOnlyList<string> Paths, string Name)?>> choose)
+    {
+        if (Model is not { } model || _tools is not { } tools || _isTrying)
+            return;
+
+        TrialText.Visibility = Visibility.Collapsed;
+        if (model.CheckStart() is { } wrong)
+        {
+            Focus(wrong);
+            return;
+        }
+
+        _isTrying = true;
+        try
+        {
+            await EndTrialAsync();
+            if (await choose() is not var (paths, name) || Model != model || model.TrialSubject is not { } subject)
+                return;
+
+            var launches = Trial.Of(model.Settings, subject.Place, model.Menus, paths);
+            var outcome = await tools.Starter.StartAsync(launches, Win32Interop.GetWindowFromWindowId(tools.Window), TimeToEnd);
+            TellTrial(outcome switch
+            {
+                { IsRefused: true } => UiText.TrialRefused,
+                { ExitCode: { } code } => $"{UiText.Tried(name)}{Environment.NewLine}{UiText.TrialEnded(code)}",
+                _ => UiText.Tried(name),
+            });
+        }
+        catch (IOException exception)
+        {
+            TellTrial(UiText.TrialFailed(ErrorWording.Of(exception)));
+        }
+        finally
+        {
+            _isTrying = false;
+        }
+
+        // The user may have closed the form meanwhile, or opened another one.
+        void TellTrial(string text)
+        {
+            if (Model != model || Visibility is Visibility.Collapsed)
+                return;
+
+            (TrialText.Text, TrialText.Visibility) = (text, Visibility.Visible);
+            Announce(TrialText);
+        }
+    }
+
+    /// <summary>A program may read what it was started with for as long as it runs, so that goes only with the form or with the next trial.</summary>
+    public async Task EndTrialAsync()
+    {
+        TrialText.Visibility = Visibility.Collapsed;
+        if (_sample is not { } sample)
+            return;
+
+        _sample = null;
+        await Task.Run(sample.Dispose);
+    }
+
     private static (Func<CommandPlanner, Application.Changes.ChangePlan> Plan, MadeCommand? Made) PlanOf(CommandFormModel model)
     {
         var (task, settings, places) = (model.Task, model.Settings, model.ChosenPlaces);
@@ -205,6 +301,10 @@ internal sealed partial class CommandForm
         {
             case nameof(CommandFormModel.Icon) or nameof(CommandFormModel.IconOnDark):
                 await ShowIconAsync();
+                break;
+            // What came of the last trial says nothing of this command.
+            case nameof(CommandFormModel.Program) or nameof(CommandFormModel.Arguments) or nameof(CommandFormModel.AsAdministrator):
+                TrialText.Visibility = Visibility.Collapsed;
                 break;
             case nameof(CommandFormModel.NameError):
                 Announce(NameProblem);

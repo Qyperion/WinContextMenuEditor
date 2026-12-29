@@ -95,7 +95,7 @@ internal abstract class MenuLine
     {
         // The menu itself may have looked at a part of what was clicked. The program gets all of it.
         if (EntryFor(items) is { Settings: { } settings } && Clicked.Find(items, Site, isWhole: true, IsForSpace) is { } selection)
-            Programs.Start(Launch.Of(settings, selection), Clicked.WindowOf(Site));
+            ShellStart.All(Launch.Of(settings, selection), Clicked.WindowOf(Site));
 
         return ComCalls.Ok;
     });

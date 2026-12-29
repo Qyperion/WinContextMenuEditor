@@ -1421,6 +1421,30 @@
   <data name="ClassicPreviewLabel.Text" xml:space="preserve">
     <value>W klasycznym menu, które otrzymuje tę samą ścieżkę w innym zapisie</value>
   </data>
+  <data name="TryText.Text" xml:space="preserve">
+    <value>Wypróbuj</value>
+  </data>
+  <data name="TryOnFile" xml:space="preserve">
+    <value>Wypróbuj na pliku…</value>
+  </data>
+  <data name="TryOnFolder" xml:space="preserve">
+    <value>Wypróbuj na folderze…</value>
+  </data>
+  <data name="TryHint.Text" xml:space="preserve">
+    <value>Uruchamia polecenie teraz, takie jak tutaj. Nic nie jest zapisywane ani dodawane do menu.</value>
+  </data>
+  <data name="TriedFormat" xml:space="preserve">
+    <value>Uruchomiono, użyto: {0}</value>
+  </data>
+  <data name="TrialEndedFormat" xml:space="preserve">
+    <value>Program zakończył działanie z kodem {0}. W większości programów 0 oznacza, że wszystko się udało.</value>
+  </data>
+  <data name="TrialRefused" xml:space="preserve">
+    <value>Nie uruchomiono: system Windows nie otrzymał zgody na uruchomienie jako administrator.</value>
+  </data>
+  <data name="TrialFailedFormat" xml:space="preserve">
+    <value>Nie uruchomiono: {0}</value>
+  </data>
   <data name="PreviewForFormat" xml:space="preserve">
     <value>Dla: {0}</value>
     <comment>{0} is the name of a file or a folder.</comment>

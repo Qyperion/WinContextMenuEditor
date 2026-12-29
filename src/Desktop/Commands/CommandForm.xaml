@@ -2,7 +2,8 @@
     x:Class="WinContextMenuEditor.Desktop.Commands.CommandForm"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:commands="using:WinContextMenuEditor.Desktop.Commands">
+    xmlns:commands="using:WinContextMenuEditor.Desktop.Commands"
+    xmlns:desktop="using:WinContextMenuEditor.Desktop">
 
     <UserControl.Resources>
         <Style x:Key="FieldLabel" TargetType="TextBlock" BasedOn="{StaticResource BodyStrongTextBlockStyle}" />
@@ -142,6 +143,20 @@
                                 </StackPanel>
                             </StackPanel>
                         </Border>
+                    </StackPanel>
+
+                    <StackPanel Style="{StaticResource Field}" Visibility="{x:Bind Model.CanBeTried, Mode=OneWay}">
+                        <desktop:WrapPanel>
+                            <Button x:Name="TryButton" Click="OnTryClick" Visibility="{x:Bind Model.HasTrialSample, Mode=OneWay}">
+                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                    <FontIcon FontSize="14" Glyph="&#xE768;" />
+                                    <TextBlock x:Uid="TryText" />
+                                </StackPanel>
+                            </Button>
+                            <Button x:Name="TryOwnButton" Click="OnTryOwnClick" Content="{x:Bind Model.TrialChoice, Mode=OneWay}" />
+                        </desktop:WrapPanel>
+                        <TextBlock x:Name="TrialText" AutomationProperties.LiveSetting="Polite" Style="{StaticResource FieldHint}" Visibility="Collapsed" />
+                        <TextBlock x:Uid="TryHint" Style="{StaticResource FieldHint}" />
                     </StackPanel>
 
                     <TextBlock Style="{StaticResource FieldHint}" Text="{x:Bind Model.StartHint, Mode=OneWay}" Visibility="{x:Bind commands:CommandForm.IsShown(Model.StartHint), Mode=OneWay}" />

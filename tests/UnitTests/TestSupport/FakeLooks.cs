@@ -87,6 +87,8 @@ internal sealed class FakeSamples : ILookSamples
         return HasNone ? null : new Thing(this);
     }
 
+    public ISampleThing? MakeToSpare(LookSample sample) => Make(sample);
+
     private sealed class Thing(FakeSamples samples) : ISampleThing
     {
         public string Path => @"C:\sample";

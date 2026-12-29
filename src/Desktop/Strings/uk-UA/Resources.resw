@@ -1421,6 +1421,30 @@
   <data name="ClassicPreviewLabel.Text" xml:space="preserve">
     <value>У класичному меню, де той самий шлях записано інакше</value>
   </data>
+  <data name="TryText.Text" xml:space="preserve">
+    <value>Спробувати</value>
+  </data>
+  <data name="TryOnFile" xml:space="preserve">
+    <value>Спробувати на своєму файлі…</value>
+  </data>
+  <data name="TryOnFolder" xml:space="preserve">
+    <value>Спробувати на своїй папці…</value>
+  </data>
+  <data name="TryHint.Text" xml:space="preserve">
+    <value>Запускає команду просто зараз, такою, як вона тут. Нічого не зберігається й не додається в меню.</value>
+  </data>
+  <data name="TriedFormat" xml:space="preserve">
+    <value>Запущено, для проби взято: {0}</value>
+  </data>
+  <data name="TrialEndedFormat" xml:space="preserve">
+    <value>Програма закінчила роботу з кодом {0}. У більшості програм 0 означає, що все гаразд.</value>
+  </data>
+  <data name="TrialRefused" xml:space="preserve">
+    <value>Не запущено: ви не дозволили Windows запустити програму від імені адміністратора.</value>
+  </data>
+  <data name="TrialFailedFormat" xml:space="preserve">
+    <value>Не запущено: {0}</value>
+  </data>
   <data name="PreviewForFormat" xml:space="preserve">
     <value>Приклад: {0}</value>
     <comment>{0} is the name of a file or a folder.</comment>

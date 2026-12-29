@@ -25,10 +25,7 @@ internal static class LookWording
     public static string SubjectOf(LookQuestion question) => question switch
     {
         { Path: { } path } => Path.GetFileName(path) is { Length: > 0 } name ? name : path,
-        { Sample: { Kind: LookSampleKind.File, Extension: ".txt" } } => UiText.SampleText,
-        { Sample: { Kind: LookSampleKind.File, Extension: { Length: > 0 } extension } } => UiText.SampleFile(extension),
-        { Sample.Kind: LookSampleKind.File } => UiText.SampleWithoutExtension,
-        { Sample.Kind: LookSampleKind.Shortcut } => UiText.SampleShortcut,
+        { Sample: { Kind: LookSampleKind.File or LookSampleKind.Shortcut } file } => SubjectOf(file),
         { Sample.Kind: LookSampleKind.Program } => UiText.SampleProgram,
         { Sample.Kind: LookSampleKind.Drive } => UiText.SampleDrive(Path.GetPathRoot(Environment.SystemDirectory) ?? ""),
         { Sample.Kind: LookSampleKind.Desktop } => UiText.SampleDesktop,
@@ -37,6 +34,17 @@ internal static class LookWording
         { Sample.Kind: LookSampleKind.Library, Place.IsBackground: true } => UiText.SampleLibrarySpace,
         { Sample.Kind: LookSampleKind.Library } => UiText.SampleLibrary,
         { Place.IsBackground: true } => UiText.SampleSpace,
+        _ => UiText.SampleFolder,
+    };
+
+    /// <summary>The same for what is made to be tried on. A program is a copy there.</summary>
+    public static string SubjectOf(LookSample made) => made switch
+    {
+        { Kind: LookSampleKind.File, Extension: ".txt" } => UiText.SampleText,
+        { Kind: LookSampleKind.File, Extension: { Length: > 0 } extension } => UiText.SampleFile(extension),
+        { Kind: LookSampleKind.File } => UiText.SampleWithoutExtension,
+        { Kind: LookSampleKind.Shortcut } => UiText.SampleShortcut,
+        { Kind: LookSampleKind.Program } => UiText.SampleFile(".exe"),
         _ => UiText.SampleFolder,
     };
 

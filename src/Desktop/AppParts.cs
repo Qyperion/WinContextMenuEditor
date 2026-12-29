@@ -11,6 +11,7 @@ using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Desktop.Items;
 using WinContextMenuEditor.Infrastructure.Windows;
 using WinContextMenuEditor.Infrastructure.Windows.Elevation;
+using WinContextMenuEditor.Infrastructure.Windows.Looks;
 using WinContextMenuEditor.Infrastructure.Windows.Watching;
 
 namespace WinContextMenuEditor.Desktop;
@@ -22,6 +23,7 @@ internal sealed class AppParts
     {
         Runner = new ChangeRunner(Registry, MenuFiles, new ChangeWriter(WindowsRegistryEditor.WithinRights, MenuFiles), Helper, Log, TimeProvider.System);
         Reader = NewReader();
+        Samples = LookSamples.OfUser(Shortcuts);
         Apps = new StoreApps(new InstalledApps(), Packages, Files);
         Package = new OwnMenuPackage(RegisteredPackage, Registry, Runner, Privileges.AreRaised);
 
@@ -51,6 +53,11 @@ internal sealed class AppParts
     public IAppIcons AppIcons { get; } = Infrastructure.Windows.AppIcons.OfUser;
 
     public IShell Shell { get; } = new WindowsShell();
+
+    public IStarter Starter { get; } = new Starter();
+
+    /// <summary>What there is to be asked about and tried on, where the user has named nothing.</summary>
+    public ILookSamples Samples { get; }
 
     public ILookPrograms LookPrograms { get; } = Infrastructure.Windows.Looks.LookPrograms.OfThisApp;
 

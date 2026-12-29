@@ -5,6 +5,8 @@ What is new for the people who use the app. The newest version comes first.
 ## 1.1.0
 
 - Shows a command of the classic menu only while you hold down Shift, if you want that: for you alone, without administrator rights, and for several at once.
+- Tries a command from its form before it is saved, with a file or folder that is made for it or with one of yours, and tells whether it started and how it ended.
+- Shows what a command for the files of one type gets for `%Extension%`: the preview left that empty.
 
 ## 1.0.0
 

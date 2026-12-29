@@ -31,7 +31,6 @@ using WinContextMenuEditor.Desktop.Settings;
 using WinContextMenuEditor.Desktop.Special;
 using WinContextMenuEditor.Domain;
 using WinContextMenuEditor.Infrastructure.Windows;
-using WinContextMenuEditor.Infrastructure.Windows.Looks;
 using WinContextMenuEditor.Infrastructure.Windows.Watching;
 
 using Windows.ApplicationModel.DataTransfer;
@@ -139,12 +138,12 @@ public sealed partial class MainWindow
         _news.Changed += OnNewsChanged;
         var copies = new CopyActions(registry, menuFiles, shortcuts, parts.Types, parts.Reader, parts.AppMenus, parts.AppIcons, _changes, _package, shell, AppWindow.Id, Show);
         var tools = new CommandTools(new CommandReader(registry, parts.Texts, files), new CommandRules(files, shortcuts), registry, files, shell, images, _changes, _package, parts.Apps, parts.AppIcons, copies,
-            new ClassicCommands(registry, parts.Texts, files, parts.Types), AppWindow.Id);
+            new ClassicCommands(registry, parts.Texts, files, parts.Types), parts.Samples, parts.Starter, AppWindow.Id);
         Commands.Initialize(tools);
         Commands.FileChosen += OnCommandFileChosen;
         ReadyMade.Initialize(tools, Commands);
         Items.Initialize(images, new ItemActions(shell, menuFiles, parts.Signatures, new RegistryExport(registry), AppWindow.Id, Show), _changes, Commands, new SpecialMenus(tools, parts.Types, menuFiles, shortcuts), _preferences);
-        var looker = new Looker(parts.LookPrograms, LookSamples.OfUser(shortcuts), TimeToAnswer);
+        var looker = new Looker(parts.LookPrograms, parts.Samples, TimeToAnswer);
         Closed += (_, _) => looker.Dispose();
         Items.Watch(looker, Show);
         Items.Initialize(new ListActions(parts.Reader, shell, AppWindow.Id, Show));

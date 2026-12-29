@@ -88,6 +88,11 @@ public interface ILookSamples
     /// <returns>Null when this computer has none.</returns>
     /// <exception cref="IOException">It could not be made.</exception>
     ISampleThing? Make(LookSample sample);
+
+    /// <summary>The same for something a program is let loose on: only what is made for it, and gone with it. A program is a copy of a small one of Windows.</summary>
+    /// <returns>Null for what cannot be made, such as a drive.</returns>
+    /// <exception cref="IOException">It could not be made.</exception>
+    ISampleThing? MakeToSpare(LookSample sample);
 }
 
 public interface ISampleThing : IDisposable

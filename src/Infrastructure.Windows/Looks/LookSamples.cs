@@ -10,6 +10,9 @@ public sealed partial class LookSamples(IShortcuts shortcuts, string temporary, 
 {
     private const string FolderPrefix = "WinContextMenuEditor.Look.";
     private const string Name = "Sample";
+
+    /// <summary>It says who the user is, and ends.</summary>
+    private const string SmallProgram = "whoami.exe";
     private const string Words = "A sample. It is gone in a moment.";
 
     /// <summary>By this the shell knows the desktop itself. The path to its folder is another thing to it.</summary>
@@ -44,12 +47,29 @@ public sealed partial class LookSamples(IShortcuts shortcuts, string temporary, 
         }
     }
 
+    public ISampleThing? MakeToSpare(LookSample sample)
+    {
+        ArgumentNullException.ThrowIfNull(sample);
+
+        if (sample.Kind is not (LookSampleKind.File or LookSampleKind.Folder or LookSampleKind.Shortcut or LookSampleKind.Program))
+            return null;
+
+        try
+        {
+            return MakeInFolder(sample);
+        }
+        catch (UnauthorizedAccessException exception)
+        {
+            throw new IOException(exception.Message, exception);
+        }
+    }
+
     private TemporaryThing MakeInFolder(LookSample sample)
     {
         DeleteForgotten();
 
         var folder = Path.Combine(temporary, $"{FolderPrefix}{Guid.NewGuid():N}");
-        var path = Path.Combine(folder, Name + (sample.Kind is LookSampleKind.Shortcut ? ".lnk" : sample.Extension));
+        var path = Path.Combine(folder, Name + sample.Kind switch { LookSampleKind.Shortcut => ".lnk", LookSampleKind.Program => ".exe", _ => sample.Extension });
 
         // An extension comes from the name of a key, and anybody may have written that.
         if (!string.Equals(Path.GetDirectoryName(Path.GetFullPath(path)), Path.GetFullPath(folder), StringComparison.Ordinal))
@@ -59,6 +79,10 @@ public sealed partial class LookSamples(IShortcuts shortcuts, string temporary, 
         if (sample.Kind is LookSampleKind.Folder)
         {
             Directory.CreateDirectory(path);
+        }
+        else if (sample.Kind is LookSampleKind.Program)
+        {
+            File.Copy(Path.Combine(Environment.SystemDirectory, SmallProgram), path);
         }
         else if (sample.Kind is LookSampleKind.Shortcut)
         {

@@ -28,14 +28,13 @@ public sealed record StartPreview(IReadOnlyList<string> Clicked, string Program,
 
         var place = places.Count > 0 ? places[0] : MenuPlace.AllFiles;
         var isTogether = settings.SelectionLimit is SelectionLimit.Together && menus.HasFlag(CommandMenus.Modern) && !place.IsBackground;
-        var clicked = SamplesOf(place, settings.Files).Take(isTogether ? 2 : 1).Select(path => new SelectedItem(path, place)).ToList();
+        var clicked = SamplesOf(place, settings.Files).Take(isTogether ? 2 : 1).Select(path => new SelectedItem(path, Trial.ClickedPlaceOf(place))).ToList();
         var launch = LaunchFor(settings, clicked);
         var preview = new StartPreview([.. clicked.Select(item => item.Path)], launch.Program, CommandLine.IsProgram(settings.Line.Program) ? SplitAsRead(launch) : []);
         if (preview.Arguments.Count == 0 || !menus.HasFlag(CommandMenus.Classic))
             return preview;
 
-        // Windows cannot double the backslash at the end of a path, so there the path is written in another way.
-        var inClassic = SplitAsRead(LaunchFor(settings with { SelectionLimit = SelectionLimit.One, Line = settings.Line with { Arguments = settings.Line.ArgumentsFor(place) } }, clicked[..1]));
+        var inClassic = SplitAsRead(LaunchFor(Trial.InClassicMenu(settings, place), clicked[..1]));
         return menus is CommandMenus.Classic ? preview with { Arguments = inClassic }
             : inClassic.SequenceEqual(SplitAsRead(LaunchFor(settings, clicked[..1]))) ? preview
             : preview with { InClassicMenu = inClassic };

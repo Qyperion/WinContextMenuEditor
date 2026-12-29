@@ -2,7 +2,7 @@
 
 [← README](../README.md) · How to put your own commands and submenus into the right-click menus, and what they can do.
 
-**On this page:** [Add a command](#add-a-command) · [Modern or classic](#modern-or-classic-menu) · [Ready-made](#ready-made-commands) ·
+**On this page:** [Add a command](#add-a-command) · [Try it](#try-it-before-you-save) · [Modern or classic](#modern-or-classic-menu) · [Ready-made](#ready-made-commands) ·
 [Arguments](#what-the-arguments-can-hold) · [When it shows](#when-a-command-shows) · [Submenus](#submenus) · [Copy one](#copy-a-command-of-another-app) ·
 [The package](#the-package-for-the-modern-menu) · [Limits](#limits) · [File names that look like commands](#file-names-that-look-like-commands)
 
@@ -13,7 +13,8 @@
 3. Press **Browse…** and choose what to start: a program or script, an installed app, a file or a folder. You can also type a link such as
    `https://…`.
 4. Leave `"%V"` in the arguments if the program should get what you right-clicked. **What the program gets** shows the result.
-5. Tick the menus and the places it's for, and press **Save**.
+5. Press [**Try it**](#try-it-before-you-save) to see what it does.
+6. Tick the menus and the places it's for, and press **Save**.
 
 Later you find it under **My commands**:
 
@@ -21,6 +22,16 @@ Later you find it under **My commands**:
 
 - **Edit…** changes it, and **Duplicate…** makes a second one from it.
 - **Save to a file…** is for another computer. Open the file there with **New › From a file…**.
+
+## Try it before you save
+
+**Try it** in the form starts the command at once, just as it stands there and with what it would get from the menu. Nothing is saved or added to a menu.
+
+- **It gets something made for it:** a small file with the first extension you named, or an empty folder. It lies in the folder for temporary files, and is gone when you
+  close the form. For programs it's a copy of a small one of Windows.
+- **Try with a file…** takes one of yours instead. The command then does to it whatever it does.
+- **Below the button** you read whether Windows started it, and with which code it ended if that took no longer than a few seconds.
+- **For a drive** there's nothing harmless to make, so you choose a folder or a drive yourself.
 
 ## Modern or classic menu
 

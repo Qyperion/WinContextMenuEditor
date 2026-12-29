@@ -252,6 +252,9 @@ internal sealed partial class CommandPages : ICommandPages
         foreach (var page in new UIElement[] { Submenu, ReadyMade, Form })
             page.Visibility = page == last ? Visibility.Visible : Visibility.Collapsed;
 
+        if (!object.Equals(last, Form))
+            _ = Form.EndTrialAsync();
+
         Visibility = IsOpen ? Visibility.Visible : Visibility.Collapsed;
         PageChanged?.Invoke(this, EventArgs.Empty);
         if (!IsOpen)

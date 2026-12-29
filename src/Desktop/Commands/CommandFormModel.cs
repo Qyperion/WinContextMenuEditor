@@ -387,6 +387,17 @@ internal sealed partial class CommandFormModel : ObservableObject
     /// <summary>The same for the classic menu, when they are not the same there.</summary>
     public string ClassicPreview { get; private set => Set(ref field, value); } = "";
 
+    /// <summary>What the command can be tried on as it stands; null when there is nothing, or no program yet.</summary>
+    public TrialSubject? TrialSubject { get; private set; }
+
+    public bool CanBeTried { get; private set => Set(ref field, value); }
+
+    /// <summary>False for a drive: there is no harmless one to be made.</summary>
+    public bool HasTrialSample { get; private set => Set(ref field, value); }
+
+    /// <summary>What the user is asked to choose for it.</summary>
+    public string TrialChoice { get; private set => Set(ref field, value); } = "";
+
     public string IconError { get; private set => Set(ref field, value); } = "";
 
     public string MenusError { get; private set => Set(ref field, value); } = "";
@@ -512,6 +523,15 @@ internal sealed partial class CommandFormModel : ObservableObject
         return problems.Where(problem => problem.IsFatal).Select(problem => (CommandField?)problem.Field).Min();
     }
 
+    /// <summary>Shows what keeps the command from being started, and nothing of what it still lacks for a menu.</summary>
+    /// <returns>As <see cref="CheckAll"/>.</returns>
+    public CommandField? CheckStart()
+    {
+        CommandField[] fields = [CommandField.Program, CommandField.Arguments, CommandField.ArgumentsForSeveral, CommandField.Administrator];
+        _touched.UnionWith(fields);
+        return Check().Where(problem => problem.IsFatal && fields.Contains(problem.Field)).Select(problem => (CommandField?)problem.Field).Min();
+    }
+
     private void OnPlacesChanged()
     {
         NotifyAll(nameof(HasFiles), nameof(HasPlacesOnlyInClassic), nameof(HasScope));
@@ -631,6 +651,9 @@ internal sealed partial class CommandFormModel : ObservableObject
         PreviewFor = preview is null ? "" : UiText.PreviewFor(preview.Clicked);
         Preview = preview is null ? "" : preview.Arguments.Count == 0 ? UiText.PreviewNothing : Listed(preview.Arguments);
         ClassicPreview = preview?.InClassicMenu is { } arguments ? Listed(arguments) : "";
+        TrialSubject = HasProgram && line.Program.Length > 0 ? TrialSubject.Of(LinePlaces, Settings.Files) : null;
+        (CanBeTried, HasTrialSample) = (TrialSubject is not null, TrialSubject is { Sample: not null });
+        TrialChoice = TrialSubject is { TakesFolder: true } ? UiText.TryOnFolder : UiText.TryOnFile;
 
         static string Listed(IReadOnlyList<string> arguments) => string.Join(Environment.NewLine, arguments.Select((argument, index) => $"{index + 1}.  {argument}"));
     }

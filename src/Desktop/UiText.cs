@@ -537,6 +537,9 @@ internal static class UiText
     public static string AsAdministrator => Get();
     public static string LookAsk => Get();
     public static string LookAskAgain => Get();
+    public static string TryOnFile => Get();
+    public static string TryOnFolder => Get();
+    public static string TrialRefused => Get();
     public static string SampleText => Get();
     public static string SampleWithoutExtension => Get();
     public static string SampleShortcut => Get();
@@ -691,6 +694,9 @@ internal static class UiText
     private static string LookForFormat => Get();
     private static string LookNothingFormat => Get();
     private static string SampleFileFormat => Get();
+    private static string TriedFormat => Get();
+    private static string TrialEndedFormat => Get();
+    private static string TrialFailedFormat => Get();
     private static string SampleDriveFormat => Get();
     private static string LookTimedOutFormat => Get();
     private static string LookNotLoadedFormat => Get();
@@ -1266,6 +1272,14 @@ internal static class UiText
     public static string LookNothing(string subject) => Format(LookNothingFormat, subject);
 
     public static string SampleFile(string extension) => Format(SampleFileFormat, extension);
+
+    /// <param name="subject">What it was tried on.</param>
+    public static string Tried(string subject) => Format(TriedFormat, subject);
+
+    public static string TrialEnded(int code) => Format(TrialEndedFormat, code.ToString(CultureInfo.InvariantCulture));
+
+    /// <param name="reason">A sentence of Windows.</param>
+    public static string TrialFailed(string reason) => Format(TrialFailedFormat, reason);
 
     public static string SampleDrive(string drive) => Format(SampleDriveFormat, drive);
 

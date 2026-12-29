@@ -1156,6 +1156,9 @@ internal static class UiText
     public static string CommandsDetails(string windows, string version) => Format(CommandsDetailsFormat, windows, version);
 
     public static string PickedCount(int picked, int all) => Format(PickedCountFormat, picked, all);
+
+    /// <summary>The same where there is no room for words.</summary>
+    public static string PickedCountInShort(int picked, int all) => Format("{0}/{1}", picked, all);
     public static string ShowOneByOne(string item) => Format(ShowOneByOneFormat, item);
     public static string ShowInOneLine(string item) => Format(ShowInOneLineFormat, item);
 

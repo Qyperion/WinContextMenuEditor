@@ -1,4 +1,5 @@
 ﻿using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml.Automation;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Input;
 
@@ -23,6 +24,7 @@ internal sealed partial class PickBar
     /// <summary>What the number of picked items may grow by.</summary>
     private const double RoomToCount = 24;
 
+    private (int Picked, int All) _count;
     private bool _isAllPicked;
     private bool _showsAlways;
 
@@ -63,7 +65,8 @@ internal sealed partial class PickBar
         _isAllPicked = picked.Items.Count == possible && possible > 0;
         AllBox.IsEnabled = possible > 0;
         AllBox.IsChecked = _isAllPicked ? true : picked.Items.Count == 0 ? false : null;
-        CountText.Text = UiText.PickedCount(picked.Items.Count, possible);
+        _count = (picked.Items.Count, possible);
+        AutomationProperties.SetName(CountText, UiText.PickedCount(picked.Items.Count, possible));
         TurnOnButton.IsEnabled = picked.CanBeTurnedOn;
         TurnOffButton.IsEnabled = picked.CanBeTurnedOff;
         TurnOffForAllButton.IsEnabled = picked.CanBeTurnedOffForAll;
@@ -107,9 +110,15 @@ internal sealed partial class PickBar
     private void FitLabels(double room)
     {
         // How wide the labels are depends on the language, and is only known once they are there.
+        CountText.Text = UiText.PickedCount(_count.Picked, _count.All);
         ShowLabels(true);
-        var others = VisualTree.WidthOf(AllBox) + VisualTree.WidthOf(CountText) + RoomToCount + (2 * Root.ColumnSpacing) + Root.Padding.Left + Root.Padding.Right;
-        ShowLabels(room >= others + VisualTree.WidthOf(Commands));
+        if (!Fits())
+            ShowLabels(false);
+        if (!Fits())
+            CountText.Text = UiText.PickedCountInShort(_count.Picked, _count.All);
+
+        bool Fits() =>
+            room >= VisualTree.WidthOf(AllBox) + VisualTree.WidthOf(CountText) + RoomToCount + (2 * Root.ColumnSpacing) + Root.Padding.Left + Root.Padding.Right + VisualTree.WidthOf(Commands);
 
         void ShowLabels(bool areShown)
         {

@@ -14,7 +14,7 @@
         BorderThickness="0,1,0,0"
         ColumnDefinitions="Auto,*,Auto">
         <CheckBox x:Name="AllBox" x:Uid="PickAllBox" MinWidth="0" VerticalAlignment="Center" Click="OnAllClick" />
-        <TextBlock x:Name="CountText" Grid.Column="1" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" MaxLines="2" TextTrimming="CharacterEllipsis" TextWrapping="Wrap" />
+        <TextBlock x:Name="CountText" Grid.Column="1" VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" TextTrimming="CharacterEllipsis" />
         <CommandBar
             x:Name="Commands"
             Grid.Column="2"

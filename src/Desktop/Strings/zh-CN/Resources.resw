@@ -3748,7 +3748,7 @@
     <value>耗时最长的项目</value>
   </data>
   <data name="SlowItemsHint" xml:space="preserve">
-    <value>选择你不需要的项目并将其关闭。不会删除任何内容。</value>
+    <value>选择你不需要的项目并将其禁用。不会删除任何内容。</value>
   </data>
   <data name="NoSlowItems" xml:space="preserve">
     <value>没有耗时较长的项目：每个都不到 20 毫秒。</value>

@@ -3748,7 +3748,7 @@
     <value>Что занимает больше всего времени</value>
   </data>
   <data name="SlowItemsHint" xml:space="preserve">
-    <value>Отметьте то, без чего можно обойтись, и выключите. Ничего не удаляется.</value>
+    <value>Отметьте то, без чего можно обойтись, и отключите. Ничего не удаляется.</value>
   </data>
   <data name="NoSlowItems" xml:space="preserve">
     <value>Долго не ждёт ни одно меню: на каждый пункт уходит меньше 20 мс.</value>

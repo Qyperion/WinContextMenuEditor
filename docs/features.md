@@ -44,8 +44,8 @@
 - **Try it first.** Start the command from the form, with a file made for it or one of yours, before anything is saved.
 - **Decide when it shows:** for which places, which file extensions or names, and for how many selected files.
 - **Submenus** of several levels, with separators, in your order.
-- **Ready-made commands** to add with one press: open a terminal here, copy a path without quotation marks, file hashes, block a program in the
-  firewall, and more.
+- **Ready-made commands** to add with one press: open a terminal here, copy a path without quotation marks, shrink or convert a picture, move what is
+  selected to a new folder, block a program in the firewall, and more.
 - **From the classic menu.** Copy a command of another app, such as “Open Git Bash here”, into the modern menu.
 - **Duplicate** a command, or save one or several to a file for another computer.
 - **Take a set** that others have made, for [Git, 7-Zip and other programs](../commands/README.md).

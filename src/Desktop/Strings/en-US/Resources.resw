@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Opens the folder in a window of its own, not in a tab.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>Move to a new folder</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Asks for a name and moves everything that is selected into a new folder beside it.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Paste as link</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>What you copied with Ctrl+C is then in both places without taking up space twice. A change in one place is a change in the other.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Shrink picture</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>A submenu that saves a smaller copy beside the picture, measured by its longer side. The original stays as it is.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>To 1920 pixels</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>To 1280 pixels</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>To half the size</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Convert picture</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>A submenu that saves a copy as JPG or PNG beside the picture. It also reads WebP and the HEIC photos of phones, if Windows can show them.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>To JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>To PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Unblock file</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Removes the mark that a file came from the internet, as its properties can. This cannot be undone: choose it only for files you trust.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>File hash</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Lets you pick a part of the screen, as Windows key + Shift + S does.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Switch between light and dark</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Changes the theme of apps and of the taskbar together. Choose it again to go back.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Windows tools</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Only for the classic menu</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Only for the modern menu</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>This copy of the app has no part for the modern menu.</value>

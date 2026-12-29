@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Открывает папку в отдельном окне, а не на вкладке.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>Переместить в новую папку</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Спрашивает имя и перемещает всё выбранное в новую папку рядом.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Вставить как ссылку</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>Скопированное через Ctrl+C будет в обоих местах, но места на диске второй раз не займёт. Изменение в одном месте — это изменение и в другом.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Уменьшить изображение</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>Подменю, которое сохраняет рядом уменьшенную копию изображения; размер — по длинной стороне. Оригинал остаётся как был.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>До 1920 пикселей</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>До 1280 пикселей</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>Вдвое</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Преобразовать изображение</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>Подменю, которое сохраняет рядом копию изображения как JPG или PNG. Читает также WebP и фото HEIC с телефонов, если Windows умеет их показывать.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>В JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>В PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Разблокировать файл</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Снимает отметку, что файл получен из интернета, как это можно сделать и в его свойствах. Вернуть её нельзя, поэтому выбирайте только для файлов, которым доверяете.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>Хэш файла</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Позволяет выбрать часть экрана, как и клавиши Windows + Shift + S.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Светлая или тёмная тема</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Меняет тему приложений и панели задач вместе. Выберите ещё раз, чтобы вернуть.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Инструменты Windows</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Только для классического меню</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Только для современного меню</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>В этом экземпляре приложения нет части для современного меню.</value>

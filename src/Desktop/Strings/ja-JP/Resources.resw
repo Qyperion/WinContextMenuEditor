@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>フォルダーをタブではなく、別のウィンドウで開きます。</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>新しいフォルダーに移動</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>名前を尋ね、選択したものをすべて同じ場所の新しいフォルダーに移動します。</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>リンクとして貼り付け</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>Ctrl+C でコピーしたものが、容量を二重に使わずに両方の場所に置かれます。一方での変更はもう一方にも反映されます。</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>画像を縮小</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>長辺の長さを基準に小さくしたコピーを画像と同じ場所に保存するサブメニューです。元の画像はそのまま残ります。</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>1920 ピクセルに</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>1280 ピクセルに</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>半分に</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>画像を変換</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>JPG または PNG のコピーを画像と同じ場所に保存するサブメニューです。Windows で表示できる場合は、WebP やスマートフォンの HEIC 写真も読み込めます。</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>JPG に</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>PNG に</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>ファイルを許可</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>ファイルがインターネットから取得されたことを示す印を、プロパティと同じように取り除きます。元に戻すことはできないため、信頼できるファイルにのみ使ってください。</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>ファイルのハッシュ</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Windows キー + Shift + S と同じように、画面の一部を選択できます。</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>ライトとダークを切り替え</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>アプリとタスク バーのテーマをまとめて変更します。もう一度選ぶと元に戻ります。</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Windows ツール</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>クラシック メニューのみ</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>モダン メニューのみ</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>このアプリには、モダン メニュー用の部分が含まれていません。</value>

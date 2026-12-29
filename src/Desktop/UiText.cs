@@ -351,6 +351,7 @@ internal static class UiText
     public static string ProblemExtensionInvalid => Get();
     public static string ProblemPatternInvalid => Get();
     public static string OnlyInClassicMenu => Get();
+    public static string OnlyInModernMenu => Get();
     public static string MenuPackageNotIncluded => Get();
     public static string MenuPackageNeedsDeveloperMode => Get();
     public static string MenuPackageRegistered => Get();

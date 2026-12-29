@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Abre a pasta em uma janela própria, não em uma guia.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>Mover para uma nova pasta</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Pede um nome e move tudo o que está selecionado para uma nova pasta no mesmo local.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Colar como link</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>O que você copiou com Ctrl+C fica nos dois lugares sem ocupar espaço em dobro. Uma alteração em um lugar vale também no outro.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Reduzir imagem</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>Submenu que salva ao lado da imagem uma cópia menor, medida pelo lado mais longo. O original fica como está.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>Para 1920 pixels</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>Para 1280 pixels</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>Pela metade</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Converter imagem</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>Submenu que salva ao lado da imagem uma cópia em JPG ou PNG. Também lê WebP e as fotos HEIC de celulares, se o Windows conseguir exibi-las.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>Para JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>Para PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Desbloquear arquivo</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Remove a marca de que um arquivo veio da Internet, como permitem as propriedades dele. Isso não pode ser desfeito: escolha só para arquivos em que você confia.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>Hash do arquivo</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Permite selecionar uma parte da tela, como faz a tecla Windows + Shift + S.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Alternar entre claro e escuro</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Altera juntos o tema dos aplicativos e o da barra de tarefas. Escolha de novo para voltar.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Ferramentas do Windows</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Só para o menu clássico</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Só para o menu moderno</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Esta cópia do aplicativo não tem a parte para o menu moderno.</value>

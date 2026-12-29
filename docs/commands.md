@@ -65,13 +65,23 @@ other.
 | Group | Commands |
 |---|---|
 | Open here | Terminal, Command Prompt and PowerShell, each also as administrator |
-| Files and folders | Copy the path without quotation marks, the name, the text of a file or a list of files · Open in Notepad, also as administrator · Copy to, Move to · Open in a new window · File hash · Attributes |
+| Files and folders | Copy the path without quotation marks, the name, the text of a file or a list of files · Open in Notepad, also as administrator · Copy to, Move to · Open in a new window · Move to a new folder · Paste as link · Shrink picture · Convert picture · Unblock file · File hash · Attributes |
 | Programs and libraries | Run with arguments · Internet access: block a program in the firewall · Register library |
 | Explorer | Show hidden files · Show file name extensions · Empty the Recycle Bin · Refresh icons · Restart Explorer |
-| Windows | Take a screenshot · Windows tools · Power · Power plan |
+| Windows | Take a screenshot · Switch between light and dark · Windows tools · Power · Power plan |
 
 Copy to, Move to, Show hidden files, Show file name extensions and Empty the Recycle Bin are commands of Windows itself, so they go only into the
-classic menu.
+classic menu. Move to a new folder needs all selected items at once, so it goes only into the modern one.
+
+A few things to know about those that make or change files:
+
+- **Nothing is ever overwritten.** When a name is taken, the new file gets “(2)” after it.
+- **Shrink picture and Convert picture** keep which side is up, the date taken and the camera. A converted picture loses the rest, such as the place. A smaller picture is not enlarged,
+  and of a file with several pictures the first is taken. For WebP and HEIC, Windows needs the extension from the Microsoft Store.
+- **Paste as link** makes a hard link of a file and a junction of a folder. Some programs replace a file when they save it: then the two part ways. Deleting one of two linked files
+  leaves the other. Across drives Windows allows it only to administrators or in developer mode, and tells you so.
+- **Move to a new folder** takes a few hundred items at a time. More than that end up in several folders.
+- **Unblock file** cannot be undone. It is the same as **Unblock** in the properties of the file.
 
 ## What the arguments can hold
 

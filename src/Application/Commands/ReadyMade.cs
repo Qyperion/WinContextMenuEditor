@@ -41,7 +41,7 @@ public sealed record ReadyMade(
     private static readonly MenuPlace[] InBackground = [MenuPlace.DirectoryBackground];
 
     /// <summary>Each of them can be taken back by the user or changes nothing that lasts. What cannot, such as deleting for good or
-    /// taking over the rights of files, is left out.</summary>
+    /// taking over the rights of files, is left out. The one exception is "Unblock", which is what Windows has in the properties of a file.</summary>
     public static IReadOnlyList<ReadyMade> All { get; } =
     [
         OfTerminal("TerminalHere", Pictures + "-5323"),
@@ -64,6 +64,17 @@ public sealed record ReadyMade(
         OfStore(ReadyMadeGroup.FilesAndFolders, OnFilesAndFolders, "CopyTo", "Windows.CopyToMenu"),
         OfStore(ReadyMadeGroup.FilesAndFolders, OnFilesAndFolders, "MoveTo", "Windows.MoveToMenu"),
         Of(ReadyMadeGroup.FilesAndFolders, [MenuPlace.Directory, MenuPlace.Drive], "NewWindow", Explorer, Path, Explorer),
+        // The classic menu would start it for each of the files, and ask for as many folders.
+        Of(ReadyMadeGroup.FilesAndFolders, OnFilesAndFolders, "MoveToNewFolder", PowerShell, ScriptForAll(ReadyMadeScripts.MoveToNewFolder), Pictures + "-5382", SelectionLimit.Together) with { FitsClassicMenu = false },
+        Of(ReadyMadeGroup.FilesAndFolders, InBackground, "PasteAsLink", PowerShell, Script(Unseen, ReadyMadeScripts.PasteAsLink), Pictures + "-5301"),
+        Of(ReadyMadeGroup.FilesAndFolders, OnFiles, "ResizePicture", Pictures + "-1305", SelectionLimit.None,
+            Entry("ResizePictureTo1920", ReadyMadeScripts.Resize("[Math]::Min(1.0,1920/$m)")),
+            Entry("ResizePictureTo1280", ReadyMadeScripts.Resize("[Math]::Min(1.0,1280/$m)")),
+            Entry("ResizePictureToHalf", ReadyMadeScripts.Resize("0.5"))).For(".jpg, .jpeg, .png, .bmp"),
+        Of(ReadyMadeGroup.FilesAndFolders, OnFiles, "ConvertPicture", Pictures + "-113", SelectionLimit.None,
+            Entry("ConvertPictureToJpeg", ReadyMadeScripts.Convert(toJpeg: true)),
+            Entry("ConvertPictureToPng", ReadyMadeScripts.Convert(toJpeg: false))).For(".jpg, .jpeg, .png, .bmp, .gif, .tif, .tiff, .webp, .heic, .heif, .avif"),
+        Of(ReadyMadeGroup.FilesAndFolders, OnFiles, "Unblock", PowerShell, ScriptForAll(ReadyMadeScripts.Unblock), Pictures + "-1400", SelectionLimit.Together),
         Of(ReadyMadeGroup.FilesAndFolders, OnFiles, "FileHash", Pictures + "-106", SelectionLimit.One,
             [.. new[] { "Sha256", "Sha1", "Md5", "Sha512" }.Select(name => Entry($"FileHash{name}", PowerShell, Script("-NoProfile -NoExit", $"Get-FileHash -LiteralPath $p -Algorithm {name.ToUpperInvariant()} | Format-List")))]),
         Of(ReadyMadeGroup.FilesAndFolders, OnFilesAndFolders, "Attributes", Pictures + "-5367", SelectionLimit.None,
@@ -93,6 +104,7 @@ public sealed record ReadyMade(
         Of(ReadyMadeGroup.Explorer, InBackground, "RestartExplorer", Cmd, $"/c {System}taskkill.exe /f /im explorer.exe & start {Explorer}", Explorer),
 
         Of(ReadyMadeGroup.Windows, InBackground, "Screenshot", Explorer, "ms-screenclip:", Pictures + "-5322"),
+        Of(ReadyMadeGroup.Windows, InBackground, "SwitchTheme", PowerShell, Script(Unseen, ReadyMadeScripts.SwitchTheme), System + "themecpl.dll,-1"),
         Of(ReadyMadeGroup.Windows, InBackground, "WindowsTools", Pictures + "-114", SelectionLimit.Fifteen,
             Entry("TaskManager", System + "taskmgr.exe", "", System + "taskmgr.exe"),
             Entry("WindowsSettings", Explorer, "ms-settings:", System + "shell32.dll,-16826"),
@@ -134,6 +146,9 @@ public sealed record ReadyMade(
     /// <summary>False for a command of the store of Windows, which only Windows itself can run.</summary>
     public bool FitsModernMenu => Command.StoreName is null;
 
+    /// <summary>False for what has to get all that is selected at once.</summary>
+    public bool FitsClassicMenu { get; init; } = true;
+
     /// <param name="nameOf">The name for the menu by the id.</param>
     public MenuDraft ToDraft(Func<string, string> nameOf)
     {
@@ -165,6 +180,10 @@ public sealed record ReadyMade(
     /// comment, never as a part of the script: a file may be named "$(calc).txt" or have an apostrophe in its name.</summary>
     private static string Script(string options, string script) =>
         $"{options} -Command \"$p=[Environment]::GetCommandLineArgs()[-1]; {script} #\" {Path}";
+
+    /// <summary>The same with the paths of all that was clicked, for a program that is started once.</summary>
+    private static string ScriptForAll(string script) =>
+        $"{Unseen} -Command \"$a=[Environment]::GetCommandLineArgs(); $p=@($a[([Array]::IndexOf($a,'-Command')+2)..($a.Length-1)]); {script} #\" {Path}";
 
     private static ReadyMade Of(
         ReadyMadeGroup group, IReadOnlyList<MenuPlace> places, string id, string program, string arguments, string icon,
@@ -203,6 +222,10 @@ public sealed record ReadyMade(
 
     private static ReadyMadeEntry Entry(string id, string program, string arguments, string icon = "", bool asAdministrator = false, CommandWindow window = CommandWindow.Usual) =>
         new(id, new CommandSettings { Line = LineOf(program, arguments, asAdministrator, window), Icon = icon, HasShield = asAdministrator });
+
+    /// <summary>A script for all that is selected, within a submenu.</summary>
+    private static ReadyMadeEntry Entry(string id, string script) =>
+        new(id, new CommandSettings { Line = LineOf(PowerShell, ScriptForAll(script), asAdministrator: false), SelectionLimit = SelectionLimit.Together });
 
     // Without this PowerShell opens a window and hides it then, which is seen for a moment.
     private static CommandLine LineOf(string program, string arguments, bool asAdministrator, CommandWindow window = CommandWindow.Usual) =>

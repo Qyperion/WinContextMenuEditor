@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Відкриває папку в окремому вікні, а не на вкладці.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>Перемістити в нову папку</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Питає назву й переміщує все вибране в нову папку поруч.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Вставити як посилання</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>Скопійоване через Ctrl+C буде в обох місцях, але місця на диску вдруге не займе. Зміна в одному місці — це зміна і в іншому.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Зменшити зображення</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>Підменю, яке зберігає поруч меншу копію зображення; розмір — за довшою стороною. Оригінал лишається, як був.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>До 1920 пікселів</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>До 1280 пікселів</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>Удвічі</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Перетворити зображення</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>Підменю, яке зберігає поруч копію зображення як JPG або PNG. Читає також WebP і фото HEIC з телефонів, якщо Windows уміє їх показувати.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>На JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>На PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Розблокувати файл</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Знімає позначку, що файл з інтернету, як це можна зробити і в його властивостях. Повернути її не можна, тож вибирайте лише для файлів, яким довіряєте.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>Геш файлу</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Дає змогу вибрати частину екрана, як і клавіші Windows + Shift + S.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Світла чи темна тема</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Змінює тему програм і панелі завдань разом. Виберіть ще раз, щоб повернути.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Інструменти Windows</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Лише для класичного меню</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Лише для сучасного меню</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>У цьому примірнику програми немає частини для сучасного меню.</value>

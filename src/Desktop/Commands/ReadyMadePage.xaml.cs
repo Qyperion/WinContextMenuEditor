@@ -30,7 +30,7 @@ internal sealed partial class ReadyMadeRow(ReadyMade item, OwnCommand? added, bo
     public string Hint => UiText.ReadyMadeHint(item.Id);
 
     public string Note => !isAvailable ? UiText.NotInThisWindows
-        : added is null && menus is CommandMenus.None ? UiText.OnlyInClassicMenu
+        : added is null && menus is CommandMenus.None ? (item.FitsClassicMenu ? UiText.OnlyInClassicMenu : UiText.OnlyInModernMenu)
         : item.Command.Settings.Line.AsAdministrator ? UiText.ShownForAsAdministrator(Places)
         : UiText.ShownFor(Places);
 
@@ -100,12 +100,13 @@ internal sealed partial class ReadyMadePage
         if (_tools is not { } tools)
             return;
 
-        // What is made for files has nothing to do in a submenu for the background, and what only Windows can run nothing in one of the modern menu.
+        // What is made for files has nothing to do in a submenu for the background, what only Windows can run nothing in one of the modern menu, and what needs that menu
+        // nothing in one that is in the other too.
         var submenu = _submenu;
         var (shown, available) = await Task.Run(() =>
         {
             var places = submenu is null ? null : tools.Reader.PlacesOf(submenu.Keys);
-            var fitting = ReadyMade.All.Where(item => submenu is null || (item.Places.Intersect(places!).Any() && (item.FitsModernMenu || submenu.Keys.Any(key => !key.IsModern)))).ToList();
+            var fitting = ReadyMade.All.Where(item => submenu is null || (item.Places.Intersect(places!).Any() && (item.FitsModernMenu || submenu.Keys.Any(key => !key.IsModern)) && (item.FitsClassicMenu || submenu.Keys.All(key => key.IsModern)))).ToList();
             return (fitting, fitting.Where(item => item.IsAvailable(tools.Files, tools.Registry)).ToHashSet());
         });
         var own = _submenu is null ? tools.Changes.Catalog?.OwnCommands ?? [] : [];
@@ -124,14 +125,14 @@ internal sealed partial class ReadyMadePage
         static bool IsOf(OwnCommand command, ReadyMade item) => string.Equals(command.Key.Name, item.KeyName, StringComparison.OrdinalIgnoreCase);
     }
 
-    /// <summary>What only Windows itself can run stays in the classic menu.</summary>
+    /// <summary>What only Windows itself can run stays in the classic menu, and what needs all that is selected at once in the modern one.</summary>
     private CommandMenus MenusFor(ReadyMade item)
     {
         if (_submenu is { } submenu)
             return CommandKey.MenusOf(submenu.Keys);
 
         var chosen = Choices.ElementAtOrDefault(MenusBox.SelectedIndex);
-        return item.FitsModernMenu ? chosen : chosen & CommandMenus.Classic;
+        return chosen & (item.FitsModernMenu ? CommandMenus.Both : CommandMenus.Classic) & (item.FitsClassicMenu ? CommandMenus.Both : CommandMenus.Modern);
     }
 
     private async void OnMenusChanged(object sender, SelectionChangedEventArgs e)

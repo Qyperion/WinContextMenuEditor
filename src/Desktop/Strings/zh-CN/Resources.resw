@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>在单独的窗口中打开文件夹，而不是在标签页中打开。</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>移动到新文件夹</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>询问名称，并将所有选中的内容移动到同一位置的新文件夹中。</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>粘贴为链接</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>用 Ctrl+C 复制的内容会同时出现在两个位置，而不会占用双倍空间。在一处更改，另一处也会随之更改。</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>缩小图片</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>一个子菜单，按较长边的尺寸在图片旁保存一个较小的副本。原图保持不变。</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>到 1920 像素</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>到 1280 像素</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>到一半大小</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>转换图片</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>一个子菜单，在图片旁保存一个 JPG 或 PNG 副本。如果 Windows 能够显示，也可读取 WebP 和手机的 HEIC 照片。</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>到 JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>到 PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>解除文件锁定</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>移除文件来自互联网的标记，与其属性中的操作相同。此操作无法撤消：请仅用于你信任的文件。</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>文件哈希</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>让你选取屏幕的一部分，与 Windows 徽标键 + Shift + S 的作用相同。</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>切换浅色和深色</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>同时更改应用和任务栏的主题。再次选择即可恢复。</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Windows 工具</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>仅用于经典菜单</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>仅用于现代菜单</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>你使用的这份应用程序不包含用于现代菜单的组件。</value>

@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Öffnet den Ordner in einem eigenen Fenster statt in einer Registerkarte.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>In neuen Ordner verschieben</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Fragt nach einem Namen und verschiebt alles Ausgewählte in einen neuen Ordner daneben.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Als Link einfügen</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>Was Sie mit Strg+C kopiert haben, ist dann an beiden Orten, ohne doppelt Platz zu belegen. Eine Änderung an einem Ort gilt auch am anderen.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Bild verkleinern</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>Ein Untermenü, das neben dem Bild eine kleinere Kopie speichert, gemessen an der längeren Seite. Das Original bleibt, wie es ist.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>Auf 1920 Pixel</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>Auf 1280 Pixel</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>Auf die Hälfte</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Bild umwandeln</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>Ein Untermenü, das neben dem Bild eine Kopie als JPG oder PNG speichert. Es liest auch WebP und die HEIC-Fotos von Handys, wenn Windows sie anzeigen kann.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>In JPG</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>In PNG</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Datei zulassen</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Entfernt die Markierung, dass eine Datei aus dem Internet stammt, wie es auch in ihren Eigenschaften geht. Das lässt sich nicht rückgängig machen: Wählen Sie es nur für Dateien, denen Sie vertrauen.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>Dateihash</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Damit wählen Sie einen Teil des Bildschirms aus, wie mit Windows-Taste + Shift + S.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Hell oder dunkel umschalten</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Ändert das Design von Apps und Taskleiste zusammen. Wählen Sie es erneut, um zurückzukehren.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Windows-Tools</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Nur für das klassische Menü</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Nur für das moderne Menü</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Dieser Kopie der App fehlt der Teil für das moderne Menü.</value>

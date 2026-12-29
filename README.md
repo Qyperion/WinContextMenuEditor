@@ -28,8 +28,8 @@ Turn off what you never use, add commands of your own, and undo your changes whe
 
 - 🧹 **Both menus on one page.** The modern one and the classic one behind “Show more options”, for files, folders, the desktop, drives and more. Each item has a switch.
 - 🙋 **Only for you.** Turn off what a program added, just for yourself. Other users keep it, and you hardly ever need administrator rights.
-- ➕ **Your own commands,** in both menus, with icons and submenus. 58 are ready to add.
-- ⏱️ **Finds the slow ones.** Measures how long each item keeps the menu waiting.
+- ➕ **Your own commands,** in both menus, with icons and submenus. 67 are ready to add.
+- ⏱️ **Finds the slow ones.** Measures how long each item keeps the menu waiting, in all menus at once.
 - 🔔 **Watches for new items.** Tells you when a program adds something, and turns it off for you if you like.
 - ↩️ **Undo.** Every change is in the history. A copy backs up all your menus in one file.
 - 🧩 **The special menus too:** New, Send to, Open with and Win+X, the menu of the Start button.
@@ -145,7 +145,7 @@ There are other good editors, and one of them may suit you better. The table is 
 | List what removed programs left | ✅ | ➖ | 🟡 in submenus | ➖ | ➖ |
 | Change the menus of `.exe` files and shortcuts for all users | ➖ only for you | ✅ | ✅ | ➖ | 🟡 `.exe` |
 | Switches for the taskbar, Start and Explorer | ➖ | ✅ | ✅ | ➖ | 🟡 a few |
-| Ready-made commands | 58 | 70+ | about 80 | 22 | about 50 |
+| Ready-made commands | 67 | 70+ | about 80 | 22 | about 50 |
 | Languages | 12 | 3 | 10 | 1, others as files | 34 |
 | Windows 10 | ➖ | ✅ | ✅ | ➖ | ✅ |
 | Version for Windows on ARM | ➖ | ✅ | ➖ | ✅ | ➖ |

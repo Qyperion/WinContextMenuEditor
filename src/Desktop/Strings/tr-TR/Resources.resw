@@ -1751,6 +1751,51 @@
   <data name="ReadyMadeNewWindowHint" xml:space="preserve">
     <value>Klasörü bir sekmede değil, ayrı bir pencerede açar.</value>
   </data>
+  <data name="ReadyMadeMoveToNewFolder" xml:space="preserve">
+    <value>Yeni klasöre taşı</value>
+  </data>
+  <data name="ReadyMadeMoveToNewFolderHint" xml:space="preserve">
+    <value>Bir ad sorar ve seçilen her şeyi aynı yerdeki yeni bir klasöre taşır.</value>
+  </data>
+  <data name="ReadyMadePasteAsLink" xml:space="preserve">
+    <value>Bağlantı olarak yapıştır</value>
+  </data>
+  <data name="ReadyMadePasteAsLinkHint" xml:space="preserve">
+    <value>Ctrl+C ile kopyaladığınız öğe, iki kat yer kaplamadan her iki yerde de bulunur. Bir yerdeki değişiklik diğerinde de geçerlidir.</value>
+  </data>
+  <data name="ReadyMadeResizePicture" xml:space="preserve">
+    <value>Resmi küçült</value>
+  </data>
+  <data name="ReadyMadeResizePictureHint" xml:space="preserve">
+    <value>Resmin yanına, uzun kenarına göre ölçülen daha küçük bir kopya kaydeden bir alt menü. Özgün resim olduğu gibi kalır.</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1920" xml:space="preserve">
+    <value>1920 piksele</value>
+  </data>
+  <data name="ReadyMadeResizePictureTo1280" xml:space="preserve">
+    <value>1280 piksele</value>
+  </data>
+  <data name="ReadyMadeResizePictureToHalf" xml:space="preserve">
+    <value>Yarısına</value>
+  </data>
+  <data name="ReadyMadeConvertPicture" xml:space="preserve">
+    <value>Resmi dönüştür</value>
+  </data>
+  <data name="ReadyMadeConvertPictureHint" xml:space="preserve">
+    <value>Resmin yanına JPG veya PNG olarak bir kopya kaydeden bir alt menü. Windows gösterebiliyorsa WebP’yi ve telefonların HEIC fotoğraflarını da okur.</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToJpeg" xml:space="preserve">
+    <value>JPG’ye</value>
+  </data>
+  <data name="ReadyMadeConvertPictureToPng" xml:space="preserve">
+    <value>PNG’ye</value>
+  </data>
+  <data name="ReadyMadeUnblock" xml:space="preserve">
+    <value>Dosyanın engellemesini kaldır</value>
+  </data>
+  <data name="ReadyMadeUnblockHint" xml:space="preserve">
+    <value>Bir dosyanın internetten geldiğini belirten işareti, özelliklerinde olduğu gibi kaldırır. Bu geri alınamaz: Yalnızca güvendiğiniz dosyalar için seçin.</value>
+  </data>
   <data name="ReadyMadeFileHash" xml:space="preserve">
     <value>Dosya karması</value>
   </data>
@@ -1852,6 +1897,12 @@
   </data>
   <data name="ReadyMadeScreenshotHint" xml:space="preserve">
     <value>Windows tuşu + Shift + S gibi, ekranın bir bölümünü seçmenizi sağlar.</value>
+  </data>
+  <data name="ReadyMadeSwitchTheme" xml:space="preserve">
+    <value>Açık ve koyu arasında geçiş yap</value>
+  </data>
+  <data name="ReadyMadeSwitchThemeHint" xml:space="preserve">
+    <value>Uygulamaların ve görev çubuğunun temasını birlikte değiştirir. Geri dönmek için yeniden seçin.</value>
   </data>
   <data name="ReadyMadeWindowsTools" xml:space="preserve">
     <value>Windows araçları</value>
@@ -1987,6 +2038,9 @@
   </data>
   <data name="OnlyInClassicMenu" xml:space="preserve">
     <value>Yalnızca klasik menü için</value>
+  </data>
+  <data name="OnlyInModernMenu" xml:space="preserve">
+    <value>Yalnızca modern menü için</value>
   </data>
   <data name="MenuPackageNotIncluded" xml:space="preserve">
     <value>Uygulamanın bu kopyasında modern menüye ait bölüm yok.</value>

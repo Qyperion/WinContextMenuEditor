@@ -14,7 +14,7 @@ Turn off what you never use, add commands of your own, and undo your changes whe
 [![Build and tests](https://github.com/Qyperion/WinContextMenuEditor/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Qyperion/WinContextMenuEditor/actions/workflows/verify.yml)
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)](docs/install.md#what-you-need)
 [![12 languages](https://img.shields.io/badge/languages-12-0E7C9B)](#-languages)
-[![Tests: 5,700+](https://img.shields.io/badge/tests-5%2C700%2B-2F9E44)](CONTRIBUTING.md#build-run-and-test)
+[![Tests: 5,900+](https://img.shields.io/badge/tests-5%2C900%2B-2F9E44)](CONTRIBUTING.md#build-run-and-test)
 [![.NET 11](https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-E0A63A)](LICENSE)
 
@@ -28,8 +28,9 @@ Turn off what you never use, add commands of your own, and undo your changes whe
 
 - 🧹 **Both menus on one page.** The modern one and the classic one behind “Show more options”, for files, folders, the desktop, drives and more. Each item has a switch.
 - 🙋 **Only for you.** Turn off what a program added, just for yourself. Other users keep it, and you hardly ever need administrator rights.
-- ➕ **Your own commands,** in both menus, with icons and submenus. 67 are ready to add.
-- ⏱️ **Finds the slow ones.** Measures how long each item keeps the menu waiting, in all menus at once.
+- ⌨️ **Or only with Shift.** A command you seldom need stays out of the way until you hold down Shift.
+- ➕ **Your own commands,** in both menus, with icons and submenus. Try each one before you save it. 67 are ready to add.
+- ⏱️ **Finds the slow ones.** Measures all menus at once and names what keeps them waiting.
 - 🔔 **Watches for new items.** Tells you when a program adds something, and turns it off for you if you like.
 - ↩️ **Undo.** Every change is in the history. A copy backs up all your menus in one file.
 - 🧩 **The special menus too:** New, Send to, Open with and Win+X, the menu of the Start button.
@@ -48,15 +49,23 @@ The page **Suggestions** knows 53 items that many people do without, and tells y
 
 <a href="docs/features.md#keep-it-tidy"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/suggestions-dark.webp"><img src="docs/images/suggestions-light.webp" width="830" alt="Suggestions: Edit with Clipchamp, Cast to Device, Give access to and Include in library, each with what to do without it"></picture></a>
 
+Need a command only now and then? Let the classic menu show it [only while you hold down Shift](docs/menus.md#show-an-item-only-with-shift).
+
 ### ⏱️ Find out what makes it slow
 
-Drop a file on the window to see its menu and where each item comes from. Then press **Measure how long the menu waits**, and the app names the slowest one.
+The page **Speed** measures all menus at once: of pictures, documents, archives, folders and the desktop. It names what takes the longest, and you turn off what you can do without.
+
+Or drop a file of your own on the window. You see its menu, where each item comes from, and how long the menu waits for it:
 
 <a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/measure-dark.webp"><img src="docs/images/measure-light.webp" width="830" alt="The menu of one photo, measured: the slowest item is Edit with Clipchamp, 118 ms the first time"></picture></a>
 
 ### ➕ Add commands of your own
 
-Start a program, a script, an app, a link or a folder. The form shows what the program will get. Choose the files and places it's for, and put it into a submenu if you like. For now, the modern menu shows it only in [developer mode](docs/install.md#developer-mode-for-the-modern-menu).
+Start a program, a script, an app, a link or a folder. Choose the files and places it's for, and put it into a submenu if you like. The form shows what the program will get, and **Try it** starts the command before you save anything.
+
+You don't have to begin from nothing. 67 [ready-made commands](docs/commands.md#ready-made-commands) shrink pictures, move files to a new folder, copy a path without quotation marks and more. Others have made [sets](commands/README.md) for Git, 7-Zip, Visual Studio Code and other programs, and you can save yours to a file too.
+
+The modern menu shows your commands only in [developer mode](docs/install.md#developer-mode-for-the-modern-menu).
 
 <a href="docs/commands.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/commands-dark.webp"><img src="docs/images/commands-light.webp" width="830" alt="The form of the command Pack with today's date, and a submenu with commands of one's own"></picture></a>
 
@@ -101,7 +110,7 @@ Each comes twice: with `x64` in its name for an Intel or AMD processor, and with
 <details>
 <summary><b>Windows says it “protected your PC”</b></summary>
 
-The files aren't signed yet, so Windows doesn't know who made them. Compare the checksum of your file with `SHA256SUMS.txt` of the same release, then choose **More info** and **Run anyway**. [Step by step](docs/install.md#windows-warns-about-the-file)
+The files aren't signed, so Windows doesn't know who made them. Compare the checksum of your file with `SHA256SUMS.txt` of the same release, then choose **More info** and **Run anyway**. [Step by step](docs/install.md#windows-warns-about-the-file)
 
 </details>
 
@@ -120,7 +129,7 @@ See [Install](docs/install.md) for how to update and uninstall.
 - **It asks for no rights it doesn't need.** The window runs as a normal program. Changes for all users go through a small helper, after Windows has asked you, and you see beforehand what is written.
 - **It leaves double-clicks alone.** Which program opens your files is never changed.
 - **It keeps to itself.** No account, no telemetry. It goes online only to check for a new version, and only if you want that.
-- **You can read all of it.** The code is here, and more than 5,700 tests run on every change.
+- **You can read all of it.** The code is here, and more than 5,900 tests run on every change.
 
 See [Privacy and security](docs/privacy-and-security.md) for more.
 
@@ -153,7 +162,7 @@ There are other good editors, and one of them may suit you better. The table is 
 | Version for Windows on ARM | ✅ | ✅ | ➖ | ✅ | ➖ |
 | How you get it | installer, zip | winget, installer, one&nbsp;file | one&nbsp;file | Microsoft Store | zip |
 | License | MIT | GPL-3.0 | GPL-3.0 | LGPL-3.0 | closed, free |
-| Newest version | 1.0.0 | 1.9.1, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |
+| Newest version | 1.1.0, 2026 | 1.9.1, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |
 
 **Take another one if…**
 
@@ -220,9 +229,10 @@ Most translations haven't been read yet by anybody who speaks the language every
 | Page | What's in it |
 |---|---|
 | [Features](docs/features.md) | Everything the app can do, and what it doesn't do |
-| [Install](docs/install.md) | The two files, developer mode, updates, uninstalling |
-| [Your own commands](docs/commands.md) | Arguments, submenus, the modern and the classic menu, limits |
-| [The menus](docs/menus.md) | One file, file types, New, Send to, Win+X, Open with, for you or for all users |
+| [Install](docs/install.md) | Which file to take, developer mode, updates, uninstalling |
+| [Your own commands](docs/commands.md) | Trying them, arguments, submenus, the modern and the classic menu, limits |
+| [Sets of commands](commands/README.md) | Commands others have made, ready to take, and how to add yours |
+| [The menus](docs/menus.md) | One file, what makes them slow, file types, New, Send to, Win+X, Open with, for you or for all users |
 | [New items](docs/new-items.md) | How the app finds what programs add, and turns it off |
 | [Copies](docs/copies.md) | All your menus in one file |
 | [Privacy and security](docs/privacy-and-security.md) | The network, administrator rights, what is stored where |

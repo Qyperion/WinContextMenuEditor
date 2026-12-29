@@ -1,5 +1,7 @@
 ﻿using AwesomeAssertions;
 
+using System.Runtime.InteropServices;
+
 using WinContextMenuEditor.Application.Changes;
 using WinContextMenuEditor.Application.News;
 using WinContextMenuEditor.Infrastructure.Windows;
@@ -11,6 +13,8 @@ namespace WinContextMenuEditor.IntegrationTests.Windows;
 public sealed class SeenMenusFileTests : IDisposable
 {
     private static readonly DateTimeOffset Time = new(2026, 3, 2, 9, 0, 0, TimeSpan.Zero);
+
+    private static readonly string Version = RuntimeInformation.OSArchitecture is Architecture.Arm64 ? "1003" : "3";
 
     private readonly string _folder = Path.Combine(Path.GetTempPath(), $"WinContextMenuEditor.Tests.{Guid.NewGuid():N}");
 
@@ -54,7 +58,7 @@ public sealed class SeenMenusFileTests : IDisposable
         // Act
         Seen.Change(_ => new SeenMenus(Time, [item], [entry]));
         var read = Seen.Read()!;
-        File.WriteAllText(FilePath, """{"Version":3,"Menus":{"Time":"2026-03-02T09:00:00+00:00","Items":[{"Id":"x","Name":"Tool","IsOff":true}],"News":[{"Id":"x","Kind":"TurnedOn","Name":"Tool","Since":"2026-03-02T09:00:00+00:00","Found":"2026-03-02T09:00:00+00:00"}]}}""");
+        File.WriteAllText(FilePath, $$$"""{"Version":{{{Version}}},"Menus":{"Time":"2026-03-02T09:00:00+00:00","Items":[{"Id":"x","Name":"Tool","IsOff":true}],"News":[{"Id":"x","Kind":"TurnedOn","Name":"Tool","Since":"2026-03-02T09:00:00+00:00","Found":"2026-03-02T09:00:00+00:00"}]}}""");
         var older = Seen.Read()!;
 
         // Assert
@@ -78,7 +82,7 @@ public sealed class SeenMenusFileTests : IDisposable
     {
         // Arrange
         Directory.CreateDirectory(Path.GetDirectoryName(FilePath)!);
-        File.WriteAllText(FilePath, content);
+        File.WriteAllText(FilePath, content.Replace("\"Version\":3", $"\"Version\":{Version}", StringComparison.Ordinal));
         File.WriteAllText(FilePath + ".new", "a write that was cut short");
         SeenMenus? handed = new(Time, [], []);
 

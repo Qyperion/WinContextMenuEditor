@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.Runtime.InteropServices;
+using System.Text.Json;
 using System.Text.Json.Serialization;
 
 using WinContextMenuEditor.Application.News;
@@ -11,8 +12,8 @@ namespace WinContextMenuEditor.Infrastructure.Windows;
 public sealed partial class SeenMenusFile(string path) : ISeenMenus
 {
     /// <summary>Raised when the same menus would be told of by other ids or in another way, or more of them is read: what an older version kept is no use
-    /// then.</summary>
-    private const int Version = 3;
+    /// then. On Windows for ARM64 the first version of this app took other items for turned off than the menu does, so the numbers there are others.</summary>
+    private static readonly int Version = RuntimeInformation.OSArchitecture is Architecture.Arm64 ? 1003 : 3;
 
     /// <summary>The file of this app in the profile of the user.</summary>
     public static SeenMenusFile OfUser { get; } = new(Path.Combine(AppFolder.OfUser, "menus.json"));
@@ -26,7 +27,7 @@ public sealed partial class SeenMenusFile(string path) : ISeenMenus
         try
         {
             var bytes = AppFolder.Try(() => File.Exists(path) ? File.ReadAllBytes(path) : null);
-            return bytes is not null && JsonSerializer.Deserialize(bytes, SeenJson.Default.KeptMenus) is { Version: Version, Menus: var menus } ? menus : null;
+            return bytes is not null && JsonSerializer.Deserialize(bytes, SeenJson.Default.KeptMenus) is { } kept && kept.Version == Version ? kept.Menus : null;
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or JsonException)
         {

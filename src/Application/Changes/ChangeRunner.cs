@@ -73,15 +73,19 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
 
             // Once this app wrote nothing but the mark. Taken away under a class that was dashed since, it would leave a command without a name.
             var before = writes.Writes.Count;
-            if (write is ValueWrite { After: null } gone && VerbMarks.IsByFeature(gone.Name))
+            if (write is ValueWrite { After: null } gone && VerbMarks.IsByFeature(gone.Name)
+                && (string.Equals(gone.Name, VerbMarks.HideByFeature, StringComparison.OrdinalIgnoreCase) || MergedKey.Read(writes.Registry, gone.Key.Path).Number(VerbMarks.HideByFeature) != VerbMarks.HiddenFeature))
+            {
                 StoredCommand.NameClass(writes, gone.Key);
+            }
+
             Reach(writes, write);
             made.AddRange(writes.Writes.Skip(before));
         }
 
         // Made again, such a change has to do what it says: by itself the mark hides nothing of what a class makes. One that found the mark there wrote only the dash, and that alone
-        // leaves a command without a name.
-        if (isUndone && change.Kind is not ChangeKind.Restore)
+        // leaves a command without a name. What only brings a mark along, as a copy may, says nothing of that.
+        if (isUndone && change.Kind is ChangeKind.TurnOff or ChangeKind.TurnOffForAllUsers or ChangeKind.TurnOffAgain)
         {
             var before = writes.Writes.Count;
             foreach (var half in change.Writes.OfType<ValueWrite>().Where(write => ((write.After is not null && VerbMarks.IsByFeature(write.Name)) || StoredCommand.IsDash(write)) && writes.Registry.Read(write.Key) is not null))

@@ -115,11 +115,11 @@ public sealed class MarkOfProcessorTests : IDisposable
             .Add($@"{Submenu}\shell\b", ("MUIVerb", "b"), (VerbMarks.HideByFeatureElsewhere, 0x639bc8)).Add($@"{Submenu}\shell\b\command", ("", "tool.exe"))
             .Add($@"{Submenu}\shell\c", ("MUIVerb", "c"), (made, 1)).Add($@"{Submenu}\shell\c\command", ("", "tool.exe"))
             .Add(StoreScenes.ShareWith, (StoreScenes.Handler, $"-{StoreScenes.ShareWithClass}"), (made, 0x639bc8));
-        var inFile = CopyForProcessor.Exchanged(CopyScenes.CopyOf(_system));
+        var inFile = CopyForProcessor.ForFile(CopyScenes.CopyOf(_system));
 
         // Act
         VerbMarks.IsWindowsForArm64 = isTakenToArm64;
-        var copy = CopyForProcessor.Exchanged(inFile);
+        var copy = CopyForProcessor.FromFile(inFile, isOwn: false)!;
         CopyCheck.Check(copy);
 
         // Assert
@@ -139,7 +139,7 @@ public sealed class MarkOfProcessorTests : IDisposable
         var copy = new MenuCopy(new CopyOrigin(default, "", "", ""), [new CopiedClassic("*", "shell", "Tool", [new CopiedPart(IsForAll: false, IsAside: false, new CopiedKey("", [hide, show], []))], [])]);
 
         // Act
-        var result = CopyForProcessor.Exchanged(copy);
+        var result = CopyForProcessor.FromFile(copy, isOwn: false)!;
 
         // Assert
         result.Items.OfType<CopiedClassic>().Single().Parts.Single().Key.Values.Should().Equal(hide, show);
@@ -157,10 +157,82 @@ public sealed class MarkOfProcessorTests : IDisposable
         ]);
 
         // Act
-        var check = () => CopyCheck.Check(CopyForProcessor.Exchanged(copy));
+        var check = () => CopyCheck.Check(CopyForProcessor.FromFile(copy, isOwn: true));
 
         // Assert
         check.Should().Throw<CopyException>().Which.Failure.Should().Be(CopyFailure.Damaged);
-        CopyForProcessor.Exchanged(copy: null).Should().BeNull();
+        CopyForProcessor.FromFile(inFile: null, isOwn: false).Should().BeNull();
+    }
+
+    /// <summary>The first version of the app, for x64 alone, wrote what was in the keys of a computer for ARM64 as it was. Restored there, nothing is to change.</summary>
+    [Theory]
+    [InlineData("1.0.0", true, Hide)]
+    [InlineData("1.0.0", false, Show)]
+    [InlineData("1.1.0", true, Show)]
+    public void OwnCopyOfTheFirstVersion_IsTakenAsItIs(string app, bool isOwn, string expected)
+    {
+        // Arrange
+        VerbMarks.IsWindowsForArm64 = true;
+        CopiedValue mark = new(Hide, RegistryValueType.Number, Text: null, [0xc8, 0x9b, 0x63, 0]);
+        var copy = new MenuCopy(new CopyOrigin(default, "", "", app), [
+            new CopiedClassic("Directory", "shell", "cmd", [new CopiedPart(IsForAll: true, IsAside: false, new CopiedKey("", [mark], []))], []),
+            new CopiedStoreCommand("Windows.ModernShareFlyout", [new CopiedMark(IsForAll: true, mark)]),
+        ]);
+
+        // Act
+        var result = CopyForProcessor.FromFile(copy, isOwn)!;
+
+        // Assert
+        result.Items.OfType<CopiedClassic>().Single().Parts.Single().Key.Values.Single().Name.Should().Be(expected);
+        result.Items.OfType<CopiedStoreCommand>().Single().IsOff.Should().BeTrue();
+    }
+
+    /// <summary>A copy may bring the mark that does nothing here along with the one that counts, or take it away. The class of the entry has its dash for the other one.</summary>
+    [Theory]
+    [InlineData(false, true)]
+    [InlineData(false, false)]
+    [InlineData(true, true)]
+    [InlineData(true, false)]
+    public void MarkThatDoesNotCount_ComesAndGoes_WithoutTheClass(bool isForArm64, bool isThereBefore)
+    {
+        // Arrange
+        VerbMarks.IsWindowsForArm64 = isForArm64;
+        const string classId = "{ABCDEF01-2222-3333-4444-555555555555}";
+        var (entry, hidden) = (StoreScenes.Key($@"{Submenu}\shell\a"), RegistryValue.OfNumber(0x639bc8));
+        _system.Registry.Add(Submenu, ("MUIVerb", "Tool"), ("SubCommands", "")).Add(entry.ToString(), [
+            (StoreScenes.Handler, isThereBefore ? classId : $"-{classId}"), (isThereBefore ? VerbMarks.HideByFeatureElsewhere : VerbMarks.HideByFeature, 0x639bc8)]);
+        var before = _system.Registry.Snapshot;
+
+        // Act
+        List<ChangeWrite> writes = isThereBefore
+            ? [new ValueWrite(entry, VerbMarks.HideByFeature, null, hidden), new ValueWrite(entry, StoreScenes.Handler, RegistryValue.OfText(classId), RegistryValue.OfText($"-{classId}")), new ValueWrite(entry, VerbMarks.HideByFeatureElsewhere, hidden, null)]
+            : [new ValueWrite(entry, VerbMarks.HideByFeatureElsewhere, null, hidden)];
+        var made = Runner.Make(new ChangePlan(ChangeKind.Restore, "", [], writes, []));
+        var restored = _system.Registry.Snapshot;
+        var undone = Runner.Run(Runner.Plan(made));
+        var after = _system.Registry.Snapshot;
+        Runner.Run(Runner.Plan(undone));
+
+        // Assert
+        after.Should().Be(before);
+        _system.Registry.Snapshot.Should().Be(restored);
+    }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void EditThatBringsTheMarkThatDoesNotCount_TurnsNothingOff_WhenItIsMadeAgain(bool isForArm64)
+    {
+        // Arrange
+        VerbMarks.IsWindowsForArm64 = isForArm64;
+        var entry = StoreScenes.Key($@"{Submenu}\shell\a");
+        _system.Registry.Add(Submenu, ("MUIVerb", "Tool"), ("SubCommands", "")).Add(entry.ToString(), ("MUIVerb", "a"));
+
+        // Act
+        var made = Runner.Make(new ChangePlan(ChangeKind.Edit, "", [], [new ValueWrite(entry, VerbMarks.HideByFeatureElsewhere, null, RegistryValue.OfNumber(0x639bc8))], []));
+        Runner.Run(Runner.Plan(Runner.Run(Runner.Plan(made))));
+
+        // Assert
+        _system.Registry.Read(entry)!.Values.Keys.Should().BeEquivalentTo("MUIVerb", VerbMarks.HideByFeatureElsewhere);
     }
 }

@@ -9,14 +9,16 @@ internal sealed class TemporaryFolder : IDisposable
 
     public void Dispose() => Delete(_path);
 
-    /// <summary>A program that was started there is in use for a moment after it has ended.</summary>
-    public static void Delete(string path)
+    public static void Delete(string path) => WhenFree(() => Directory.Delete(path, recursive: true));
+
+    /// <summary>A program that was started is in use for a moment after it has ended.</summary>
+    public static void WhenFree(Action delete)
     {
         for (var attempt = 0; ; attempt++)
         {
             try
             {
-                Directory.Delete(path, recursive: true);
+                delete();
                 return;
             }
             catch (Exception exception) when (attempt < 600 && exception is IOException or UnauthorizedAccessException)

@@ -6,6 +6,7 @@ using System.Security.Principal;
 using WinContextMenuEditor.Elevation;
 using WinContextMenuEditor.Infrastructure.Windows.Elevation;
 using WinContextMenuEditor.Infrastructure.Windows.Looks;
+using WinContextMenuEditor.IntegrationTests.TestSupport;
 
 using Xunit;
 
@@ -25,11 +26,11 @@ public sealed class WindowProcessTests : IDisposable
         {
             process.Kill();
             process.WaitForExit();
-            File.Delete(process.StartInfo.FileName);
+            TemporaryFolder.WhenFree(() => File.Delete(process.StartInfo.FileName));
             process.Dispose();
         }
 
-        Directory.Delete(_folder, recursive: true);
+        TemporaryFolder.Delete(_folder);
     }
 
     [Fact]

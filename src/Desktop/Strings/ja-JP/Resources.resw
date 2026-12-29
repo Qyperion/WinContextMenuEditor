@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>プログラムからのみ実行できるコマンドのため、メニューには表示されません（ProgrammaticAccessOnly）。</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>Windows が廃止したコマンドを隠すときと同じ方法で、非表示になっています（HideBasedOnVelocityId）。</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>Windows が廃止したコマンドを隠すときと同じ方法で、非表示になっています（{0}）。</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Windows はこのコマンドの場所に区切り線を表示します（CommandFlags）。</value>

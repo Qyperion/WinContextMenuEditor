@@ -260,11 +260,11 @@ internal static class Wording
         _ => UiText.ScopeAllUsers,
     };
 
-    public static string Of(DisableMarkKind mark) => mark switch
+    public static string Of(DisableMark mark) => mark.Kind switch
     {
         DisableMarkKind.LegacyDisable => UiText.MarkLegacyDisable,
         DisableMarkKind.ProgrammaticAccessOnly => UiText.MarkProgrammaticAccessOnly,
-        DisableMarkKind.HideBasedOnVelocityId => UiText.MarkHideBasedOnVelocityId,
+        DisableMarkKind.HideBasedOnVelocityId => UiText.MarkHiddenByFeature(mark.ValueName ?? ""),
         DisableMarkKind.CommandFlags => UiText.MarkCommandFlags,
         DisableMarkKind.MovedAside => UiText.MarkMovedAside,
         DisableMarkKind.ClassHidden => UiText.MarkClassHidden,
@@ -273,7 +273,7 @@ internal static class Wording
         DisableMarkKind.NoOpenWith => UiText.MarkNoOpenWith,
         DisableMarkKind.SwitchedOff => UiText.MarkSwitchedOff,
         DisableMarkKind.OffByDefault => UiText.MarkOffByDefault,
-        _ => throw new ArgumentOutOfRangeException(nameof(mark), mark, message: null),
+        _ => throw new ArgumentOutOfRangeException(nameof(mark), mark.Kind, message: null),
     };
 
     public static string Of(FileSignature signature) => signature switch

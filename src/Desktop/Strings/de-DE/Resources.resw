@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Nur Programme dürfen ihn starten, deshalb fehlt er in den Menüs (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>Er ist so ausgeblendet, wie Windows seine ausgemusterten Befehle ausblendet (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>Er ist so ausgeblendet, wie Windows seine ausgemusterten Befehle ausblendet ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Windows zeichnet an seiner Stelle eine Trennlinie (CommandFlags).</value>

@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>只有程序可以启动它，因此菜单中不显示 (ProgrammaticAccessOnly)。</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>它被隐藏了，隐藏方式与 Windows 隐藏已淘汰命令的方式相同 (HideBasedOnVelocityId)。</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>它被隐藏了，隐藏方式与 Windows 隐藏已淘汰命令的方式相同 ({0})。</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Windows 在它的位置显示一条分隔线 (CommandFlags)。</value>

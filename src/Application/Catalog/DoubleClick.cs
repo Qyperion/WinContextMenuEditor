@@ -16,7 +16,7 @@ internal static class DoubleClick
     private const string Never = "NeverDefault";
 
     /// <summary>What turns a command off that a class makes: see <see cref="StoredCommand"/>.</summary>
-    private static readonly string[] WhatTurnsOff = [VerbMarks.Handler, VerbMarks.HideByFeature];
+    private static string[] WhatTurnsOff => [VerbMarks.Handler, VerbMarks.HideByFeature];
 
     /// <summary>What Windows opens a shortcut with, and one to a page. The second adds its own "Open" to the menu, and that one is the default there, not what the keys have.</summary>
     private static readonly Guid[] ShortcutClasses = [new("00021401-0000-0000-C000-000000000046"), new("FBF23B40-E3F0-101B-8488-00AA003E56F8")];

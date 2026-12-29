@@ -5,7 +5,8 @@ public enum DisableMarkKind
     LegacyDisable,
     ProgrammaticAccessOnly,
 
-    /// <summary>Where a class makes the command, Windows heeds this only once the command names that class no more: then the name of it has a dash.</summary>
+    /// <summary>On Windows for ARM64 it is <c>ShowBasedOnVelocityId</c>. Where a class makes the command, Windows heeds this only once the command names that class no more: then the
+    /// name of it has a dash.</summary>
     HideBasedOnVelocityId,
     CommandFlags,
 

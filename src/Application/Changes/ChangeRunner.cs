@@ -73,7 +73,7 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
 
             // Once this app wrote nothing but the mark. Taken away under a class that was dashed since, it would leave a command without a name.
             var before = writes.Writes.Count;
-            if (write is ValueWrite { After: null, Name: VerbMarks.HideByFeature } gone)
+            if (write is ValueWrite { After: null } gone && VerbMarks.IsByFeature(gone.Name))
                 StoredCommand.NameClass(writes, gone.Key);
             Reach(writes, write);
             made.AddRange(writes.Writes.Skip(before));
@@ -84,7 +84,7 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
         if (isUndone && change.Kind is not ChangeKind.Restore)
         {
             var before = writes.Writes.Count;
-            foreach (var half in change.Writes.OfType<ValueWrite>().Where(write => (write is { After: not null, Name: VerbMarks.HideByFeature } || StoredCommand.IsDash(write)) && writes.Registry.Read(write.Key) is not null))
+            foreach (var half in change.Writes.OfType<ValueWrite>().Where(write => ((write.After is not null && VerbMarks.IsByFeature(write.Name)) || StoredCommand.IsDash(write)) && writes.Registry.Read(write.Key) is not null))
                 StoredCommand.Complete(writes, half.Key);
             made.AddRange(writes.Writes.Skip(before));
         }

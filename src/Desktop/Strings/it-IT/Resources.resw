@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Può essere avviato solo dai programmi, quindi i menu non lo mostrano (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>È nascosto nel modo in cui Windows nasconde i comandi che ha ritirato (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>È nascosto nel modo in cui Windows nasconde i comandi che ha ritirato ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Al suo posto Windows disegna una linea di separazione (CommandFlags).</value>

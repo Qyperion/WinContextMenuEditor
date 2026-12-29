@@ -47,6 +47,6 @@ internal static class ListWording
         SendToItem { IsFileAside: true } => UiText.MarkFileHidden,
         WinXItem { IsFileAside: true } => UiText.MarkFileRenamed,
         { State: MenuItemState.Unknown } => UiText.StateUnknownHint,
-        _ => string.Join('\n', item.DisableMarks.Select(mark => $"{Wording.Of(mark.Kind)} {Wording.PlaceOf(mark)}".TrimEnd())),
+        _ => string.Join('\n', item.DisableMarks.Select(mark => $"{Wording.Of(mark)} {Wording.PlaceOf(mark)}".TrimEnd())),
     };
 }

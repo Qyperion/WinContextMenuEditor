@@ -104,7 +104,7 @@ internal static class UiText
 
     public static string MarkLegacyDisable => Get();
     public static string MarkProgrammaticAccessOnly => Get();
-    public static string MarkHideBasedOnVelocityId => Get();
+    private static string MarkHiddenByFeatureFormat => Get();
     public static string MarkCommandFlags => Get();
     public static string MarkMovedAside => Get();
     public static string MarkClassHidden => Get();
@@ -1126,6 +1126,7 @@ internal static class UiText
     public static string ProblemClassOnlyFor32Bit(string classId) => Format(ProblemClassOnlyFor32BitFormat, classId);
 
     public static string ProblemFileForOtherProcessor(string file) => Format(ProblemFileForOtherProcessorFormat, file);
+    public static string MarkHiddenByFeature(string value) => Format(MarkHiddenByFeatureFormat, value);
 
     public static string ProblemNoAction(string key) => Format(ProblemNoActionFormat, key);
 

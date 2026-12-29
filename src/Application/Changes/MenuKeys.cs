@@ -114,7 +114,7 @@ public static class MenuKeys
                 || (IsProgram(names) && string.Equals(value.Name, OpenWithPrograms.Mark, StringComparison.OrdinalIgnoreCase))
                 || (PolicyOf(names) is { } policy && string.Equals(value.Name, policy.Value, StringComparison.OrdinalIgnoreCase) && IsNumber(value.Before) && IsNumber(value.After))
                 || (AreSame(names, BlockedClasses) && ClassIds.Parse(value.Name) is not null)
-                || (IsSystemCommand(names) && (string.Equals(value.Name, VerbMarks.HideByFeature, StringComparison.OrdinalIgnoreCase) || IsOfItsClass(names[^1], value)))),
+                || (IsSystemCommand(names) && (VerbMarks.IsByFeature(value.Name) || IsOfItsClass(names[^1], value)))),
             KeyWrite key => key.Before is null != key.After is null && ((key.Before ?? key.After) is var tree) && (IsInItem(names) || IsOfNewFiles(names)
                 ? IsPlain(tree, depth: 0)
                 : ItemOfType(names) is { } item ? IsPlain(tree, depth: 0) && (item.IsOwn || !(names.Any(RunByCode.Contains) || IsRunByCode(tree!)))
@@ -138,7 +138,7 @@ public static class MenuKeys
     private static bool IsMarkOfSharedEntry(IRegistry registry, RegistryWrite? write)
     {
         if (write is not ValueWrite { Key: { Hive: Hive.LocalMachine, Path: { } path }, Name: { } name } value
-            || !(StoredCommand.DashedBy(value) is not null || (string.Equals(name, VerbMarks.HideByFeature, StringComparison.OrdinalIgnoreCase) && IsHidden(value.Before) && IsHidden(value.After))))
+            || !(StoredCommand.DashedBy(value) is not null || (VerbMarks.IsByFeature(name) && IsHidden(value.Before) && IsHidden(value.After))))
         {
             return false;
         }

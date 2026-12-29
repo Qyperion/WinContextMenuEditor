@@ -120,7 +120,7 @@ public sealed class FileTypeTests : IDisposable
     }
 
     public static MatrixTheoryData<string, string> MarksOfOpening => new(
-        ["", "HideBasedOnVelocityId", "HideBasedOnVelocityId=1", "CommandFlags", "LegacyDisable", "ProgrammaticAccessOnly", "NeverDefault", "Extended"],
+        ["", "HideBasedOnVelocityId", "ShowBasedOnVelocityId", "HideBasedOnVelocityId=1", "CommandFlags", "LegacyDisable", "ProgrammaticAccessOnly", "NeverDefault", "Extended"],
         ["open! view", "add! open", "add open! view", "add! view", "open view! / view", "open view! zoom / view, zoom", "open view! / gone, view", "open! / open", "open! view / view, open", "add! view / add", "open / gone", "open! view! / view"]);
 
     [Theory]
@@ -141,7 +141,7 @@ public sealed class FileTypeTests : IDisposable
             {
                 var (kind, value) = mark switch
                 {
-                    "HideBasedOnVelocityId" => (RegistryValueKind.DWord, (object)0x639bc8),
+                    "HideBasedOnVelocityId" or "ShowBasedOnVelocityId" => (RegistryValueKind.DWord, (object)Marks.Feature),
                     "HideBasedOnVelocityId=1" => (RegistryValueKind.DWord, 1),
                     "CommandFlags" => (RegistryValueKind.DWord, 0x8),
                     _ => (RegistryValueKind.String, ""),
@@ -164,12 +164,12 @@ public sealed class FileTypeTests : IDisposable
     /// without its class the command is still the one, but does nothing.</summary>
     [Theory]
     [InlineData("", "")]
-    [InlineData("", "HideBasedOnVelocityId")]
+    [InlineData("", "by feature")]
     [InlineData("", "CommandFlags")]
     [InlineData("", "LegacyDisable")]
     [InlineData("", "ProgrammaticAccessOnly")]
     [InlineData("-", "")]
-    [InlineData("-", "HideBasedOnVelocityId")]
+    [InlineData("-", "by feature")]
     public async Task MarkedCommandOfAClass_LeavesADoubleClickToTheNext_OnlyWhereWindowsSaysSo(string dash, string mark)
     {
         // Arrange
@@ -178,7 +178,7 @@ public sealed class FileTypeTests : IDisposable
         _registry.Write(Class($@"CLSID\{mount}\InProcServer32"), ("", Path.Combine(Environment.SystemDirectory, "windows.storage.dll"), RegistryValueKind.String), ("ThreadingModel", "Both", RegistryValueKind.String));
         _registry.Write(Class(@"Made\shell\add"), ("", "add", RegistryValueKind.String), ("ExplorerCommandHandler", dash + mount, RegistryValueKind.String));
         if (mark.Length > 0)
-            _registry.Write(Class(@"Made\shell\add"), mark switch { "HideBasedOnVelocityId" => (mark, 0x639bc8, RegistryValueKind.DWord), "CommandFlags" => (mark, 0x8, RegistryValueKind.DWord), _ => (mark, "", RegistryValueKind.String) });
+            _registry.Write(Class(@"Made\shell\add"), mark switch { "by feature" => (Marks.OfFeature, Marks.Feature, RegistryValueKind.DWord), "CommandFlags" => (mark, 0x8, RegistryValueKind.DWord), _ => (mark, "", RegistryValueKind.String) });
         _registry.Write(Class(@"Made\shell\view"), ("", "view", RegistryValueKind.String));
         _registry.Write(Class(@"Made\shell\view\command"), ("", "tool.exe", RegistryValueKind.String));
 

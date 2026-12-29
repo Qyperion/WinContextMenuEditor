@@ -10,6 +10,7 @@ What is new for the people who use the app. The newest version comes first.
 - Measures all menus at once on the new page Speed, names what takes the longest, and turns off what you pick. What is new in the menus can be measured on its page too.
 - Saves several of your commands to one file, and leads to sets of commands for Git, 7-Zip, Visual Studio Code and other programs that anybody can take and add to.
 - Comes in an edition for Windows on ARM as well: take the files with `arm64` in their names there.
+- Turns off entries of submenus and “Share with” on Windows on ARM as well, where the switch did nothing before.
 - Tells of an extension that Explorer cannot load, since it is made for 32-bit programs or for another kind of processor, and does not take it for news.
 - Shows what a command for the files of one type gets for `%Extension%`: the preview left that empty.
 

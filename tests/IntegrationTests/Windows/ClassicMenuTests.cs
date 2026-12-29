@@ -143,15 +143,39 @@ public sealed class ClassicMenuTests : IDisposable
         Menu.Should().Be("Top(a b)");
     }
 
+    /// <summary>Of the two marks with this number Windows heeds one where its processor is x64, and the other where it is ARM64. A copy may bring either.</summary>
+    [Theory]
+    [InlineData("HideBasedOnVelocityId")]
+    [InlineData("ShowBasedOnVelocityId")]
+    public void MarkByFeature_HidesOnOneProcessorOnly_InTheMenuAndInTheSubmenu(string mark)
+    {
+        // Arrange
+        Add(new SubmenuDraft(Named("Top"), [Command("a"), Command("b")]), [MenuPlace.AllFiles]);
+        Add(Command("whole"), [MenuPlace.AllFiles]);
+        var command = _registry.Read(Verbs)!.SubKeys.Single(name => name.Contains("whole", StringComparison.Ordinal));
+        var submenu = Verbs.Child(_registry.Read(Verbs)!.SubKeys.Single(name => name != command));
+        var entries = submenu.Child("shell");
+
+        // Act
+        foreach (var key in new[] { Verbs.Child(command), entries.Child(_registry.Read(entries)!.SubKeys[0]) })
+            _registry.Write(key, (mark, Marks.Feature, Microsoft.Win32.RegistryValueKind.DWord));
+
+        // Assert
+        var isShown = mark != Marks.OfFeature;
+        Menu.Should().Be(isShown ? "Top(a b) whole" : "Top(b)");
+        new CommandReader(_registry, new TextResources(), new WindowsFiles()).ReadSubmenu(new CommandKey(MenuPlace.AllFiles, submenu))!.Entries.Select(entry => entry.IsOn).Should().Equal(isShown, true);
+        Menus.ReaderOf(_registry).Read().OwnCommands.Single(item => item.Name == "whole").State.Should().Be(isShown ? MenuItemState.Enabled : MenuItemState.Disabled);
+    }
+
     /// <summary>What makes such a command is a class, and Windows asks that one whether it is there. The app has to read of it what the menu shows, and to turn it off for good.</summary>
     [Theory]
     [InlineData(false, "", true)]
     [InlineData(false, "LegacyDisable", false)]
     [InlineData(false, "ProgrammaticAccessOnly", false)]
-    [InlineData(false, "HideBasedOnVelocityId", true)]
+    [InlineData(false, "by feature", true)]
     [InlineData(false, "CommandFlags", true)]
     [InlineData(true, "", true)]
-    [InlineData(true, "HideBasedOnVelocityId", true)]
+    [InlineData(true, "by feature", true)]
     public void MarkOfWhatAClassMakes_HidesIt_OnlyWhereTheAppSaysSo(bool isEntry, string mark, bool isShown)
     {
         // Arrange
@@ -167,7 +191,7 @@ public sealed class ClassicMenuTests : IDisposable
         Add(Command("a"), [MenuPlace.AllFiles]);
         _registry.Write(key, ("ExplorerCommandHandler", $"{classId:B}", Microsoft.Win32.RegistryValueKind.String));
         if (mark.Length > 0)
-            _registry.Write(key, (mark, mark switch { "HideBasedOnVelocityId" => 0x639bc8, "CommandFlags" => 8, _ => "" }, mark is "HideBasedOnVelocityId" or "CommandFlags" ? Microsoft.Win32.RegistryValueKind.DWord : Microsoft.Win32.RegistryValueKind.String));
+            _registry.Write(key, mark switch { "by feature" => (Marks.OfFeature, Marks.Feature, Microsoft.Win32.RegistryValueKind.DWord), "CommandFlags" => (mark, 8, Microsoft.Win32.RegistryValueKind.DWord), _ => (mark, "", Microsoft.Win32.RegistryValueKind.String) });
 
         // Act
         var before = (Menu: Shown(), IsOn: IsOn());

@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Bunu yalnızca programlar başlatabilir; bu nedenle menülerde yer almaz (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>Windows’un artık kullanmadığı komutları gizlediği yöntemle gizlenmiş (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>Windows’un artık kullanmadığı komutları gizlediği yöntemle gizlenmiş ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Windows bunun yerine bir ayırıcı çizgi gösterir (CommandFlags).</value>

@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Only programs may start it, so menus leave it out (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>It is hidden the way Windows hides commands it has retired (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>It is hidden the way Windows hides commands it has retired ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>Windows draws a separator line in its place (CommandFlags).</value>

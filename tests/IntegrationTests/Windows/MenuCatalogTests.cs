@@ -30,7 +30,7 @@ public sealed class MenuCatalogTests : IDisposable
         var handler = classes.Child(@"Directory\shellex\-ContextMenuHandlers\Tool");
         var blocked = new RegistryLocation(Hive.CurrentUser, @"Software\Microsoft\Windows\CurrentVersion\Shell Extensions\Blocked");
 
-        _registry.Write(verb, ("", "@shell32.dll,-8506", RegistryValueKind.String), ("HideBasedOnVelocityId", 0x639bc8, RegistryValueKind.DWord));
+        _registry.Write(verb, ("", "@shell32.dll,-8506", RegistryValueKind.String), (Marks.OfFeature, Marks.Feature, RegistryValueKind.DWord));
         _registry.Write(verb.Child("command"), ("", "cmd.exe /k cd \"%V\"", RegistryValueKind.String));
         _registry.Write(handler, ("", classId, RegistryValueKind.String));
         _registry.Write(classes.Child($@"CLSID\{classId}"), ("", "Tool Menu", RegistryValueKind.String));
@@ -123,7 +123,7 @@ public sealed class MenuCatalogTests : IDisposable
         // Assert
         packages.Should().NotBeEmpty();
         catalog.Gaps.Should().BeEmpty();
-        catalog.Items.Should().AllBeAssignableTo<PackagedItem>();
+        catalog.Items.Should().AllBeAssignableTo<IOfPackage>();
     }
 
     private static MenuCatalogReader ReaderOf(IRegistry registry) => Menus.ReaderOf(registry, new UserPackages());

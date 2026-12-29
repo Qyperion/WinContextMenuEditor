@@ -1,4 +1,6 @@
-﻿using WinContextMenuEditor.Application.SystemAccess;
+﻿using System.Runtime.InteropServices;
+
+using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
 
 namespace WinContextMenuEditor.Application.Catalog;
@@ -6,11 +8,21 @@ namespace WinContextMenuEditor.Application.Catalog;
 /// <summary>The values that hide a command of a <c>shell</c> key.</summary>
 internal static class VerbMarks
 {
-    /// <summary>The Windows feature whose commands are hidden on every current version. It hides through
-    /// <c>HideBasedOnVelocityId</c>; under <c>ShowBasedOnVelocityId</c> the same number leaves a command visible.</summary>
+    /// <summary>The feature of Windows by which it hides commands on every current version. Its code takes this one for switched on where the processor is x64, and for switched off
+    /// where it is ARM64: a value that hides on the one leaves the command there on the other.</summary>
     public const int HiddenFeature = 0x639bc8;
 
-    public const string HideByFeature = "HideBasedOnVelocityId";
+    private const string HiddenWhenOn = "HideBasedOnVelocityId";
+    private const string HiddenWhenOff = "ShowBasedOnVelocityId";
+
+    /// <summary>Only the tests set it.</summary>
+    internal static bool IsWindowsForArm64 { get; set; } = RuntimeInformation.OSArchitecture is Architecture.Arm64;
+
+    /// <summary>The value that hides a command by <see cref="HiddenFeature"/> on this Windows.</summary>
+    public static string HideByFeature => IsWindowsForArm64 ? HiddenWhenOff : HiddenWhenOn;
+
+    /// <summary>The one that does so on Windows for the other processor.</summary>
+    public static string HideByFeatureElsewhere => IsWindowsForArm64 ? HiddenWhenOn : HiddenWhenOff;
 
     /// <summary>The bit of a separator: Windows draws a line in place of the command.</summary>
     public const byte Separator = 0x8;
@@ -26,7 +38,11 @@ internal static class VerbMarks
     private const string Flags = "CommandFlags";
 
     /// <summary>The names of the values that may hide a command.</summary>
-    public static IReadOnlyList<string> Names { get; } = [OfOldWindows, ForPrograms, HideByFeature, Flags];
+    public static IReadOnlyList<string> Names => [OfOldWindows, ForPrograms, HideByFeature, Flags];
+
+    /// <summary>True for the value that hides by a feature, on this Windows or on one for another processor.</summary>
+    public static bool IsByFeature(string name) =>
+        string.Equals(name, HiddenWhenOn, StringComparison.OrdinalIgnoreCase) || string.Equals(name, HiddenWhenOff, StringComparison.OrdinalIgnoreCase);
 
     /// <summary>Tells of one value whether it hides its command, whatever else there is.</summary>
     /// <param name="value">Null when it is not there.</param>
@@ -42,7 +58,7 @@ internal static class VerbMarks
     public static bool AreIn(Func<string, RegistryValue?> valueOf)
     {
         var isMadeByClass = ClassIds.Parse(valueOf(Handler)?.Text) is not null;
-        return Names.Any(name => Hides(name, valueOf(name)) && !(isMadeByClass && name is HideByFeature or Flags));
+        return Names.Any(name => Hides(name, valueOf(name)) && !(isMadeByClass && (name == Flags || IsByFeature(name))));
     }
 
     public static IReadOnlyList<DisableMark> Of(MergedKey verb) =>

@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Команду могут запускать только программы, поэтому в меню ее нет (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>Команда скрыта так, как Windows скрывает команды, от которых отказалась (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>Команда скрыта так, как Windows скрывает команды, от которых отказалась ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>На месте команды Windows рисует разделитель (CommandFlags).</value>

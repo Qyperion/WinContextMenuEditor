@@ -86,7 +86,7 @@ internal sealed partial class ItemDetails
         var staysInPlace = Row?.Item.IsSameAs(row.Item) is true && HasFocus;
         var focused = staysInPlace ? FocusedLine() : null;
         (Row, _actions, _changes) = (row, actions, changes);
-        Marks = [.. row.Item.DisableMarks.Select(mark => new MarkLine(Wording.Of(mark.Kind), Wording.PlaceOf(mark), actions.OpenRegistryEditor(mark.Key)))];
+        Marks = [.. row.Item.DisableMarks.Select(mark => new MarkLine(Wording.Of(mark), Wording.PlaceOf(mark), actions.OpenRegistryEditor(mark.Key)))];
         // What is wrong with the place is said beside it, with a way to put that right.
         Problems = [.. Wording.WarningsOf(row.Item with { Problems = row.Item.Problems.Where(problem => problem.Kind is not ReadProblemKind.BrokenPlace).ToList() })];
         Facts =

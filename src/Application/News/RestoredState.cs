@@ -29,7 +29,7 @@ internal static class RestoredState
         Hidden,
     }
 
-    private static readonly IReadOnlyList<string> Marks = [.. VerbMarks.Names, CommandValues.TurnedOff, OpenWithPrograms.Mark];
+    private static IReadOnlyList<string> Marks => [.. VerbMarks.Names, CommandValues.TurnedOff, OpenWithPrograms.Mark];
 
     /// <param name="writes">Those to the item as a whole, in the order they were made.</param>
     /// <returns>Null when they turn nothing on or off.</returns>

@@ -38,10 +38,10 @@ public static class MenuCopyFile
         ArgumentNullException.ThrowIfNull(copy);
 
         // Written aside first: a write that is cut short leaves the old file.
-        var temporary = path + ".new";
+        var (temporary, inFile) = (path + ".new", CopyForProcessor.Exchanged(copy));
         try
         {
-            File.WriteAllBytes(temporary, JsonSerializer.SerializeToUtf8Bytes(new CopyContent(Format, VersionOf(copy), OwnSeal.Of(HashOf(copy)), copy), Json.CopyContent));
+            File.WriteAllBytes(temporary, JsonSerializer.SerializeToUtf8Bytes(new CopyContent(Format, VersionOf(copy), OwnSeal.Of(HashOf(inFile)), inFile), Json.CopyContent));
             File.Move(temporary, path, overwrite: true);
         }
         catch
@@ -61,8 +61,9 @@ public static class MenuCopyFile
         try
         {
             var content = JsonSerializer.Deserialize(bytes, Json.CopyContent);
-            CopyCheck.Check(content?.Copy);
-            return new OpenedCopy(content!.Copy, content.Seal is { } seal && OwnSeal.IsOf(HashOf(content.Copy), seal));
+            var copy = CopyForProcessor.Exchanged(content?.Copy);
+            CopyCheck.Check(copy);
+            return new OpenedCopy(copy!, content!.Seal is { } seal && OwnSeal.IsOf(HashOf(content.Copy), seal));
         }
         catch (Exception exception) when (exception is JsonException or InvalidOperationException or NotSupportedException)
         {

@@ -200,8 +200,8 @@
   <data name="MarkProgrammaticAccessOnly" xml:space="preserve">
     <value>Mogą je uruchamiać tylko programy, więc menu je pomijają (ProgrammaticAccessOnly).</value>
   </data>
-  <data name="MarkHideBasedOnVelocityId" xml:space="preserve">
-    <value>Jest ukryte tak, jak system Windows ukrywa polecenia, które wycofał (HideBasedOnVelocityId).</value>
+  <data name="MarkHiddenByFeatureFormat" xml:space="preserve">
+    <value>Jest ukryte tak, jak system Windows ukrywa polecenia, które wycofał ({0}).</value>
   </data>
   <data name="MarkCommandFlags" xml:space="preserve">
     <value>System Windows rysuje w tym miejscu linię separatora (CommandFlags).</value>

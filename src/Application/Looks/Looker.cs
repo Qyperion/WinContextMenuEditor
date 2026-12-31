@@ -22,6 +22,13 @@ public sealed class Looker(ILookPrograms programs, ILookSamples samples, TimeSpa
             return _known.GetValueOrDefault(question);
     }
 
+    /// <summary>All that is known by now.</summary>
+    public IReadOnlyList<KeyValuePair<LookQuestion, Look>> KnownNow()
+    {
+        lock (_known)
+            return [.. _known];
+    }
+
     /// <summary>Asks, also when the answer is known already.</summary>
     /// <exception cref="IOException">Windows did not let it: no process was started, or no sample was made.</exception>
     /// <exception cref="OperationCanceledException">Nobody wants to know any more.</exception>
@@ -49,7 +56,8 @@ public sealed class Looker(ILookPrograms programs, ILookSamples samples, TimeSpa
     /// <param name="next">Called on the thread of the caller before each of them, with its place in the list.</param>
     /// <exception cref="IOException">See <see cref="AskAsync"/>.</exception>
     /// <exception cref="OperationCanceledException">Nobody wants to know any more. What was found by then stays.</exception>
-    public async Task AskAllAsync(ClickedMenu menu, Action<int> next, CancellationToken cancellation)
+    /// <param name="leavesKnown">True to ask nobody whose answer is there already.</param>
+    public async Task AskAllAsync(ClickedMenu menu, Action<int> next, CancellationToken cancellation, bool leavesKnown = false)
     {
         ArgumentNullException.ThrowIfNull(menu);
         ArgumentNullException.ThrowIfNull(next);
@@ -58,26 +66,30 @@ public sealed class Looker(ILookPrograms programs, ILookSamples samples, TimeSpa
         if (menu.Thing.LeadsTo is { IsGuessed: true, Path: var target })
             gone.Add(target);
 
-        await AskAllAsync([.. LookTotals.QuestionsOf(menu).Select(asked => asked.Question)], next, gone, cancellation).ConfigureAwait(true);
+        await AskAllAsync([.. LookTotals.QuestionsOf(menu).Select(asked => asked.Question)], next, gone, leavesKnown, cancellation).ConfigureAwait(true);
     }
 
     /// <summary>Asks one after another, whatever menus they are about.</summary>
-    /// <inheritdoc cref="AskAllAsync(ClickedMenu, Action{int}, CancellationToken)"/>
-    public Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, CancellationToken cancellation)
+    /// <inheritdoc cref="AskAllAsync(ClickedMenu, Action{int}, CancellationToken, bool)"/>
+    public Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, CancellationToken cancellation, bool leavesKnown = false)
     {
         ArgumentNullException.ThrowIfNull(asked);
         ArgumentNullException.ThrowIfNull(next);
 
-        return AskAllAsync(asked, next, new HashSet<string?>(StringComparer.OrdinalIgnoreCase), cancellation);
+        return AskAllAsync(asked, next, new HashSet<string?>(StringComparer.OrdinalIgnoreCase), leavesKnown, cancellation);
     }
 
     /// <param name="gone">What is not there to be asked about. What turns out to be so is added.</param>
-    private async Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, HashSet<string?> gone, CancellationToken cancellation)
+    private async Task AskAllAsync(IReadOnlyList<LookQuestion> asked, Action<int> next, HashSet<string?> gone, bool leavesKnown, CancellationToken cancellation)
     {
         for (var index = 0; index < asked.Count; index++)
         {
-            next(index);
+            // It may have been asked elsewhere since this began.
             var question = asked[index];
+            if (leavesKnown && Known(question) is not null)
+                continue;
+
+            next(index);
             if (gone.Contains(question.Path))
                 Remember(question, new Look(LookOutcome.NothingThere, Answer: null));
             else if ((await AskAsync(question, cancellation).ConfigureAwait(true)).Outcome is LookOutcome.NothingThere && question.Path is not null)

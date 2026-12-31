@@ -31,7 +31,8 @@ you close the window. The helper:
 
 ## Code of other programs
 
-An extension adds its items with code of its own. When you ask what it adds or how long it takes, that code runs in a separate program,
+An extension adds its items with code of its own. When you ask what it adds or how long it takes, or have a search ask the extensions for the
+words you look for, that code runs in a separate program,
 `WinContextMenuEditor.Look.exe` (on Windows on ARM also `WinContextMenuEditor.Look.x64.exe`), with no more rights than the window. It's only asked for
 its items and never told to run one, and the helper takes nothing from it.
 

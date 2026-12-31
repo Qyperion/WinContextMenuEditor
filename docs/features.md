@@ -16,6 +16,8 @@
   it knows the item, and keeps the other one in the details.
 - **Search all menus** by name, app, command, file, registry key, class ID or package. “7zip” finds “7-Zip”. The items of single file types are
   searched when you ask for it, since that takes a few seconds.
+- **Search by what you've seen in a menu.** Many extensions are registered by a name nobody has ever read. If a search finds nothing, **Ask the extensions what they show**: then “extract
+  here” finds the extension behind it, [whatever it's called](menus.md#find-an-item-by-its-words).
 - **Only what's off.** Have any page, the search and **By app** list only the items that are turned off, or only those that are on.
 - **Details.** Why an item is off and since when, what's wrong with it, who signed its program, and which keys and files it comes from. If this app turned it off, you can undo that
   right there. If something else did, the app says that it doesn't know.

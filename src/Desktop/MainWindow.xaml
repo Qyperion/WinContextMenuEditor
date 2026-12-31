@@ -54,7 +54,7 @@
             </NavigationView.MenuItems>
 
             <Grid>
-                <items:ItemsPage x:Name="Items" BackRequested="OnBackToSuggestionsRequested" BottomChanged="OnBottomChanged" PageRequested="OnPageRequested" ClearSearchRequested="OnClearSearchRequested" RefreshRequested="OnRefreshRequested" ThingRequested="OnThingRequested" TypeRequested="OnTypeRequested" TypesRequested="OnTypesRequested" />
+                <items:ItemsPage x:Name="Items" BackRequested="OnBackToSuggestionsRequested" BottomChanged="OnBottomChanged" PageRequested="OnPageRequested" ClearSearchRequested="OnClearSearchRequested" RefreshRequested="OnRefreshRequested" ThingMenuRequested="OnThingMenuRequested" ThingRequested="OnThingRequested" TypeRequested="OnTypeRequested" TypesRequested="OnTypesRequested" />
                 <ProgressBar x:Name="LookingBar" x:Uid="LookingBar" VerticalAlignment="Top" IsIndeterminate="True" Visibility="Collapsed" />
                 <advice:SuggestionsPage x:Name="Suggestions" BottomChanged="OnBottomChanged" ItemsRequested="OnSuggestedItemsRequested" RefreshRequested="OnRefreshRequested" Shown="OnPageShown" Visibility="Collapsed" />
                 <looks:SpeedPage x:Name="Speed" BottomChanged="OnBottomChanged" Visibility="Collapsed" />

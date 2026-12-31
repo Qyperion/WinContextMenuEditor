@@ -490,6 +490,30 @@
     <value>Açık öğeleri de göster: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="InMenuAsFormat" xml:space="preserve">
+    <value>Menüde: “{0}”</value>
+    <comment>{0} is a line of a menu, such as “7-Zip › Extract here”. Stands in a line of the list, before the app.</comment>
+  </data>
+  <data name="AddedNothingFormat" xml:space="preserve">
+    <value>Bunların hiçbirine bir şey eklemeyenler: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="LinesWithoutTextFormat" xml:space="preserve">
+    <value>Kendi kendini çizen, aranacak metni olmayan satırları olanlar: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="DidNotAnswerFormat" xml:space="preserve">
+    <value>Yanıt vermeyenler: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="NotAskedSinceOffFormat" xml:space="preserve">
+    <value>Kapalı oldukları için sorulmayanlar: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="NotInMenuOfFormat" xml:space="preserve">
+    <value>Uzantılarının söylediğine göre “{0}” menüsünde de böyle bir satır yok. Orada benzer bir ad olabilir.</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
   <data name="ShownItemsFormat" xml:space="preserve">
     <value>Gösterilen: {0}</value>
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
@@ -2458,6 +2482,33 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Tek bir dosya türüne ait öğelerde de ara</value>
+  </data>
+  <data name="AskShown" xml:space="preserve">
+    <value>Uzantılara ne gösterdiklerini sor</value>
+    <comment>A button where a search has found nothing or not enough.</comment>
+  </data>
+  <data name="AskShownHint" xml:space="preserve">
+    <value>Bu, bir menüde gördüğünüz bir satırsa metnini yalnızca uzantının kendisi biliyor olabilir.</value>
+    <comment>Follows NothingFoundHint.</comment>
+  </data>
+  <data name="NothingFoundYet" xml:space="preserve">
+    <value>Şu ana kadar bir şey bulunamadı</value>
+    <comment>While the extensions are asked.</comment>
+  </data>
+  <data name="NothingFoundYetHint" xml:space="preserve">
+    <value>Uzantılara sırayla soruluyor. Bulunanlar hemen burada görünür.</value>
+  </data>
+  <data name="AskedAbout" xml:space="preserve">
+    <value>Uzantılara bir fotoğraf, bir belge, bir arşiv, bir klasör, klasördeki boş alan ve masaüstü için ne gösterdikleri soruldu.</value>
+    <comment>The first line of a list of reasons why nothing was found.</comment>
+  </data>
+  <data name="DropToSearchHint" xml:space="preserve">
+    <value>Bunu menüsünde gördüğünüz dosyanın kendisini buraya bırakın. Uygulama o zaman uzantılarına onun için ne gösterdiklerini sorar.</value>
+    <comment>The last line of the same list.</comment>
+  </data>
+  <data name="ShowItsMenu" xml:space="preserve">
+    <value>Menüsünün tamamını göster</value>
+    <comment>A button. The menu is that of a file the user has chosen.</comment>
   </data>
   <data name="ShowTypes" xml:space="preserve">
     <value>Tek bir dosya türüne ait öğeleri de göster</value>

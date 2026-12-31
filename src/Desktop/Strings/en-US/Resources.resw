@@ -490,6 +490,30 @@
     <value>Show the items that are on as well: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="InMenuAsFormat" xml:space="preserve">
+    <value>In the menu: “{0}”</value>
+    <comment>{0} is a line of a menu, such as “7-Zip › Extract here”. Stands in a line of the list, before the app.</comment>
+  </data>
+  <data name="AddedNothingFormat" xml:space="preserve">
+    <value>Added nothing to any of these: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="LinesWithoutTextFormat" xml:space="preserve">
+    <value>Have lines that draw themselves, with no text to search: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="DidNotAnswerFormat" xml:space="preserve">
+    <value>Did not answer: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="NotAskedSinceOffFormat" xml:space="preserve">
+    <value>Not asked, since they are turned off: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="NotInMenuOfFormat" xml:space="preserve">
+    <value>As far as its extensions tell, the menu of “{0}” has no such line either. Its menu may still have a name like it.</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
   <data name="ShownItemsFormat" xml:space="preserve">
     <value>Shown: {0}</value>
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
@@ -2458,6 +2482,33 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Search the items of single file types too</value>
+  </data>
+  <data name="AskShown" xml:space="preserve">
+    <value>Ask the extensions what they show</value>
+    <comment>A button where a search has found nothing or not enough.</comment>
+  </data>
+  <data name="AskShownHint" xml:space="preserve">
+    <value>If it is a line you have seen in a menu, only the extension behind it may know its text.</value>
+    <comment>Follows NothingFoundHint.</comment>
+  </data>
+  <data name="NothingFoundYet" xml:space="preserve">
+    <value>Nothing found so far</value>
+    <comment>While the extensions are asked.</comment>
+  </data>
+  <data name="NothingFoundYetHint" xml:space="preserve">
+    <value>The extensions are being asked one after another. What is found appears here at once.</value>
+  </data>
+  <data name="AskedAbout" xml:space="preserve">
+    <value>The extensions were asked what they show for a photo, a document, an archive, a folder, the empty space in a folder and the desktop.</value>
+    <comment>The first line of a list of reasons why nothing was found.</comment>
+  </data>
+  <data name="DropToSearchHint" xml:space="preserve">
+    <value>Drop the very file here in whose menu you have seen it. The app then asks its extensions what they show for it.</value>
+    <comment>The last line of the same list.</comment>
+  </data>
+  <data name="ShowItsMenu" xml:space="preserve">
+    <value>Show all of its menu</value>
+    <comment>A button. The menu is that of a file the user has chosen.</comment>
   </data>
   <data name="ShowTypes" xml:space="preserve">
     <value>Show the items of single file types too</value>

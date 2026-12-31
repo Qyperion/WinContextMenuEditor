@@ -490,6 +490,30 @@
     <value>同时显示已启用的项目：{0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="InMenuAsFormat" xml:space="preserve">
+    <value>菜单中显示为：“{0}”</value>
+    <comment>{0} is a line of a menu, such as “7-Zip › Extract here”. Stands in a line of the list, before the app.</comment>
+  </data>
+  <data name="AddedNothingFormat" xml:space="preserve">
+    <value>未向其中任何一个添加内容：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="LinesWithoutTextFormat" xml:space="preserve">
+    <value>含有自行绘制、没有可搜索文本的行：{0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="DidNotAnswerFormat" xml:space="preserve">
+    <value>没有响应：{0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="NotAskedSinceOffFormat" xml:space="preserve">
+    <value>因已关闭而未询问：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="NotInMenuOfFormat" xml:space="preserve">
+    <value>根据扩展的回答，“{0}”的菜单中也没有这样的行。其中可能有相似的名称。</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
   <data name="ShownItemsFormat" xml:space="preserve">
     <value>显示：{0}</value>
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
@@ -2458,6 +2482,33 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>同时搜索特定文件类型的菜单项</value>
+  </data>
+  <data name="AskShown" xml:space="preserve">
+    <value>询问扩展会显示什么</value>
+    <comment>A button where a search has found nothing or not enough.</comment>
+  </data>
+  <data name="AskShownHint" xml:space="preserve">
+    <value>如果这是你在菜单中见过的一行，可能只有扩展自己才知道它的文本。</value>
+    <comment>Follows NothingFoundHint.</comment>
+  </data>
+  <data name="NothingFoundYet" xml:space="preserve">
+    <value>目前尚未找到任何内容</value>
+    <comment>While the extensions are asked.</comment>
+  </data>
+  <data name="NothingFoundYetHint" xml:space="preserve">
+    <value>正在逐个询问扩展。找到的内容会立即显示在这里。</value>
+  </data>
+  <data name="AskedAbout" xml:space="preserve">
+    <value>已就照片、文档、压缩文件、文件夹、文件夹空白处和桌面询问扩展会显示什么。</value>
+    <comment>The first line of a list of reasons why nothing was found.</comment>
+  </data>
+  <data name="DropToSearchHint" xml:space="preserve">
+    <value>请将你在其菜单中见过该内容的那个文件拖到这里。应用随后会询问其扩展会显示什么。</value>
+    <comment>The last line of the same list.</comment>
+  </data>
+  <data name="ShowItsMenu" xml:space="preserve">
+    <value>显示它的完整菜单</value>
+    <comment>A button. The menu is that of a file the user has chosen.</comment>
   </data>
   <data name="ShowTypes" xml:space="preserve">
     <value>同时显示特定文件类型的菜单项</value>

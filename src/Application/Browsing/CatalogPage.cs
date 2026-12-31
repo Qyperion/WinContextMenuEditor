@@ -1,6 +1,7 @@
 ﻿using WinContextMenuEditor.Application.Advice;
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Clicked;
+using WinContextMenuEditor.Application.Looks;
 using WinContextMenuEditor.Application.NewFiles;
 using WinContextMenuEditor.Application.News;
 using WinContextMenuEditor.Domain;
@@ -20,12 +21,26 @@ public sealed record CatalogPage(IReadOnlyList<ItemGroup> Groups, int HiddenCoun
         return ByMenu(catalog.Items.Where(item => target.Shows(item)), shown);
     }
 
-    public static CatalogPage Of(MenuCatalog catalog, SearchQuery query, ShownItems shown)
+    /// <param name="texts">What extensions and commands are known to show in the menus: an item is found by that as well.</param>
+    public static CatalogPage Of(MenuCatalog catalog, SearchQuery query, ShownItems shown, ShownTexts? texts = null)
     {
         ArgumentNullException.ThrowIfNull(catalog);
         ArgumentNullException.ThrowIfNull(query);
 
-        return ByMenu(catalog.AllItems.Where(query.Matches), shown);
+        var lines = new Dictionary<string, FoundLine>(StringComparer.OrdinalIgnoreCase);
+        var page = ByMenu(catalog.AllItems.Where(IsFound).ToList(), shown);
+        return page with { Groups = [.. page.Groups.Cast<MenuGroup>().Select(group => group with { Lines = lines })] };
+
+        bool IsFound(MenuItem item)
+        {
+            if (query.Matches(item))
+                return true;
+            if (texts?.Find(query, item) is not { } line)
+                return false;
+
+            lines[item.Id] = line;
+            return true;
+        }
     }
 
     /// <summary>Everything that was read, turned off or not.</summary>
@@ -204,7 +219,11 @@ public sealed record CatalogPage(IReadOnlyList<ItemGroup> Groups, int HiddenCoun
 
 public abstract record ItemGroup(IReadOnlyList<MenuItem> Items);
 
-public sealed record MenuGroup(MenuKind Menu, IReadOnlyList<MenuItem> Items) : ItemGroup(Items);
+public sealed record MenuGroup(MenuKind Menu, IReadOnlyList<MenuItem> Items) : ItemGroup(Items)
+{
+    /// <summary>The lines of the menu by which a search has found some of the items, by the ids of these. What it found by the item itself is not in it.</summary>
+    public IReadOnlyDictionary<string, FoundLine> Lines { get; init; } = new Dictionary<string, FoundLine>();
+}
 
 /// <summary>The items of one of the keys a type of files has.</summary>
 public sealed record TypeGroup(TypeKey Key, IReadOnlyList<MenuItem> Items) : ItemGroup(Items);

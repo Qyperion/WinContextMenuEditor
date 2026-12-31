@@ -13,11 +13,18 @@ public sealed class SearchQuery
 
     /// <returns>Null when the text has nothing to look for.</returns>
     public static SearchQuery? Parse(string? text) =>
-        text?.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries) is [_, ..] words ? new SearchQuery(words) : null;
+        text?.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).Select(WithoutDots).Where(word => word.Length > 0).ToList() is [_, ..] words ? new SearchQuery(words) : null;
+
+    /// <summary>Whoever copies a line of a menu copies the dots at its end too, and types three of them where the menu has one sign.</summary>
+    private static string WithoutDots(string word) => word.EndsWith('…') || word.EndsWith("...", StringComparison.Ordinal) ? word.TrimEnd('.', '…') : word;
 
     /// <summary>Every word has to be somewhere in the item, not all in the same place: "git background" finds the command of Git
     /// for the background of a folder.</summary>
     public bool Matches(MenuItem item) => Matches([.. TextsOf(item).OfType<string>()]);
+
+    /// <summary>The same for what the item shows in the menu. Words of two lines do not add up: that would find what nobody means.</summary>
+    /// <param name="line">See <see cref="Looks.FoundLine.Path"/>.</param>
+    public bool Matches(MenuItem item, IReadOnlyList<string> line) => Matches([.. TextsOf(item).OfType<string>(), .. line]);
 
     /// <inheritdoc cref="Matches(MenuItem)"/>
     /// <param name="texts">All that is known of the thing.</param>

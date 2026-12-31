@@ -490,6 +490,30 @@
     <value>オンの項目も表示：{0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="InMenuAsFormat" xml:space="preserve">
+    <value>メニューでの表示：「{0}」</value>
+    <comment>{0} is a line of a menu, such as “7-Zip › Extract here”. Stands in a line of the list, before the app.</comment>
+  </data>
+  <data name="AddedNothingFormat" xml:space="preserve">
+    <value>どれにも何も追加しなかったもの：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="LinesWithoutTextFormat" xml:space="preserve">
+    <value>自分で描画し、検索できる文字のない行があるもの：{0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="DidNotAnswerFormat" xml:space="preserve">
+    <value>応答しなかったもの：{0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="NotAskedSinceOffFormat" xml:space="preserve">
+    <value>オフのため問い合わせなかったもの：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="NotInMenuOfFormat" xml:space="preserve">
+    <value>拡張機能の回答によると、「{0}」のメニューにもそのような行はありません。似た名前がある可能性はあります。</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
   <data name="ShownItemsFormat" xml:space="preserve">
     <value>表示：{0}</value>
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
@@ -2458,6 +2482,33 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>特定の種類のファイル専用の項目も検索</value>
+  </data>
+  <data name="AskShown" xml:space="preserve">
+    <value>拡張機能に表示内容を問い合わせる</value>
+    <comment>A button where a search has found nothing or not enough.</comment>
+  </data>
+  <data name="AskShownHint" xml:space="preserve">
+    <value>メニューで見た行の場合、その文字は拡張機能自体しか知らないことがあります。</value>
+    <comment>Follows NothingFoundHint.</comment>
+  </data>
+  <data name="NothingFoundYet" xml:space="preserve">
+    <value>まだ何も見つかっていません</value>
+    <comment>While the extensions are asked.</comment>
+  </data>
+  <data name="NothingFoundYetHint" xml:space="preserve">
+    <value>拡張機能に順番に問い合わせています。見つかったものはすぐここに表示されます。</value>
+  </data>
+  <data name="AskedAbout" xml:space="preserve">
+    <value>写真、ドキュメント、圧縮ファイル、フォルダー、フォルダー内の空白部分、デスクトップで何を表示するかを拡張機能に問い合わせました。</value>
+    <comment>The first line of a list of reasons why nothing was found.</comment>
+  </data>
+  <data name="DropToSearchHint" xml:space="preserve">
+    <value>メニューでそれを見たファイルそのものをここにドロップしてください。そのファイルで何を表示するかを拡張機能に問い合わせます。</value>
+    <comment>The last line of the same list.</comment>
+  </data>
+  <data name="ShowItsMenu" xml:space="preserve">
+    <value>メニュー全体を表示</value>
+    <comment>A button. The menu is that of a file the user has chosen.</comment>
   </data>
   <data name="ShowTypes" xml:space="preserve">
     <value>特定の種類のファイル専用の項目も表示</value>

@@ -436,6 +436,13 @@ internal static class UiText
     public static string OnlyForYouRunsPrograms => Get();
     public static string OnlyForYouOfAllUsers => Get();
     public static string SearchTypes => Get();
+    public static string AskShown => Get();
+    public static string AskShownHint => Get();
+    public static string NothingFoundYet => Get();
+    public static string NothingFoundYetHint => Get();
+    public static string AskedAbout => Get();
+    public static string DropToSearchHint => Get();
+    public static string ShowItsMenu => Get();
     public static string ShowTypes => Get();
     public static string LeaveOutTypes => Get();
     public static string NoLeftovers => Get();
@@ -803,6 +810,12 @@ internal static class UiText
     private static string FoundFormat => Get();
     private static string HiddenCountFormat => Get();
     private static string HiddenOnCountFormat => Get();
+    private static string InMenuAsFormat => Get();
+    private static string AddedNothingFormat => Get();
+    private static string LinesWithoutTextFormat => Get();
+    private static string DidNotAnswerFormat => Get();
+    private static string NotAskedSinceOffFormat => Get();
+    private static string NotInMenuOfFormat => Get();
     private static string ShownItemsFormat => Get();
     private static string TurnedOffHereFormat => Get();
     private static string TurnedOffHereWithOthersFormat => Get();
@@ -1057,6 +1070,12 @@ internal static class UiText
 
     public static string HiddenCount(int count) => Format(HiddenCountFormat, count);
     public static string HiddenOnCount(int count) => Format(HiddenOnCountFormat, count);
+    public static string InMenuAs(string line) => Format(InMenuAsFormat, line);
+    public static string AddedNothing(int count) => Format(AddedNothingFormat, count);
+    public static string LinesWithoutText(string names) => Format(LinesWithoutTextFormat, names);
+    public static string DidNotAnswer(string names) => Format(DidNotAnswerFormat, names);
+    public static string NotAskedSinceOff(int count) => Format(NotAskedSinceOffFormat, count);
+    public static string NotInMenuOf(string name) => Format(NotInMenuOfFormat, name);
     public static string ShownItems(string items) => Format(ShownItemsFormat, items);
     public static string TurnedOffHere(string time) => Format(TurnedOffHereFormat, time);
     public static string TurnedOffHereWithOthers(string time) => Format(TurnedOffHereWithOthersFormat, time);

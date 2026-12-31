@@ -490,6 +490,30 @@
     <value>Pokaż także włączone elementy: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="InMenuAsFormat" xml:space="preserve">
+    <value>W menu: „{0}”</value>
+    <comment>{0} is a line of a menu, such as “7-Zip › Extract here”. Stands in a line of the list, before the app.</comment>
+  </data>
+  <data name="AddedNothingFormat" xml:space="preserve">
+    <value>Nie dodały niczego do żadnego z nich: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="LinesWithoutTextFormat" xml:space="preserve">
+    <value>Mają wiersze, które rysują się same, bez tekstu do przeszukania: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="DidNotAnswerFormat" xml:space="preserve">
+    <value>Nie odpowiedziały: {0}</value>
+    <comment>{0} is a list of names.</comment>
+  </data>
+  <data name="NotAskedSinceOffFormat" xml:space="preserve">
+    <value>Nie zapytano, bo są wyłączone: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="NotInMenuOfFormat" xml:space="preserve">
+    <value>Według rozszerzeń menu „{0}” także nie ma takiego wiersza. Może być w nim podobna nazwa.</value>
+    <comment>{0} is the name of a file or a folder.</comment>
+  </data>
   <data name="ShownItemsFormat" xml:space="preserve">
     <value>Pokazywane: {0}</value>
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
@@ -2458,6 +2482,33 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Przeszukaj także elementy pojedynczych typów plików</value>
+  </data>
+  <data name="AskShown" xml:space="preserve">
+    <value>Zapytaj rozszerzenia, co pokazują</value>
+    <comment>A button where a search has found nothing or not enough.</comment>
+  </data>
+  <data name="AskShownHint" xml:space="preserve">
+    <value>Jeśli to wiersz widziany w menu, jego tekst może znać tylko samo rozszerzenie.</value>
+    <comment>Follows NothingFoundHint.</comment>
+  </data>
+  <data name="NothingFoundYet" xml:space="preserve">
+    <value>Na razie nic nie znaleziono</value>
+    <comment>While the extensions are asked.</comment>
+  </data>
+  <data name="NothingFoundYetHint" xml:space="preserve">
+    <value>Rozszerzenia są pytane jedno po drugim. Znalezione elementy pojawią się tu od razu.</value>
+  </data>
+  <data name="AskedAbout" xml:space="preserve">
+    <value>Zapytano rozszerzenia, co pokazują dla zdjęcia, dokumentu, archiwum, folderu, pustego miejsca w folderze i pulpitu.</value>
+    <comment>The first line of a list of reasons why nothing was found.</comment>
+  </data>
+  <data name="DropToSearchHint" xml:space="preserve">
+    <value>Upuść tutaj dokładnie ten plik, w którego menu to widziano. Aplikacja zapyta wtedy jego rozszerzenia, co pokazują.</value>
+    <comment>The last line of the same list.</comment>
+  </data>
+  <data name="ShowItsMenu" xml:space="preserve">
+    <value>Pokaż całe jego menu</value>
+    <comment>A button. The menu is that of a file the user has chosen.</comment>
   </data>
   <data name="ShowTypes" xml:space="preserve">
     <value>Pokaż także elementy pojedynczych typów plików</value>

@@ -171,7 +171,7 @@ internal sealed partial class RowGroup(string title, string hint, bool isApp, IE
         switch (group)
         {
             case MenuGroup menu:
-                return new RowGroup(Wording.Of(menu.Menu), HintOf(menu.Menu), isApp: false, menu.Items.Select(item => new ItemRow(item, Joined((item is OwnCommand ? Wording.KindOf(item) : Wording.AppOf(item)), item))));
+                return new RowGroup(Wording.Of(menu.Menu), HintOf(menu.Menu), isApp: false, menu.Items.Select(item => new ItemRow(item, JoinedWith(menu.Lines.GetValueOrDefault(item.Id), (item is OwnCommand ? Wording.KindOf(item) : Wording.AppOf(item)), item))));
             case ClickedGroup clicked:
                 return new RowGroup(
                     clicked.Menu is { } of ? Wording.Of(of) : UiText.OfTarget,
@@ -207,6 +207,9 @@ internal sealed partial class RowGroup(string title, string hint, bool isApp, IE
         }
 
         string HintOf(MenuKind menu) => Wording.HintOf(menu, firstMenu, catalog.Arrangement, isOwn: group.Items.All(item => item.IsOwn));
+
+        // By what the item was found comes first: its name does not say it.
+        string JoinedWith(FoundLine? line, string of, MenuItem item) => line is null ? Joined(of, item) : $"{UiText.InMenuAs(string.Join(" › ", line.Path))} · {Joined(of, item)}";
 
         // The app or the menu, and what tells the item from the others of it.
         string Joined(string of, MenuItem item, string? subject = null) =>

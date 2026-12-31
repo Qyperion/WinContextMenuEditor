@@ -1,0 +1,16 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Looks.AskBar"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    IsTabStop="False"
+    Visibility="Collapsed">
+
+    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="16">
+        <StackPanel VerticalAlignment="Center" Spacing="6">
+            <TextBlock x:Name="ProgressText" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+            <ProgressBar x:Name="Bar" x:Uid="MeasureProgress" />
+        </StackPanel>
+        <Button x:Name="StopButton" Grid.Column="1" VerticalAlignment="Center" Click="OnStopClick" />
+    </Grid>
+
+</UserControl>

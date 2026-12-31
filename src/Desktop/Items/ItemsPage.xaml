@@ -315,6 +315,7 @@
             <StackPanel Grid.Row="1" Margin="36,0,36,0">
                 <news:OnAgainBar x:Name="OnAgain" Margin="0,0,0,8" Visibility="Collapsed" />
                 <looks:MeasureBar x:Name="NewsWaits" Margin="0,0,0,8" Looked="OnLooked" Visibility="Collapsed" />
+                <looks:AskBar x:Name="Asks" Margin="0,0,0,8" Looked="OnAskLooked" />
             </StackPanel>
 
             <InfoBar x:Name="GapBar" x:Uid="GapBar" Grid.Row="2" Margin="36,0,36,8" Severity="Warning">
@@ -357,6 +358,7 @@
                 <ListView.Footer>
                     <StackPanel Margin="4,8,0,0">
                         <HyperlinkButton x:Name="ShowHiddenButton" Click="OnShowHiddenClick" />
+                        <HyperlinkButton x:Name="AskShownButton" Click="OnAskShownClick" />
                         <HyperlinkButton x:Name="SearchTypesButton" Click="OnSearchTypesClick" />
                     </StackPanel>
                 </ListView.Footer>
@@ -384,7 +386,7 @@
                     </StackPanel>
                 </ContentControl>
                 <Button x:Name="EmptyButton" Margin="0,8,0,0" HorizontalAlignment="Center" Click="OnEmptyButtonClick" />
-                <Button x:Name="EmptyFolderButton" HorizontalAlignment="Center" Click="OnChooseFolderClick" />
+                <Button x:Name="SecondEmptyButton" HorizontalAlignment="Center" Click="OnSecondEmptyButtonClick" />
             </StackPanel>
 
             <StackPanel

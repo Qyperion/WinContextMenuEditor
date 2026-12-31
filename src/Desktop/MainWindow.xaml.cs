@@ -147,9 +147,8 @@ public sealed partial class MainWindow
         Items.Initialize(images, new ItemActions(shell, menuFiles, parts.Signatures, new RegistryExport(registry), AppWindow.Id, Show), _changes, Commands, new SpecialMenus(tools, parts.Types, menuFiles, shortcuts), _preferences);
         var looker = new Looker(parts.LookPrograms, parts.Samples, TimeToAnswer);
         Closed += (_, _) => looker.Dispose();
-        Items.Watch(looker, Show);
         Items.Initialize(new ListActions(parts.Reader, shell, AppWindow.Id, Show));
-        InitializeAdvice(images, parts.Reader, looker);
+        InitializeAdvice(images, new SurveyedMenus(parts.Reader, looker));
         History.Initialize(_changes, parts.Log);
         Copies.Initialize(copies, images);
         Settings.Initialize(_preferences, _changes, _package, new IconActions(parts.Icon, shell, Show), _updates, new RemovalActions(parts.OwnData, parts.Uninstaller, _changes, _preferences, Show, ShowChangedAsync), RestartAsync);
@@ -157,10 +156,11 @@ public sealed partial class MainWindow
         WatchDrops();
     }
 
-    private void InitializeAdvice(IconImages images, MenuCatalogReader reader, Looker looker)
+    private void InitializeAdvice(IconImages images, SurveyedMenus surveyed)
     {
+        Items.Watch(surveyed, Show);
         Suggestions.Initialize(_changes, images, () => WorkComputer.IsThis);
-        Speed.Initialize(_changes, images, reader, looker, Show);
+        Speed.Initialize(_changes, images, surveyed, Show);
     }
 
     /// <summary>Shows the window as the user has left it the last time.</summary>
@@ -725,7 +725,12 @@ public sealed partial class MainWindow
         }
 
         _thingItem.Tag = new ThingPage(thing);
-        if (object.Equals(Navigation.SelectedItem, _thingItem))
+        if (object.Equals(_shown, Items) && !Commands.IsOpen && Items.SearchesThing)
+        {
+            await ShowScopeAsync(_scope with { Clicked = thing });
+            await Items.SearchThingAsync(thing);
+        }
+        else if (object.Equals(Navigation.SelectedItem, _thingItem))
         {
             Items.Show(_page = new ThingPage(thing));
             await ShowScopeAsync(_scope with { Clicked = thing });
@@ -737,6 +742,8 @@ public sealed partial class MainWindow
 
         return true;
     }
+
+    private void OnThingMenuRequested(object? sender, EventArgs e) => Navigation.SelectedItem = _thingItem;
 
     /// <summary>Has whatever is dropped on the window shown, on whichever page.</summary>
     private void WatchDrops() => FileDrops.Watch(

@@ -72,6 +72,14 @@ internal sealed partial class ItemsPage
     private MenuCatalog? _catalog;
     private MenuKind? _firstMenu;
     private Action? _emptyAction;
+    private Action? _secondEmptyAction;
+    private SurveyedMenus? _surveyed;
+
+    /// <summary>What there is to ask of the menus as they are now; null until somebody wants to know what the extensions show.</summary>
+    private IReadOnlyList<SurveyQuestion>? _asked;
+
+    /// <summary>The thing in whose menu the words of the search were looked for as well; null for none.</summary>
+    private ClickedThing? _searched;
     private bool _isShowingDetails;
     private bool _showsOnlyOff;
     private bool _isRoomForDetails = true;
@@ -107,6 +115,9 @@ internal sealed partial class ItemsPage
     /// <summary>The user wants the items of all types of files among what a search finds.</summary>
     public event EventHandler? TypesRequested;
 
+    /// <summary>The user wants to see all of the menu of the thing that the search has looked at.</summary>
+    public event EventHandler? ThingMenuRequested;
+
     /// <summary>The user wants another page in the place of this one.</summary>
     public event EventHandler<PageRequestedEventArgs>? PageRequested;
 
@@ -135,15 +146,22 @@ internal sealed partial class ItemsPage
     }
 
     /// <summary>Lets the user ask extensions and apps what they add.</summary>
-    public void Watch(Looker looker, Action<Notice> notify)
+    public void Watch(SurveyedMenus surveyed, Action<Notice> notify)
     {
-        (_looker, _notify) = (looker, notify);
+        var looker = surveyed.Looker;
+        (_surveyed, _looker, _notify) = (surveyed, looker, notify);
         Waits.Initialize(looker, notify);
         NewsWaits.Initialize(looker, notify);
     }
 
     /// <summary>The user wants to know everything anew.</summary>
-    public void ForgetLooks() => Waits.Forget();
+    public void ForgetLooks()
+    {
+        Asks.Stop();
+        Waits.Forget();
+        _surveyed?.Forget();
+        (_asked, _searched) = (null, null);
+    }
 
     public void Initialize(ListActions lists) => SaveListButton.Initialize(
         lists, () => _page is not null && _catalog is not null ? new ShownList(_page, Groups.Source as List<RowGroup> ?? [], _catalog, _firstMenu) : null);
@@ -159,11 +177,19 @@ internal sealed partial class ItemsPage
                 _last = null;
         }
 
+        if (page is not SearchPage)
+        {
+            Asks.Stop();
+            _searched = null;
+        }
+
         PickBar.CanSave = page is OwnPage;
         _page = page;
         if (page is TypePage { Type: var type })
             ShowType(type);
         ShowItems();
+        if (page is SearchPage && _asked is null)
+            _ = RenewAskedAsync();
     }
 
     /// <summary>Takes the same news as they are by now. The list stays as it is, with the details that are open.</summary>
@@ -199,6 +225,7 @@ internal sealed partial class ItemsPage
         GapBar.IsOpen = catalog.Gaps.Count > 0;
         EndReading();
         ShowItems(keepsPlace: true);
+        _ = RenewAskedAsync();
     }
 
     /// <summary>Puts the keyboard into the list, on the line it was on last. Where there is none, it goes to a button that says what it does, or to what the page says. While the
@@ -258,11 +285,12 @@ internal sealed partial class ItemsPage
             HintText.Text = _page.HintFor(page: null);
             CloseDetails();
             Groups.Source = null;
-            ShowHiddenButton.Visibility = SearchTypesButton.Visibility = EmptyState.Visibility = Reading.Visibility = Visibility.Collapsed;
+            ShowHiddenButton.Visibility = AskShownButton.Visibility = SearchTypesButton.Visibility = EmptyState.Visibility = Reading.Visibility = Visibility.Collapsed;
             PlaceButtons();
             return;
         }
 
+        _page = WithTexts(_page);
         var page = _page.Of(_catalog, Shown);
         var before = Rows.ToList();
         var (focused, isOnSwitch) = Focused();
@@ -425,15 +453,19 @@ internal sealed partial class ItemsPage
     {
         ShowHiddenButton.Content = _showsOnlyOff ? UiText.HiddenOnCount(page.HiddenCount) : UiText.HiddenCount(page.HiddenCount);
         ShowHiddenButton.Visibility = page.HiddenCount > 0 && page.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
+        AskShownButton.Content = UiText.AskShown;
+        AskShownButton.Visibility = _page is SearchPage && page.Count > 0 && !IsAllAsked && !Asks.IsAsking ? Visibility.Visible : Visibility.Collapsed;
         SearchTypesButton.Content = UiText.SearchTypes;
         SearchTypesButton.IsEnabled = true;
         SearchTypesButton.Visibility = CanSearchTypes ? Visibility.Visible : Visibility.Collapsed;
+
+        // The line is known, but its item is none of those that were read.
+        if (CanSearchTypes && _page is SearchPage { Query: var query, Texts: var texts } && _catalog is { } catalog && texts.HasLineOfNone(query, catalog.AllItems))
+            ReadTypes();
     }
 
     private void ShowEmptyStateOf(CatalogPage page)
     {
-        EmptyFolderButton.Visibility = Visibility.Collapsed;
-
         // What is new may be in the menus of file types, which are only being read now.
         var isComing = page.Count == 0 && _page is NewsPage { News.Count: > 0 } or { HasTypes: true } && _catalog?.ItemsOfTypes.Count == 0;
         Reading.Visibility = isComing ? Visibility.Visible : Visibility.Collapsed;
@@ -445,10 +477,8 @@ internal sealed partial class ItemsPage
             ShowEmpty("\uE73E", UiText.NothingOff, UiText.NothingOffHint, UiText.ShowAllItems, () => Show(ShownItems.All));
         else if (page.HiddenCount > 0)
             ShowEmpty("\uED1A", UiText.AllHidden, UiText.AllHiddenHint, UiText.ShowTurnedOff, () => Show(ShownItems.All));
-        else if (CanSearchTypes)
-            ShowEmpty("\uE721", UiText.NothingFound, UiText.NothingFoundHint, UiText.SearchTypes, RequestTypes);
         else if (_page is SearchPage)
-            ShowEmpty("\uE721", UiText.NothingFound, UiText.NothingFoundHint, UiText.ClearSearch, () => ClearSearchRequested?.Invoke(this, EventArgs.Empty));
+            ShowNothingFound();
         else if (_page is NewsPage)
             ShowEmpty("\uE73E", UiText.NothingNew, _preferences?.Current.IgnoresNewItems is true ? UiText.NothingNewIgnoredHint : UiText.NothingNewHint, button: null, action: null);
         else if (_page is LeftoversPage { HasTypes: var hasTypes })
@@ -463,11 +493,39 @@ internal sealed partial class ItemsPage
             ShowEmpty("\uE8A9", UiText.NothingHere, UiText.NothingHereHint, button: null, action: null);
     }
 
-    private void ShowEmptyThing()
+    private void ShowEmptyThing() =>
+        ShowEmpty("\uE8E5", UiText.DropTitle, UiText.DropHint, UiText.ChooseFile, () => RequestThing(isFolder: false), (UiText.ChooseFolder, () => RequestThing(isFolder: true)));
+
+    /// <summary>Says where the words may be all the same: first with the extensions, and then in the menu of the very file the user has seen them in.</summary>
+    private void ShowNothingFound()
     {
-        ShowEmpty("\uE8E5", UiText.DropTitle, UiText.DropHint, UiText.ChooseFile, () => RequestThing(isFolder: false));
-        EmptyFolderButton.Content = UiText.ChooseFolder;
-        EmptyFolderButton.Visibility = Visibility.Visible;
+        if (Asks.IsAsking)
+            ShowEmpty("\uE721", UiText.NothingFoundYet, UiText.NothingFoundYetHint, button: null, action: null);
+        else if (!IsAllAsked)
+            ShowEmpty("\uE721", UiText.NothingFound, UiText.Sentences(UiText.NothingFoundHint, UiText.AskShownHint), UiText.AskShown, AskShown, CanSearchTypes ? (UiText.SearchTypes, RequestTypes) : (UiText.ClearSearch, ClearSearch));
+        else if (_searched is { } thing)
+            ShowEmpty("\uE721", UiText.NothingFound, UiText.NotInMenuOf(thing.Name), UiText.ShowItsMenu, () => ThingMenuRequested?.Invoke(this, EventArgs.Empty), (UiText.ChooseFile, () => RequestThing(isFolder: false)));
+        else
+            ShowEmpty("\uE721", UiText.NothingFound, SilenceText(), UiText.ChooseFile, () => RequestThing(isFolder: false), (UiText.ChooseFolder, () => RequestThing(isFolder: true)));
+
+        void ClearSearch() => ClearSearchRequested?.Invoke(this, EventArgs.Empty);
+
+        void AskShown() => _ = AskShownAsync();
+    }
+
+    /// <summary>What was asked, and which of the extensions may show the words without having told.</summary>
+    private string SilenceText()
+    {
+        var silence = _asked is { } asked && _looker is { } looker && _catalog is { } catalog ? MenuSurvey.SilenceOf(asked, looker.Known, catalog) : null;
+        return string.Join(Environment.NewLine, new[]
+        {
+            UiText.AskedAbout,
+            silence is { NothingCount: > 0 and var nothing } ? UiText.AddedNothing(nothing) : "",
+            silence is { WithoutText: [_, ..] drawn } ? UiText.LinesWithoutText(LookWording.NamesOf(drawn.Select(item => item.Name))) : "",
+            silence is { Failed: [_, ..] failed } ? UiText.DidNotAnswer(LookWording.NamesOf(failed.Select(item => item.Name))) : "",
+            silence is { OffCount: > 0 and var off } ? UiText.NotAskedSinceOff(off) : "",
+            UiText.DropToSearchHint,
+        }.Where(text => text.Length > 0));
     }
 
     private void ShowThing(ClickedThing? thing)
@@ -515,8 +573,11 @@ internal sealed partial class ItemsPage
             List.Focus(state);
     }
 
-    private void ShowEmpty(string glyph, string title, string hint, string? button, Action? action)
+    private void ShowEmpty(string glyph, string title, string hint, string? button, Action? action, (string Text, Action Act)? second = null)
     {
+        SecondEmptyButton.Content = second?.Text;
+        SecondEmptyButton.Visibility = second is null ? Visibility.Collapsed : Visibility.Visible;
+        _secondEmptyAction = second?.Act;
         EmptyIcon.Glyph = glyph;
         EmptyTitle.Text = title;
         EmptyHint.Text = hint;
@@ -963,10 +1024,99 @@ internal sealed partial class ItemsPage
     private void RequestTypes()
     {
         FocusList();
+        ReadTypes();
+    }
+
+    private void ReadTypes()
+    {
         SearchTypesButton.Content = UiText.ReadingTypes;
         SearchTypesButton.IsEnabled = false;
         TypesRequested?.Invoke(this, EventArgs.Empty);
     }
+
+    /// <summary>A search goes by what the extensions are known to show, too, wherever in the app they were asked.</summary>
+    private ShownPage WithTexts(ShownPage page) => page is SearchPage search && _looker is { } looker ? search with { Texts = new ShownTexts(looker.KnownNow()) } : page;
+
+    private bool IsAllAsked => _asked is { } asked && _looker is { } looker && asked.All(entry => looker.Known(entry.Question) is not null);
+
+    /// <summary>True where a thing that is dropped is to be searched for the words, and not to be shown instead of them.</summary>
+    public bool SearchesThing => _page is SearchPage && IsAllAsked && !Asks.IsAsking && !Rows.Any();
+
+    /// <summary>Finds out what there would be to ask of the menus as they are now, once somebody has asked at all.</summary>
+    private async Task RenewAskedAsync()
+    {
+        if (_surveyed is not { WereAsked: true } surveyed || _catalog is not { } catalog || _page is not SearchPage)
+            return;
+
+        var asked = await surveyed.QuestionsAsync(catalog);
+        if (!ReferenceEquals(catalog, _catalog))
+            return;
+
+        _asked = asked;
+        if (_page is SearchPage && !Asks.IsAsking)
+            ShowItems(keepsPlace: true);
+    }
+
+    /// <summary>Asks the extensions what they show for all usual things, and reads the items of single types of files: some extensions are only there.</summary>
+    private async Task AskShownAsync()
+    {
+        if (_surveyed is not { } surveyed || _catalog is not { } catalog)
+            return;
+
+        if (CanSearchTypes)
+            ReadTypes();
+        var asked = await surveyed.QuestionsAsync(catalog);
+        await AskAsync(asked.Select(entry => entry.Item).ToList(), (next, cancellation) => surveyed.AskAsync(asked, next, cancellation, leavesKnown: true));
+        await RenewAskedAsync();
+        if (_page is SearchPage)
+            TellWhatIsFound();
+    }
+
+    /// <summary>Looks for the words in the menu of one thing, once its menu is read.</summary>
+    public async Task SearchThingAsync(ClickedThing thing)
+    {
+        if (_looker is not { } looker || _page is not SearchPage || _catalog?.Clicked is not { } menu || menu.Thing != thing)
+            return;
+
+        _searched = thing;
+        await AskAsync(LookTotals.QuestionsOf(menu).Select(entry => entry.Item).ToList(), (next, cancellation) => looker.AskAllAsync(menu, next, cancellation, leavesKnown: true));
+        if (_page is not SearchPage)
+            return;
+
+        ShowItems(keepsPlace: true);
+        TellWhatIsFound();
+    }
+
+    private async Task AskAsync(IReadOnlyList<MenuItem> items, Func<Action<int>, CancellationToken, Task> ask)
+    {
+        if (_page is not SearchPage || Asks.IsAsking || _notify is not { } notify)
+            return;
+
+        // The button is gone while it is asked.
+        var isOnButton = new Control[] { EmptyButton, SecondEmptyButton, AskShownButton }.Any(button => button.FocusState is not FocusState.Unfocused);
+        var running = Asks.RunAsync(items, ask, notify);
+        ShowItems(keepsPlace: true);
+        if (isOnButton)
+            Asks.FocusStop();
+        await running;
+        if (_page is not SearchPage)
+            return;
+
+        ShowItems(keepsPlace: true);
+        if (Asks.HadKeyboard)
+            FocusList();
+    }
+
+    private void TellWhatIsFound() => LookWording.Announce(HintText, EmptyState.Visibility is Visibility.Visible ? new[] { EmptyTitle.Text, EmptyHint.Text } : new[] { HintText.Text });
+
+    /// <summary>What an answer brings is there at once. The list stays as it is for the others.</summary>
+    private void OnAskLooked(object? sender, EventArgs e)
+    {
+        if (_page is SearchPage && _catalog is { } catalog && WithTexts(_page).Of(catalog, Shown).Count != Rows.Count())
+            ShowItems(keepsPlace: true);
+    }
+
+    private async void OnAskShownClick(object sender, RoutedEventArgs e) => await AskShownAsync();
 
     private void OnSearchTypesClick(object sender, RoutedEventArgs e) => RequestTypes();
 
@@ -1009,4 +1159,6 @@ internal sealed partial class ItemsPage
     private void OnShowHiddenClick(object sender, RoutedEventArgs e) => Show(ShownItems.All);
 
     private void OnEmptyButtonClick(object sender, RoutedEventArgs e) => _emptyAction?.Invoke();
+
+    private void OnSecondEmptyButtonClick(object sender, RoutedEventArgs e) => _secondEmptyAction?.Invoke();
 }

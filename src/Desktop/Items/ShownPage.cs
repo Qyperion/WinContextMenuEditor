@@ -141,7 +141,13 @@ internal sealed record NewsPage(IReadOnlyList<NewsEntry> News) : ShownPage(UiTex
 
 internal sealed record SearchPage(SearchQuery Query) : ShownPage(UiText.SearchResults)
 {
-    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.Of(catalog, Query, shown);
+    /// <summary>What the extensions are known to show by now.</summary>
+    public ShownTexts Texts { get; init; } = ShownTexts.None;
+
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.Of(catalog, Query, shown, Texts);
 
     public override string HintFor(CatalogPage? page) => page is null ? "" : UiText.Found(page.Count);
+
+    // Whoever has found an item by its words wants to see them there, and it may show others for another thing.
+    public override LookQuestion? QuestionOf(MenuItem item, MenuCatalog catalog) => Texts.Find(Query, item)?.Question ?? base.QuestionOf(item, catalog);
 }

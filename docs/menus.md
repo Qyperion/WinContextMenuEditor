@@ -3,7 +3,7 @@
 [← README](../README.md) · What you can do with the menu of a single file, with file types, New, Send to, Win+X and Open with, and whom a change
 applies to.
 
-**On this page:** [One file](#the-menu-of-one-file) · [What makes it slow](#find-what-makes-the-menu-slow) ·
+**On this page:** [One file](#the-menu-of-one-file) · [What makes it slow](#find-what-makes-the-menu-slow) · [Find by its words](#find-an-item-by-its-words) ·
 [For you or for all](#for-you-or-for-all-users) · [Only with Shift](#show-an-item-only-with-shift) · [File types](#file-types) · [New](#new) · [Send to and Win+X](#send-to-and-winx) ·
 [Open with](#open-with)
 
@@ -49,6 +49,21 @@ of yours it may take longer: drop that on the window instead.
 
 All of it is harmless. Each item is asked in a process of its own, so one that crashes or never answers affects neither the app nor Explorer. Nothing is
 started or changed.
+
+### Find an item by its words
+
+You've seen “Send with Transfer” in a menu, type that into the search and nothing comes up: the extension is registered under another name, and only its own code knows the words.
+
+1. Press **Ask the extensions what they show**. The app asks each of them for a photo, a document, an archive, a folder, the empty space in one and the desktop. That takes some
+   seconds, and you can stop it.
+2. What it finds appears at once, with the line you've seen under its name, and with its switch.
+3. Still nothing? Drop the very file on the window in whose menu you've seen the line. The app asks the extensions of that file.
+
+Good to know:
+
+- **What you've measured is known already.** After the page **Speed** the search needs to ask nobody.
+- **Not every line can be found.** Some draw themselves and have no text. Others show only for certain files, such as a real photo or a folder of Git: that's what the third step is for.
+- **Items that are off aren't asked.** The app tells how many there are.
 
 ## For you or for all users
 

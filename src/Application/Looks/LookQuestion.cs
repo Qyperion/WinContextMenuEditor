@@ -61,6 +61,32 @@ public sealed record LookQuestion(Guid ClassId, LookedCode Code, MenuPlace Place
             ? Of(asked, place, path: null, sample)
             : null;
 
+    /// <summary>True when the answer tells of this item. Windows makes a class once for a menu, whichever of the places it is registered for that menu has: the answer is that of each of
+    /// them, and the line stays for as long as one is on.</summary>
+    public bool IsAbout(MenuItem item)
+    {
+        ArgumentNullException.ThrowIfNull(item);
+
+        return AskedOf(item) == new Asked(ClassId, Code, Verb, IsEmulated) && item.Places.Any(IsOfSameMenu);
+    }
+
+    private bool IsOfSameMenu(MenuPlace place)
+    {
+        if (place == Place)
+            return true;
+
+        // What is chosen may be a file or a folder where the place is that of both.
+        var isOfFile = Sample is { Kind: var kind } ? kind is LookSampleKind.File or LookSampleKind.Shortcut or LookSampleKind.Program : ClickTarget.Files.Shows(Place);
+        if (isOfFile && (place == MenuPlace.AllFiles || place == MenuPlace.AllObjects || IsOfType(place)))
+            return true;
+
+        return Enum.GetValues<ClickTarget>().Any(target => target is not (ClickTarget.Files or ClickTarget.Dragging) && target.Shows(Place) && target.Shows(place)
+            && (Sample is null || LookSample.Of(target.MainPlace)?.Kind == Sample.Kind));
+
+        bool IsOfType(MenuPlace other) => other.IsFileType && LookSample.Of(other)?.Extension is { Length: > 0 } extension
+            && string.Equals(extension, Sample?.Extension ?? System.IO.Path.GetExtension(Path), StringComparison.OrdinalIgnoreCase);
+    }
+
     private static LookQuestion Of(Asked asked, MenuPlace place, string? path, LookSample? sample) => new(asked.ClassId, asked.Code, place, path, sample, asked.Verb, asked.IsEmulated);
 
     /// <summary>What is dragged needs a second place to be dropped at, and is not asked about. Nor is a class that only says whether a command is

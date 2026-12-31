@@ -38,6 +38,27 @@ public class LookerTests
     }
 
     [Fact]
+    public async Task WhatIsKnown_IsNotAskedAgain_WhenOnlyTheRestIsWanted()
+    {
+        // Arrange
+        var questions = Enumerable.Range(0, 4).Select(_ => Question()).ToList();
+        var programs = new FakeLookPrograms(_ => new FakeLookProgram([Answer]));
+        using var looker = new Looker(programs, new FakeSamples(), TimeSpan.FromSeconds(30));
+        await looker.AskAsync(questions[1], Cancellation);
+        List<int> places = [];
+
+        // Act
+        await looker.AskAllAsync(questions, places.Add, Cancellation, leavesKnown: true);
+        var asked = programs.Started.Count;
+        await looker.AskAllAsync(questions, _ => { }, Cancellation);
+
+        // Assert
+        places.Should().Equal(0, 2, 3);
+        (asked, programs.Started.Count).Should().Be((4, 8));
+        looker.KnownNow().Select(known => known.Key).Should().BeEquivalentTo(questions);
+    }
+
+    [Fact]
     public async Task Questions_AreAskedOneAtATime()
     {
         // Arrange

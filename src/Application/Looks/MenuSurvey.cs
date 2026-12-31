@@ -30,6 +30,13 @@ public sealed record SurveyedMenu(SurveyedThing Thing, MenuWait? Modern, MenuWai
 /// <param name="Things">Those whose menus wait for it.</param>
 public sealed record SurveyedItem(IReadOnlyList<MenuItem> Items, MenuWait Wait, IReadOnlyList<SurveyedThing> Things);
 
+/// <summary>Why somebody may not find the words of a menu among the answers, though they have seen them.</summary>
+/// <param name="NothingCount">The extensions and commands that added nothing to any of the things.</param>
+/// <param name="WithoutText">Those with a line that draws itself and tells nobody what.</param>
+/// <param name="Failed">Those of which there is no answer to one of the questions.</param>
+/// <param name="OffCount">Those that were not asked, since they are turned off.</param>
+public sealed record SurveySilence(int NothingCount, IReadOnlyList<MenuItem> WithoutText, IReadOnlyList<MenuItem> Failed, int OffCount);
+
 /// <summary>What came of measuring the menus of all usual things. What is asked is a sample of each, so the user need not choose any.</summary>
 /// <param name="Slow">What is worth the user's time, the slowest first.</param>
 /// <param name="Failed">See <see cref="LookTotals.Failed"/>.</param>
@@ -63,6 +70,27 @@ public sealed record MenuSurvey(IReadOnlyList<SurveyedMenu> Menus, IReadOnlyList
         // Nothing is at the path: by its name it is what the sample will be.
         ClickedMenu MenuOf(LookSample sample) =>
             reader.With(catalog, new CatalogScope(Clicked: ClickedThings.ByName($@"C:\Sample{sample.Extension}", isFolder: sample.Kind is LookSampleKind.Folder))).Clicked!; // it was asked for
+    }
+
+    /// <param name="known">The answer to a question; null while there is none.</param>
+    /// <returns>Null while one of them is missing.</returns>
+    public static SurveySilence? SilenceOf(IReadOnlyList<SurveyQuestion> asked, Func<LookQuestion, Look?> known, MenuCatalog catalog)
+    {
+        ArgumentNullException.ThrowIfNull(asked);
+        ArgumentNullException.ThrowIfNull(known);
+        ArgumentNullException.ThrowIfNull(catalog);
+
+        var classes = asked.Select(entry => (entry.Item, entry.Question, Look: known(entry.Question))).GroupBy(entry => (entry.Question.ClassId, entry.Question.Verb)).Select(entries => entries.ToList()).ToList();
+        if (classes.Exists(entries => entries.Exists(entry => entry.Look is null)))
+            return null;
+
+        return new SurveySilence(
+            classes.Count(entries => entries.TrueForAll(entry => entry.Look is { Outcome: LookOutcome.Answered, Answer.AddsNothing: true })),
+            [.. classes.Where(entries => entries.Exists(entry => entry.Look!.Answer?.Lines is { } lines && HasUnnamed(lines))).Select(entries => entries[0].Item)],
+            [.. classes.Where(entries => entries.Exists(entry => entry.Look!.Outcome is LookOutcome.Crashed or LookOutcome.TimedOut or LookOutcome.NotLoaded)).Select(entries => entries[0].Item)],
+            catalog.Items.Where(item => item.State is MenuItemState.Disabled).Select(LookQuestion.For).OfType<LookQuestion>().DistinctBy(question => (question.ClassId, question.Verb)).Count());
+
+        static bool HasUnnamed(IReadOnlyList<LookedLine> lines) => lines.Any(line => (!line.IsSeparator && line.Text.Length == 0) || HasUnnamed(line.Entries));
     }
 
     /// <param name="known">The answer to a question; null while there is none.</param>

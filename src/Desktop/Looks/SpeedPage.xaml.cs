@@ -22,8 +22,7 @@ internal sealed partial class SpeedPage
 
     private ChangeActions? _changes;
     private IconImages? _icons;
-    private MenuCatalogReader? _reader;
-    private Looker? _looker;
+    private SurveyedMenus? _surveyed;
     private Action<Notice>? _notify;
     private MenuCatalog? _catalog;
     private IReadOnlyList<SurveyQuestion>? _asked;
@@ -39,9 +38,9 @@ internal sealed partial class SpeedPage
 
     private List<SlowRow> Rows => SlowList.ItemsSource as List<SlowRow> ?? [];
 
-    public void Initialize(ChangeActions changes, IconImages icons, MenuCatalogReader reader, Looker looker, Action<Notice> notify)
+    public void Initialize(ChangeActions changes, IconImages icons, SurveyedMenus surveyed, Action<Notice> notify)
     {
-        (_changes, _icons, _reader, _looker, _notify) = (changes, icons, reader, looker, notify);
+        (_changes, _icons, _surveyed, _notify) = (changes, icons, surveyed, notify);
         ShowState();
     }
 
@@ -55,8 +54,8 @@ internal sealed partial class SpeedPage
     /// <summary>Shows what is known by now. What was measured stays so when something is turned off: the rest waits as long as before.</summary>
     public async Task ShowAsync()
     {
-        // Before the first time there is nothing to be shown anew, and while it is measured the end shows it all.
-        if (_asked is not null && _measuring is null)
+        // Before the first time there is nothing to be shown anew, and while it is measured the end shows it all. The search may have asked the same.
+        if ((_asked is not null || _surveyed is { WereAsked: true }) && _measuring is null)
             await AskWhatThereIsAsync();
         ShowState();
     }
@@ -64,10 +63,10 @@ internal sealed partial class SpeedPage
     /// <returns>False when the menus are not read yet, or were read anew meanwhile.</returns>
     private async Task<bool> AskWhatThereIsAsync()
     {
-        if (_catalog is not { } catalog || _reader is not { } reader)
+        if (_catalog is not { } catalog || _surveyed is not { } surveyed)
             return false;
 
-        var asked = await Task.Run(() => MenuSurvey.QuestionsIn(catalog, reader));
+        var asked = await surveyed.QuestionsAsync(catalog);
         if (!ReferenceEquals(catalog, _catalog))
             return false;
 
@@ -78,7 +77,7 @@ internal sealed partial class SpeedPage
     private void ShowState()
     {
         var isMeasuring = _measuring is not null;
-        var survey = isMeasuring || _asked is null || _looker is not { } looker ? null : MenuSurvey.Of(_asked, looker.Known);
+        var survey = isMeasuring || _asked is null || _surveyed is not { } surveyed ? null : MenuSurvey.Of(_asked, surveyed.Looker.Known);
         Progress.Visibility = isMeasuring ? Visibility.Visible : Visibility.Collapsed;
         MeasureIcon.Glyph = isMeasuring ? MeasureBar.StopGlyph : MeasureBar.MeasureGlyph;
         MeasureText.Text = isMeasuring ? UiText.StopMeasuring : survey is null ? UiText.MeasureMenus : UiText.MeasureAgain;
@@ -114,7 +113,7 @@ internal sealed partial class SpeedPage
             return;
         }
 
-        if (_looker is not { } looker)
+        if (_surveyed is not { } surveyed)
             return;
 
         using var measuring = _measuring = new CancellationTokenSource();
@@ -126,7 +125,7 @@ internal sealed partial class SpeedPage
             if (await AskWhatThereIsAsync() && _asked is { } asked)
             {
                 (Bar.IsIndeterminate, Bar.Maximum, Bar.Value) = (false, asked.Count, 0);
-                await looker.AskAllAsync(asked.Select(entry => entry.Question).ToList(), index =>
+                await surveyed.AskAsync(asked, index =>
                 {
                     ProgressText.Text = UiText.MeasuringItem(index + 1, asked.Count, asked[index].Item.Name);
                     Bar.Value = index;

@@ -34,7 +34,14 @@ internal sealed partial class SettingsPage
     private Func<Task<bool>>? _restart;
     private bool _isClosed;
 
-    public SettingsPage() => InitializeComponent();
+    public SettingsPage()
+    {
+        InitializeComponent();
+
+        // The window says the same once: see MainWindow.
+        (LostClassicBar.Title, LostClassicText.Text) = (UiText.ClassicMenuLost, UiText.ClassicMenuLostHint);
+        (ClassicFirstButton.Content, KeepModernButton.Content) = (UiText.OpenClassicMenuFirst, UiText.KeepModernMenu);
+    }
 
     /// <param name="restart">Starts the app anew, so that what is read only at the start takes effect. False when this window stays.</param>
     public void Initialize(UserPreferences preferences, ChangeActions changes, MenuPackageActions package, IconActions icon, UpdateActions updates, RemovalActions removal, Func<Task<bool>> restart)
@@ -91,6 +98,7 @@ internal sealed partial class SettingsPage
         FirstMenuBox.IsEnabled = _firstMenu is not null && !isSetByOther;
         FirstMenuHint.Visibility = isSetByOther ? Visibility.Collapsed : Visibility.Visible;
         StartAllBackHint.Visibility = isSetByOther ? Visibility.Visible : Visibility.Collapsed;
+        LostClassicBar.IsOpen = first is { IsClassicLost: true };
     }
 
     /// <summary>Shows how the modern menu is arranged, and whether the commands of the user are in it.</summary>
@@ -204,9 +212,30 @@ internal sealed partial class SettingsPage
         if (_changes is null || _firstMenu is null || chosen == _firstMenu)
             return;
 
-        await _changes.OpenFirstAsync(chosen);
+        await OpenFirstAsync(chosen);
+    }
 
-        // Whatever came of it, the box shows what the registry holds.
+    private async void OnClassicFirstClick(object sender, RoutedEventArgs e) => await SettleLostClassicAsync(MenuKind.Classic);
+
+    private async void OnKeepModernClick(object sender, RoutedEventArgs e) => await SettleLostClassicAsync(MenuKind.Modern);
+
+    private async Task SettleLostClassicAsync(MenuKind menu)
+    {
+        await OpenFirstAsync(menu);
+
+        // The button that was pressed is gone.
+        if (!_isClosed && !LostClassicBar.IsOpen)
+            FirstMenuBox.Focus(FocusState.Programmatic);
+    }
+
+    private async Task OpenFirstAsync(MenuKind menu)
+    {
+        if (_changes is null)
+            return;
+
+        await _changes.OpenFirstAsync(menu);
+
+        // Whatever came of it, the page shows what the registry holds.
         await ShowAsync();
     }
 

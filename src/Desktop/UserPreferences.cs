@@ -35,6 +35,17 @@ internal sealed class UserPreferences(ISettingsStore store, Action<Exception> sa
         return true;
     }
 
+    /// <summary>Whether to tell the user that the classic menu does not open first any more. The page Settings goes on to say so.</summary>
+    /// <returns>True only once.</returns>
+    public bool TellsLostClassic()
+    {
+        if (Current.HasToldOfLostClassic)
+            return false;
+
+        Change(settings => settings with { HasToldOfLostClassic = true });
+        return true;
+    }
+
     /// <summary>Keeps where the window is, for the next start. It is about to close, so there is nobody to tell when that fails. Once the user has had
     /// removed what the app keeps, it leaves nothing new behind.</summary>
     public void Leave(WindowPlace place)

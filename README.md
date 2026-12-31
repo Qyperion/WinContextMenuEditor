@@ -94,7 +94,7 @@ Undo any change in the history, in any order, even weeks later. A [copy](docs/co
 | **File types** | See what only `.jpg` files, videos, archives or shortcuts have in their menu |
 | **Leftovers** | Find items of programs that are long gone, and delete them all at once |
 
-**Want the old menu back?** The app can make every right-click open the classic one. It can also turn off single entries of 7-Zip, WinRAR and Bandizip. See [Features](docs/features.md) for everything it can do.
+**Want the old menu back?** The app can make every right-click [open the classic one](docs/classic-menu.md), also where the registry tweak has stopped working. It can also turn off single entries of 7-Zip, WinRAR and Bandizip. See [Features](docs/features.md) for everything it can do.
 
 ## 🚀 Install
 
@@ -235,6 +235,7 @@ Most translations haven't been read yet by anybody who speaks the language every
 | [The menus](docs/menus.md) | One file, what makes them slow, file types, New, Send to, Win+X, Open with, for you or for all users |
 | [New items](docs/new-items.md) | How the app finds what programs add, and turns it off |
 | [Copies](docs/copies.md) | All your menus in one file |
+| [The classic menu](docs/classic-menu.md) | How to have it open first, and why the old registry tweak stopped working |
 | [Privacy and security](docs/privacy-and-security.md) | The network, administrator rights, what is stored where |
 | [Changelog](CHANGELOG.md) | What's new |
 

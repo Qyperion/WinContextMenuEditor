@@ -550,6 +550,42 @@ public class ChangeTests
     }
 
     [Theory]
+    [InlineData(true, false, true, false, true)] // as the advice on the net was, until the menu came that can be arranged
+    [InlineData(true, false, false, false, false)] // it still works there
+    [InlineData(true, true, true, false, false)]
+    [InlineData(false, true, true, false, false)]
+    [InlineData(false, false, true, false, false)]
+    [InlineData(true, false, true, true, false)] // StartAllBack opens the classic menu all the same
+    public void ClassicMenu_IsLost_WhenOnlyTheOlderModernMenuIsTakenAway(bool isOlderTakenAway, bool isNewerTakenAway, bool isNewerThere, bool hasStartAllBack, bool isLost)
+    {
+        // Arrange
+        Registry.Add(@"HKCU\Software\Classes");
+        if (isOlderTakenAway)
+            Registry.Add(@"HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32", ("", ""));
+        if (isNewerTakenAway)
+            Registry.Add(@"HKCU\Software\Classes\CLSID\{51668040-5e31-4023-bbe3-149163bd80f1}\InprocServer32", ("", ""));
+        if (isNewerThere)
+            Registry.Add(@"HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ContextMenu\DefaultState", ("CustomizeMenuTipSessionCount", 1));
+        if (hasStartAllBack)
+            Registry.Add(@"HKLM\Software\Microsoft\Windows\CurrentVersion\Uninstall\StartAllBack", ("DisplayName", "StartAllBack"));
+        var (menu, before) = (new FirstMenu(Registry), Registry.Snapshot);
+
+        // Act & Assert
+        menu.IsClassicLost.Should().Be(isLost);
+        foreach (var chosen in new[] { MenuKind.Classic, MenuKind.Modern })
+        {
+            if (menu.Open(chosen) is not { Writes.Count: > 0 } plan)
+                continue;
+
+            var made = Runner.Make(plan);
+            menu.IsClassicLost.Should().BeFalse("the user has chosen");
+            Runner.Run(Runner.Plan(made));
+            menu.IsClassicLost.Should().Be(isLost);
+            Registry.Snapshot.Should().Be(before);
+        }
+    }
+
+    [Theory]
     [InlineData("HKLM", null, null, true)] // as it is installed
     [InlineData("HKCU", null, null, true)]
     [InlineData("HKLM", 1, 0, true)]

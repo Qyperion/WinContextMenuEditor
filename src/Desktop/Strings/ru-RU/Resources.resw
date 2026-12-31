@@ -141,6 +141,18 @@
     <value>Открывается первым</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>Классическое меню больше не открывается первым</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>Оно было настроено открываться первым. Но теперь в Windows более новое современное меню, и на него та настройка не действует. Чтобы вернуть классическое меню, потом нужно будет перезапустить Проводник.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Открывать первым классическое меню</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Оставить современное меню</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>Открывается пунктом «Показать дополнительные параметры» или клавишами Shift+F10</value>
     <comment>Stands beside the name of the menu.</comment>

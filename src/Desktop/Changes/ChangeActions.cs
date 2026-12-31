@@ -67,12 +67,12 @@ internal sealed class ChangeActions(
     public MenuArrangement? Arrangement => Catalog?.Arrangement;
 
     /// <summary>The menu a right-click opens; null when it cannot be told.</summary>
-    public async Task<(MenuKind Menu, bool IsSetByStartAllBack)?> FirstMenuAsync()
+    public async Task<(MenuKind Menu, bool IsSetByStartAllBack, bool IsClassicLost)?> FirstMenuAsync()
     {
         try
         {
             var first = new FirstMenu(registry);
-            return await Task.Run(() => (first.Current, first.IsSetByStartAllBack));
+            return await Task.Run(() => (first.Current, first.IsSetByStartAllBack, first.IsClassicLost));
         }
         catch (UnauthorizedAccessException)
         {

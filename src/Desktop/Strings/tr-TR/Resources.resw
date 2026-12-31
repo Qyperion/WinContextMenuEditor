@@ -141,6 +141,18 @@
     <value>İlk bu açılır</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>Artık önce klasik menü açılmıyor</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>İlk o açılacak şekilde ayarlanmıştı. Ancak Windows’ta artık daha yeni bir modern menü var ve o ayar bu menüyü etkilemiyor. Klasik menüyü geri isterseniz sonrasında Dosya Gezgini’nin yeniden başlatılması gerekir.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Önce klasik menüyü aç</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Modern menüde kal</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>“Diğer seçenekleri göster” veya Shift+F10 ile açılır</value>
     <comment>Stands beside the name of the menu.</comment>

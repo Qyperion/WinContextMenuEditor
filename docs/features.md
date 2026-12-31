@@ -98,7 +98,8 @@ Where Windows accepts these changes only from its own page, the app shows the sw
 
 ## The app itself
 
-- **Menu that opens first.** Have a right-click open the classic menu instead of the modern one, under **Settings**.
+- **Menu that opens first.** Have a right-click open the [classic menu](classic-menu.md) instead of the modern one, under **Settings**. The app also tells you when an older
+  setting for that has stopped working.
 - **Twelve languages:** English, Chinese (Simplified), French, German, Italian, Japanese, Polish, Portuguese (Brazil), Russian, Spanish, Turkish and
   Ukrainian.
 - **Light and dark theme,** and a compact list with one line per item.

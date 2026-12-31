@@ -38,6 +38,11 @@ public sealed class FirstMenu(IRegistry registry)
     /// <summary>The menu that is registered, whatever another program does.</summary>
     internal MenuKind Registered => IsTakenAway(registry, new ArrangedMenu(registry).IsLive ? ArrangedMenuClass : ModernMenuClass) ? MenuKind.Classic : MenuKind.Modern;
 
+    /// <summary>True when somebody has had the classic menu open first in the way that was enough until Windows got the modern menu that can be arranged.
+    /// That one opens instead.</summary>
+    /// <exception cref="UnauthorizedAccessException"/>
+    public bool IsClassicLost => IsTakenAway(registry, ModernMenuClass) && Registered is MenuKind.Modern && !IsSetByStartAllBack;
+
     /// <summary>True for the keys that decide on it, and for those that hold nothing else.</summary>
     internal static bool Decides(RegistryLocation key) =>
         new[] { ModernMenuClass, ArrangedMenuClass }.Select(ServerOf).Any(server => server == key || server.Parent == key);

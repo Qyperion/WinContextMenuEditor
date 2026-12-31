@@ -2,6 +2,11 @@
 
 What is new for the people who use the app. The newest version comes first.
 
+## 1.2.0
+
+- Notices when an older setting for the classic menu has stopped working, since Windows has a newer modern menu now, and repairs it or takes it away. A page of the
+  documentation tells more: [The classic menu](docs/classic-menu.md).
+
 ## 1.1.0
 
 - Shows a command of the classic menu only while you hold down Shift, if you want that: for you alone, without administrator rights, and for several at once.

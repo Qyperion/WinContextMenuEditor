@@ -141,6 +141,18 @@
     <value>最初に開くメニュー</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>クラシック メニューが最初に開かなくなりました</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>最初に開くように設定されていましたが、Windows に新しいモダン メニューが追加され、その設定は効かなくなりました。クラシック メニューに戻す場合は、その後でエクスプローラーの再起動が必要です。</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>クラシック メニューを最初に開く</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>モダン メニューのままにする</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>「その他のオプションを確認」または Shift+F10 で開きます</value>
     <comment>Stands beside the name of the menu.</comment>

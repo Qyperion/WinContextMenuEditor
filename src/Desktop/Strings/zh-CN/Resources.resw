@@ -141,6 +141,18 @@
     <value>首先打开</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>经典菜单不再首先打开</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>之前已设置为首先打开经典菜单。但 Windows 现在有了更新的现代菜单，该设置对它不起作用。如果想恢复经典菜单，之后需要重启文件资源管理器。</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>首先打开经典菜单</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>保留现代菜单</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>通过“显示更多选项”或 Shift+F10 打开</value>
     <comment>Stands beside the name of the menu.</comment>

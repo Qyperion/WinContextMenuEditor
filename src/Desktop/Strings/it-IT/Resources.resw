@@ -141,6 +141,18 @@
     <value>Si apre per primo</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>Il menu classico non si apre più per primo</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>Era impostato per aprirsi per primo. Ma ora Windows ha un menu moderno più recente, su cui quell’impostazione non ha effetto. Se rivuoi il menu classico, dopo occorre riavviare Esplora file.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Apri per primo il menu classico</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Mantieni il menu moderno</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>Si apre con “Mostra altre opzioni” o Maiusc+F10</value>
     <comment>Stands beside the name of the menu.</comment>

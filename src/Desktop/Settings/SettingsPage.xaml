@@ -51,7 +51,7 @@
                 </desktop:TextWithAside>
             </Grid>
 
-            <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">
+            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" Style="{StaticResource Card}">
                 <FontIcon Glyph="&#xE700;" />
                 <desktop:TextWithAside Grid.Column="1">
                     <StackPanel VerticalAlignment="Center">
@@ -65,6 +65,18 @@
                         <ComboBoxItem x:Uid="FirstMenuClassic" />
                     </ComboBox>
                 </desktop:TextWithAside>
+                <InfoBar x:Name="LostClassicBar" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" IsClosable="False" Severity="Informational">
+                    <!-- No message: see ChangeDialog. -->
+                    <InfoBar.Content>
+                        <StackPanel Margin="0,0,16,16" Spacing="12">
+                            <TextBlock x:Name="LostClassicText" TextWrapping="Wrap" />
+                            <desktop:WrapPanel>
+                                <Button x:Name="ClassicFirstButton" Click="OnClassicFirstClick" />
+                                <Button x:Name="KeepModernButton" Click="OnKeepModernClick" />
+                            </desktop:WrapPanel>
+                        </StackPanel>
+                    </InfoBar.Content>
+                </InfoBar>
             </Grid>
 
             <arranging:ArrangeCard x:Name="ArrangePart" Changed="OnArranged" />

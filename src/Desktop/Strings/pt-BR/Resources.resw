@@ -141,6 +141,18 @@
     <value>Abre primeiro</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>O menu clássico não abre mais primeiro</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>Ele estava configurado para abrir primeiro. Mas agora o Windows tem um menu moderno mais novo, e essa configuração não tem efeito sobre ele. Se você quiser o menu clássico de volta, será preciso reiniciar o Explorador de Arquivos depois.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Abrir primeiro o menu clássico</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Manter o menu moderno</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>Abre com “Mostrar mais opções” ou Shift+F10</value>
     <comment>Stands beside the name of the menu.</comment>

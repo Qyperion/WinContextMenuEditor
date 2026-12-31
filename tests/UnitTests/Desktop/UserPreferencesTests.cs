@@ -60,6 +60,16 @@ public class UserPreferencesTests
     }
 
     [Fact]
+    public void LostClassicMenu_IsToldOfOnce()
+    {
+        // Act
+        bool[] told = [NewPreferences().TellsLostClassic(), NewPreferences().TellsLostClassic()];
+
+        // Assert
+        told.Should().Equal(true, false);
+    }
+
+    [Fact]
     public void PlaceOfTheWindow_IsKeptForTheNextStart_WithoutTheSettings()
     {
         // Arrange

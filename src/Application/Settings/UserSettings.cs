@@ -37,4 +37,7 @@ public sealed record UserSettings
 
     /// <summary>The version of the app that has told the user that it could not renew its part for the modern menu; null for none. It goes on to try.</summary>
     public string? NotRenewedIn { get; init; }
+
+    /// <summary>The user has been told that the classic menu does not open first any more: see <see cref="Changes.FirstMenu.IsClassicLost"/>.</summary>
+    public bool HasToldOfLostClassic { get; init; }
 }

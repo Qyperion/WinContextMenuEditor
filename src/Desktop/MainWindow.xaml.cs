@@ -203,12 +203,31 @@ public sealed partial class MainWindow
         // The icon looks by itself, and it may have to turn off what it finds.
         if (!_preferences.Current.IgnoresNewItems && !WatchIcon.IsThere)
             await _news.LookAsync();
+        await TellOfLostClassicAsync();
         if (_preferences.Current.ChecksForUpdates)
         {
             // There is room for one notice, and the page of this one is under Settings as well.
             await NoticeIsReadAsync();
             await _updates.AskAtStartAsync();
         }
+    }
+
+    /// <summary>Says once that a right-click opens the modern menu though the user has had the classic one open first.</summary>
+    private async Task TellOfLostClassicAsync()
+    {
+        if (_preferences.Current.HasToldOfLostClassic || !await IsClassicLostAsync())
+            return;
+
+        // The user may have settled it by the time there is room for it.
+        await NoticeIsReadAsync();
+        if (_isClosed || !await IsClassicLostAsync() || _isClosed || !_preferences.TellsLostClassic())
+            return;
+
+        Show(new Notice(InfoBarSeverity.Informational, UiText.ClassicMenuLost, UiText.ClassicMenuLostHint,
+            new ItemAction(UiText.OpenClassicMenuFirst, "", () => _changes.OpenFirstAsync(MenuKind.Classic)),
+            new ItemAction(UiText.KeepModernMenu, "", () => _changes.OpenFirstAsync(MenuKind.Modern))));
+
+        async Task<bool> IsClassicLostAsync() => await _changes.FirstMenuAsync() is { IsClassicLost: true };
     }
 
     /// <summary>Waits until nothing is said any more, nor about to be.</summary>

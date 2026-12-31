@@ -141,6 +141,18 @@
     <value>Se abre primero</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>El menú clásico ya no se abre primero</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>Estaba configurado para abrirse primero. Pero ahora Windows tiene un menú moderno más nuevo, y esa configuración no le afecta. Si quieres recuperar el menú clásico, después habrá que reiniciar el Explorador.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Abrir primero el menú clásico</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Mantener el menú moderno</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>Se abre con “Mostrar más opciones” o Mayús+F10</value>
     <comment>Stands beside the name of the menu.</comment>

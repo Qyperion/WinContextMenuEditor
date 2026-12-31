@@ -141,6 +141,18 @@
     <value>Otwiera się pierwsze</value>
     <comment>Stands beside the name of the menu.</comment>
   </data>
+  <data name="ClassicMenuLost" xml:space="preserve">
+    <value>Klasyczne menu nie otwiera się już jako pierwsze</value>
+  </data>
+  <data name="ClassicMenuLostHint" xml:space="preserve">
+    <value>Było ustawione jako otwierane pierwsze. Windows ma jednak teraz nowsze nowoczesne menu, na które to ustawienie nie działa. Aby przywrócić klasyczne menu, trzeba będzie potem ponownie uruchomić Eksplorator.</value>
+  </data>
+  <data name="OpenClassicMenuFirst" xml:space="preserve">
+    <value>Otwieraj najpierw klasyczne menu</value>
+  </data>
+  <data name="KeepModernMenu" xml:space="preserve">
+    <value>Zostaw nowoczesne menu</value>
+  </data>
   <data name="ClassicMenuHint" xml:space="preserve">
     <value>Otwiera się przez „Pokaż więcej opcji” lub Shift+F10</value>
     <comment>Stands beside the name of the menu.</comment>

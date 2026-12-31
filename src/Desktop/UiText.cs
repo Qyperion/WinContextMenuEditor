@@ -84,6 +84,10 @@ internal static class UiText
     public static string ClassicMenuShiftHint => Get();
     public static string ClassicMenuShiftOrMoreHint => Get();
     public static string ClassicMenuOpensFirst => Get();
+    public static string ClassicMenuLost => Get();
+    public static string ClassicMenuLostHint => Get();
+    public static string OpenClassicMenuFirst => Get();
+    public static string KeepModernMenu => Get();
     public static string UnknownApp => Get();
     public static string MadeByYou => Get();
 

@@ -23,7 +23,7 @@ public sealed class SettingsFileTests : IDisposable
     public void Settings_AreTheSame_AfterTheAppStartsAgain()
     {
         // Arrange
-        var settings = new UserSettings { Theme = AppTheme.Dark, Language = "uk-UA", IsCompact = true, HidesTurnedOff = true, TurnsOffNewItems = true, TurnsOffAgain = true, NotRenewedIn = "1.2.0.0" };
+        var settings = new UserSettings { Theme = AppTheme.Dark, Language = "uk-UA", IsCompact = true, HidesTurnedOff = true, TurnsOffNewItems = true, TurnsOffAgain = true, NotRenewedIn = "1.2.0.0", HasToldOfLostClassic = true };
 
         // Act
         new SettingsFile(FilePath).Save(new UserSettings());

@@ -132,6 +132,64 @@ public class TurnedOnAgainTests
 
     [Theory]
     [MemberData(nameof(Items))]
+    [MemberData(nameof(ItemsForTheWindow))]
+    public void ItemThatIsOff_IsToldOfWithTheChange_ForAsLongAsThatHolds(string item)
+    {
+        // Arrange
+        Action<FakeSystem> install = OfUser.TryGetValue(item, out var ofUser) ? ofUser : ForTheWindow[item].Install;
+        install(_system);
+        var before = Off();
+
+        // Act
+        var change = TurnOff();
+        var off = Off();
+        var undone = Runner.Run(Runner.Plan(change));
+        var on = Off();
+        var again = Runner.Run(Runner.Plan(undone));
+        var offAgain = Off();
+        _log.Clear();
+        var forgotten = Off();
+
+        // Assert
+        before.Should().NotBeEmpty().And.OnlyContain(told => told == null, "it is on");
+        off.Should().OnlyContain(told => told!.Change!.Id == change.Id);
+        on.Should().OnlyContain(told => told == null);
+        offAgain.Should().OnlyContain(told => told!.Change!.Id == again.Id);
+        forgotten.Should().OnlyContain(told => told!.Change == null, "nobody knows who did it");
+
+        List<SwitchedOff?> Off() => Zips().ConvertAll(SwitchHistory.Read(_log, _system.Registry, _system.Files).Of);
+    }
+
+    [Theory]
+    [InlineData("command")]
+    [InlineData("extension")]
+    [InlineData("command of all users")]
+    public void ItemThatSomethingElseHasTurnedOff_IsNotToldOfAsOurs(string item)
+    {
+        // Arrange
+        OfUser[item](_system);
+        TurnOff();
+        _clock.Pass(TimeSpan.FromHours(1));
+        var turnedOn = Make(planner => planner.TurnOn(Zips(), "Zip"));
+        _clock.Pass(TimeSpan.FromHours(1));
+
+        // Act
+        Runner.Run(Runner.Plan(turnedOn));
+        var afterUndo = Zips().ConvertAll(History().Of);
+        _clock.Pass(TimeSpan.FromHours(1));
+        Make(planner => planner.TurnOn(Zips(), "Zip"));
+        TurnOffElsewhere(item);
+        var ofOther = Zips().ConvertAll(History().Of);
+
+        // Assert
+        afterUndo.Should().NotBeEmpty().And.OnlyContain(told => told == null, "it is off since the undo, and the date of the change is another one");
+        ofOther.Should().NotBeEmpty().And.OnlyContain(told => told!.Change == null);
+
+        SwitchHistory History() => SwitchHistory.Read(_log, _system.Registry, _system.Files);
+    }
+
+    [Theory]
+    [MemberData(nameof(Items))]
     public void ItemThatAnInstallerTakesAwayFirst_AndRegistersMuchLater_IsTheSame(string item)
     {
         // Arrange

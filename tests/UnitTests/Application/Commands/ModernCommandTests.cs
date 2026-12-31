@@ -64,14 +64,14 @@ public class ModernCommandTests
 
         // Act
         var catalog = _system.ReadCatalog();
-        var page = CatalogPage.OfOwn(catalog, hidesTurnedOff: false);
+        var page = CatalogPage.OfOwn(catalog, ShownItems.All);
 
         // Assert
         page.Groups.Single().Should().BeOfType<MenuGroup>().Which.Menu.Should().Be(MenuKind.Both);
         var own = page.Groups.Single().Items.Should().ContainSingle().Subject.Should().BeOfType<OwnCommand>().Subject;
         own.Places.Should().Equal(MenuPlace.AllFiles, MenuPlace.Drive);
         own.Parts.Should().HaveCount(3);
-        CatalogPage.Of(catalog, ClickTarget.Files, hidesTurnedOff: false).Groups.Cast<MenuGroup>().Select(group => group.Menu).Should().Equal(MenuKind.Modern, MenuKind.Classic);
+        CatalogPage.Of(catalog, ClickTarget.Files, ShownItems.All).Groups.Cast<MenuGroup>().Select(group => group.Menu).Should().Equal(MenuKind.Modern, MenuKind.Classic);
 
         var details = Reader.Read(CommandKey.Of(own.Parts))!;
         details.Settings.Should().BeEquivalentTo(Settings with { Line = Settings.Line with { Arguments = "50%% \"%1\"" } }, "Windows wants the percent sign of the classic menu doubled, which means the same");

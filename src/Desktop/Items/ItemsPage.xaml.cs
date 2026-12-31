@@ -73,6 +73,7 @@ internal sealed partial class ItemsPage
     private MenuKind? _firstMenu;
     private Action? _emptyAction;
     private bool _isShowingDetails;
+    private bool _showsOnlyOff;
     private bool _isRoomForDetails = true;
     private string _extension = ".txt";
 
@@ -206,7 +207,12 @@ internal sealed partial class ItemsPage
     public void FocusList(FocusState state = FocusState.Programmatic, IReadOnlyList<CommandKey>? made = null)
     {
         if (made is { Count: > 0 })
+        {
+            // What is new is on.
+            if (_showsOnlyOff)
+                Show(ShownItems.All);
             _last = Rows.FirstOrDefault(row => row.Item is OwnCommand own && CommandKey.Of(own.Parts).Intersect(made).Any()) ?? _last;
+        }
 
         // The page may have been hidden until now.
         UpdateLayout();
@@ -257,8 +263,7 @@ internal sealed partial class ItemsPage
             return;
         }
 
-        var hidesTurnedOff = _preferences.Current.HidesTurnedOff;
-        var page = _page.Of(_catalog, hidesTurnedOff);
+        var page = _page.Of(_catalog, Shown);
         var before = Rows.ToList();
         var (focused, isOnSwitch) = Focused();
         var groups = GroupsOf(page, _catalog);
@@ -397,7 +402,7 @@ internal sealed partial class ItemsPage
         NewButton.Visibility = add is null && page is not (TargetPage { Target: ClickTarget.Dragging } or ThingPage { Thing: null } or NewsPage or LeftoversPage or SuggestedPage) ? Visibility.Visible : Visibility.Collapsed;
 
         // What is new is listed whether it is on or off, and so is what is left behind.
-        HideTurnedOffButton.Visibility = page is NewsPage or LeftoversPage ? Visibility.Collapsed : Visibility.Visible;
+        ShownButton.Visibility = page is NewsPage or LeftoversPage ? Visibility.Collapsed : Visibility.Visible;
         PlaceButtons();
 
         ShowTypesLink(page, catalog);
@@ -418,7 +423,7 @@ internal sealed partial class ItemsPage
 
     private void ShowLinksUnderList(CatalogPage page)
     {
-        ShowHiddenButton.Content = UiText.HiddenCount(page.HiddenCount);
+        ShowHiddenButton.Content = _showsOnlyOff ? UiText.HiddenOnCount(page.HiddenCount) : UiText.HiddenCount(page.HiddenCount);
         ShowHiddenButton.Visibility = page.HiddenCount > 0 && page.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
         SearchTypesButton.Content = UiText.SearchTypes;
         SearchTypesButton.IsEnabled = true;
@@ -436,8 +441,10 @@ internal sealed partial class ItemsPage
             EmptyState.Visibility = Visibility.Collapsed;
         else if (_page is ThingPage { Thing: null })
             ShowEmptyThing();
+        else if (page.HiddenCount > 0 && _showsOnlyOff)
+            ShowEmpty("\uE73E", UiText.NothingOff, UiText.NothingOffHint, UiText.ShowAllItems, () => Show(ShownItems.All));
         else if (page.HiddenCount > 0)
-            ShowEmpty("\uED1A", UiText.AllHidden, UiText.AllHiddenHint, UiText.ShowTurnedOff, ShowTurnedOff);
+            ShowEmpty("\uED1A", UiText.AllHidden, UiText.AllHiddenHint, UiText.ShowTurnedOff, () => Show(ShownItems.All));
         else if (CanSearchTypes)
             ShowEmpty("\uE721", UiText.NothingFound, UiText.NothingFoundHint, UiText.SearchTypes, RequestTypes);
         else if (_page is SearchPage)
@@ -540,10 +547,49 @@ internal sealed partial class ItemsPage
         if (_preferences is null)
             return;
 
-        var (isCompact, hidesTurnedOff) = (_preferences.Current.IsCompact, _preferences.Current.HidesTurnedOff);
+        var isCompact = _preferences.Current.IsCompact;
         List.ItemTemplate = (DataTemplate)Resources[isCompact ? "CompactRow" : "DetailedRow"];
         CompactButton.IsChecked = isCompact;
-        HideTurnedOffButton.IsChecked = hidesTurnedOff;
+        ShowShown();
+    }
+
+    /// <summary>Which items the page lists. Only those that are off is a question for now: whoever starts the app a week later must not find its pages empty.</summary>
+    private ShownItems Shown => _showsOnlyOff ? ShownItems.Off : _preferences?.Current.HidesTurnedOff is true ? ShownItems.On : ShownItems.All;
+
+    private void Show(ShownItems shown)
+    {
+        var wasOnlyOff = _showsOnlyOff;
+        _showsOnlyOff = shown is ShownItems.Off;
+        var hidesTurnedOff = _preferences?.Current.HidesTurnedOff;
+
+        // The preferences are not touched by a look at what is off. Once they change, the page is shown anew by itself.
+        if (!_showsOnlyOff && hidesTurnedOff != (shown is ShownItems.On))
+        {
+            _preferences?.Change(settings => settings with { HidesTurnedOff = shown is ShownItems.On });
+            return;
+        }
+
+        ShowShown();
+        if (wasOnlyOff != _showsOnlyOff)
+            ShowItems();
+    }
+
+    /// <summary>Has the button say which items there are: a list without some of them must not be taken for the whole.</summary>
+    private void ShowShown()
+    {
+        var shown = Shown;
+        foreach (var (choice, of) in new[] { (AllChoice, ShownItems.All), (OnChoice, ShownItems.On), (OffChoice, ShownItems.Off) })
+            (choice.Text, choice.Tag, choice.IsChecked) = (TextOf(of), of, of == shown);
+        ShownButton.Label = TextOf(shown);
+        AutomationProperties.SetName(ShownButton, UiText.ShownItems(TextOf(shown)));
+        ShownIcon.Style = shown is ShownItems.All ? null : MarkedIcon;
+
+        static string TextOf(ShownItems items) => items switch
+        {
+            ShownItems.On => UiText.ShownOn,
+            ShownItems.Off => UiText.ShownOff,
+            _ => UiText.ShownAll,
+        };
     }
 
     private void Choose(ItemRow? row)
@@ -595,7 +641,6 @@ internal sealed partial class ItemsPage
         Grid.SetColumnSpan(Details, _isRoomForDetails ? 1 : 2);
     }
 
-    private void ShowTurnedOff() => _preferences?.Change(settings => settings with { HidesTurnedOff = false });
 
     private void OnItemClick(object sender, ItemClickEventArgs e)
     {
@@ -808,7 +853,7 @@ internal sealed partial class ItemsPage
         void ShowLabels(bool areShown)
         {
             Commands.DefaultLabelPosition = areShown ? CommandBarDefaultLabelPosition.Right : CommandBarDefaultLabelPosition.Collapsed;
-            foreach (var button in new FrameworkElement[] { NewButton, AddButton, ChooseThingButton, DefaultsButton, ModernMenuButton, DeleteAllButton, SelectButton, HideTurnedOffButton, CompactButton, SaveListButton, RefreshButton })
+            foreach (var button in new FrameworkElement[] { NewButton, AddButton, ChooseThingButton, DefaultsButton, ModernMenuButton, DeleteAllButton, SelectButton, ShownButton, CompactButton, SaveListButton, RefreshButton })
                 button.Width = areShown ? double.NaN : WidthWithoutLabel;
         }
 
@@ -817,8 +862,9 @@ internal sealed partial class ItemsPage
         {
             foreach (var button in new AppBarButton[] { NewButton, AddButton, DefaultsButton, ModernMenuButton, DeleteAllButton, SaveListButton, RefreshButton })
                 ToolTipService.SetToolTip(button, areShown ? button.Label : null);
-            foreach (var button in new[] { SelectButton, HideTurnedOffButton, CompactButton })
+            foreach (var button in new[] { SelectButton, CompactButton })
                 ToolTipService.SetToolTip(button, areShown ? button.Label : null);
+            ToolTipService.SetToolTip(ShownButton, areShown ? AutomationProperties.GetName(ShownButton) : null);
         }
     }
 
@@ -832,8 +878,12 @@ internal sealed partial class ItemsPage
         CloseDetails();
     }
 
-    private void OnHideTurnedOffClick(object sender, RoutedEventArgs e) =>
-        _preferences?.Change(settings => settings with { HidesTurnedOff = HideTurnedOffButton.IsChecked is true });
+    [DynamicWindowsRuntimeCast(typeof(RadioMenuFlyoutItem))]
+    private void OnShownClick(object sender, RoutedEventArgs e)
+    {
+        if (sender is RadioMenuFlyoutItem { Tag: ShownItems shown })
+            Show(shown);
+    }
 
     private void OnCompactClick(object sender, RoutedEventArgs e) =>
         _preferences?.Change(settings => settings with { IsCompact = CompactButton.IsChecked is true });
@@ -956,7 +1006,7 @@ internal sealed partial class ItemsPage
 
     private void OnRefreshClick(object sender, RoutedEventArgs e) => RefreshRequested?.Invoke(this, EventArgs.Empty);
 
-    private void OnShowHiddenClick(object sender, RoutedEventArgs e) => ShowTurnedOff();
+    private void OnShowHiddenClick(object sender, RoutedEventArgs e) => Show(ShownItems.All);
 
     private void OnEmptyButtonClick(object sender, RoutedEventArgs e) => _emptyAction?.Invoke();
 }

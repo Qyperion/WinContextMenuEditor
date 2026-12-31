@@ -340,6 +340,32 @@
   <data name="ShowTurnedOff" xml:space="preserve">
     <value>显示已禁用的菜单项</value>
   </data>
+  <data name="ShowAllItems" xml:space="preserve">
+    <value>显示所有项目</value>
+    <comment>A button under NothingOff.</comment>
+  </data>
+  <data name="NothingOff" xml:space="preserve">
+    <value>此处没有已关闭的项目</value>
+  </data>
+  <data name="NothingOffHint" xml:space="preserve">
+    <value>当前仅显示已关闭的项目。</value>
+  </data>
+  <data name="ShownAll" xml:space="preserve">
+    <value>所有项目</value>
+    <comment>A button that says which items are listed, and a choice in its menu.</comment>
+  </data>
+  <data name="ShownOn" xml:space="preserve">
+    <value>仅已启用</value>
+    <comment>See ShownAll.</comment>
+  </data>
+  <data name="ShownOff" xml:space="preserve">
+    <value>仅已关闭</value>
+    <comment>See ShownAll.</comment>
+  </data>
+  <data name="TurnedOffByOthers" xml:space="preserve">
+    <value>不清楚是谁关闭的：此应用的历史记录中没有相关内容。</value>
+    <comment>Stands in the details of an item.</comment>
+  </data>
   <data name="NothingHere" xml:space="preserve">
     <value>此处没有内容</value>
   </data>
@@ -460,6 +486,22 @@
   <data name="HiddenCountFormat" xml:space="preserve">
     <value>显示隐藏的已禁用菜单项：{0}</value>
   </data>
+  <data name="HiddenOnCountFormat" xml:space="preserve">
+    <value>同时显示已启用的项目：{0}</value>
+    <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="ShownItemsFormat" xml:space="preserve">
+    <value>显示：{0}</value>
+    <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
+  </data>
+  <data name="TurnedOffHereFormat" xml:space="preserve">
+    <value>在此应用中关闭：{0}</value>
+    <comment>{0} is a date with the time.</comment>
+  </data>
+  <data name="TurnedOffHereWithOthersFormat" xml:space="preserve">
+    <value>在此应用中与其他项目一起关闭：{0}</value>
+    <comment>{0} is a date with the time.</comment>
+  </data>
   <data name="CopyFieldFormat" xml:space="preserve">
     <value>复制：{0}</value>
     <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
@@ -509,9 +551,6 @@
   </data>
   <data name="MenusHeader.Content" xml:space="preserve">
     <value>右键菜单</value>
-  </data>
-  <data name="HideTurnedOffButton.Label" xml:space="preserve">
-    <value>隐藏已禁用项</value>
   </data>
   <data name="CompactButton.Label" xml:space="preserve">
     <value>紧凑</value>

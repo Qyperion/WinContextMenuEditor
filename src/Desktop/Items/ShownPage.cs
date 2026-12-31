@@ -11,7 +11,7 @@ namespace WinContextMenuEditor.Desktop.Items;
 /// <summary>A page of the list: what it is called and which items it takes.</summary>
 internal abstract record ShownPage(string Title)
 {
-    public abstract CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff);
+    public abstract CatalogPage Of(MenuCatalog catalog, ShownItems shown);
 
     public abstract string HintFor(CatalogPage? page);
 
@@ -30,7 +30,7 @@ internal abstract record ShownPage(string Title)
 
 internal sealed record TargetPage(ClickTarget Target) : ShownPage(Wording.Of(Target).Title)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.Of(catalog, Target, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.Of(catalog, Target, shown);
 
     public override string HintFor(CatalogPage? page) => Wording.Of(Target).Hint;
 
@@ -41,7 +41,7 @@ internal sealed record TargetPage(ClickTarget Target) : ShownPage(Wording.Of(Tar
 /// <param name="Thing">Null until the user has chosen one.</param>
 internal sealed record ThingPage(ClickedThing? Thing) : ShownPage(UiText.OneThing)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfClicked(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfClicked(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.OneThingHint;
 
@@ -50,7 +50,7 @@ internal sealed record ThingPage(ClickedThing? Thing) : ShownPage(UiText.OneThin
 
 internal sealed record TypePage(FileType Type) : ShownPage(UiText.FileTypes)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfType(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfType(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => Type.IsKindOfFolder ? UiText.FileTypesHintOfFolders : UiText.FileTypesHint;
 
@@ -60,21 +60,21 @@ internal sealed record TypePage(FileType Type) : ShownPage(UiText.FileTypes)
 /// <summary>The submenu that makes new files.</summary>
 internal sealed record NewFilesPage() : ShownPage(UiText.NewFiles)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfNewFiles(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfNewFiles(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.NewFilesHint;
 }
 
 internal sealed record SendToPage() : ShownPage(UiText.SendTo)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfSendTo(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfSendTo(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.SendToHint;
 }
 
 internal sealed record OpenWithPage() : ShownPage(UiText.OpenWith)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfOpenWith(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfOpenWith(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.OpenWithHint;
 }
@@ -82,7 +82,7 @@ internal sealed record OpenWithPage() : ShownPage(UiText.OpenWith)
 /// <summary>The menu under Win+X.</summary>
 internal sealed record WinXPage() : ShownPage(UiText.WinX)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfWinX(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfWinX(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.WinXHint;
 }
@@ -90,14 +90,14 @@ internal sealed record WinXPage() : ShownPage(UiText.WinX)
 /// <summary>What the user made with this app.</summary>
 internal sealed record OwnPage() : ShownPage(UiText.MyCommands)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfOwn(catalog, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfOwn(catalog, shown);
 
     public override string HintFor(CatalogPage? page) => UiText.MyCommandsHint;
 }
 
 internal sealed record AppsPage(bool IsWithTypes = false) : ShownPage(UiText.ByApp)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.ByApp(catalog, hidesTurnedOff, IsWithTypes);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.ByApp(catalog, shown, IsWithTypes);
 
     public override string HintFor(CatalogPage? page) => IsWithTypes ? UiText.ByAppWithTypesHint : UiText.ByAppHint;
 
@@ -109,7 +109,7 @@ internal sealed record AppsPage(bool IsWithTypes = false) : ShownPage(UiText.ByA
 /// <summary>What removed apps have left behind.</summary>
 internal sealed record LeftoversPage(bool IsWithTypes = false) : ShownPage(UiText.Leftovers)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfLeftovers(catalog, IsWithTypes);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfLeftovers(catalog, IsWithTypes);
 
     public override string HintFor(CatalogPage? page) => page?.Groups.Any(group => group.Items.Any(item => item.Lock is ItemLock.OpensFiles)) is true
         ? UiText.Sentences(UiText.LeftoversHint, UiText.LeftoversDoubleClickHint)
@@ -123,7 +123,7 @@ internal sealed record LeftoversPage(bool IsWithTypes = false) : ShownPage(UiTex
 /// <summary>What one of the suggestions stands for.</summary>
 internal sealed record SuggestedPage(KnownItem Known) : ShownPage(UiText.Suggested(Known.Id))
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfKnown(catalog, Known, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfKnown(catalog, Known, shown);
 
     public override string HintFor(CatalogPage? page) =>
         page?.Groups.Any(group => group.Items.Any(item => !item.CanBeSwitched)) is true ? UiText.Sentences(UiText.SuggestedItemsHint, UiText.SuggestedLockedHint) : UiText.SuggestedItemsHint;
@@ -134,14 +134,14 @@ internal sealed record SuggestedPage(KnownItem Known) : ShownPage(UiText.Suggest
 /// <summary>What other programs have added to the menus since the user looked last.</summary>
 internal sealed record NewsPage(IReadOnlyList<NewsEntry> News) : ShownPage(UiText.News)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.OfNews(catalog, News);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.OfNews(catalog, News);
 
     public override string HintFor(CatalogPage? page) => UiText.NewsHint;
 }
 
 internal sealed record SearchPage(SearchQuery Query) : ShownPage(UiText.SearchResults)
 {
-    public override CatalogPage Of(MenuCatalog catalog, bool hidesTurnedOff) => CatalogPage.Of(catalog, Query, hidesTurnedOff);
+    public override CatalogPage Of(MenuCatalog catalog, ShownItems shown) => CatalogPage.Of(catalog, Query, shown);
 
     public override string HintFor(CatalogPage? page) => page is null ? "" : UiText.Found(page.Count);
 }

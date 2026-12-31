@@ -34,7 +34,7 @@ public class PackagedNewFileTests
         AddBoth();
 
         // Act
-        var page = CatalogPage.OfNewFiles(_system.ReadCatalog(), hidesTurnedOff: false);
+        var page = CatalogPage.OfNewFiles(_system.ReadCatalog(), ShownItems.All);
 
         // Assert
         page.Groups.Select(part => string.Join(", ", part.Items.Select(item => item.Name))).Should().Equal("Folder, Archive", "Off file, RAR archive, Text, Bitmap image, Notes");
@@ -111,8 +111,8 @@ public class PackagedNewFileTests
         var catalog = _system.ReadCatalog();
 
         // Assert
-        CatalogPage.OfNewFiles(catalog, hidesTurnedOff: false).Groups[1].Items.Select(item => item.Name).Should().Equal("Off file", "RAR archive", "Notes");
-        CatalogPage.Of(catalog, SearchQuery.Parse(".txt")!, hidesTurnedOff: false).Count.Should().Be(1);
+        CatalogPage.OfNewFiles(catalog, ShownItems.All).Groups[1].Items.Select(item => item.Name).Should().Equal("Off file", "RAR archive", "Notes");
+        CatalogPage.Of(catalog, SearchQuery.Parse(".txt")!, ShownItems.All).Count.Should().Be(1);
         catalog.Items.OfType<NewFileItem>().Where(item => item.IsTakenByPackage).Should().ContainSingle("a copy still has it").Which.Extension.Should().Be(".txt");
     }
 
@@ -168,7 +168,7 @@ public class PackagedNewFileTests
         kept.Should().Contain(["Text", "Notes"], "Windows does not find the two together then, and shows both");
         Names().Should().Contain("Notes").And.NotContain("Text");
 
-        IEnumerable<string> Names() => CatalogPage.OfNewFiles(_system.ReadCatalog(), hidesTurnedOff: false).Groups.SelectMany(group => group.Items).Select(item => item.Name);
+        IEnumerable<string> Names() => CatalogPage.OfNewFiles(_system.ReadCatalog(), ShownItems.All).Groups.SelectMany(group => group.Items).Select(item => item.Name);
     }
 
     [Fact]
@@ -222,7 +222,7 @@ public class PackagedNewFileTests
         AddBoth();
 
         // Act & Assert
-        CatalogPage.Of(_system.ReadCatalog(), SearchQuery.Parse(text)!, hidesTurnedOff: false).Groups.Should().ContainSingle().Which.Items.Should().ContainSingle().Which.Name.Should().Be("Bitmap image");
+        CatalogPage.Of(_system.ReadCatalog(), SearchQuery.Parse(text)!, ShownItems.All).Groups.Should().ContainSingle().Which.Items.Should().ContainSingle().Which.Name.Should().Be("Bitmap image");
     }
 
     [Fact]
@@ -232,7 +232,7 @@ public class PackagedNewFileTests
         AddBoth();
 
         // Act & Assert
-        CatalogPage.ByApp(_system.ReadCatalog(), hidesTurnedOff: false).Groups.OfType<AppGroup>().Single(app => app.Name == "Paint").Items.Should().ContainSingle();
+        CatalogPage.ByApp(_system.ReadCatalog(), ShownItems.All).Groups.OfType<AppGroup>().Single(app => app.Name == "Paint").Items.Should().ContainSingle();
     }
 
     private static InstalledPackage PackageOf(string name, string displayName) => new()

@@ -108,7 +108,7 @@ public sealed class NewFileTests : IDisposable
         if (string.Join(", ", shown.Where(name => !_ofPackages.Contains(name))) != expected)
             shown = await OpenedMenu.OfNewFilesAsync(_registry, Hive.CurrentUser, _folder);
 
-        var parts = CatalogPage.OfNewFiles(Read(), hidesTurnedOff: true).Groups.Cast<NewFileGroup>().Select(part => string.Join(", ", part.Items.Select(item => item.Name)));
+        var parts = CatalogPage.OfNewFiles(Read(), ShownItems.On).Groups.Cast<NewFileGroup>().Select(part => string.Join(", ", part.Items.Select(item => item.Name)));
 
         string.Join(", ", shown.Where(name => !_ofPackages.Contains(name))).Should().Be(expected);
         string.Join(", , ", parts).Should().Be(expected, "the app shows the submenu as Windows does");

@@ -27,7 +27,7 @@ public class CatalogPageTests
     public void PageOfATarget_HasBothMenus_WithTheItemsOfWindowsLast()
     {
         // Act
-        var page = CatalogPage.Of(Catalog, ClickTarget.Files, hidesTurnedOff: false);
+        var page = CatalogPage.Of(Catalog, ClickTarget.Files, ShownItems.All);
 
         // Assert
         page.Groups.Cast<MenuGroup>().Select(group => group.Menu).Should().Equal(MenuKind.Modern, MenuKind.Classic);
@@ -68,7 +68,7 @@ public class CatalogPageTests
     public void MenuWithoutItems_HasNoGroup()
     {
         // Act
-        var page = CatalogPage.Of(Catalog, ClickTarget.Drives, hidesTurnedOff: false);
+        var page = CatalogPage.Of(Catalog, ClickTarget.Drives, ShownItems.All);
 
         // Assert
         page.Groups.Should().ContainSingle().Which.Should().BeOfType<MenuGroup>().Which.Menu.Should().Be(MenuKind.Classic);
@@ -78,11 +78,24 @@ public class CatalogPageTests
     public void TurnedOffItems_AreCounted_WhenTheyAreHidden()
     {
         // Act
-        var page = CatalogPage.Of(Catalog, ClickTarget.Files, hidesTurnedOff: true);
+        var page = CatalogPage.Of(Catalog, ClickTarget.Files, ShownItems.On);
 
         // Assert
         NamesIn(page).Should().NotContain("Edit here");
         (page.Count, page.HiddenCount).Should().Be((4, 1));
+    }
+
+    [Fact]
+    public void TurnedOffItems_AreListedAlone_AndTheRestIsCounted()
+    {
+        // Act
+        var (all, on, off) = (Of(ShownItems.All), Of(ShownItems.On), Of(ShownItems.Off));
+
+        // Assert
+        off.Groups.SelectMany(group => group.Items).Should().NotBeEmpty().And.OnlyContain(item => item.State == MenuItemState.Disabled);
+        (off.Count + on.Count, off.HiddenCount, on.HiddenCount).Should().Be((all.Count, on.Count, off.Count));
+
+        CatalogPage Of(ShownItems shown) => CatalogPage.Of(Catalog, ClickTarget.Files, shown);
     }
 
     [Fact]
@@ -92,7 +105,7 @@ public class CatalogPageTests
         var catalog = new MenuCatalog([TestItems.Verb("Tool") with { AreMarksComplete = false }], Gaps: []);
 
         // Act
-        var page = CatalogPage.Of(catalog, ClickTarget.Files, hidesTurnedOff: true);
+        var page = CatalogPage.Of(catalog, ClickTarget.Files, ShownItems.On);
 
         // Assert
         (page.Count, page.HiddenCount).Should().Be((1, 0));
@@ -102,7 +115,7 @@ public class CatalogPageTests
     public void Apps_HaveTheirItemsOfBothMenusTogether()
     {
         // Act
-        var page = CatalogPage.ByApp(Catalog, hidesTurnedOff: false);
+        var page = CatalogPage.ByApp(Catalog, ShownItems.All);
 
         // Assert
         page.Groups.Cast<AppGroup>().Select(group => (group.Name, group.Publisher, group.Items.Count)).Should().Equal(
@@ -117,7 +130,7 @@ public class CatalogPageTests
         var catalog = Catalog with { Items = [.. Catalog.Items, TestItems.Verb("Print", app: OwnerApp.Windows), TestItems.Verb("lost too", app: null), TestItems.Verb("Pack", app: "Packer"), TestItems.Verb("Open", app: "Packer") with { Lock = ItemLock.OpensFiles }] };
 
         // Act
-        var (all, shown) = (CatalogPage.ByApp(catalog, hidesTurnedOff: false), CatalogPage.ByApp(catalog, hidesTurnedOff: true));
+        var (all, shown) = (CatalogPage.ByApp(catalog, ShownItems.All), CatalogPage.ByApp(catalog, ShownItems.On));
 
         // Assert
         all.Groups.Cast<AppGroup>().Select(group => (group.Name, group.Items.Count, group.IsSeparateApp)).Should().Equal(
@@ -146,7 +159,7 @@ public class CatalogPageTests
 
         // Act
         var catalog = system.ReadCatalog();
-        var pages = Enum.GetValues<ClickTarget>().ToDictionary(target => target, target => CatalogPage.Of(catalog, target, hidesTurnedOff: false));
+        var pages = Enum.GetValues<ClickTarget>().ToDictionary(target => target, target => CatalogPage.Of(catalog, target, ShownItems.All));
 
         // Assert
         pages.Where(page => page.Value.Count > 0).Select(page => page.Key).Should().Equal(expected);
@@ -164,8 +177,8 @@ public class CatalogPageTests
         };
 
         // Act
-        var without = CatalogPage.ByApp(catalog, hidesTurnedOff: false);
-        var with = CatalogPage.ByApp(catalog, hidesTurnedOff: false, hasTypes: true);
+        var without = CatalogPage.ByApp(catalog, ShownItems.All);
+        var with = CatalogPage.ByApp(catalog, ShownItems.All, hasTypes: true);
 
         // Assert
         without.Count.Should().Be(6);
@@ -187,7 +200,7 @@ public class CatalogPageTests
     public void PageOfASearch_LooksAtAllTargets()
     {
         // Act
-        var page = CatalogPage.Of(Catalog, SearchQuery.Parse("zipper")!, hidesTurnedOff: false);
+        var page = CatalogPage.Of(Catalog, SearchQuery.Parse("zipper")!, ShownItems.All);
 
         // Assert
         NamesIn(page).Should().Equal("Open", "Zip");

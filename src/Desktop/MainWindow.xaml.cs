@@ -131,7 +131,7 @@ public sealed partial class MainWindow
         _preferences.Changed += (_, _) => ApplyTheme();
 
         var (registry, files, menuFiles, shortcuts, shell) = (parts.Registry, parts.Files, parts.MenuFiles, parts.Shortcuts, parts.Shell);
-        _changes = new ChangeActions(registry, menuFiles, shortcuts, parts.Types, parts.AppMenus, parts.Runner, () => parts.Helper.WillAsk, () => parts.Helper.IsProtected, shell, Root, Show, ShowChangedAsync);
+        _changes = new ChangeActions(registry, menuFiles, shortcuts, parts.Types, parts.AppMenus, parts.Runner, parts.Log, () => parts.Helper.WillAsk, () => parts.Helper.IsProtected, shell, Root, Show, ShowChangedAsync);
         var images = new IconImages(new ModuleIcons());
         (_updates, _icon, _watch) = (new UpdateActions(updates, shell, Show), parts.Icon, parts.NewWatch());
         _package = new MenuPackageActions(parts.Package, _updates.Version, _changes, _preferences, shell, Show, ShowChangedAsync);

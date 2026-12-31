@@ -8,6 +8,7 @@ using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Changes;
 using WinContextMenuEditor.Application.Copies;
 using WinContextMenuEditor.Application.NewFiles;
+using WinContextMenuEditor.Application.News;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Desktop.Items;
 using WinContextMenuEditor.Domain;
@@ -28,11 +29,12 @@ internal sealed class AppMenusChangedEventArgs(IReadOnlyList<Guid> classes) : Ev
 /// <summary>Everything in the window that changes the registry goes through here: it asks where that is due, makes the change,
 /// offers to undo it and has the menus read anew.</summary>
 /// <param name="appMenus">What the extensions of apps add by the settings of these apps.</param>
+/// <param name="log">What <paramref name="runner"/> records the changes in.</param>
 /// <param name="willAsk">True when the next write for all users brings up Windows' own question.</param>
 /// <param name="isHelperProtected">False when other programs could put a file of theirs in the place of the helper that is asked about.</param>
 /// <param name="root">What the dialogs lie over.</param>
 internal sealed class ChangeActions(
-    IRegistry registry, IMenuFiles files, IShortcuts shortcuts, IFileTypes types, AppMenuSettings appMenus, ChangeRunner runner, Func<bool> willAsk, Func<bool> isHelperProtected, IShell shell, FrameworkElement root, Action<Notice> notify, Func<Task> refresh)
+    IRegistry registry, IMenuFiles files, IShortcuts shortcuts, IFileTypes types, AppMenuSettings appMenus, ChangeRunner runner, IChangeLog log, Func<bool> willAsk, Func<bool> isHelperProtected, IShell shell, FrameworkElement root, Action<Notice> notify, Func<Task> refresh)
 {
     /// <summary>A copy may bring back hundreds of items, and nobody reads more than this before they answer.</summary>
     private const int MostLines = 200;
@@ -46,6 +48,7 @@ internal sealed class ChangeActions(
     private readonly WaitingSwitches<AppSwitch> _entries = new();
     private readonly WaitingSwitches<MenuSwitch> _arranged = new();
     private bool _hasEnded;
+    private (MenuCatalog? Catalog, Task<SwitchHistory> History)? _switches;
 
     /// <summary>What <see cref="WantedOf"/> says of an item is another thing now.</summary>
     public event EventHandler<SwitchedEventArgs>? Switched;
@@ -65,6 +68,14 @@ internal sealed class ChangeActions(
 
     /// <summary>How the user has arranged the modern menu, as it was last read; null where Windows has none that can be arranged.</summary>
     public MenuArrangement? Arrangement => Catalog?.Arrangement;
+
+    /// <summary>What this app has turned off, as it was when the menus were read last: after each change they are read anew.</summary>
+    public Task<SwitchHistory> SwitchHistoryAsync()
+    {
+        if (_switches is not { } read || !ReferenceEquals(read.Catalog, Catalog))
+            _switches = read = (Catalog, Task.Run(() => SwitchHistory.Read(log, registry, files)));
+        return read.History;
+    }
 
     /// <summary>The menu a right-click opens; null when it cannot be told.</summary>
     public async Task<(MenuKind Menu, bool IsSetByStartAllBack, bool IsClassicLost)?> FirstMenuAsync()

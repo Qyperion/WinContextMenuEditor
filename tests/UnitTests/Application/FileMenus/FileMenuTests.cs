@@ -15,11 +15,11 @@ public class FileMenuTests
     private readonly FakeSystem _system = new();
 
     /// <summary>The items in the order of the menu, those that are turned off in parentheses, and a line between the groups.</summary>
-    private string SendTo => TextOf(CatalogPage.OfSendTo(_system.ReadCatalog(), hidesTurnedOff: false) is var page
+    private string SendTo => TextOf(CatalogPage.OfSendTo(_system.ReadCatalog(), ShownItems.All) is var page
         // In the order of no language: that of the page is the user's.
         ? page with { Groups = [new MenuGroup(MenuKind.SendTo, [.. page.Groups.Single().Items.OrderBy(item => item.Name, StringComparer.Ordinal)])] } : null!);
 
-    private string WinX => TextOf(CatalogPage.OfWinX(_system.ReadCatalog(), hidesTurnedOff: false));
+    private string WinX => TextOf(CatalogPage.OfWinX(_system.ReadCatalog(), ShownItems.All));
 
     [Theory]
     [InlineData("send to: turn off", "(Hidden), (Mail), Papers, Tool")]

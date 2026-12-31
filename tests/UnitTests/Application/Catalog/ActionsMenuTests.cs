@@ -34,8 +34,8 @@ public class ActionsMenuTests
         item.Places.Select(place => place.ClassKey).Should().Equal(".jpg", ".jpeg", ".png");
         item.Targets.Should().Equal(ClickTarget.Files);
         PickedItems.Allows(item).Should().BeFalse();
-        new[] { ".png", ".jpg", ".gif" }.Select(type => CatalogPage.OfType(_system.ReadCatalog(new CatalogScope(new FileType(type))), hidesTurnedOff: true).Count).Should().Equal(1, 1, 0);
-        CatalogPage.ByApp(catalog, hidesTurnedOff: true).Groups.Cast<AppGroup>().Single().Name.Should().Be(OwnerApp.Windows);
+        new[] { ".png", ".jpg", ".gif" }.Select(type => CatalogPage.OfType(_system.ReadCatalog(new CatalogScope(new FileType(type))), ShownItems.On).Count).Should().Equal(1, 1, 0);
+        CatalogPage.ByApp(catalog, ShownItems.On).Groups.Cast<AppGroup>().Single().Name.Should().Be(OwnerApp.Windows);
     }
 
     [Theory]

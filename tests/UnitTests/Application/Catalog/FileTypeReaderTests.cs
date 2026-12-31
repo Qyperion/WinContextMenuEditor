@@ -29,13 +29,13 @@ public class FileTypeReaderTests
 
         // Act
         var catalog = Read(".txt");
-        var page = CatalogPage.OfType(catalog, hidesTurnedOff: false);
+        var page = CatalogPage.OfType(catalog, ShownItems.All);
 
         // Assert
         page.Groups.Cast<TypeGroup>().Select(group => $"{group.Key.Role}: {string.Join(", ", group.Items.Select(item => item.Name))}")
             .Should().Equal("Program: open, Print", "Type: Count", "Kind: Edit");
         catalog.Items.Select(item => item.Name).Should().Equal("All");
-        CatalogPage.Of(catalog, ClickTarget.Files, hidesTurnedOff: false).Count.Should().Be(1);
+        CatalogPage.Of(catalog, ClickTarget.Files, ShownItems.All).Count.Should().Be(1);
         catalog.Type!.Items.Should().AllSatisfy(item => item.Menu.Should().Be(MenuKind.OfType));
     }
 
@@ -91,7 +91,7 @@ public class FileTypeReaderTests
         _system.Registry.Add($@"HKCU\Software\Classes\{place}\shellex\ContextMenuHandlers\Extension");
 
         // Act
-        var page = CatalogPage.OfType(Read(type), hidesTurnedOff: false);
+        var page = CatalogPage.OfType(Read(type), ShownItems.All);
         var found = _system.ReadCatalog(new CatalogScope(HasAllTypes: true)).ItemsOfTypes;
 
         // Assert
@@ -302,8 +302,8 @@ public class FileTypeReaderTests
         // Assert
         catalog.Extensions.Should().Equal(".log", ".txt");
         catalog.ItemsOfTypes.Select(item => item.Name).Should().Equal("open", "Edit", "Runas");
-        CatalogPage.Of(catalog, SearchQuery.Parse("open")!, hidesTurnedOff: false).Count.Should().Be(1);
-        CatalogPage.Of(_system.ReadCatalog(), SearchQuery.Parse("open")!, hidesTurnedOff: false).Count.Should().Be(0);
+        CatalogPage.Of(catalog, SearchQuery.Parse("open")!, ShownItems.All).Count.Should().Be(1);
+        CatalogPage.Of(_system.ReadCatalog(), SearchQuery.Parse("open")!, ShownItems.All).Count.Should().Be(0);
     }
 
     [Fact]
@@ -324,7 +324,7 @@ public class FileTypeReaderTests
         items.Select(item => (item.Name, item.Lock)).Should().Equal(("open", ItemLock.OpensFiles), ("view", ItemLock.OpensFiles), ("zoom", null));
     }
 
-    private static IEnumerable<string> GroupsOf(MenuCatalog catalog) => CatalogPage.OfType(catalog, hidesTurnedOff: false).Groups.Select(group =>
+    private static IEnumerable<string> GroupsOf(MenuCatalog catalog) => CatalogPage.OfType(catalog, ShownItems.All).Groups.Select(group =>
         $"{(group is TypeGroup { Key.Place.ClassKey: var key } ? key : ((MenuGroup)group).Menu.ToString())}: {string.Join(", ", group.Items.Select(item => item.Name))}");
 
     private void AddPackage(string type)

@@ -10,6 +10,10 @@
     SizeChanged="OnSizeChanged">
 
     <UserControl.Resources>
+        <Style x:Name="MarkedIcon" TargetType="FontIcon">
+            <Setter Property="Foreground" Value="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+        </Style>
+
         <CollectionViewSource x:Name="Groups" IsSourceGrouped="True" />
 
         <Style x:Key="SecondLine" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
@@ -211,11 +215,18 @@
                             <FontIcon Glyph="&#xE762;" />
                         </AppBarToggleButton.Icon>
                     </AppBarToggleButton>
-                    <AppBarToggleButton x:Name="HideTurnedOffButton" x:Uid="HideTurnedOffButton" Click="OnHideTurnedOffClick">
-                        <AppBarToggleButton.Icon>
-                            <FontIcon Glyph="&#xED1A;" />
-                        </AppBarToggleButton.Icon>
-                    </AppBarToggleButton>
+                    <AppBarButton x:Name="ShownButton">
+                        <AppBarButton.Icon>
+                            <FontIcon x:Name="ShownIcon" Glyph="&#xE71C;" />
+                        </AppBarButton.Icon>
+                        <AppBarButton.Flyout>
+                            <MenuFlyout>
+                                <RadioMenuFlyoutItem x:Name="AllChoice" Click="OnShownClick" />
+                                <RadioMenuFlyoutItem x:Name="OnChoice" Click="OnShownClick" />
+                                <RadioMenuFlyoutItem x:Name="OffChoice" Click="OnShownClick" />
+                            </MenuFlyout>
+                        </AppBarButton.Flyout>
+                    </AppBarButton>
                     <AppBarToggleButton x:Name="CompactButton" x:Uid="CompactButton" Click="OnCompactClick">
                         <AppBarToggleButton.Icon>
                             <FontIcon Glyph="&#xE8FD;" />

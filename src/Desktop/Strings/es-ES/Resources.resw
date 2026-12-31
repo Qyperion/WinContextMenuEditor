@@ -340,6 +340,32 @@
   <data name="ShowTurnedOff" xml:space="preserve">
     <value>Mostrar elementos desactivados</value>
   </data>
+  <data name="ShowAllItems" xml:space="preserve">
+    <value>Mostrar todos los elementos</value>
+    <comment>A button under NothingOff.</comment>
+  </data>
+  <data name="NothingOff" xml:space="preserve">
+    <value>Aquí no hay nada desactivado</value>
+  </data>
+  <data name="NothingOffHint" xml:space="preserve">
+    <value>Ahora solo se muestran los elementos desactivados.</value>
+  </data>
+  <data name="ShownAll" xml:space="preserve">
+    <value>Todos los elementos</value>
+    <comment>A button that says which items are listed, and a choice in its menu.</comment>
+  </data>
+  <data name="ShownOn" xml:space="preserve">
+    <value>Solo activados</value>
+    <comment>See ShownAll.</comment>
+  </data>
+  <data name="ShownOff" xml:space="preserve">
+    <value>Solo desactivados</value>
+    <comment>See ShownAll.</comment>
+  </data>
+  <data name="TurnedOffByOthers" xml:space="preserve">
+    <value>No se sabe quién lo desactivó: en el historial de esta aplicación no hay nada al respecto.</value>
+    <comment>Stands in the details of an item.</comment>
+  </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Aquí no hay nada</value>
   </data>
@@ -460,6 +486,22 @@
   <data name="HiddenCountFormat" xml:space="preserve">
     <value>Mostrar elementos desactivados que están ocultos: {0}</value>
   </data>
+  <data name="HiddenOnCountFormat" xml:space="preserve">
+    <value>Mostrar también los elementos activados: {0}</value>
+    <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="ShownItemsFormat" xml:space="preserve">
+    <value>Se muestra: {0}</value>
+    <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
+  </data>
+  <data name="TurnedOffHereFormat" xml:space="preserve">
+    <value>Desactivado en esta aplicación: {0}</value>
+    <comment>{0} is a date with the time.</comment>
+  </data>
+  <data name="TurnedOffHereWithOthersFormat" xml:space="preserve">
+    <value>Desactivado en esta aplicación junto con otros elementos: {0}</value>
+    <comment>{0} is a date with the time.</comment>
+  </data>
   <data name="CopyFieldFormat" xml:space="preserve">
     <value>Copiar: {0}</value>
     <comment>Copies to the clipboard. {0} is FieldCommand, FieldKey and so on.</comment>
@@ -509,9 +551,6 @@
   </data>
   <data name="MenusHeader.Content" xml:space="preserve">
     <value>Menús contextuales de</value>
-  </data>
-  <data name="HideTurnedOffButton.Label" xml:space="preserve">
-    <value>Ocultar desactivados</value>
   </data>
   <data name="CompactButton.Label" xml:space="preserve">
     <value>Compacta</value>

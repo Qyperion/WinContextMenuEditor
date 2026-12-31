@@ -37,6 +37,7 @@ internal sealed partial class ItemDetails
     {
         InitializeComponent();
         Entries.LostKeyboard += (_, _) => FocusFirst();
+        SwitchedOff.LostKeyboard += (_, _) => FocusFirst();
     }
 
     public event EventHandler? CloseRequested;
@@ -103,6 +104,7 @@ internal sealed partial class ItemDetails
         Entries.Show(row.Item, changes);
         PlacePart.Show(PlacedCommands.With(row.Item, changes), changes);
         Bindings.Update();
+        _ = SwitchedOff.ShowAsync(row.Item, changes);
         _ = Signature.ShowAsync(row.Item, actions.Signatures);
         if (!staysInPlace)
             Scroller.ChangeView(horizontalOffset: null, verticalOffset: 0, zoomFactor: null, disableAnimation: true);

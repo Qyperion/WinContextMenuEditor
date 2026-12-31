@@ -74,8 +74,8 @@ public class ArrangedMenuTests
             PickedItems.Allows(item).Should().BeTrue();
             ListedItem.Of(item).Registered.Should().StartWith($@"{ArrangedScenes.User}\verbs\");
         });
-        CatalogPage.ByApp(catalog, hidesTurnedOff: false).Groups.Should().ContainSingle().Which.Items.Should().HaveCount(5);
-        CatalogPage.Of(catalog, SearchQuery.Parse(@"verbs\copyaspath")!, hidesTurnedOff: false).Count.Should().Be(1);
+        CatalogPage.ByApp(catalog, ShownItems.All).Groups.Should().ContainSingle().Which.Items.Should().HaveCount(5);
+        CatalogPage.Of(catalog, SearchQuery.Parse(@"verbs\copyaspath")!, ShownItems.All).Count.Should().Be(1);
         CatalogPage.OfAll(catalog).Count.Should().Be(5);
     }
 
@@ -218,7 +218,7 @@ public class ArrangedMenuTests
         var system = WithTypes(ArrangedScenes.Live());
 
         // Act
-        var page = CatalogPage.OfType(system.ReadCatalog(new CatalogScope(new FileType(type))), hidesTurnedOff: false);
+        var page = CatalogPage.OfType(system.ReadCatalog(new CatalogScope(new FileType(type))), ShownItems.All);
 
         // Assert
         string.Join(' ', page.Groups.SelectMany(group => group.Items).OfType<SwitchedCommand>().Select(item => item.Key.Name)).Should().Be(expected);

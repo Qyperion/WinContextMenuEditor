@@ -143,7 +143,7 @@ public class AdviserTests
         (plan.Subject, plan.ItemCount).Should().Be(("<PinToStart>", 1));
         after.IsOn.Should().BeFalse("nothing is left that could be turned off");
         PlacesOf(after.Staying).Should().Equal(Programs);
-        PlacesOf([.. CatalogPage.OfKnown(Catalog(), after.Known, hidesTurnedOff: false).Groups.SelectMany(group => group.Items)]).Should().BeEquivalentTo([MenuPlace.Folder, Programs]);
+        PlacesOf([.. CatalogPage.OfKnown(Catalog(), after.Known, ShownItems.All).Groups.SelectMany(group => group.Items)]).Should().BeEquivalentTo([MenuPlace.Folder, Programs]);
     }
 
     [Fact]

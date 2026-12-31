@@ -30,7 +30,7 @@ public class OwnCommandTests
     public void CommandInTwoPlaces_IsOneOfTheUser()
     {
         // Act
-        var page = CatalogPage.OfOwn(Catalog, hidesTurnedOff: false);
+        var page = CatalogPage.OfOwn(Catalog, ShownItems.All);
 
         // Assert
         var item = page.Groups.Single().Items.Should().ContainSingle().Subject;

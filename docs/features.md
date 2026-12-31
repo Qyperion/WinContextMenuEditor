@@ -16,7 +16,9 @@
   it knows the item, and keeps the other one in the details.
 - **Search all menus** by name, app, command, file, registry key, class ID or package. “7zip” finds “7-Zip”. The items of single file types are
   searched when you ask for it, since that takes a few seconds.
-- **Details.** Why an item is off, what's wrong with it, who signed its program, and which keys and files it comes from.
+- **Only what's off.** Have any page, the search and **By app** list only the items that are turned off, or only those that are on.
+- **Details.** Why an item is off and since when, what's wrong with it, who signed its program, and which keys and files it comes from. If this app turned it off, you can undo that
+  right there. If something else did, the app says that it doesn't know.
 - **See what it adds.** The texts, icons and submenus an extension or app puts into the menu.
 - **Measure how long the menu waits** for each item of a file, or let the page **Speed** measure all menus at once, and see
   [which item is the slowest](menus.md#find-what-makes-the-menu-slow).

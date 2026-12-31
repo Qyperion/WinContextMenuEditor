@@ -83,7 +83,7 @@ public class OpenWithTests
         items.Where(item => item.CanBeDeleted).Select(item => item.Name).Should().Equal("Viewer");
         _system.PlannerOf(_system.ReadCatalog()).OpenWith.Has(@"D:\Editor.exe").Should().BeTrue();
         _system.PlannerOf(_system.ReadCatalog()).OpenWith.Has(@"D:\empty.exe").Should().BeFalse("nothing would start it");
-        CatalogPage.ByApp(_system.ReadCatalog(), hidesTurnedOff: false).Count.Should().Be(0, "to be offered is no item of an app");
+        CatalogPage.ByApp(_system.ReadCatalog(), ShownItems.All).Count.Should().Be(0, "to be offered is no item of an app");
     }
 
     [Theory]

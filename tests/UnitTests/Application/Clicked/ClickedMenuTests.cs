@@ -48,7 +48,7 @@ public class ClickedMenuTests
     {
         // Act
         var menu = MenuOf(new ClickedThing(@"C:\a.lnk", ClickedKind.File, new FileType(".lnk"), new ClickedThing(@"C:\a.txt", ClickedKind.File, new FileType(".txt"))));
-        var page = CatalogPage.OfClicked(Catalog(menu.Thing), hidesTurnedOff: false);
+        var page = CatalogPage.OfClicked(Catalog(menu.Thing), ShownItems.All);
 
         // Assert
         menu.OfTarget.Select(entry => entry.Item.Name).Should().Equal("of Text", @"of SystemFileAssociations\.txt", @"of SystemFileAssociations\text", "of *");
@@ -104,7 +104,7 @@ public class ClickedMenuTests
         _system.WithShare();
 
         // Act
-        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), hidesTurnedOff: false);
+        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), ShownItems.All);
 
         // Assert
         page.Groups.Cast<ClickedGroup>().Where(group => group.Menu is MenuKind.Modern).SelectMany(group => group.Items).Select(item => item.Name).Should().Equal(isShown ? ["Share"] : []);
@@ -152,7 +152,7 @@ public class ClickedMenuTests
             _system.Registry.Add($@"HKCU\Software\WinContextMenuEditor\ModernMenu\shell\WinContextMenuEditor.{name}", ("MUIVerb", name), ("Places", places), ("Extensions", ".txt"));
 
         // Act
-        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), hidesTurnedOff: false);
+        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), ShownItems.All);
 
         // Assert
         page.Groups.Cast<ClickedGroup>().Where(group => group.Menu is MenuKind.Modern).SelectMany(group => group.Items).Select(item => item.Name)
@@ -183,7 +183,7 @@ public class ClickedMenuTests
         _system.WithPackage(new InstalledPackage { FullName = "Tool_1", FamilyName = "Tool_abc", DisplayName = "Tool" }, manifest);
 
         // Act
-        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), hidesTurnedOff: false);
+        var page = CatalogPage.OfClicked(Catalog(new ClickedThing(path, kind, type is null ? null : new FileType(type))), ShownItems.All);
 
         // Assert
         var modern = page.Groups.Cast<ClickedGroup>().Where(group => group.Menu is MenuKind.Modern).SelectMany(group => group.Items).Select(item => item.Name);
@@ -198,11 +198,13 @@ public class ClickedMenuTests
         var catalog = Catalog(new ClickedThing(@"C:\a", ClickedKind.File, FileType.Unknown));
 
         // Act
-        var (all, some) = (CatalogPage.OfClicked(catalog, hidesTurnedOff: false), CatalogPage.OfClicked(catalog, hidesTurnedOff: true));
+        var (all, some) = (CatalogPage.OfClicked(catalog, ShownItems.All), CatalogPage.OfClicked(catalog, ShownItems.On));
+        var off = CatalogPage.OfClicked(catalog, ShownItems.Off);
 
         // Assert
         (all.Count, all.HiddenCount).Should().Be((4, 0));
         (some.Count, some.HiddenCount).Should().Be((3, 1));
+        (off.Count, off.HiddenCount).Should().Be((1, 3));
     }
 
     private FakeRegistry Command(string place, string text, string? name = null) =>

@@ -214,6 +214,13 @@ internal static class UiText
     public static string AllHidden => Get();
     public static string AllHiddenHint => Get();
     public static string ShowTurnedOff => Get();
+    public static string ShowAllItems => Get();
+    public static string NothingOff => Get();
+    public static string NothingOffHint => Get();
+    public static string ShownAll => Get();
+    public static string ShownOn => Get();
+    public static string ShownOff => Get();
+    public static string TurnedOffByOthers => Get();
     public static string NothingHere => Get();
     public static string NothingHereHint => Get();
     public static string ReadingFailed => Get();
@@ -795,6 +802,10 @@ internal static class UiText
     private static string MoreTypesFormat => Get();
     private static string FoundFormat => Get();
     private static string HiddenCountFormat => Get();
+    private static string HiddenOnCountFormat => Get();
+    private static string ShownItemsFormat => Get();
+    private static string TurnedOffHereFormat => Get();
+    private static string TurnedOffHereWithOthersFormat => Get();
     private static string CopyFieldFormat => Get();
     private static string GoneFormat => Get();
     private static string SignedByFormat => Get();
@@ -1045,6 +1056,10 @@ internal static class UiText
     public static string Found(int count) => Format(FoundFormat, count);
 
     public static string HiddenCount(int count) => Format(HiddenCountFormat, count);
+    public static string HiddenOnCount(int count) => Format(HiddenOnCountFormat, count);
+    public static string ShownItems(string items) => Format(ShownItemsFormat, items);
+    public static string TurnedOffHere(string time) => Format(TurnedOffHereFormat, time);
+    public static string TurnedOffHereWithOthers(string time) => Format(TurnedOffHereWithOthersFormat, time);
 
     public static string CopyField(string field) => Format(CopyFieldFormat, field);
 

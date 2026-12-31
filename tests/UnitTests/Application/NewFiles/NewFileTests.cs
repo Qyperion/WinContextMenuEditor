@@ -16,7 +16,7 @@ public class NewFileTests
     private readonly FakeSystem _system = new();
 
     /// <summary>The submenu as it is shown: those above the line, a line, those below it; the ones that are turned off in parentheses.</summary>
-    private string Menu => string.Join(" - ", CatalogPage.OfNewFiles(_system.ReadCatalog(), hidesTurnedOff: false).Groups.Select(part =>
+    private string Menu => string.Join(" - ", CatalogPage.OfNewFiles(_system.ReadCatalog(), ShownItems.All).Groups.Select(part =>
         string.Join(", ", part.Items.Select(item => item.State is MenuItemState.Disabled ? $"({item.Name})" : item.Name))));
 
     [Fact]

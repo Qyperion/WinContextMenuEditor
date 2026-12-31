@@ -32,6 +32,7 @@ internal sealed partial class ItemDetails
 
     private ItemActions? _actions;
     private ChangeActions? _changes;
+    private bool _asksForTypes;
 
     public ItemDetails()
     {
@@ -81,8 +82,10 @@ internal sealed partial class ItemDetails
     private (ItemsControl List, List<string> Lines)[] Buttons =>
         [(MarkList, Marks.ConvertAll(mark => mark.Place)), (FieldList, Fields.ConvertAll(fact => fact.Label)), (ActionList, Actions.ConvertAll(action => action.Text))];
 
-    public void Show(ItemRow row, ItemActions actions, ChangeActions changes, ICommandPages pages, SpecialMenus special)
+    /// <param name="asksForTypes">See <see cref="ChangeActions.SwitchAsync(MenuItem, bool, bool)"/>.</param>
+    public void Show(ItemRow row, ItemActions actions, ChangeActions changes, ICommandPages pages, SpecialMenus special, bool asksForTypes)
     {
+        _asksForTypes = asksForTypes;
         // Read anew, they must not slip away from under the keyboard.
         var staysInPlace = Row?.Item.IsSameAs(row.Item) is true && HasFocus;
         var focused = staysInPlace ? FocusedLine() : null;
@@ -104,6 +107,7 @@ internal sealed partial class ItemDetails
         Entries.Show(row.Item, changes);
         PlacePart.Show(PlacedCommands.With(row.Item, changes), changes);
         Bindings.Update();
+        _ = Elsewhere.ShowAsync(row.Item, asksForTypes ? changes : null);
         _ = SwitchedOff.ShowAsync(row.Item, changes);
         _ = Signature.ShowAsync(row.Item, actions.Signatures);
         if (!staysInPlace)
@@ -146,7 +150,7 @@ internal sealed partial class ItemDetails
     private async void OnToggled(object sender, RoutedEventArgs e)
     {
         if (Row is { } row && _changes is not null && Switch.IsOn != row.IsOn)
-            await _changes.SwitchAsync(row.Item, Switch.IsOn);
+            await _changes.SwitchAsync(row.Item, Switch.IsOn, _asksForTypes);
     }
 
     private void OnLooked(object? sender, EventArgs e) => Looked?.Invoke(this, e);

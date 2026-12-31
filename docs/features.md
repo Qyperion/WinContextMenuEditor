@@ -35,6 +35,7 @@
 - **Only with Shift.** Keep a command you seldom need out of the way: it shows only while you hold down Shift.
   [Which items can do that](menus.md#show-an-item-only-with-shift)
 - **Turned off by another program?** Turn the item on here like any other.
+- **For every type of file.** Turn a command off for `.mp4`, and the app offers to do the same for [all other types](menus.md#file-types) that have it.
 - **Many at once.** Press **Select**, or click with Ctrl or Shift held down, or take all items of an app. It's one question, one entry in the
   history and one undo.
 - **Single entries of 7-Zip, WinRAR, Bandizip and the NVIDIA Control Panel.** Turn them on or off, or take them out of their submenu. The app

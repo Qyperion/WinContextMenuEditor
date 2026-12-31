@@ -158,6 +158,7 @@ public sealed partial class MainWindow
 
     private void InitializeAdvice(IconImages images, SurveyedMenus surveyed)
     {
+        _changes.Elsewhere = new SameItemsFinder(_reader);
         Items.Watch(surveyed, Show);
         Suggestions.Initialize(_changes, images, () => WorkComputer.IsThis);
         Speed.Initialize(_changes, images, surveyed, Show);
@@ -829,6 +830,8 @@ public sealed partial class MainWindow
             return;
 
         var isChanged = _watch.HasChanged && _changes is { IsBusy: false, IsAsking: false };
+        if (isChanged)
+            _changes.Elsewhere?.Forget();
         if (_reading.IsCompleted && (isChanged || await _changes.IsArrangedAnewAsync()) && !_isClosed)
             await ReadAsync();
         if (object.Equals(_shown, Settings) && !_isClosed)
@@ -1024,6 +1027,7 @@ public sealed partial class MainWindow
     private async Task RefreshAsync()
     {
         Items.ForgetLooks();
+        _changes.Elsewhere?.Forget();
 
         // What is at the path may be something else by now, or answer at last.
         if (_page is ThingPage { Thing: { } thing } && object.Equals(Navigation.SelectedItem, _thingItem))

@@ -91,7 +91,7 @@ Undo any change in the history, in any order, even weeks later. A [copy](docs/co
 | **New** | Turn items off, rename them, add a type of file, keep your own order |
 | **Send to** and **Win+X** | Add, rename and turn off shortcuts, bring back those of Windows |
 | **Open with** | Choose which programs Windows offers for any file |
-| **File types** | See what only `.jpg` files, videos, archives or shortcuts have in their menu |
+| **File types** | See what only `.jpg` files, videos, archives or shortcuts have in their menu, and turn an item off for all types at once |
 | **Leftovers** | Find items of programs that are long gone, and delete them all at once |
 
 **Want the old menu back?** The app can make every right-click [open the classic one](docs/classic-menu.md), also where the registry tweak has stopped working. It can also turn off single entries of 7-Zip, WinRAR and Bandizip. See [Features](docs/features.md) for everything it can do.

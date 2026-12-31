@@ -70,6 +70,10 @@ internal sealed class FileTypeReader(IRegistry registry, IFileTypes types, Class
         ];
     }
 
+    /// <summary>The items of a single place that several types have.</summary>
+    /// <param name="ofTypes">All of them: what one only shows may be what opens another.</param>
+    public IEnumerable<ClassicMenuItem> ReadPlace(MenuPlace place, IEnumerable<FileType> ofTypes) => ItemsOf(place, [.. ofTypes.SelectMany(UsesOf).Where(use => use.Key.Place == place)], []);
+
     private IEnumerable<KeyUse> UsesOf(FileType type)
     {
         var keys = KeysOf(type).ToList();

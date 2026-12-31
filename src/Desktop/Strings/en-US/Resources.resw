@@ -907,6 +907,42 @@
   <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
     <value>{0} item is turned off for you|{0} items are turned off for you</value>
   </data>
+  <data name="TurnedOffInPlacesFormat" xml:space="preserve">
+    <value>“{0}” is turned off for you. Places: {1}</value>
+    <comment>{0} is an item, {1} a number of 2 or more: the item is registered for several types of files.</comment>
+  </data>
+  <data name="TurnedOnInPlacesFormat" xml:space="preserve">
+    <value>“{0}” is turned on. Places: {1}</value>
+    <comment>See TurnedOffInPlacesFormat.</comment>
+  </data>
+  <data name="SameElsewhereFormat" xml:space="preserve">
+    <value>“{0}” is there for other files too</value>
+    <comment>The title of a question. {0} is an item in the menu of a type of files.</comment>
+  </data>
+  <data name="AlsoForTypesFormat" xml:space="preserve">
+    <value>The same item is there for: {0}</value>
+    <comment>{0} is a list such as “.avi, .mkv, .mp3 and 76 more”.</comment>
+  </data>
+  <data name="SwitchedTogetherFormat" xml:space="preserve">
+    <value>These have it from one place and can only be changed together: {0}</value>
+    <comment>{0} is a list of types of files, that of the page among them.</comment>
+  </data>
+  <data name="KeptSinceItOpensFormat" xml:space="preserve">
+    <value>It stays for these, since it opens them with a double-click: {0}</value>
+    <comment>{0} is a list of types of files.</comment>
+  </data>
+  <data name="AllTypesFormat" xml:space="preserve">
+    <value>For all ({0})</value>
+    <comment>A button. {0} is a number of types of files.</comment>
+  </data>
+  <data name="OnlyTypeFormat" xml:space="preserve">
+    <value>Only for {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+  </data>
+  <data name="OnlyTheseTypesFormat" xml:space="preserve">
+    <value>Only these ({0})</value>
+    <comment>A button. {0} is a number of types of files that can only be changed together.</comment>
+  </data>
   <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
     <value>{0} item is turned off for all users|{0} items are turned off for all users</value>
   </data>
@@ -2482,6 +2518,22 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Search the items of single file types too</value>
+  </data>
+  <data name="AlsoForAllFiles" xml:space="preserve">
+    <value>The same item is there for all files as well.</value>
+    <comment>Of an item in the menu of one type of files.</comment>
+  </data>
+  <data name="AlsoForFilesAndFolders" xml:space="preserve">
+    <value>The same item is there for all files and folders as well. Turned on or off for all of them, it changes in the menu of folders too.</value>
+    <comment>See AlsoForAllFiles.</comment>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>For all files</value>
+    <comment>A button.</comment>
+  </data>
+  <data name="AllFilesAndFolders" xml:space="preserve">
+    <value>For all of them</value>
+    <comment>A button.</comment>
   </data>
   <data name="AskShown" xml:space="preserve">
     <value>Ask the extensions what they show</value>

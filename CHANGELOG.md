@@ -10,6 +10,7 @@ What is new for the people who use the app. The newest version comes first.
 - Lists only the items that are turned off, if you want that, on every page, in the search and by app, and says of each when it was turned off in this app.
 - Finds an item by the words you have seen in the menu, though it is registered by another name: the extensions are asked what they show, once you want that, also for a file of
   yours.
+- Turns a command off for all types of files that have it, from the page of any one of them, as one change.
 
 ## 1.1.0
 

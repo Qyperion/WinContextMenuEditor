@@ -907,6 +907,42 @@
   <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
     <value>{0} voce disattivata per te|{0} voci disattivate per te</value>
   </data>
+  <data name="TurnedOffInPlacesFormat" xml:space="preserve">
+    <value>Voce “{0}” disattivata per te. Posizioni: {1}</value>
+    <comment>{0} is an item, {1} a number of 2 or more: the item is registered for several types of files.</comment>
+  </data>
+  <data name="TurnedOnInPlacesFormat" xml:space="preserve">
+    <value>Voce “{0}” attivata. Posizioni: {1}</value>
+    <comment>See TurnedOffInPlacesFormat.</comment>
+  </data>
+  <data name="SameElsewhereFormat" xml:space="preserve">
+    <value>“{0}” c’è anche per altri file</value>
+    <comment>The title of a question. {0} is an item in the menu of a type of files.</comment>
+  </data>
+  <data name="AlsoForTypesFormat" xml:space="preserve">
+    <value>La stessa voce c’è anche per: {0}</value>
+    <comment>{0} is a list such as “.avi, .mkv, .mp3 and 76 more”.</comment>
+  </data>
+  <data name="SwitchedTogetherFormat" xml:space="preserve">
+    <value>Questi lo hanno da un unico punto e si possono cambiare solo insieme: {0}</value>
+    <comment>{0} is a list of types of files, that of the page among them.</comment>
+  </data>
+  <data name="KeptSinceItOpensFormat" xml:space="preserve">
+    <value>Resta per questi, perché li apre con un doppio clic: {0}</value>
+    <comment>{0} is a list of types of files.</comment>
+  </data>
+  <data name="AllTypesFormat" xml:space="preserve">
+    <value>Per tutti ({0})</value>
+    <comment>A button. {0} is a number of types of files.</comment>
+  </data>
+  <data name="OnlyTypeFormat" xml:space="preserve">
+    <value>Solo per {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+  </data>
+  <data name="OnlyTheseTypesFormat" xml:space="preserve">
+    <value>Solo questi ({0})</value>
+    <comment>A button. {0} is a number of types of files that can only be changed together.</comment>
+  </data>
   <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
     <value>{0} voce disattivata per tutti gli utenti|{0} voci disattivate per tutti gli utenti</value>
   </data>
@@ -2482,6 +2518,22 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Cerca anche le voci dei singoli tipi di file</value>
+  </data>
+  <data name="AlsoForAllFiles" xml:space="preserve">
+    <value>La stessa voce c’è anche per tutti i file.</value>
+    <comment>Of an item in the menu of one type of files.</comment>
+  </data>
+  <data name="AlsoForFilesAndFolders" xml:space="preserve">
+    <value>La stessa voce c’è anche per tutti i file e le cartelle. Se la cambi per tutti, cambia anche nel menu delle cartelle.</value>
+    <comment>See AlsoForAllFiles.</comment>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>Per tutti i file</value>
+    <comment>A button.</comment>
+  </data>
+  <data name="AllFilesAndFolders" xml:space="preserve">
+    <value>Per tutti</value>
+    <comment>A button.</comment>
   </data>
   <data name="AskShown" xml:space="preserve">
     <value>Chiedi alle estensioni cosa mostrano</value>

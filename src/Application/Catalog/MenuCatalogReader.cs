@@ -56,6 +56,25 @@ public sealed class MenuCatalogReader(
             return ReadTypes(catalog, scope);
     }
 
+    /// <summary>Finds out what the types of files have by the names of the keys. Nobody has to wait for that who wants something else meanwhile.</summary>
+    public TypePlaces ReadTypePlaces(MenuCatalog catalog)
+    {
+        ArgumentNullException.ThrowIfNull(catalog);
+
+        return new TypePlaces(registry, types, catalog.Extensions);
+    }
+
+    /// <summary>Finds where else files have an item.</summary>
+    /// <inheritdoc cref="SameItemReader.Read"/>
+    public SameItems? SameAs(MenuCatalog catalog, TypePlaces places, MenuItem item)
+    {
+        ArgumentNullException.ThrowIfNull(catalog);
+        ArgumentNullException.ThrowIfNull(places);
+
+        lock (_reading)
+            return new SameItemReader(registry, new FileTypeReader(registry, types, Known.Classic, Known.ClassNames)).Read(catalog, places, item);
+    }
+
     /// <summary>The items of a place that no type of files has, so that the catalog does not tell of them.</summary>
     internal IReadOnlyList<ClassicMenuItem> ReadAlone(MenuPlace place)
     {

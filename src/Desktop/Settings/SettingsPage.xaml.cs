@@ -98,7 +98,7 @@ internal sealed partial class SettingsPage
         FirstMenuBox.IsEnabled = _firstMenu is not null && !isSetByOther;
         FirstMenuHint.Visibility = isSetByOther ? Visibility.Collapsed : Visibility.Visible;
         StartAllBackHint.Visibility = isSetByOther ? Visibility.Visible : Visibility.Collapsed;
-        LostClassicBar.IsOpen = first is { IsClassicLost: true };
+        LostClassicBar.Visibility = first is { IsClassicLost: true } ? Visibility.Visible : Visibility.Collapsed;
     }
 
     /// <summary>Shows how the modern menu is arranged, and whether the commands of the user are in it.</summary>
@@ -224,7 +224,7 @@ internal sealed partial class SettingsPage
         await OpenFirstAsync(menu);
 
         // The button that was pressed is gone.
-        if (!_isClosed && !LostClassicBar.IsOpen)
+        if (!_isClosed && LostClassicBar.Visibility is Visibility.Collapsed)
             FirstMenuBox.Focus(FocusState.Programmatic);
     }
 

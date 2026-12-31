@@ -135,9 +135,13 @@ internal sealed class ChangeActions(
     /// <summary>What the user has switched the item to while another change is under way; null when it does not wait.</summary>
     public bool? WantedOf(MenuItem item) => _wanted.TryGetValue(item.Id, out var isOn) ? isOn : null;
 
+    /// <summary>Finds where else files have an item.</summary>
+    public SameItemsFinder? Elsewhere { get; set; }
+
     /// <summary>What the user made is one command, in whichever of its menus and places it is switched. Whoever goes down a list is faster than the
     /// menus are read, so a switch waits for its turn.</summary>
-    public async Task SwitchAsync(MenuItem item, bool isOn)
+    /// <param name="asksForTypes">True on the page of a type of files: another type may have the same item, and the user is asked whether they mean that too.</param>
+    public async Task SwitchAsync(MenuItem item, bool isOn, bool asksForTypes = false)
     {
         _wanted[item.Id] = isOn;
         Switched?.Invoke(this, new SwitchedEventArgs(item));
@@ -151,6 +155,15 @@ internal sealed class ChangeActions(
             // The change before may have been one of this item.
             var now = Catalog?.Find(item) ?? item;
             var whole = Catalog?.WholeOf(now) ?? now;
+            if (asksForTypes && Elsewhere is { } elsewhere && Catalog is { } catalog && await elsewhere.OfAsync(catalog, now) is { Others.Count: > 0 } same)
+            {
+                var answer = await AnswerToAsync(new TypesDialog(same));
+                if (answer is ContentDialogResult.Primary)
+                    await TryMakeAsync(planner => planner.ForSeveral(wanted ? ChangeKind.TurnOn : ChangeKind.TurnOff, same.All));
+                if (answer is not ContentDialogResult.Secondary)
+                    return;
+            }
+
             await TryMakeAsync(planner => wanted ? planner.TurnOn(new[] { whole }, whole.Name) : planner.TurnOff(new[] { whole }, whole.Name));
         });
         Switched?.Invoke(this, new SwitchedEventArgs(item));
@@ -483,11 +496,14 @@ internal sealed class ChangeActions(
     }
 
     /// <returns>True when the user gave the first of the answers. False also when another dialog waits for one.</returns>
-    public async Task<bool> AskAsync(ContentDialog dialog)
+    public async Task<bool> AskAsync(ContentDialog dialog) => await AnswerToAsync(dialog) is ContentDialogResult.Primary;
+
+    /// <returns>None also when another dialog waits for an answer.</returns>
+    private async Task<ContentDialogResult> AnswerToAsync(ContentDialog dialog)
     {
         // Something dropped on the window or an answer to a notification may get here past a dialog that is open.
         if (IsAsking)
-            return false;
+            return ContentDialogResult.None;
 
         // A dialog lies outside of the window's content, and follows the theme and the language of Windows unless it is told.
         (dialog.XamlRoot, dialog.RequestedTheme, dialog.Language) = (root.XamlRoot, root.ActualTheme, root.Language);
@@ -495,7 +511,7 @@ internal sealed class ChangeActions(
         root.ActualThemeChanged += OnThemeChanged;
         try
         {
-            return await dialog.ShowAsync() is ContentDialogResult.Primary;
+            return await dialog.ShowAsync();
         }
         finally
         {

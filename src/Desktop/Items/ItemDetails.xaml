@@ -77,6 +77,7 @@
                         <TextBlock Grid.Column="1" Style="{StaticResource Label}" Text="{x:Bind Row.SwitchNote}" TextWrapping="Wrap" />
                     </Grid>
                     <TextBlock Style="{StaticResource Label}" Text="{x:Bind Pages}" TextWrapping="Wrap" Visibility="{x:Bind HasPages}" />
+                    <items:ElsewhereLine x:Name="Elsewhere" />
                     <TextBlock x:Uid="SameSwitchHint" Style="{StaticResource Label}" TextWrapping="Wrap" Visibility="{x:Bind IsSwitchOfWindows}" />
                     <TextBlock Style="{StaticResource Value}" Text="{x:Bind StateHint}" Visibility="{x:Bind HasStateHint}" />
                     <ItemsControl x:Name="MarkList" ItemsSource="{x:Bind Marks}" Visibility="{x:Bind HasMarks}">

@@ -211,8 +211,8 @@ internal sealed partial class CopiesPage
         Start.Visibility = VisibleIf(!isOpen);
         Opened.Visibility = VisibleIf(isOpen);
         Working.Visibility = VisibleIf(_isBusy);
-        List.Visibility = VisibleIf(isOpen && !_isBusy && _rows.Count > 0);
-        EmptyState.Visibility = VisibleIf(isOpen && !_isBusy && _rows.Count == 0);
+        List.Visibility = VisibleIf(isOpen && !_isBusy);
+        EmptyState.Visibility = VisibleIf(_rows.Count == 0);
         Bottom.Visibility = VisibleIf(isOpen && !_isBusy && _rows.Exists(row => row.CanBePicked));
         BottomChanged?.Invoke(this, EventArgs.Empty);
     }

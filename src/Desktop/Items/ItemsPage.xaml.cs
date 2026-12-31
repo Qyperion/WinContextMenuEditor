@@ -99,6 +99,9 @@ internal sealed partial class ItemsPage
     /// <summary>The lines of the list.</summary>
     private IEnumerable<ItemRow> Rows => (Groups.Source as List<RowGroup> ?? []).SelectMany(group => group);
 
+    /// <summary>True where the user looks at the menu of one type of files, and may not know that others have the same item.</summary>
+    private bool AsksForTypes => _page is TypePage or ThingPage;
+
     /// <summary>True for a search that has not looked at single types of files yet.</summary>
     private bool CanSearchTypes => _page is SearchPage && _catalog?.ItemsOfTypes.Count == 0;
 
@@ -279,6 +282,8 @@ internal sealed partial class ItemsPage
 
         var (wasOnAgainFocused, wasDeleteAllFocused) = (OnAgain.IsFocused, DeleteAllButton.FocusState is not FocusState.Unfocused);
         ShowBars(_page, _catalog);
+        if (AsksForTypes)
+            _ = _changes?.Elsewhere?.Prepare(_catalog);
         if ((_page is TypePage { Type: var type } && _catalog.Type?.Type != type) || (_page is ThingPage { Thing: { } thing } && _catalog.Clicked?.Thing != thing))
         {
             // It is about to be read.
@@ -673,7 +678,7 @@ internal sealed partial class ItemsPage
 
         if (Details.Row != row)
         {
-            Details.Show(row, _actions, _changes, _pages, _special);
+            Details.Show(row, _actions, _changes, _pages, _special, AsksForTypes);
             if (_looker is not null && _notify is not null && _page is not null && _catalog is not null)
                 Details.ShowLook(_page.QuestionOf(row.Item, _catalog), _looker, _notify);
         }
@@ -804,19 +809,20 @@ internal sealed partial class ItemsPage
             return;
 
         // The menu key has no position: the menu opens beside the line.
-        MenuOf(row, _actions, _changes, _pages, _special, _page?.HasTypes is true).ShowAt(sender, new FlyoutShowOptions { Position = args.TryGetPosition(sender, out var position) ? position : null });
+        MenuOf(row, _actions, _changes, _pages, _special, _page?.HasTypes is true, AsksForTypes).ShowAt(sender, new FlyoutShowOptions { Position = args.TryGetPosition(sender, out var position) ? position : null });
         args.Handled = true;
     }
 
     /// <param name="hasTypes">True when all of an app is taken with its items of single types of files.</param>
-    private static MenuFlyout MenuOf(ItemRow row, ItemActions actions, ChangeActions changes, ICommandPages pages, SpecialMenus special, bool hasTypes)
+    /// <param name="asksForTypes">See <see cref="ChangeActions.SwitchAsync(MenuItem, bool, bool)"/>.</param>
+    private static MenuFlyout MenuOf(ItemRow row, ItemActions actions, ChangeActions changes, ICommandPages pages, SpecialMenus special, bool hasTypes, bool asksForTypes)
     {
         var menu = new MenuFlyout();
         if (row.CanBeSwitched)
         {
             Add(row.IsOn
-                ? new ItemAction(UiText.TurnOff, "\uE733", () => changes.SwitchAsync(row.Item, isOn: false))
-                : new ItemAction(UiText.TurnOn, "\uE73E", () => changes.SwitchAsync(row.Item, isOn: true)));
+                ? new ItemAction(UiText.TurnOff, "\uE733", () => changes.SwitchAsync(row.Item, isOn: false, asksForTypes))
+                : new ItemAction(UiText.TurnOn, "\uE73E", () => changes.SwitchAsync(row.Item, isOn: true, asksForTypes)));
         }
 
         foreach (var action in pages.For(row.Item).Concat(special.For(row.Item)).Concat(changes.For(row.Item)).Concat(changes.ForAppOf(row.Item, hasTypes)))
@@ -858,7 +864,7 @@ internal sealed partial class ItemsPage
             return;
         }
 
-        await _changes.SwitchAsync(row.Item, button.IsOn);
+        await _changes.SwitchAsync(row.Item, button.IsOn, AsksForTypes);
     }
 
     /// <summary>The list may have been made anew since the item was switched, so its line is looked for.</summary>

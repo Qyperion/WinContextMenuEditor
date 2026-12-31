@@ -436,6 +436,10 @@ internal static class UiText
     public static string OnlyForYouRunsPrograms => Get();
     public static string OnlyForYouOfAllUsers => Get();
     public static string SearchTypes => Get();
+    public static string AlsoForAllFiles => Get();
+    public static string AlsoForFilesAndFolders => Get();
+    public static string AllFiles => Get();
+    public static string AllFilesAndFolders => Get();
     public static string AskShown => Get();
     public static string AskShownHint => Get();
     public static string NothingFoundYet => Get();
@@ -776,6 +780,15 @@ internal static class UiText
     private static string DeleteSeveralFormat => Get();
     private static string SeveralTurnedOffFormat => Get();
     private static string SeveralTurnedOffForUserFormat => Get();
+    private static string TurnedOffInPlacesFormat => Get();
+    private static string TurnedOnInPlacesFormat => Get();
+    private static string SameElsewhereFormat => Get();
+    private static string AlsoForTypesFormat => Get();
+    private static string SwitchedTogetherFormat => Get();
+    private static string KeptSinceItOpensFormat => Get();
+    private static string AllTypesFormat => Get();
+    private static string OnlyTypeFormat => Get();
+    private static string OnlyTheseTypesFormat => Get();
     private static string SeveralTurnedOffForAllFormat => Get();
     private static string SeveralTurnedOnFormat => Get();
     private static string SeveralShownOnlyWithShiftFormat => Get();
@@ -1000,6 +1013,15 @@ internal static class UiText
     public static string SeveralTurnedOff(int items) => Counted(SeveralTurnedOffFormat, items, items);
 
     public static string SeveralTurnedOffForUser(int items) => Counted(SeveralTurnedOffForUserFormat, items, items);
+    public static string TurnedOffInPlaces(string name, int places) => Format(TurnedOffInPlacesFormat, name, places);
+    public static string TurnedOnInPlaces(string name, int places) => Format(TurnedOnInPlacesFormat, name, places);
+    public static string SameElsewhere(string name) => Format(SameElsewhereFormat, name);
+    public static string AlsoForTypes(string types) => Format(AlsoForTypesFormat, types);
+    public static string SwitchedTogether(string types) => Format(SwitchedTogetherFormat, types);
+    public static string KeptSinceItOpens(string types) => Format(KeptSinceItOpensFormat, types);
+    public static string AllTypes(int types) => Format(AllTypesFormat, types);
+    public static string OnlyType(string type) => Format(OnlyTypeFormat, type);
+    public static string OnlyTheseTypes(int types) => Format(OnlyTheseTypesFormat, types);
 
     public static string SeveralTurnedOffForAll(int items) => Counted(SeveralTurnedOffForAllFormat, items, items);
 

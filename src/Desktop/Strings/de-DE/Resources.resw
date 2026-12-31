@@ -907,6 +907,42 @@
   <data name="SeveralTurnedOffForUserFormat" xml:space="preserve">
     <value>{0} Eintrag ist für Sie deaktiviert|{0} Einträge sind für Sie deaktiviert</value>
   </data>
+  <data name="TurnedOffInPlacesFormat" xml:space="preserve">
+    <value>„{0}“ ist für Sie deaktiviert. Stellen: {1}</value>
+    <comment>{0} is an item, {1} a number of 2 or more: the item is registered for several types of files.</comment>
+  </data>
+  <data name="TurnedOnInPlacesFormat" xml:space="preserve">
+    <value>„{0}“ ist aktiviert. Stellen: {1}</value>
+    <comment>See TurnedOffInPlacesFormat.</comment>
+  </data>
+  <data name="SameElsewhereFormat" xml:space="preserve">
+    <value>„{0}“ gibt es auch für andere Dateien</value>
+    <comment>The title of a question. {0} is an item in the menu of a type of files.</comment>
+  </data>
+  <data name="AlsoForTypesFormat" xml:space="preserve">
+    <value>Denselben Eintrag gibt es auch für: {0}</value>
+    <comment>{0} is a list such as “.avi, .mkv, .mp3 and 76 more”.</comment>
+  </data>
+  <data name="SwitchedTogetherFormat" xml:space="preserve">
+    <value>Diese haben ihn von derselben Stelle und lassen sich nur zusammen ändern: {0}</value>
+    <comment>{0} is a list of types of files, that of the page among them.</comment>
+  </data>
+  <data name="KeptSinceItOpensFormat" xml:space="preserve">
+    <value>Für diese bleibt er, weil er sie bei einem Doppelklick öffnet: {0}</value>
+    <comment>{0} is a list of types of files.</comment>
+  </data>
+  <data name="AllTypesFormat" xml:space="preserve">
+    <value>Für alle ({0})</value>
+    <comment>A button. {0} is a number of types of files.</comment>
+  </data>
+  <data name="OnlyTypeFormat" xml:space="preserve">
+    <value>Nur für {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+  </data>
+  <data name="OnlyTheseTypesFormat" xml:space="preserve">
+    <value>Nur diese ({0})</value>
+    <comment>A button. {0} is a number of types of files that can only be changed together.</comment>
+  </data>
   <data name="SeveralTurnedOffForAllFormat" xml:space="preserve">
     <value>{0} Eintrag ist für alle Benutzer deaktiviert|{0} Einträge sind für alle Benutzer deaktiviert</value>
   </data>
@@ -2482,6 +2518,22 @@
   </data>
   <data name="SearchTypes" xml:space="preserve">
     <value>Auch in den Einträgen einzelner Dateitypen suchen</value>
+  </data>
+  <data name="AlsoForAllFiles" xml:space="preserve">
+    <value>Derselbe Eintrag ist auch für alle Dateien vorhanden.</value>
+    <comment>Of an item in the menu of one type of files.</comment>
+  </data>
+  <data name="AlsoForFilesAndFolders" xml:space="preserve">
+    <value>Derselbe Eintrag ist auch für alle Dateien und Ordner vorhanden. Wird er für alle geändert, ändert er sich auch im Menü der Ordner.</value>
+    <comment>See AlsoForAllFiles.</comment>
+  </data>
+  <data name="AllFiles" xml:space="preserve">
+    <value>Für alle Dateien</value>
+    <comment>A button.</comment>
+  </data>
+  <data name="AllFilesAndFolders" xml:space="preserve">
+    <value>Für alle</value>
+    <comment>A button.</comment>
   </data>
   <data name="AskShown" xml:space="preserve">
     <value>Erweiterungen fragen, was sie anzeigen</value>

@@ -85,6 +85,8 @@ internal static class ChangeWording
 
     private static string InWords(Change change, MenuArrangement? arrangement) => change.Kind switch
     {
+        ChangeKind.TurnOff when IsOfOneName(change) => UiText.TurnedOffInPlaces(change.ItemNames![0], change.ItemCount),
+        ChangeKind.TurnOn when IsOfOneName(change) => UiText.TurnedOnInPlaces(change.ItemNames![0], change.ItemCount),
         ChangeKind.TurnOff or ChangeKind.TurnOffAgain when change.Reach is not ChangeReach.NotTold => TurnedOffFor(change),
         ChangeKind.TurnOff when IsOfSeveral(change.Subject, change.ItemCount) => UiText.SeveralTurnedOff(change.ItemCount),
         ChangeKind.TurnOffForAllUsers when change.ItemCount > 1 => UiText.SeveralTurnedOffForAll(change.ItemCount),
@@ -259,6 +261,9 @@ internal static class ChangeWording
 
     /// <summary>True for items that have nothing in common but that the user has picked them.</summary>
     private static bool IsOfSeveral(string subject, int count) => count > 1 && subject.Length == 0;
+
+    /// <summary>True for one item in the menus of several types of files.</summary>
+    private static bool IsOfOneName(Change change) => IsOfSeveral(change.Subject, change.ItemCount) && change.ItemNames is [_] && change.Reach is not ChangeReach.ForAllUsers;
 
     public static List<StepLine> LinesOf(IReadOnlyList<ChangeWrite> writes) => [.. ChangeStep.Of(writes).Select(Of)];
 

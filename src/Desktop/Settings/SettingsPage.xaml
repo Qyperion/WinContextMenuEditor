@@ -65,7 +65,7 @@
                         <ComboBoxItem x:Uid="FirstMenuClassic" />
                     </ComboBox>
                 </desktop:TextWithAside>
-                <InfoBar x:Name="LostClassicBar" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" IsClosable="False" Severity="Informational">
+                <InfoBar x:Name="LostClassicBar" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" IsClosable="False" IsOpen="True" Severity="Informational" Visibility="Collapsed">
                     <!-- No message: see ChangeDialog. -->
                     <InfoBar.Content>
                         <StackPanel Margin="0,0,16,16" Spacing="12">

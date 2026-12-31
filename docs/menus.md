@@ -100,6 +100,13 @@ administrator rights, and **Show always** takes it back. For several commands at
 The page **File types** shows what files of one extension or kind have in the menus besides the items of all files. The kinds are images,
 videos, archives, programs, shortcuts, apps from the Store, folders with pictures or music, and so on.
 
+**The same item for many types.** A program may register one command for a hundred types of files. Turn it off for one of them, here or under **One file or folder**, and the app
+tells you which others have it. Then you choose: for all of them, or only for this one. Either way it's one change, one entry in the history and one undo.
+
+- **Some types can only be changed together,** since they have the item from one and the same place. The app names them.
+- **All means what has the item now.** A type that a program registers later is told as [new](new-items.md). And if you choose another program for a type, that one brings its own items.
+- **What opens the files stays.** If the same command is what a double-click does for a type, that type is left as it is, and the app says so.
+
 **A double-click stays as it is.** The app never changes what one does, nor which program opens a type, and a command you add for a type never becomes
 its double-click.
 

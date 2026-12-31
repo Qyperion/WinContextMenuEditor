@@ -1,0 +1,10 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Items.ElsewhereLine"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    IsTabStop="False"
+    Visibility="Collapsed">
+
+    <TextBlock x:Name="ElsewhereText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+
+</UserControl>

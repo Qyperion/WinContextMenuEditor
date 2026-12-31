@@ -1,0 +1,10 @@
+<ContentDialog
+    x:Class="WinContextMenuEditor.Desktop.Items.TypesDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    DefaultButton="Secondary"
+    Style="{StaticResource DefaultContentDialogStyle}">
+
+    <TextBlock x:Name="AboutText" MinWidth="280" TextWrapping="Wrap" />
+
+</ContentDialog>

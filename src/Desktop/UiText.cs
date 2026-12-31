@@ -842,6 +842,7 @@ internal static class UiText
     private static string FirstOfSeveralFormat => Get();
     private static string CopyFileNameFormat => Get();
     private static string CopyMadeHintFormat => Get();
+    private static string AllInChosenMenuFormat => Get();
     private static string CopyLeftOutFormat => Get();
     private static string CopyDetailsFormat => Get();
     private static string CommandsDetailsFormat => Get();
@@ -1159,6 +1160,7 @@ internal static class UiText
     public static string CopyFileName(string date) => Format(CopyFileNameFormat, date);
 
     public static string CopyMadeHint(int items, string path) => Counted(CopyMadeHintFormat, items, items, path);
+    public static string AllInChosenMenu(int missing) => Format(AllInChosenMenuFormat, missing);
 
     public static string CopyLeftOut(string names) => Format(CopyLeftOutFormat, names);
 

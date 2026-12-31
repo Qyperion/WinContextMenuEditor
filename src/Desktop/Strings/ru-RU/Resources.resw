@@ -3244,6 +3244,10 @@
   <data name="NothingDifferentText.Text" xml:space="preserve">
     <value>В меню всё так же, как в этой копии.</value>
   </data>
+  <data name="AllInChosenMenuFormat" xml:space="preserve">
+    <value>В выбранном меню уже всё есть. В другом не хватает: {0}</value>
+    <comment>{0} is a number of commands.</comment>
+  </data>
   <data name="StartsTitle" xml:space="preserve">
     <value>Это появится из копии и сможет запускаться</value>
   </data>

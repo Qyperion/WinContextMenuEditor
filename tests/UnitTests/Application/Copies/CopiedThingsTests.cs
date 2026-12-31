@@ -3,6 +3,7 @@
 using WinContextMenuEditor.Application.Browsing;
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Changes;
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Application.Copies;
 using WinContextMenuEditor.Application.SystemAccess;
 using WinContextMenuEditor.Domain;
@@ -77,6 +78,30 @@ public class CopiedThingsTests
 
         // Act & Assert
         CopyScenes.ComparerOf(_system).Compare(copy, isOwn: true).Things.Select(thing => (thing[0].Kind, thing.Count)).Should().BeEquivalentTo([(DifferenceKind.Gone, 1), (DifferenceKind.TurnedOff, Places.Length - 1)]);
+    }
+
+    [Fact]
+    public void CommandForOneMenu_IsSaidToBe_WhenTheUserHasChosenTheOther()
+    {
+        // Arrange
+        var text = (string name, string value) => new CopiedValue(name, RegistryValueType.Text, value, []);
+        var line = new CopiedKey("command", [text("", @"C:\player.exe ""%V""")], []);
+        CopiedKey Named(string name, params CopiedValue[] more) => new("", [text("MUIVerb", name), .. more], [line]);
+        CopiedModern Modern(string name) => new($"{OwnCommand.KeyPrefix}{name}", Named(name, text("Places", "*")));
+        CopiedClassic Classic(string name) => new("*", "shell", $"{OwnCommand.KeyPrefix}{name}", [new CopiedPart(IsForAll: false, IsAside: false, Named(name))], []);
+        var copy = new MenuCopy(new CopyOrigin(default, "", "", ""), [Classic("Both"), Modern("Both"), Classic("Old"), Modern("New")]) { IsPartial = true };
+
+        // Act
+        var whole = CopyScenes.ComparerOf(_system).Compare(copy, isOwn: false);
+        var of = new[] { CommandMenus.Classic, CommandMenus.Modern, CommandMenus.Both }.ToDictionary(menus => menus, menus => whole.For(menus));
+
+        // Assert
+        Told(of[CommandMenus.Classic]).Should().BeEquivalentTo([("Both", 1, true, CommandMenus.None), ("Old", 1, true, CommandMenus.None), ("New", 1, false, CommandMenus.Modern)]);
+        Told(of[CommandMenus.Modern]).Should().BeEquivalentTo([("Both", 1, true, CommandMenus.None), ("Old", 1, false, CommandMenus.Classic), ("New", 1, true, CommandMenus.None)]);
+        Told(of[CommandMenus.Both]).Should().BeEquivalentTo([("Both", 2, true, CommandMenus.None), ("Old", 1, true, CommandMenus.None), ("New", 1, true, CommandMenus.None)]);
+        (whole with { Copy = copy with { IsPartial = false } }).For(CommandMenus.Classic).Differences.Should().HaveCount(4, "a whole copy has both menus as they were");
+
+        static IEnumerable<(string, int, bool, CommandMenus)> Told(CopyComparison comparison) => comparison.Things.Select(thing => (thing[0].Item!.Name, thing.Count, thing[0].CanBeRestored, thing[0].OnlyFor));
     }
 
     private void Add(string place, string key, string name, string command) => _system.Registry.Add($@"{Classes}\{place}\shell\{key}", ("", name)).Add($@"{Classes}\{place}\shell\{key}\command", ("", command));

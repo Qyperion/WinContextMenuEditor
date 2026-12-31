@@ -69,7 +69,8 @@ internal sealed partial class ReadyMadePage
 {
     private const int IconSize = 24;
 
-    private static readonly CommandMenus[] Choices = [CommandMenus.Both, CommandMenus.Modern, CommandMenus.Classic];
+    /// <summary>What the user chooses from, in the order of the lists that offer it.</summary>
+    public static readonly CommandMenus[] Choices = [CommandMenus.Both, CommandMenus.Modern, CommandMenus.Classic];
 
     private CommandTools? _tools;
     private ICommandPages? _pages;

@@ -3244,6 +3244,10 @@
   <data name="NothingDifferentText.Text" xml:space="preserve">
     <value>菜单中的全部内容都与此备份中相同。</value>
   </data>
+  <data name="AllInChosenMenuFormat" xml:space="preserve">
+    <value>所选菜单中已全部具备。另一个菜单中缺少：{0}</value>
+    <comment>{0} is a number of commands.</comment>
+  </data>
   <data name="StartsTitle" xml:space="preserve">
     <value>以下内容来自备份，从现在起可以运行</value>
   </data>

@@ -11,8 +11,8 @@
 They're yours then: edit, turn off or delete them like any other, or undo it all in the history.
 
 > [!NOTE]
-> The commands are for both menus. Without [developer mode](../docs/install.md#developer-mode-for-the-modern-menu) the modern menu can't have them: open the arrow at
-> the end of each line and pick only the part for the classic menu.
+> The commands are for both menus, and you choose which at **Add them to**. Without [developer mode](../docs/install.md#developer-mode-for-the-modern-menu) the modern
+> menu can't have them, so the classic one is chosen for you. Turned it on later? Open the file again and choose **Both menus**: only what is missing is added.
 
 ## What there is
 

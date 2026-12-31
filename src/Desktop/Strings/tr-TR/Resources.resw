@@ -3244,6 +3244,10 @@
   <data name="NothingDifferentText.Text" xml:space="preserve">
     <value>Menülerdeki her şey bu kopyadaki gibi.</value>
   </data>
+  <data name="AllInChosenMenuFormat" xml:space="preserve">
+    <value>Seçtiğiniz menüde hepsi zaten var. Diğerinde eksik olan: {0}</value>
+    <comment>{0} is a number of commands.</comment>
+  </data>
   <data name="StartsTitle" xml:space="preserve">
     <value>Bunlar kopyadan geliyor ve bundan sonra çalışabilir</value>
   </data>

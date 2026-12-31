@@ -1,6 +1,7 @@
 ﻿using WinContextMenuEditor.Application.Browsing;
 using WinContextMenuEditor.Application.Catalog;
 using WinContextMenuEditor.Application.Changes;
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Domain;
 
 namespace WinContextMenuEditor.Application.Copies;
@@ -53,6 +54,24 @@ public sealed record CopyDifference(DifferenceKind Kind, CopiedItem? Copied, Men
 
     /// <summary>What may run that does not now: the user has to see it before they say yes.</summary>
     public IReadOnlyList<Started> Starts { get; init; } = [];
+
+    /// <summary>The only menu this command of the user is for, where they have chosen the other one; none otherwise.</summary>
+    public CommandMenus OnlyFor { get; init; }
+
+    /// <summary>What all the parts of one command of the user have in common, whichever menu and place they are for; null for anything else.</summary>
+    public string? Command => CommandOf(Copied);
+
+    /// <summary>The menu that this part of a command of the user is for.</summary>
+    internal CommandMenus Menu => MenuOf(Copied);
+
+    internal static string? CommandOf(CopiedItem? copied) => copied switch
+    {
+        CopiedModern { Name: var name } => name,
+        CopiedClassic { Name: var name } when name.StartsWith(OwnCommand.KeyPrefix, StringComparison.OrdinalIgnoreCase) => name,
+        _ => null,
+    };
+
+    internal static CommandMenus MenuOf(CopiedItem? copied) => CommandOf(copied) is null ? CommandMenus.None : copied is CopiedModern ? CommandMenus.Modern : CommandMenus.Classic;
 }
 
 /// <param name="SameCount">The items that are as they were.</param>
@@ -64,9 +83,34 @@ public sealed record CopyComparison(MenuCopy Copy, IReadOnlyList<CopyDifference>
     /// shown, and may be written each on its own.</summary>
     public IReadOnlyList<IReadOnlyList<CopyDifference>> Things => [.. Differences.GroupBy(ThingOf).Select(thing => thing.ToList())];
 
-    /// <summary>What is no item, or none that is known, is like nothing else.</summary>
-    private static (DifferenceKind, bool, bool, string, string?, string?, string) ThingOf(CopyDifference difference) => difference.Item is { } item
-        ? (difference.Kind, difference.CanBeRestored, difference.Writes.Count > 0, item.Name, difference.NameHere, item.Owner.Name ?? item.Owner.File,
-            string.Join('\n', difference.Starts.Select(start => start.ToString()).Concat(difference.Submenus.Select(submenu => submenu.Id))))
-        : (difference.Kind, difference.CanBeRestored, false, "", null, null, difference.Id);
+    /// <summary>What there is to restore of the commands of a partial copy for those who want them in these menus only. A command that is for none of these is
+    /// there still, but cannot be restored.</summary>
+    public CopyComparison For(CommandMenus menus)
+    {
+        if (!Copy.IsPartial)
+            return this;
+
+        var ofMenus = Copy.Items.Where(item => (menus & CopyDifference.MenuOf(item)) is not CommandMenus.None).Select(CopyDifference.CommandOf).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        return this with
+        {
+            Differences =
+            [
+                .. Differences.Where(difference => IsWanted(difference) || !ofMenus.Contains(difference.Command))
+                    .Select(difference => IsWanted(difference) ? difference : difference with { CanBeRestored = false, OnlyFor = difference.Menu }),
+            ],
+        };
+
+        bool IsWanted(CopyDifference difference) => menus.HasFlag(difference.Menu);
+    }
+
+    /// <summary>What is no item, or none that is known, is like nothing else. A command of a partial copy is one thing, though it may start its program in another way
+    /// in the empty space of a folder: the user gets it as a whole, and reads of all that it starts.</summary>
+    private (DifferenceKind, bool, bool, string, string?, string?, string) ThingOf(CopyDifference difference) => difference.Item is not { } item
+        ? (difference.Kind, difference.CanBeRestored, false, "", null, null, difference.Id)
+        : Copy.IsPartial && difference.Command is { } command
+        ? (difference.Kind, difference.CanBeRestored, difference.Writes.Count > 0, item.Name, difference.NameHere, null, $"{command.ToUpperInvariant()}\n{Listed(difference.Submenus)}")
+        : (difference.Kind, difference.CanBeRestored, difference.Writes.Count > 0, item.Name, difference.NameHere, item.Owner.Name ?? item.Owner.File,
+            string.Join('\n', difference.Starts.Select(start => start.ToString()).Append(Listed(difference.Submenus))));
+
+    private static string Listed(IEnumerable<MenuItem> submenus) => string.Join('\n', submenus.Select(submenu => submenu.Id));
 }

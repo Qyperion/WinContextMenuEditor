@@ -24,6 +24,9 @@ internal sealed class CopyActions(
 
     private readonly CopyComparer _comparer = new(registry, files, shortcuts, types, reader, appMenus, ThisComputer.Profile, icons);
 
+    /// <summary>What decides whether commands can go to the modern menu.</summary>
+    public MenuPackageActions Package => package;
+
     /// <returns>Null when the user chose no file.</returns>
     public Task<string?> PickNewAsync() => PickNewAsync(UiText.CopyFileName(DateTime.Now.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)));
 

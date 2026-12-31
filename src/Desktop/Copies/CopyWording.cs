@@ -4,6 +4,7 @@ using WinContextMenuEditor.Application.AppMenus;
 using WinContextMenuEditor.Application.Arranging;
 using WinContextMenuEditor.Application.Browsing;
 using WinContextMenuEditor.Application.Catalog;
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Application.Copies;
 using WinContextMenuEditor.Application.Policies;
 using WinContextMenuEditor.Desktop.Changes;
@@ -105,6 +106,8 @@ internal static class CopyWording
     public static string ReasonOf(CopyDifference difference) => difference switch
     {
         { CanBeRestored: true } => "",
+        { OnlyFor: CommandMenus.Modern } => UiText.OnlyInModernMenu,
+        { OnlyFor: CommandMenus.Classic } => UiText.OnlyInClassicMenu,
         { Kind: DifferenceKind.New } => UiText.IsOffAlready,
         { Kind: DifferenceKind.NoSuchSwitch } => "", // the group says it
         { Copied: CopiedOrder } => UiText.CannotKeepOrderYet,

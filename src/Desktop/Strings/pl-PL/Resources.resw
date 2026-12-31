@@ -3244,6 +3244,10 @@
   <data name="NothingDifferentText.Text" xml:space="preserve">
     <value>Wszystko w menu jest takie jak w tej kopii.</value>
   </data>
+  <data name="AllInChosenMenuFormat" xml:space="preserve">
+    <value>W wybranym menu jest już wszystko. Brakuje w drugim: {0}</value>
+    <comment>{0} is a number of commands.</comment>
+  </data>
   <data name="StartsTitle" xml:space="preserve">
     <value>To pochodzi z kopii i od teraz będzie mogło się uruchamiać</value>
   </data>

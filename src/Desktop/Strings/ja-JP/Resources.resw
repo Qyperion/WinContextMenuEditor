@@ -3244,6 +3244,10 @@
   <data name="NothingDifferentText.Text" xml:space="preserve">
     <value>メニューの内容は、すべてこの控えのとおりです。</value>
   </data>
+  <data name="AllInChosenMenuFormat" xml:space="preserve">
+    <value>選択したメニューにはすべて揃っています。もう一方のメニューにないもの：{0}</value>
+    <comment>{0} is a number of commands.</comment>
+  </data>
   <data name="StartsTitle" xml:space="preserve">
     <value>次のものは控えに含まれていたもので、今後実行できるようになります</value>
   </data>

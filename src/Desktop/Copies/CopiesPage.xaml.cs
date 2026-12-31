@@ -2,7 +2,10 @@
 using Microsoft.UI.Xaml.Automation;
 using Microsoft.UI.Xaml.Controls;
 
+using WinContextMenuEditor.Application.Commands;
 using WinContextMenuEditor.Application.Copies;
+using WinContextMenuEditor.Application.SystemAccess;
+using WinContextMenuEditor.Desktop.Commands;
 using WinContextMenuEditor.Desktop.Items;
 using WinContextMenuEditor.Infrastructure.Windows.Copies;
 
@@ -18,7 +21,13 @@ internal sealed partial class CopiesPage
     private CopyActions? _actions;
     private IconImages? _icons;
     private OpenedCopy? _opened;
+
+    /// <summary>With all that is different, whichever menus the user has chosen.</summary>
+    private CopyComparison? _whole;
     private CopyComparison? _comparison;
+
+    /// <summary>The menus that the commands of a partial copy are to go to; null until the user has chosen them.</summary>
+    private CommandMenus? _menus;
 
     /// <summary>The ids of the picked differences. The list does not have them all: a line may stand for many.</summary>
     private HashSet<string> _picked = new(StringComparer.Ordinal);
@@ -26,7 +35,11 @@ internal sealed partial class CopiesPage
     private bool _isBusy;
     private bool _isSetting;
 
-    public CopiesPage() => InitializeComponent();
+    public CopiesPage()
+    {
+        InitializeComponent();
+        DeveloperLink.Content = UiText.OpenDeveloperSettings;
+    }
 
     /// <summary>The bar at the bottom comes and goes, and notices must not lie over it.</summary>
     public event EventHandler? BottomChanged;
@@ -66,10 +79,14 @@ internal sealed partial class CopiesPage
 
         OpenedCopy? opened = null;
         await WorkAsync(UiText.ComparingMenus, async () => opened = await actions.OpenAsync(path));
-        if (opened is not null)
-            await CompareAsync(opened, picked: null);
-        else
+        if (opened is null)
+        {
             FocusOpen();
+            return;
+        }
+
+        _menus = null;
+        await CompareAsync(opened, picked: null);
     }
 
     /// <summary>The button that was pressed was out of use meanwhile, and lost the keyboard.</summary>
@@ -80,29 +97,79 @@ internal sealed partial class CopiesPage
     private async Task CompareAsync(OpenedCopy opened, HashSet<string>? picked)
     {
         CopyComparison? comparison = null;
-        await WorkAsync(UiText.ComparingMenus, async () => comparison = _actions is null ? null : await _actions.CompareAsync(opened));
+        await WorkAsync(UiText.ComparingMenus, async () =>
+        {
+            comparison = _actions is null ? null : await _actions.CompareAsync(opened);
+            if (opened.Copy.IsPartial && _actions is not null)
+                await _actions.Package.ReadAsync();
+        });
         if (comparison is null)
         {
             FocusOpen();
             return;
         }
 
-        (_opened, _comparison) = (opened, comparison);
-
-        // Nothing of somebody else's is picked for the user, and nothing that would do nothing.
-        _picked = [.. comparison.Differences.Where(difference => difference.CanBeRestored && (picked?.Contains(difference.Id) ?? (opened.IsOwn && difference.Kind is not (DifferenceKind.New or DifferenceKind.NotHere)))).Select(difference => difference.Id)];
-        _rows = [.. comparison.Things.Select(thing => new CopyRow(thing))];
-        // The lines of before lose their marks as they go.
-        Set(() => Groups.Source = _rows.GroupBy(row => row.Thing[0].Kind).OrderBy(group => group.Key).Select(group => new CopyGroup(group.Key, opened.Copy.IsPartial, group.OrderBy(row => row.Name, StringComparer.CurrentCultureIgnoreCase))).ToList());
+        (_opened, _whole) = (opened, comparison);
         CopyName.Text = CopyWording.Of(opened.Copy);
         CopyDetails.Text = CopyWording.DetailsOf(comparison);
         ForeignBar.IsOpen = !opened.IsOwn;
+
+        // Nothing of somebody else's is picked for the user, and nothing that would do nothing.
+        Show(comparison, difference => picked?.Contains(difference.Id) ?? (opened.IsOwn && difference.Kind is not (DifferenceKind.New or DifferenceKind.NotHere)));
+        (_rows.Count > 0 ? List : (Control)OtherButton).Focus(FocusState.Programmatic);
+    }
+
+    /// <summary>Lists what is different in the menus that the user has chosen.</summary>
+    /// <param name="isPicked">Asked only of what can be restored.</param>
+    private void Show(CopyComparison whole, Func<CopyDifference, bool> isPicked)
+    {
+        var menus = _menus ?? _actions?.Package.UsualMenus ?? CommandMenus.Classic;
+        var comparison = _comparison = whole.For(menus);
+        ShowMenus(whole, menus);
+        _picked = [.. comparison.Differences.Where(difference => difference.CanBeRestored && isPicked(difference)).Select(difference => difference.Id)];
+        _rows = [.. comparison.Things.Select(thing => new CopyRow(thing))];
+        // The lines of before lose their marks as they go.
+        Set(() => Groups.Source = _rows.GroupBy(row => row.Thing[0].Kind).OrderBy(group => group.Key).Select(group => new CopyGroup(group.Key, whole.Copy.IsPartial, group.OrderBy(row => row.Name, StringComparer.CurrentCultureIgnoreCase))).ToList());
         LoadIcons();
         ShowState();
         List.UpdateLayout();
         ShowPicked();
-        (_rows.Count > 0 ? List : (Control)OtherButton).Focus(FocusState.Programmatic);
     }
+
+    /// <summary>Lets the user choose the menus for commands from a file, and says why they cannot go to the modern one.</summary>
+    private void ShowMenus(CopyComparison whole, CommandMenus menus)
+    {
+        MenusPart.Visibility = VisibleIf(whole.Copy.IsPartial);
+        Set(() => MenusBox.SelectedIndex = Array.IndexOf(ReadyMadePage.Choices, menus));
+        var package = _actions?.Package;
+        MenusHint.Text = package is { CanBeRegistered: false } ? package.StateText : "";
+        MenusHint.Visibility = VisibleIf(MenusHint.Text.Length > 0);
+        DeveloperLink.Visibility = VisibleIf(package is { State: MenuPackageState.NeedsDeveloperMode });
+
+        // Once the commands are in one menu the file may be opened again for the other.
+        var missing = whole.For(CommandMenus.Both & ~menus).Things.Count(thing => thing[0].CanBeRestored);
+        (AllSameText.Visibility, OtherMenuText.Visibility) = (VisibleIf(missing == 0), VisibleIf(missing > 0));
+        OtherMenuText.Text = UiText.AllInChosenMenu(missing);
+    }
+
+    private async void OnMenusChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (_isSetting || _actions is not { } actions || ReadyMadePage.Choices.ElementAtOrDefault(MenusBox.SelectedIndex) is not (not CommandMenus.None and var chosen))
+            return;
+
+        // The user may have come back from the settings of Windows.
+        await actions.Package.ReadAsync();
+        if (_whole is not { } whole)
+            return;
+
+        // Who has picked a command for one menu wants it in the other as well.
+        var commands = _comparison?.Differences.Where(difference => _picked.Contains(difference.Id)).Select(difference => difference.Command).OfType<string>().ToHashSet(StringComparer.OrdinalIgnoreCase) ?? [];
+        var picked = _picked;
+        _menus = chosen;
+        Show(whole, difference => picked.Contains(difference.Id) || (difference.Command is { } command && commands.Contains(command)));
+    }
+
+    private void OnDeveloperClick(object sender, RoutedEventArgs e) => _actions?.Package.OpenDeveloperSettings();
 
     private async void OnRestoreClick(object sender, RoutedEventArgs e)
     {
@@ -113,7 +180,7 @@ internal sealed partial class CopiesPage
 
     private void OnCloseClick(object sender, RoutedEventArgs e)
     {
-        (_opened, _comparison, _rows) = (null, null, []);
+        (_opened, _whole, _comparison, _rows) = (null, null, null, []);
         Groups.Source = null;
         ShowState();
         OpenButton.Focus(FocusState.Programmatic);
@@ -148,9 +215,9 @@ internal sealed partial class CopiesPage
         EmptyState.Visibility = VisibleIf(isOpen && !_isBusy && _rows.Count == 0);
         Bottom.Visibility = VisibleIf(isOpen && !_isBusy && _rows.Exists(row => row.CanBePicked));
         BottomChanged?.Invoke(this, EventArgs.Empty);
-
-        static Visibility VisibleIf(bool isVisible) => isVisible ? Visibility.Visible : Visibility.Collapsed;
     }
+
+    private static Visibility VisibleIf(bool isVisible) => isVisible ? Visibility.Visible : Visibility.Collapsed;
 
     private void LoadIcons()
     {

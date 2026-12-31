@@ -81,6 +81,32 @@ public sealed class CommandSetTests : IDisposable
             .Should().BeTrue($"{command.Name} starts {command.Line.Program}"));
     }
 
+    [Theory]
+    [MemberData(nameof(Sets))]
+    public void Set_GoesToTheClassicMenuAlone_AndToTheOtherOneLater(string name)
+    {
+        // Arrange
+        var copy = MenuCopyFile.Read(Path.Combine(Folder, name)).Copy;
+        var comparer = new CopyComparer(_registry, Menus.NoFiles, new Shortcuts(), new FileTypes(), Menus.ReaderOf(_registry), new AppMenuSettings(_registry, new WindowsFiles()), @"C:\Users\Somebody");
+        var commands = copy.Items.OfType<CopiedModern>().Count();
+
+        // Act
+        var classic = comparer.Compare(copy, isOwn: false).For(CommandMenus.Classic);
+        new ChangeWriter(_registry).Write(comparer.Plan(classic, classic.Differences, name).Writes);
+        var alone = Menus.ReaderOf(_registry).Read(new CatalogScope()).OwnCommands;
+        var afterwards = comparer.Compare(copy, isOwn: false);
+        var both = afterwards.For(CommandMenus.Both);
+        new ChangeWriter(_registry).Write(comparer.Plan(both, both.Differences, name).Writes);
+        var together = Menus.ReaderOf(_registry).Read(new CatalogScope()).OwnCommands;
+
+        // Assert
+        classic.Things.Should().HaveCount(commands, "a command is one line, wherever it is shown").And.OnlyContain(thing => thing[0].CanBeRestored);
+        alone.Should().HaveCount(commands).And.OnlyContain(command => command.Parts.All(part => part is ShellVerb));
+        afterwards.For(CommandMenus.Classic).Differences.Should().BeEmpty();
+        both.Differences.Should().HaveCount(commands).And.OnlyContain(difference => difference.Copied is CopiedModern);
+        together.Should().HaveCount(commands).And.OnlyContain(command => command.Parts.Any(part => part is ModernVerb) && command.Parts.Any(part => part is ShellVerb));
+    }
+
     [Fact]
     public void EachSet_IsInTheListOfTheFolder()
     {

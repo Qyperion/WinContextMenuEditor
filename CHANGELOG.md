@@ -6,6 +6,7 @@ What is new for the people who use the app. The newest version comes first.
 
 - Notices when an older setting for the classic menu has stopped working, since Windows has a newer modern menu now, and repairs it or takes it away. A page of the
   documentation tells more: [The classic menu](docs/classic-menu.md).
+- Takes commands from a file also where the modern menu cannot have them: you choose the menus, and without developer mode it is the classic one. One command is one line.
 
 ## 1.1.0
 

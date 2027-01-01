@@ -57,7 +57,7 @@
 
 Сторінка **Швидкість** вимірює всі меню відразу: зображень, документів, архівів, папок і робочого стола. Вона каже, що триває найдовше, а ви вимикаєте те, без чого обійдетеся.
 
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="Сторінка «Швидкість»: найдовше триває Open in Terminal, 107 мс першого разу, далі ще чотири пункти. Кожен можна позначити й вимкнути"></picture></a>
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="Сторінка «Швидкість»: найдовше триває Edit with Clipchamp, 138 мс першого разу, далі ще чотири пункти. Кожен можна позначити й вимкнути"></picture></a>
 
 Або перетягніть у вікно свій файл. Побачите саме його меню, звідки взявся кожен пункт і скільки меню на нього чекає.
 
@@ -76,7 +76,7 @@
 Перш ніж вимикати розширення, дізнайтеся, що воно додає в меню. А якщо хочете, невелика піктограма біля годинника повідомить, щойно якась програма додасть щось нове.
 
 <p align="center">
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/adds-dark.webp"><img src="docs/images/adds-light.webp" width="412" alt="Що додає WinRAR: підменю з чотирма пунктами. Меню чекає на нього 1 мс"></picture></a>
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/adds-dark.webp"><img src="docs/images/adds-light.webp" width="412" alt="Що додає WinRAR: підменю з чотирма пунктами. Меню чекає на нього 2 мс"></picture></a>
 <a href="docs/new-items.md#tell-me-at-once"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/news-dark.webp"><img src="docs/images/news-light.webp" width="412" alt="Сповіщення з кнопками «Вимкнути» і «Показати»: Git додав 6 пунктів"></picture></a>
 </p>
 

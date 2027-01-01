@@ -55,7 +55,7 @@ Need a command only now and then? Let the classic menu show it [only while you h
 
 The page **Speed** measures all menus at once: of pictures, documents, archives, folders and the desktop. It names what takes the longest, and you turn off what you can do without.
 
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="The page Speed: Open in Terminal takes the longest, 107 ms the first time, then Edit with Clipchamp, Edit in Notepad, Edit with Notepad++ and Scan with Microsoft Defender, each with a box to pick it"></picture></a>
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/speed-dark.webp"><img src="docs/images/speed-light.webp" width="830" alt="The page Speed: Edit with Clipchamp takes the longest, 138 ms the first time, then Open in Terminal, Edit in Notepad, Edit with Notepad++ and Scan with Microsoft Defender, each with a box to pick it"></picture></a>
 
 Or drop a file of your own on the window. You see its menu, where each item comes from, and how long the menu waits for it.
 
@@ -74,7 +74,7 @@ The modern menu shows your commands only in [developer mode](docs/install.md#dev
 See what a program puts into the menu before you decide whether to keep it. And if you want, a small icon near the clock tells you when a program adds something new.
 
 <p align="center">
-<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/adds-dark.webp"><img src="docs/images/adds-light.webp" width="412" alt="What WinRAR adds: a submenu with four entries. The menu waits 1 ms for it"></picture></a>
+<a href="docs/menus.md#find-what-makes-the-menu-slow"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/adds-dark.webp"><img src="docs/images/adds-light.webp" width="412" alt="What WinRAR adds: a submenu with four entries. The menu waits 2 ms for it"></picture></a>
 <a href="docs/new-items.md#tell-me-at-once"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/news-dark.webp"><img src="docs/images/news-light.webp" width="412" alt="A notification: Git added 6 items, with the buttons Turn off and Show"></picture></a>
 </p>
 

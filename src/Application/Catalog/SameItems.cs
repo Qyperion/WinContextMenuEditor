@@ -15,6 +15,9 @@ public sealed record SameItems(ClassicMenuItem Item, IReadOnlyList<FileType> Typ
 
     public int TypeCount => Types.Count + OtherTypes.Count;
 
+    /// <summary>True when the same types have it from another key as well, such as that of their kind: turned off in the one alone, it would stay in their menu.</summary>
+    public bool IsThereTwice { get; init; }
+
     /// <summary>True when it is registered for all files too.</summary>
     public bool AreForAllFiles => Others.Any(item => item.Place == MenuPlace.AllFiles || item.Place == MenuPlace.AllObjects);
 
@@ -39,7 +42,10 @@ internal sealed class SameItemReader(IRegistry registry, FileTypeReader reader)
             .DistinctBy(other => (other.Place, other.Key.Name.ToUpperInvariant()))
             .ToList();
         var others = same.FindAll(other => (other.State is MenuItemState.Disabled) == isOff && CanBeSwitchedForUser(other));
-        return new SameItems(classic, types, others, Without(others), Without(same.FindAll(other => other.Lock is ItemLock.OpensFiles)));
+        return new SameItems(classic, types, others, Without(others), Without(same.FindAll(other => other.Lock is ItemLock.OpensFiles)))
+        {
+            IsThereTwice = others.Exists(other => !other.Place.IsFileType || places.TypesOf(other.Place).Intersect(types).Any()),
+        };
 
         List<FileType> Without(List<ClassicMenuItem> items) => [.. items.SelectMany(other => TypesOf(other.Place)).Distinct().Except(types)];
 

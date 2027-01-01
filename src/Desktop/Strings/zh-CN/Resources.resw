@@ -366,6 +366,10 @@
     <value>从历史记录来看，不是本应用禁用的。</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>它从多个位置进入此菜单。如果只在此处禁用，它仍会保留。</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>撤消此更改及之后的所有更改…</value>
     <comment>A button in an opened line of the history.</comment>

@@ -28,6 +28,7 @@ internal sealed partial class MeasureBar
     private ClickedMenu? _menu;
     private IReadOnlyList<(MenuItem Item, LookQuestion Question)> _asked = new List<(MenuItem, LookQuestion)>();
     private CancellationTokenSource? _measuring;
+    private bool _isClosed;
 
     public MeasureBar() => InitializeComponent();
 
@@ -61,6 +62,13 @@ internal sealed partial class MeasureBar
 
         (_menu, _asked) = (null, asked);
         ShowState();
+    }
+
+    /// <summary>The window is gone, and nothing may touch its controls any more.</summary>
+    public void Close()
+    {
+        _isClosed = true;
+        _measuring?.Cancel();
     }
 
     /// <summary>What was found out is no longer sure to be so.</summary>
@@ -144,6 +152,9 @@ internal sealed partial class MeasureBar
         }
 
         _measuring = null;
+        if (_isClosed)
+            return;
+
         ShowState();
         if (Results.Visibility is Visibility.Visible)
             LookWording.Announce(MeasureButton, new[] { GoneText, ModernText, ClassicText, FailedText, NoneText, SlowestText, SlowestFirstText }.Where(text => text.Visibility is Visibility.Visible).Select(text => text.Text));
@@ -160,6 +171,9 @@ internal sealed partial class MeasureBar
 
         void Show(int index)
         {
+            if (_isClosed)
+                return;
+
             ProgressText.Text = UiText.MeasuringItem(index + 1, asked.Count, asked[index].Item.Name);
             Bar.Value = index;
             Looked?.Invoke(this, EventArgs.Empty);

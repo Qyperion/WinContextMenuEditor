@@ -14,7 +14,10 @@ public sealed class TypePlaces
     internal TypePlaces(IRegistry registry, IFileTypes types, IReadOnlyList<string> extensions)
     {
         Extensions = extensions;
-        foreach (var type in extensions.Select(extension => new FileType(extension)).Concat(FileType.KindsOfFiles).Concat(FileType.Special))
+
+        // Windows has commands for some extensions that no program has registered.
+        var ofWindows = MergedKey.Read(registry, $@"{RegistryLocation.Classes}\{FileType.Associations}").SubKeys.Where(name => name.StartsWith('.'));
+        foreach (var type in extensions.Union(ofWindows, StringComparer.OrdinalIgnoreCase).Select(extension => new FileType(extension)).Concat(FileType.KindsOfFiles).Concat(FileType.Special))
         {
             foreach (var place in FileTypeReader.KeysOf(registry, types, type).Select(key => key.Place).Distinct())
             {
@@ -47,6 +50,10 @@ public sealed class TypePlaces
     internal static string WithoutNumber(string name) => string.Concat(name.Where(sign => !char.IsAsciiDigit(sign)));
 
     private static IEnumerable<Guid> ClassesIn(IRegistry registry, MenuPlace place) =>
-        new[] { HandlerFolder.OfMenu, HandlerFolder.Aside(HandlerFolder.OfMenu) }.Select(folder => MergedKey.Read(registry, $@"{RegistryLocation.Classes}\{place.ClassKey}\shellex\{folder}"))
-            .SelectMany(handlers => handlers.SubKeys.Select(name => ClassIds.Parse(name) ?? ClassIds.Parse(handlers.Child(name).Text("")))).OfType<Guid>();
+        new[] { HandlerFolder.OfMenu, HandlerFolder.Aside(HandlerFolder.OfMenu) }.Select(folder => $@"{RegistryLocation.Classes}\{place.ClassKey}\shellex\{folder}")
+            .SelectMany(folder => MergedKey.Read(registry, folder).SubKeys.SelectMany(name => ClassIds.Parse(name) is { } named ? [named] : ClassesOf(registry, $@"{folder}\{name}")));
+
+    /// <summary>Both hives are asked: where the user has turned an extension off, theirs has a mark in the place of the class.</summary>
+    private static IEnumerable<Guid> ClassesOf(IRegistry registry, string path) =>
+        new[] { Hive.CurrentUser, Hive.LocalMachine }.Select(hive => ClassIds.Parse(MergedKey.Read(registry, path, hive).Text(""))).OfType<Guid>().Distinct();
 }

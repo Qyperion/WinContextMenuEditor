@@ -366,6 +366,10 @@
     <value>Según su historial, no fue esta aplicación quien lo desactivó.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>A este menú llega desde más de un lugar. Si se desactiva solo aquí, seguiría apareciendo.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Deshacer este cambio y los más recientes…</value>
     <comment>A button in an opened line of the history.</comment>

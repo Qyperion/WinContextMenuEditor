@@ -366,6 +366,10 @@
     <value>Per quanto risulta dalla cronologia, non è stata questa app a disattivarla.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>In questo menu arriva da più di un punto. Disattivata solo qui, resterebbe.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Revoca questa e tutte le successive…</value>
     <comment>A button in an opened line of the history.</comment>

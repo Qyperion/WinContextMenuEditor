@@ -33,6 +33,7 @@ internal sealed partial class CopiesPage
     private HashSet<string> _picked = new(StringComparer.Ordinal);
     private List<CopyRow> _rows = [];
     private bool _isBusy;
+    private Task _working = Task.CompletedTask;
     private bool _isSetting;
 
     public CopiesPage()
@@ -74,7 +75,10 @@ internal sealed partial class CopiesPage
     /// <summary>Compares with a file the user has chosen.</summary>
     public async Task OpenAsync(string path)
     {
-        if (_actions is not { } actions || _isBusy)
+        // As the page is shown, it compares anew with what was open before.
+        while (_isBusy)
+            await _working;
+        if (_actions is not { } actions)
             return;
 
         OpenedCopy? opened = null;
@@ -189,7 +193,8 @@ internal sealed partial class CopiesPage
     /// <summary>Shows that the page is at work for as long as the action takes.</summary>
     private async Task WorkAsync(string text, Func<Task> action)
     {
-        _isBusy = true;
+        var done = new TaskCompletionSource();
+        (_isBusy, _working) = (true, done.Task);
         WorkingText.Text = text;
         ShowState();
         try
@@ -200,6 +205,7 @@ internal sealed partial class CopiesPage
         {
             _isBusy = false;
             ShowState();
+            done.SetResult();
         }
     }
 

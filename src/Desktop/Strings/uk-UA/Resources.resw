@@ -366,6 +366,10 @@
     <value>Цю зміну зробила не ця програма, наскільки відомо з її журналу.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>У цьому меню він береться не з одного місця. Якщо вимкнути його лише тут, він залишиться.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Повернути як було цю зміну й усі новіші…</value>
     <comment>A button in an opened line of the history.</comment>

@@ -27,6 +27,7 @@ internal sealed partial class SpeedPage
     private MenuCatalog? _catalog;
     private IReadOnlyList<SurveyQuestion>? _asked;
     private CancellationTokenSource? _measuring;
+    private bool _isClosed;
 
     public SpeedPage() => InitializeComponent();
 
@@ -51,13 +52,21 @@ internal sealed partial class SpeedPage
             _ = ShowAsync();
     }
 
+    /// <inheritdoc cref="MeasureBar.Close"/>
+    public void Close()
+    {
+        _isClosed = true;
+        _measuring?.Cancel();
+    }
+
     /// <summary>Shows what is known by now. What was measured stays so when something is turned off: the rest waits as long as before.</summary>
     public async Task ShowAsync()
     {
         // Before the first time there is nothing to be shown anew, and while it is measured the end shows it all. The search may have asked the same.
         if ((_asked is not null || _surveyed is { WereAsked: true }) && _measuring is null)
             await AskWhatThereIsAsync();
-        ShowState();
+        if (!_isClosed)
+            ShowState();
     }
 
     /// <returns>False when the menus are not read yet, or were read anew meanwhile.</returns>
@@ -127,6 +136,9 @@ internal sealed partial class SpeedPage
                 (Bar.IsIndeterminate, Bar.Maximum, Bar.Value) = (false, asked.Count, 0);
                 await surveyed.AskAsync(asked, index =>
                 {
+                    if (_isClosed)
+                        return;
+
                     ProgressText.Text = UiText.MeasuringItem(index + 1, asked.Count, asked[index].Item.Name);
                     Bar.Value = index;
                 }, measuring.Token);
@@ -142,6 +154,9 @@ internal sealed partial class SpeedPage
         }
 
         _measuring = null;
+        if (_isClosed)
+            return;
+
         await ShowAsync();
         if (Results.Visibility is Visibility.Visible)
             LookWording.Announce(MeasureButton, new[] { SlowHint.Text }.Concat(Rows.Select(row => row.FullName)));

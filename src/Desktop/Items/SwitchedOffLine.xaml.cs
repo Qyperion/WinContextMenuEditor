@@ -50,7 +50,7 @@ internal sealed partial class SwitchedOffLine
         }
 
         // The change is undone as a whole: for one of many the switch above is there.
-        var isOfSeveral = off.Change is { ItemCount: > 1 };
+        var isOfSeveral = off.IsOfSeveral;
         _change = isOfSeveral ? null : off.Change;
         OffText.Text = off.Change?.Time.LocalDateTime.ToString("g", CultureInfo.CurrentCulture) is not { } time ? UiText.TurnedOffByOthers
             : isOfSeveral ? UiText.TurnedOffHereWithOthers(time) : UiText.TurnedOffHere(time);

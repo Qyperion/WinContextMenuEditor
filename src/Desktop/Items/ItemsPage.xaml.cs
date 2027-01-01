@@ -80,6 +80,7 @@ internal sealed partial class ItemsPage
 
     /// <summary>The thing in whose menu the words of the search were looked for as well; null for none.</summary>
     private ClickedThing? _searched;
+    private bool _isClosed;
     private bool _isShowingDetails;
     private bool _showsOnlyOff;
     private bool _isRoomForDetails = true;
@@ -224,6 +225,10 @@ internal sealed partial class ItemsPage
     public void ShowCatalog(MenuCatalog catalog, MenuKind? firstMenu)
     {
         (_catalog, _firstMenu) = (catalog, firstMenu);
+
+        // What there was to ask of the menus of before says nothing of these. A search that is shown finds it out at once, and any other as it is opened.
+        if (_page is not SearchPage)
+            _asked = null;
         GapList.ItemsSource = catalog.Gaps.Select(Wording.Of).ToList();
         GapBar.IsOpen = catalog.Gaps.Count > 0;
         EndReading();
@@ -1055,7 +1060,7 @@ internal sealed partial class ItemsPage
             return;
 
         var asked = await surveyed.QuestionsAsync(catalog);
-        if (!ReferenceEquals(catalog, _catalog))
+        if (!ReferenceEquals(catalog, _catalog) || _isClosed)
             return;
 
         _asked = asked;
@@ -1074,7 +1079,7 @@ internal sealed partial class ItemsPage
         var asked = await surveyed.QuestionsAsync(catalog);
         await AskAsync(asked.Select(entry => entry.Item).ToList(), (next, cancellation) => surveyed.AskAsync(asked, next, cancellation, leavesKnown: true));
         await RenewAskedAsync();
-        if (_page is SearchPage)
+        if (_page is SearchPage && !_isClosed)
             TellWhatIsFound();
     }
 
@@ -1084,19 +1089,21 @@ internal sealed partial class ItemsPage
         if (_looker is not { } looker || _page is not SearchPage || _catalog?.Clicked is not { } menu || menu.Thing != thing)
             return;
 
-        _searched = thing;
-        await AskAsync(LookTotals.QuestionsOf(menu).Select(entry => entry.Item).ToList(), (next, cancellation) => looker.AskAllAsync(menu, next, cancellation, leavesKnown: true));
-        if (_page is not SearchPage)
+        // Only when all were asked can it be said that nothing there has the words.
+        var isWhole = await AskAsync(LookTotals.QuestionsOf(menu).Select(entry => entry.Item).ToList(), (next, cancellation) => looker.AskAllAsync(menu, next, cancellation, leavesKnown: true));
+        if (_page is not SearchPage || _isClosed)
             return;
 
+        _searched = isWhole ? thing : null;
         ShowItems(keepsPlace: true);
         TellWhatIsFound();
     }
 
-    private async Task AskAsync(IReadOnlyList<MenuItem> items, Func<Action<int>, CancellationToken, Task> ask)
+    /// <returns>False when not all were asked.</returns>
+    private async Task<bool> AskAsync(IReadOnlyList<MenuItem> items, Func<Action<int>, CancellationToken, Task> ask)
     {
         if (_page is not SearchPage || Asks.IsAsking || _notify is not { } notify)
-            return;
+            return false;
 
         // The button is gone while it is asked.
         var isOnButton = new Control[] { EmptyButton, SecondEmptyButton, AskShownButton }.Any(button => button.FocusState is not FocusState.Unfocused);
@@ -1104,13 +1111,23 @@ internal sealed partial class ItemsPage
         ShowItems(keepsPlace: true);
         if (isOnButton)
             Asks.FocusStop();
-        await running;
-        if (_page is not SearchPage)
-            return;
+        var isWhole = await running;
+        if (_page is not SearchPage || _isClosed)
+            return isWhole;
 
         ShowItems(keepsPlace: true);
         if (Asks.HadKeyboard)
             FocusList();
+        return isWhole;
+    }
+
+    /// <summary>The window is gone, and nothing may touch its controls any more.</summary>
+    public void Close()
+    {
+        _isClosed = true;
+        Asks.Close();
+        Waits.Close();
+        NewsWaits.Close();
     }
 
     private void TellWhatIsFound() => LookWording.Announce(HintText, EmptyState.Visibility is Visibility.Visible ? new[] { EmptyTitle.Text, EmptyHint.Text } : new[] { HintText.Text });

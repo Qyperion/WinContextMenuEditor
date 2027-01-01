@@ -366,6 +366,10 @@
     <value>Судя по журналу, отключило это не данное приложение.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>В это меню он попадает не из одного места. Если отключить его только здесь, он останется.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Вернуть как было это изменение и все новые…</value>
     <comment>A button in an opened line of the history.</comment>

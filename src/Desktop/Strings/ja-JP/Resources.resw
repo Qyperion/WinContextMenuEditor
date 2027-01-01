@@ -366,6 +366,10 @@
     <value>履歴を見る限り、オフにしたのはこのアプリではありません。</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>このメニューには複数の場所から追加されています。ここだけでオフにしても、メニューに残ります。</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>これより新しい変更もまとめて元に戻す…</value>
     <comment>A button in an opened line of the history.</comment>

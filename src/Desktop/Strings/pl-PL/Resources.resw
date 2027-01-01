@@ -366,6 +366,10 @@
     <value>Według historii to nie ta aplikacja wyłączyła ten element.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>Trafia do tego menu z więcej niż jednego miejsca. Po wyłączeniu tylko tutaj nadal by w nim był.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Cofnij tę i wszystkie nowsze zmiany…</value>
     <comment>A button in an opened line of the history.</comment>

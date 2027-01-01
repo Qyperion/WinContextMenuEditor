@@ -1,4 +1,7 @@
-﻿using WinContextMenuEditor.Application.Catalog;
+﻿using Microsoft.UI.Xaml.Controls;
+
+using WinContextMenuEditor.Application.Catalog;
+using WinContextMenuEditor.Domain;
 
 namespace WinContextMenuEditor.Desktop.Items;
 
@@ -9,9 +12,12 @@ internal sealed partial class TypesDialog
     {
         InitializeComponent();
         Title = UiText.SameElsewhere(same.Item.Name);
-        AboutText.Text = string.Join(Environment.NewLine + Environment.NewLine, new[] { TypesWording.WhereElse(same), TypesWording.Together(same), TypesWording.Kept(same) }.Where(text => text.Length > 0));
+        var canBeAlone = !same.IsThereTwice || same.Item.State is MenuItemState.Disabled;
+        AboutText.Text = string.Join(Environment.NewLine + Environment.NewLine, new[] { TypesWording.WhereElse(same), TypesWording.Together(same), TypesWording.Kept(same), canBeAlone ? "" : UiText.SameTwice }.Where(text => text.Length > 0));
         PrimaryButtonText = same.AreForFolders ? UiText.AllFilesAndFolders : same.AreForAllFiles ? UiText.AllFiles : UiText.AllTypes(same.TypeCount);
-        SecondaryButtonText = same.Types is [var only] ? UiText.OnlyType(only.IsExtension ? only.Key : Wording.Of(only)) : UiText.OnlyTheseTypes(same.Types.Count);
+        SecondaryButtonText = !canBeAlone ? "" : same.Types is [var only] ? UiText.OnlyType(only.IsExtension ? only.Key : Wording.Of(only)) : UiText.OnlyTheseTypes(same.Types.Count);
         CloseButtonText = UiText.Cancel;
+        if (!canBeAlone)
+            DefaultButton = ContentDialogButton.Primary;
     }
 }

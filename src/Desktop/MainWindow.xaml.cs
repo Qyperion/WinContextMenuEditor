@@ -286,8 +286,19 @@ public sealed partial class MainWindow
                     catalog = await InScopeAsync(catalog, scope);
                 if (_isClosed)
                     return;
-                if (!_readsAgain)
+                while (!_readsAgain)
+                {
+                    var shown = _scope;
                     Show(catalog);
+
+                    // What is shown may have asked for more at once, as a search does that finds a line of a single type of files.
+                    if (_scope == shown)
+                        break;
+
+                    catalog = await InScopeAsync(catalog, shown);
+                    if (_isClosed)
+                        return;
+                }
             }
             catch (Exception) when (_isClosed)
             {
@@ -621,6 +632,7 @@ public sealed partial class MainWindow
         if (call is WindowCall.MenusChanged)
         {
             // The other lists have it as well.
+            _changes.Elsewhere?.Forget();
             await ReadAsync();
             await _news.ReloadAsync();
             return;
@@ -820,6 +832,8 @@ public sealed partial class MainWindow
         _preferences.Leave(WindowPlacing.Of(AppWindow));
         _calls.Dispose();
         Settings.Close();
+        Items.Close();
+        Speed.Close();
     }
 
     /// <summary>The user may come back from the settings of Windows, where some of the switches are too: links of this app lead there. Or they have

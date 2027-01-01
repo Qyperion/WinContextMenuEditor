@@ -37,9 +37,20 @@ public sealed class SwitchHistory
             return new SwitchedOff(Change: null);
 
         // An undone change that turned it on has left it off, but was made at another time than that.
-        return last.Holds && _changes[last.Order] is { State: ChangeState.Done } change ? new SwitchedOff(change) : null;
+        return last.Holds && _changes[last.Order] is { State: ChangeState.Done } change ? new SwitchedOff(change) { IsOfSeveral = change.ItemCount > 1 || HasOthers(change, parts) } : null;
+    }
+
+    /// <summary>A suggestion and an app count as one thing, and may have turned off many items.</summary>
+    private static bool HasOthers(Change change, IReadOnlyList<MenuItem> parts)
+    {
+        var own = parts.Select(part => NewsIds.Of(part) is { } id ? NewsIds.OfWritesTo(part, id) : null).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        return change.Writes.SelectMany(NewsIds.Of).Any(written => written.IsWhole && !own.Contains(written.Id));
     }
 }
 
 /// <param name="Change">What turned it off; null when this app did not.</param>
-public sealed record SwitchedOff(Change? Change);
+public sealed record SwitchedOff(Change? Change)
+{
+    /// <summary>True when the change was about other items too, which would all come back with this one.</summary>
+    public bool IsOfSeveral { get; init; }
+}

@@ -366,6 +366,10 @@
     <value>Geçmişe göre bunu kapatan bu uygulama değil.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>Bu menüye birden çok yerden geliyor. Yalnızca burada kapatılırsa menüde kalır.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Bunu ve daha yeni tüm değişiklikleri geri al…</value>
     <comment>A button in an opened line of the history.</comment>

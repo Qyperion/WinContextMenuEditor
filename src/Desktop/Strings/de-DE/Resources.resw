@@ -366,6 +366,10 @@
     <value>Soweit der Verlauf es zeigt, hat diese App den Eintrag nicht deaktiviert.</value>
     <comment>Stands in the details of an item.</comment>
   </data>
+  <data name="SameTwice" xml:space="preserve">
+    <value>In dieses Menü kommt er von mehr als einer Stelle. Nur hier deaktiviert, bliebe er.</value>
+    <comment>In the dialog that asks about an item there is for several types of files. Under this text there is no button to turn it off for one type alone.</comment>
+  </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
     <value>Diese und alle neueren rückgängig machen…</value>
     <comment>A button in an opened line of the history.</comment>

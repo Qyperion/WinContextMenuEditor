@@ -9,6 +9,7 @@ namespace WinContextMenuEditor.Desktop.Looks;
 internal sealed partial class AskBar
 {
     private CancellationTokenSource? _asking;
+    private bool _isClosed;
 
     public AskBar()
     {
@@ -55,12 +56,18 @@ internal sealed partial class AskBar
         finally
         {
             _asking = null;
-            HadKeyboard = VisualTree.HasFocusIn(this);
-            Visibility = Visibility.Collapsed;
+            if (!_isClosed)
+            {
+                HadKeyboard = VisualTree.HasFocusIn(this);
+                Visibility = Visibility.Collapsed;
+            }
         }
 
         void Show(int index)
         {
+            if (_isClosed)
+                return;
+
             ProgressText.Text = UiText.MeasuringItem(index + 1, items.Count, items[index].Name);
             Bar.Value = index;
             Looked?.Invoke(this, EventArgs.Empty);
@@ -68,6 +75,13 @@ internal sealed partial class AskBar
     }
 
     public void Stop() => _asking?.Cancel();
+
+    /// <summary>The window is gone.</summary>
+    public void Close()
+    {
+        _isClosed = true;
+        Stop();
+    }
 
     private void OnStopClick(object sender, RoutedEventArgs e) => Stop();
 }

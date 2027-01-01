@@ -221,6 +221,7 @@ internal static class UiText
     public static string ShownOn => Get();
     public static string ShownOff => Get();
     public static string TurnedOffByOthers => Get();
+    public static string SameTwice => Get();
     public static string ChooseProfiles => Get();
     public static string TerminalProfilesTitle => Get();
     public static string TerminalProfilesList => Get();

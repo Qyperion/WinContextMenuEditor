@@ -127,6 +127,77 @@ public class SameItemsTests
         (same.AreForAllFiles, same.AreForFolders, same.Others.Count).Should().Be((isForAllFiles, isForFolders, 1));
     }
 
+    /// <summary>Where one is off for the user, their key has a mark in the place of the class.</summary>
+    [Fact]
+    public void ExtensionsThatAreOffEverywhere_CanBeTurnedOnTogether_AlsoAfterTheAppWasStartedAnew()
+    {
+        // Arrange
+        foreach (var program in new[] { "Player.avi", "Player.mkv", "Player.Audio" })
+            Extension(program, "Menu of player", Library);
+        var writer = new ChangeWriter(_system.Registry, _system.Files);
+        writer.Write(_system.PlannerOf(Catalog(".avi")).ForSeveral(ChangeKind.TurnOff, SameAs(".avi", "Menu of player")!.All).Writes);
+
+        // Act
+        var same = SameAs(".avi", "Menu of player")!;
+        writer.Write(_system.PlannerOf(Catalog(".avi")).ForSeveral(ChangeKind.TurnOn, same.All).Writes);
+
+        // Assert
+        same.Item.State.Should().Be(MenuItemState.Disabled);
+        Told(same.OtherTypes).Should().BeEquivalentTo(".mkv", ".mp3", ".ogg");
+        _system.ReadCatalog(new CatalogScope(HasAllTypes: true)).ItemsOfTypes.OfType<ShellExtension>().Should().HaveCount(3).And.OnlyContain(item => item.State == MenuItemState.Enabled);
+    }
+
+    /// <summary>Windows itself has commands for types that no program has registered.</summary>
+    [Fact]
+    public void TypeThatNoProgramHasRegistered_IsAmongThem()
+    {
+        // Arrange
+        Command("Player.avi", "Add", "Add to list", Play);
+        Command(@"SystemFileAssociations\.mk3d", "Add", "Add to list", Play);
+        Command(@"SystemFileAssociations\.mk3d", "open", "Open", @"C:\other.exe ""%1"""); // so that it is not the one a double-click runs
+
+        // Act
+        var same = SameAs(".avi", "Add to list")!;
+
+        // Assert
+        Told(same.OtherTypes).Should().Equal(".mk3d");
+        same.IsThereTwice.Should().BeFalse();
+    }
+
+    [Theory]
+    [InlineData(@"SystemFileAssociations\video")]
+    [InlineData("*")]
+    public void ItemThatATypeHasFromTwoPlaces_WouldStay_WereItTurnedOffInOne(string other)
+    {
+        // Arrange
+        _system.WithFileType(".mp4", "Player.mp4", "video");
+        Command(@"SystemFileAssociations\.mp4", "Add", "Add to list", Play);
+        Command(other, "Add", "Add to list", Play);
+
+        // Act & Assert
+        SameAs(".mp4", "Add to list")!.IsThereTwice.Should().BeTrue();
+    }
+
+    /// <summary>A suggestion is one thing for the user, and may be many items.</summary>
+    [Fact]
+    public void ItemThatWasTurnedOffWithOthers_IsToldOfAsOneOfSeveral()
+    {
+        // Arrange
+        foreach (var program in new[] { "Player.avi", "Player.mkv" })
+            Command(program, "Add", "Add to list", Play);
+        Command("Player.Audio", "Other", "Something else", Play);
+        var log = new FakeChangeLog { Clock = new FakeClock() };
+        var runner = new ChangeRunner(_system.Registry, _system.Files, new ChangeWriter(_system.Registry, _system.Files), new ChangeWriter(_system.Registry), log, log.Clock);
+
+        // Act
+        runner.Make(_system.PlannerOf(Catalog(".avi")).ForSeveral(ChangeKind.TurnOff, SameAs(".avi", "Add to list")!.All) with { ItemCount = 1, Subject = "Add to list" });
+        runner.Make(_system.PlannerOf(Catalog(".ogg")).TurnOff([ItemOf(".ogg", "Something else")!], "Something else"));
+        var history = SwitchHistory.Read(log, _system.Registry, _system.Files);
+
+        // Assert
+        (history.Of(ItemOf(".avi", "Add to list")!)!.IsOfSeveral, history.Of(ItemOf(".ogg", "Something else")!)!.IsOfSeveral).Should().Be((true, false));
+    }
+
     [Fact]
     public void Extension_IsFoundByItsClass_WhateverItsKeyIsCalled()
     {

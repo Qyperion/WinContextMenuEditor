@@ -377,11 +377,11 @@
     <value>Меню стануть такими, якими були до цієї зміни. Кожна зміна залишиться в журналі, і її можна буде зробити знову.</value>
   </data>
   <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
-    <value>Які зміни буде скасовано</value>
+    <value>Що буде повернуто як було</value>
     <comment>What a screen reader calls the list.</comment>
   </data>
   <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
-    <value>Визначення, які зміни можна скасувати</value>
+    <value>Визначення, що можна повернути як було</value>
     <comment>What a screen reader calls the bar while it is looked for.</comment>
   </data>
   <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
@@ -409,14 +409,14 @@
     <value>Саму програму та її дані не видалено: журнал потрібен для решти змін.</value>
   </data>
   <data name="LeftNoWayBack" xml:space="preserve">
-    <value>Скасувати її неможливо</value>
+    <value>Її не можна повернути як було</value>
     <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
   </data>
   <data name="LeftToWindows" xml:space="preserve">
     <value>Тепер це можна змінити лише в налаштуваннях Windows</value>
   </data>
   <data name="LeftChangedSince" xml:space="preserve">
-    <value>Відтоді це місце змінило щось інше. Цю зміну можна скасувати окремо</value>
+    <value>Відтоді це місце змінило щось інше. Цю зміну можна повернути як було окремо</value>
   </data>
   <data name="LeftNothing" xml:space="preserve">
     <value>Пункту вже немає, тож повертати нічого</value>
@@ -425,7 +425,7 @@
     <value>Вона стосується всіх користувачів</value>
   </data>
   <data name="LeftFromCopy" xml:space="preserve">
-    <value>Вона ще й додала пункти до меню. За потреби скасуйте її на сторінці «Журнал»</value>
+    <value>Вона ще й додала пункти до меню. За потреби поверніть як було на сторінці «Журнал»</value>
   </data>
   <data name="LeftFailed" xml:space="preserve">
     <value>Щось не вдалося записати</value>
@@ -579,7 +579,7 @@
     <comment>A box to tick. {0} is a number of changes.</comment>
   </data>
   <data name="ChangesToUndoFormat" xml:space="preserve">
-    <value>Зміни, які буде скасовано, від останньої: {0}</value>
+    <value>Буде повернуто як було, від останньої зміни: {0}</value>
     <comment>{0} is a number.</comment>
   </data>
   <data name="ChangesThatStayFormat" xml:space="preserve">
@@ -587,7 +587,7 @@
     <comment>A heading. {0} is a number.</comment>
   </data>
   <data name="ChangesUndoneFormat" xml:space="preserve">
-    <value>Повернуто як було. Скасовано змін: {0}</value>
+    <value>Повернуто як було. Змін: {0}</value>
     <comment>{0} is a number.</comment>
   </data>
   <data name="ChangesRedoneFormat" xml:space="preserve">

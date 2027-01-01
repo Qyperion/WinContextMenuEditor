@@ -377,11 +377,11 @@
     <value>Меню станут такими, какими были до этого изменения. Каждое изменение останется в журнале, и его можно будет сделать снова.</value>
   </data>
   <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
-    <value>Что будет отменено</value>
+    <value>Что будет возвращено как было</value>
     <comment>What a screen reader calls the list.</comment>
   </data>
   <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
-    <value>Определение, что можно отменить</value>
+    <value>Определение, что можно вернуть как было</value>
     <comment>What a screen reader calls the bar while it is looked for.</comment>
   </data>
   <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
@@ -409,14 +409,14 @@
     <value>Из приложения ничего не удалено: журнал нужен для остального.</value>
   </data>
   <data name="LeftNoWayBack" xml:space="preserve">
-    <value>Его нельзя отменить</value>
+    <value>Его нельзя вернуть как было</value>
     <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
   </data>
   <data name="LeftToWindows" xml:space="preserve">
     <value>Теперь это можно изменить только в параметрах Windows</value>
   </data>
   <data name="LeftChangedSince" xml:space="preserve">
-    <value>С тех пор это место изменило что-то другое. Отдельно отменить его всё ещё можно</value>
+    <value>С тех пор это место изменило что-то другое. Отдельно вернуть как было всё ещё можно</value>
   </data>
   <data name="LeftNothing" xml:space="preserve">
     <value>Пункта больше нет, так что возвращать нечего</value>
@@ -425,7 +425,7 @@
     <value>Оно относится ко всем пользователям</value>
   </data>
   <data name="LeftFromCopy" xml:space="preserve">
-    <value>Оно также добавило пункты в меню. При желании отмените его на странице «Журнал»</value>
+    <value>Оно также добавило пункты в меню. При желании верните как было на странице «Журнал»</value>
   </data>
   <data name="LeftFailed" xml:space="preserve">
     <value>Что-то не удалось записать</value>
@@ -579,7 +579,7 @@
     <comment>A box to tick. {0} is a number of changes.</comment>
   </data>
   <data name="ChangesToUndoFormat" xml:space="preserve">
-    <value>Изменения, которые будут отменены, начиная с последнего: {0}</value>
+    <value>Будет возвращено как было, начиная с последнего изменения: {0}</value>
     <comment>{0} is a number.</comment>
   </data>
   <data name="ChangesThatStayFormat" xml:space="preserve">
@@ -587,7 +587,7 @@
     <comment>A heading. {0} is a number.</comment>
   </data>
   <data name="ChangesUndoneFormat" xml:space="preserve">
-    <value>Возвращено как было. Отменено изменений: {0}</value>
+    <value>Возвращено как было. Изменений: {0}</value>
     <comment>{0} is a number.</comment>
   </data>
   <data name="ChangesRedoneFormat" xml:space="preserve">
@@ -1150,7 +1150,7 @@
     <value>Журнал</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Всё, что изменило это приложение. Возвращать как было можно в любом порядке. Откройте изменение, чтобы отменить его вместе со всеми новыми.</value>
+    <value>Всё, что изменило это приложение. Возвращать как было можно в любом порядке. Откройте изменение, чтобы вернуть как было его и все новые.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Изменений пока нет</value>

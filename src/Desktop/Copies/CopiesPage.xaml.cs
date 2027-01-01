@@ -184,10 +184,16 @@ internal sealed partial class CopiesPage
 
     private void OnCloseClick(object sender, RoutedEventArgs e)
     {
+        Forget();
+        OpenButton.Focus(FocusState.Programmatic);
+    }
+
+    /// <summary>Closes the copy that is open. Before another takes its place this spares comparing it once more as the page is shown.</summary>
+    public void Forget()
+    {
         (_opened, _whole, _comparison, _rows) = (null, null, null, []);
         Groups.Source = null;
         ShowState();
-        OpenButton.Focus(FocusState.Programmatic);
     }
 
     /// <summary>Shows that the page is at work for as long as the action takes.</summary>

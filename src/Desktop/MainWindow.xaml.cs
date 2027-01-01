@@ -572,6 +572,7 @@ public sealed partial class MainWindow
     /// <summary>What is in it is compared and restored like any other copy.</summary>
     private async void OnCommandFileChosen(object? sender, FileChosenEventArgs e)
     {
+        Copies.Forget();
         Navigation.SelectedItem = _copiesItem;
         await Copies.OpenAsync(e.Path);
     }

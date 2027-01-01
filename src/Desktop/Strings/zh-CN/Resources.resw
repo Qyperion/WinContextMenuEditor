@@ -363,7 +363,7 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>从历史记录来看，不是此应用关闭的。</value>
+    <value>从历史记录来看，不是本应用禁用的。</value>
     <comment>Stands in the details of an item.</comment>
   </data>
   <data name="UndoSinceButton.Content" xml:space="preserve">
@@ -3705,7 +3705,7 @@
     <value>同时清除我的命令、历史记录和设置</value>
   </data>
   <data name="BringBackBox.Content" xml:space="preserve">
-    <value>同时恢复我关闭或删除的内容</value>
+    <value>同时恢复我禁用或删除的内容</value>
     <comment>A box under what happens to the data of the app.</comment>
   </data>
   <data name="BringBackHint.Text" xml:space="preserve">

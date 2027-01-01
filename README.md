@@ -80,7 +80,7 @@ See what a program puts into the menu before you decide whether to keep it. And 
 
 ### ↩️ Change your mind later
 
-Undo any change in the history, in any order, even weeks later. A [copy](docs/copies.md) goes further: it keeps all your menus in one file, shows what has changed since, and restores them here or on another computer.
+Undo any change in the history, in any order, even weeks later, or one with all that came after it. A [copy](docs/copies.md) goes further: it keeps all your menus in one file, shows what has changed since, and restores them here or on another computer.
 
 <a href="docs/features.md#undo-copy-and-share"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/history-dark.webp"><img src="docs/images/history-light.webp" width="830" alt="The history: items turned off, deleted and sorted, each with a button Undo"></picture></a>
 
@@ -135,7 +135,7 @@ See [Privacy and security](docs/privacy-and-security.md) for more.
 
 ## 🆚 How it compares
 
-There are other good editors, and one of them may suit you better. The table is from December 2026.
+There are other good editors, and one of them may suit you better. The table is from January 2027.
 
 ✅ yes · 🟡 partly · ➖ no
 
@@ -150,7 +150,7 @@ There are other good editors, and one of them may suit you better. The table is 
 | Works without administrator rights | ✅ | 🟡 if installed | ➖ | ✅ | 🟡 starts without them |
 | See the menu of one file | ✅ | 🟡 opens the right page | 🟡 opens the right page | ➖ | ➖ |
 | Measure what makes it slow | ✅ | ➖ | ➖ | ➖ | ➖ |
-| Watch for new items | ✅ | ✅ | 🟡 at sign-in | ➖ | ➖ |
+| Watch for new items | ✅ | 🟡 if installed | 🟡 at sign-in | ➖ | ➖ |
 | Undo changes later | ✅ | 🟡 deletions | 🟡 deletions | ➖ | 🟡 its own items |
 | All menus in one file, to restore | ✅ | ➖ | 🟡 what is on or off | 🟡 its own items | 🟡 its own items |
 | List what removed programs left | ✅ | ➖ | 🟡 in submenus | ➖ | ➖ |
@@ -162,18 +162,20 @@ There are other good editors, and one of them may suit you better. The table is 
 | Version for Windows on ARM | ✅ | ✅ | ➖ | ✅ | ➖ |
 | How you get it | installer, zip | winget, installer, one&nbsp;file | one&nbsp;file | Microsoft Store | zip |
 | License | MIT | GPL-3.0 | GPL-3.0 | LGPL-3.0 | closed, free |
-| Newest version | 1.1.0, 2026 | 1.9.1, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |
+| Newest version | 1.2.0, 2027 | 1.9.2, 2026 | 4.0.0.9, 2026 | 5.9.0.2, 2026 | 1.6, 2015 |
 
 **Take another one if…**
 
 - all you want is your own commands in the modern menu: **Custom Context Menu** is made for just that. It's signed and comes from the Microsoft Store, so it needs no developer mode;
-- new items of the classic menu have to stay off for everybody on the computer: **Context Menu Manager Plus** has a service for that;
+- new items of the classic menu have to stay off for everybody on the computer: **Context Menu Manager Plus** has a service for that, if you install it;
 - you have Windows 10, or want switches for the taskbar, Start and Explorer too: **Context Menu Manager Plus** or **ContextMenuManager** (needs .NET 10).
 
 <details>
 <summary>Others that aren't in the table</summary>
 
 - [Windows 11 Context Menu Manager](https://github.com/branhill/windows-11-context-menu-manager) does one thing simply: it turns items that apps add to the modern menu on and off.
+- [OpenShellMenu](https://github.com/pandaJS404/OpenShellMenu) is new, from December 2026. It draws both menus as they look on your computer and turns items off there, for you alone. It covers Open with too, and New, though that one for everybody on the computer. It keeps snapshots to go back to.
+- [ContextMenuManager by medallyon](https://github.com/medallyon/ContextMenuManager), not the one in the table, shows the real menu of the desktop, a folder, a drive and a few file types, and turns its items on and off. It can do that from the Command Palette of PowerToys too, which takes developer mode.
 - [ShellExView](https://www.nirsoft.net/utils/shexview.html) and [ShellMenuView](https://www.nirsoft.net/utils/shell_menu_view.html) of NirSoft list and turn off shell extensions of every kind and the commands of all file types. Their last versions are of 2019.
 - [Nilesoft Shell](https://github.com/moudey/Shell) goes another way: it puts a menu of its own in place of that of Windows, set up in a text file.
 

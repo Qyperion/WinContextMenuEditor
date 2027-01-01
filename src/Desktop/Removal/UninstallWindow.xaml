@@ -20,6 +20,7 @@
                     <TextBlock x:Uid="UninstallDataHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
                     <removal:RemovalList x:Name="Data" />
                 </StackPanel>
+                <removal:BringBackPart x:Name="Back" />
             </StackPanel>
         </ScrollViewer>
 

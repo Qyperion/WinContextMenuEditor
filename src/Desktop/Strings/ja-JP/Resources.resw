@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>オフにしたのが誰かは不明です。このアプリの履歴に記録がありません。</value>
+    <value>履歴を見る限り、オフにしたのはこのアプリではありません。</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>これより新しい変更もまとめて元に戻す…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>この変更と、これより新しい変更をすべて元に戻しますか？</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>メニューはこの変更の前の状態に戻ります。各変更は履歴に残り、やり直すことができます。</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>元に戻される変更</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>元に戻せる変更を確認中</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>変更の進行状況</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>元に戻すものはありません。</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>変更を元に戻しています</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>変更をやり直しています</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>残りは以前と同じく履歴にあるので、もう一度試すことができます。</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>すべては元に戻りませんでした</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>アプリからは何も削除されていません。残りを元に戻すために履歴が必要です。</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>元に戻すことができません</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>現在は Windows の設定でしか変更できません</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>その後、同じ場所が別のものによって変更されました。個別に元に戻すことはできます</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>項目がなくなったため、元に戻すものがありません</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>すべてのユーザーに適用されています</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>メニューに項目を追加した変更でもあります。必要に応じて「履歴」で元に戻してください</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>書き込めないものがありました</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>項目はありません</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>オンの項目も表示：{0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>このコンピューターのすべてのユーザー向けの変更も含める：{0}。これには管理者権限が必要です。</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>元に戻す変更（新しい順）：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>そのまま残る変更：{0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>元に戻した変更：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>やり直した変更：{0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>支障があったため、そのまま残したもの：{0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>メニューでの表示：「{0}」</value>
@@ -937,7 +1025,7 @@
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
     <value>{0} のみ</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>この {0} 種類のみ</value>
@@ -1042,7 +1130,7 @@
     <value>履歴</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>このアプリが行ったすべての変更です。どの順番でも元に戻すことができます。</value>
+    <value>このアプリが行ったすべての変更です。どの順番でも元に戻すことができます。行を開くと、それより新しい変更もまとめて元に戻せます。</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>まだ何も変更していません</value>
@@ -3538,7 +3626,7 @@
     <value>削除されるもの</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>自分のコマンドがメニューから削除され、変更の履歴、アプリが記憶しているメニューの内容、設定、モダン メニュー用のパッケージ、通知領域のアイコンも削除されます。履歴がなくなると、何も元に戻せなくなります。メニューでオフにしたり削除したりした項目は、そのままの状態になります。元の状態にしたい場合は、先に「履歴」で元に戻してください。「送る」と Win⁠+⁠X のショートカットも残ります。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
+    <value>自分のコマンドがメニューから削除され、変更の履歴、アプリが記憶しているメニューの内容、設定、モダン メニュー用のパッケージ、通知領域のアイコンも削除されます。履歴がなくなると、何も元に戻せなくなります。メニューでオフにしたり削除したりした項目は、最後のチェック ボックスをオンにしない限り、そのままの状態になります。「送る」と Win⁠+⁠X のショートカットも残ります。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>アプリが保存したデータの削除</value>
@@ -3556,13 +3644,20 @@
     <value>アプリを削除し、現在のユーザーのアカウントからモダン メニュー用のパッケージと通知領域のアイコンを削除します。クラシック メニューの自分のコマンドは、アプリがなくても引き続き使えます。モダン メニューの自分のコマンドは、アプリをもう一度インストールしないと戻りません。</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>メニューでオフにしたり削除したりした項目は、そのままの状態になります。このコンピューターのほかのユーザーのアカウントにあるデータも残ります。</value>
+    <value>メニューでオフにしたり削除したりした項目は、下で別の選択をしない限り、そのままの状態になります。このコンピューターのほかのユーザーのアカウントにあるデータも残ります。</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>自分のコマンド、履歴、設定も削除する</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>オフにしたり削除したりした項目も元に戻す</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Windows や他のプログラムの項目が対象です。自分のコマンドと、プログラムがなくなったために削除した項目は含まれません。</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>履歴がなくなると、アプリが行った変更は何も元に戻せなくなります。メニューを元の状態にしたい場合は、先にアプリで元に戻してください。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
+    <value>履歴がなくなると、アプリが行った変更は何も元に戻せなくなります。ファイアウォールでブロックしたプログラムはブロックされたままになるため、先に「ブロックを解除」を使用してください。</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>アンインストール</value>

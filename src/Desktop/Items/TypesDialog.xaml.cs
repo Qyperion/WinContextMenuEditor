@@ -11,7 +11,7 @@ internal sealed partial class TypesDialog
         Title = UiText.SameElsewhere(same.Item.Name);
         AboutText.Text = string.Join(Environment.NewLine + Environment.NewLine, new[] { TypesWording.WhereElse(same), TypesWording.Together(same), TypesWording.Kept(same) }.Where(text => text.Length > 0));
         PrimaryButtonText = same.AreForFolders ? UiText.AllFilesAndFolders : same.AreForAllFiles ? UiText.AllFiles : UiText.AllTypes(same.TypeCount);
-        SecondaryButtonText = same.Types is [var only] ? UiText.OnlyType(Wording.Of(only)) : UiText.OnlyTheseTypes(same.Types.Count);
+        SecondaryButtonText = same.Types is [var only] ? UiText.OnlyType(only.IsExtension ? only.Key : Wording.Of(only)) : UiText.OnlyTheseTypes(same.Types.Count);
         CloseButtonText = UiText.Cancel;
     }
 }

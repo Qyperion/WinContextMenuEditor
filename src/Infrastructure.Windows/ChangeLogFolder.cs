@@ -67,7 +67,19 @@ public sealed class ChangeLogFolder(string path) : IChangeLog
         return changes;
     }
 
-    public void Save(Change change)
+    public DateTimeOffset? SavedAt(Guid id)
+    {
+        try
+        {
+            return Files($"*-{id:N}.json") is [var file, ..] ? new DateTimeOffset(File.GetLastWriteTimeUtc(file), TimeSpan.Zero) : null;
+        }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+        {
+            return null;
+        }
+    }
+
+    public void Save(Change change, DateTimeOffset? savedAt = null)
     {
         ArgumentNullException.ThrowIfNull(change);
 
@@ -77,6 +89,8 @@ public sealed class ChangeLogFolder(string path) : IChangeLog
         var file = Path.Combine(path, string.Create(CultureInfo.InvariantCulture, $"{change.Time.UtcDateTime:yyyyMMdd-HHmmss}-{change.Id:N}.json"));
         var temporary = file + ".new";
         File.WriteAllBytes(temporary, JsonSerializer.SerializeToUtf8Bytes(change, ChangesJson.Default.Change));
+        if (savedAt is { } time)
+            File.SetLastWriteTimeUtc(temporary, time.UtcDateTime);
         AppFolder.Try(() =>
         {
             File.Move(temporary, file, overwrite: true);

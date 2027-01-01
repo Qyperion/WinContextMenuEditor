@@ -74,5 +74,6 @@ Found a way around one of these? See [how to report it](../SECURITY.md).
 
 ## Remove it all
 
-**Settings › Remove what the app keeps** deletes your commands, the history, the settings, the package and the icon.
+**Settings › Remove what the app keeps** deletes your commands, the history, the settings, the package and the icon. If you want, it brings back what you turned off or
+deleted first.
 [What stays in any case](install.md#what-stays-in-any-case) lists the rest.

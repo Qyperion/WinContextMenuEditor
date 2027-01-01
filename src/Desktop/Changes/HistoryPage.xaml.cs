@@ -13,7 +13,8 @@ namespace WinContextMenuEditor.Desktop.Changes;
 
 /// <summary>A change as a line of the history.</summary>
 /// <param name="arrangement">See <see cref="ChangeWording.Of(Change, MenuArrangement?)"/>.</param>
-internal sealed partial class ChangeRow(Change change, MenuArrangement? arrangement)
+/// <param name="hasNewer">True when there is a newer change that is not undone, so that both could be undone at once.</param>
+internal sealed partial class ChangeRow(Change change, MenuArrangement? arrangement, bool hasNewer)
 {
     private const double UndoneOpacity = 0.55;
 
@@ -42,6 +43,11 @@ internal sealed partial class ChangeRow(Change change, MenuArrangement? arrangem
 
     public bool CanBeUndone => change.CanBeUndone;
 
+    public bool HasNewer => hasNewer && !IsUndone;
+
+    /// <summary>The list uses the controls of its lines again for others, so a line has to know this itself.</summary>
+    public bool IsOpen { get; set; }
+
     public string Action => IsUndone ? UiText.Redo : UiText.Undo;
 
     public string ActionName => IsUndone ? UiText.RedoChange(Title) : UiText.UndoChange(Title);
@@ -66,6 +72,7 @@ internal sealed partial class HistoryPage
 {
     private ChangeActions? _changes;
     private IChangeLog? _log;
+    private List<ChangeRow> _rows = [];
 
     public HistoryPage() => InitializeComponent();
 
@@ -78,7 +85,9 @@ internal sealed partial class HistoryPage
 
         var focused = FocusedChange();
         var history = await Task.Run(log.Read);
-        List.ItemsSource = history.Changes.Select(change => new ChangeRow(change, _changes?.Arrangement)).ToList();
+        var newest = history.Changes.ToList().FindIndex(change => change is { CanBeUndone: true, State: not ChangeState.Undone });
+        var open = _rows.Where(row => row.IsOpen).Select(row => row.Change.Id).ToHashSet();
+        List.ItemsSource = _rows = [.. history.Changes.Select((change, index) => new ChangeRow(change, _changes?.Arrangement, hasNewer: newest >= 0 && newest < index) { IsOpen = open.Contains(change.Id) })];
         ReturnFocus(history.Changes.Select(change => (Guid?)change.Id).ToList().IndexOf(focused));
         EmptyState.Visibility = history.Changes.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
         UnreadableBar.Title = UiText.HistoryUnreadable(history.Unreadable.Count);
@@ -100,6 +109,13 @@ internal sealed partial class HistoryPage
         List.UpdateLayout();
         if (List.GetOrCreateElement(index) is Expander line)
             line.Focus(FocusState.Programmatic);
+    }
+
+    [DynamicWindowsRuntimeCast(typeof(Button))]
+    private async void OnUndoSinceClick(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button { Tag: ChangeRow row } && _changes is not null)
+            await _changes.UndoSinceAsync(row.Change);
     }
 
     [DynamicWindowsRuntimeCast(typeof(Button))]

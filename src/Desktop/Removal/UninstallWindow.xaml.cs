@@ -5,6 +5,7 @@ using Microsoft.UI.Xaml.Controls;
 
 using System.Runtime.InteropServices;
 
+using WinContextMenuEditor.Application.Changes;
 using WinContextMenuEditor.Application.Removal;
 using WinContextMenuEditor.Application.Settings;
 using WinContextMenuEditor.Application.SystemAccess;
@@ -36,6 +37,8 @@ internal sealed partial class UninstallWindow
     {
         (_data, _package, _icon, _uninstaller) = (data, package, icon, uninstaller);
         InitializeComponent();
+        Back.Data = data;
+        Back.ReadyChanged += (_, _) => UninstallButton.IsEnabled = Back.IsReady && !_isAtWork;
 
         (Title, Root.Language) = (UiText.AppName, UiText.Language);
         Root.RequestedTheme = theme switch
@@ -60,7 +63,7 @@ internal sealed partial class UninstallWindow
         // Windows has started it with these rights, and it could not be started without them. See QuietRemoval.
         if (Privileges.AreRaised)
         {
-            DataBox.IsEnabled = false;
+            DataBox.IsEnabled = Back.IsAllowed = false;
             Tell(InfoBarSeverity.Informational, UiText.DataStays, UiText.DataStaysAtUninstallHint);
         }
     }
@@ -107,6 +110,16 @@ internal sealed partial class UninstallWindow
             return;
         }
 
+        if (Back.Wanted is { } back)
+        {
+            if (!await BringBackAsync(back))
+                return;
+
+            // The menus have more in them now than when the list was made.
+            if (DataBox.IsChecked is true)
+                await Data.ReadAsync(_data);
+        }
+
         if (DataBox.IsChecked is true)
         {
             if (Data.Plan is not { } plan)
@@ -143,6 +156,22 @@ internal sealed partial class UninstallWindow
         Close();
     });
 
+    /// <returns>False when not all of it came back: the user was told, and the history stays for the rest.</returns>
+    private async Task<bool> BringBackAsync(SeveralPlan back)
+    {
+        var outcome = await Task.Run(() => _data.BringBack(back, _ => { }));
+        if (RemovalActions.WhyNotAll(outcome) is not { } trouble)
+        {
+            // Should something fail after this, there is nothing left to bring back.
+            Back.End();
+            return true;
+        }
+
+        await Back.ReadAgainAsync();
+        Tell(trouble.Severity, trouble.Title, trouble.Message);
+        return false;
+    }
+
     private void OnCancelClick(object sender, RoutedEventArgs e) => Close();
 
     private async Task WorkAsync(Func<Task> work)
@@ -168,7 +197,7 @@ internal sealed partial class UninstallWindow
         finally
         {
             (_isAtWork, WorkRing.IsActive) = (false, false);
-            UninstallButton.IsEnabled = KeepButton.IsEnabled = true;
+            (UninstallButton.IsEnabled, KeepButton.IsEnabled) = (Back.IsReady, true);
         }
     }
 

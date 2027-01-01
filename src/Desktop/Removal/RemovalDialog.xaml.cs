@@ -8,5 +8,8 @@ internal sealed partial class RemovalDialog
         InitializeComponent();
         (Title, PrimaryButtonText, CloseButtonText) = (UiText.RemovalTitle, UiText.RemoveData, UiText.Cancel);
         ListPlace.Content = list;
+        Back.ReadyChanged += (_, _) => IsPrimaryButtonEnabled = Back.IsReady;
     }
+
+    public BringBackPart BringBack => Back;
 }

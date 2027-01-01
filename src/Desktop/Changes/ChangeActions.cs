@@ -38,6 +38,8 @@ internal sealed class ChangeActions(
 {
     /// <summary>A copy may bring back hundreds of items, and nobody reads more than this before they answer.</summary>
     private const int MostLines = 200;
+
+    private static readonly TimeSpan TimeBeforeProgress = TimeSpan.FromMilliseconds(500);
     public const string ShiftGlyph = "\uE752";
 
     /// <summary>One change at a time: the next would be planned for what the first is about to change.</summary>
@@ -345,6 +347,68 @@ internal sealed class ChangeActions(
         await TellAsync(
             isUndone ? UiText.Undone(ChangeWording.Of(result, Arrangement)) : ChangeWording.Of(result, Arrangement), replay.LeavesSwitches ? UiText.SwitchesStay : "", result, isUndone ? UiText.Redo : UiText.Undo);
     });
+
+    /// <summary>Undoes a change and all that was done after it.</summary>
+    public Task UndoSinceAsync(Change change) => ExclusivelyAsync(async () =>
+    {
+        var several = new SeveralChanges(runner, registry, files, log);
+        var dialog = new UndoDialog();
+        var reading = dialog.List.ReadAsync(ofAllUsers => several.PlanSince(change, ofAllUsers), Arrangement, await NoteOnRightsAsync(needsAdministrator: true));
+        var isWanted = await AskAsync(dialog);
+        await reading;
+        if (isWanted && dialog.List.Plan is { Changes: { Count: > 0 } changes })
+            await ReplaySeveralAsync(several, changes);
+    });
+
+    private async Task ReplaySeveralAsync(SeveralChanges several, IReadOnlyList<Change> changes)
+    {
+        var isUndo = changes[0].State is not ChangeState.Undone;
+        var outcome = await RunSeveralAsync(isUndo ? UiText.UndoingChanges : UiText.RedoingChanges, changes.Count, next => several.Run(changes, next));
+        foreach (var change in outcome.Done)
+            TellAppMenusChanged(change);
+        await Task.Run(shell.AnnounceMenusChanged);
+        await refresh();
+
+        var need = outcome.Done.Count == 0 ? RestartNeed.None
+            : outcome.Done.Max(change => Catalog is { } catalog ? change.RestartNeedIn(catalog) : change.NeedsExplorerRestart ? RestartNeed.ForAll : RestartNeed.None);
+        var stopped = outcome.StoppedBy is { } reason ? NoticeOf(reason) : null;
+        notify(new Notice(
+            outcome is { StoppedBy: null, Left.Count: 0 } ? InfoBarSeverity.Success : InfoBarSeverity.Warning,
+            outcome.Done.Count == 0 ? UiText.NothingChanged : isUndo ? UiText.ChangesUndone(outcome.Done.Count) : UiText.ChangesRedone(outcome.Done.Count),
+            string.Join(Environment.NewLine, new[]
+            {
+                stopped is null ? "" : UiText.Sentences(stopped.Message, UiText.RestIsInHistory),
+                outcome.Left.Count > 0 ? UiText.ChangesLeftOut(outcome.Left.Count) : "",
+                ChangeWording.Of(need),
+            }.Where(text => text.Length > 0)),
+            [
+                .. outcome.Done.Count > 0 ? [new ItemAction(isUndo ? UiText.Redo : UiText.Undo, "", () => ExclusivelyAsync(() => ReplaySeveralAsync(several, outcome.Done.Reverse().ToList())))] : Array.Empty<ItemAction>(),
+                .. need is RestartNeed.None ? Array.Empty<ItemAction>() : [new ItemAction(UiText.RestartExplorer, "", RestartExplorerAsync)],
+            ]));
+    }
+
+    /// <summary>Shows how far it has come while many changes are made.</summary>
+    /// <param name="run">Called outside of the thread of the window, with what to call before each of them.</param>
+    public async Task<SeveralOutcome> RunSeveralAsync(string title, int count, Func<Action<int>, SeveralOutcome> run)
+    {
+        var dialog = new ProgressDialog(title, count);
+        var progress = new Progress<int>(dialog.Show);
+        var running = Task.Run(() => run(((IProgress<int>)progress).Report));
+
+        // A few are made before anybody could read of them.
+        if (await Task.WhenAny(running, Task.Delay(TimeBeforeProgress)) == running)
+            return await running;
+
+        var shown = AnswerToAsync(dialog);
+        try
+        {
+            return await running;
+        }
+        finally
+        {
+            await dialog.EndAsync(shown);
+        }
+    }
 
     public Task RestartExplorerAsync() => ExclusivelyAsync(async () =>
     {

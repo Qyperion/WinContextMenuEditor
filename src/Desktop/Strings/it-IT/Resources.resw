@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Non si sa chi l’ha disattivata: nella cronologia di questa app non c’è nulla in proposito.</value>
+    <value>Per quanto risulta dalla cronologia, non è stata questa app a disattivarla.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Revoca questa e tutte le successive…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Revocare questa modifica e tutte le successive?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>I menu torneranno come prima di questa modifica. Ogni modifica resta nella cronologia e si può riapplicare.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Cosa verrà revocato</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Verifica di cosa si può revocare</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Avanzamento delle modifiche</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Non c’è nulla da revocare.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Revoca delle modifiche in corso</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Riapplicazione delle modifiche in corso</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>Il resto è nella cronologia come prima, quindi puoi riprovare.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Non è tornato tutto</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Dell’app non è stato rimosso nulla: la cronologia serve per il resto.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Non si può revocare</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Ormai si può cambiare solo nelle impostazioni di Windows</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Nel frattempo qualcos’altro ha cambiato lo stesso punto. Puoi ancora revocarla da sola</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>La voce non c’è più, quindi non c’è nulla da revocare</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Riguarda tutti gli utenti</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Ha anche portato voci nei menu. Se vuoi, revocala in Cronologia</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Qualcosa non è stato scritto</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Qui non c’è nulla</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Mostra anche le voci attivate: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Anche quelle fatte per tutti gli utenti di questo computer: {0}. Servono i diritti di amministratore.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Modifiche da revocare, a partire dall’ultima: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Queste restano come sono: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Modifiche revocate: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Modifiche riapplicate: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Lasciate come sono, perché qualcosa lo impediva: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>Nel menu: “{0}”</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Solo per {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Solo {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Solo questi ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>Cronologia</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Tutto ciò che questa app ha modificato. Le modifiche si possono revocare in qualsiasi ordine.</value>
+    <value>Tutto ciò che questa app ha modificato. Le modifiche si possono revocare in qualsiasi ordine. Aprine una per revocarla insieme a tutte le successive.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Ancora nessuna modifica</value>
@@ -3538,7 +3626,7 @@
     <value>Che cosa viene rimosso</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>I tuoi comandi vengono tolti dai menu, e vengono eliminati la cronologia delle modifiche, ciò che l’app ricorda dei menu, le impostazioni, il pacchetto per il menu moderno e l’icona nell’area di notifica. Senza la cronologia non si può più revocare nulla. Ciò che hai disattivato o eliminato nei menu resta così: se lo rivuoi, revoca prima la modifica in Cronologia. Restano anche i collegamenti in Invia a e Win⁠+⁠X. I programmi che hai bloccato nel firewall restano bloccati: usa prima “Rimuovi blocco”.</value>
+    <value>I tuoi comandi vengono tolti dai menu, e vengono eliminati la cronologia delle modifiche, ciò che l’app ricorda dei menu, le impostazioni, il pacchetto per il menu moderno e l’icona nell’area di notifica. Senza la cronologia non si può più revocare nulla. Ciò che hai disattivato o eliminato nei menu resta così, a meno che non selezioni la casella in fondo. Restano anche i collegamenti in Invia a e Win⁠+⁠X. I programmi che hai bloccato nel firewall restano bloccati: usa prima “Rimuovi blocco”.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Rimuovi ciò che l’app conserva</value>
@@ -3556,13 +3644,20 @@
     <value>L’app viene rimossa e, dal tuo account, anche il suo pacchetto per il menu moderno e la sua icona nell’area di notifica. I tuoi comandi nel menu classico continuano a funzionare anche senza l’app; quelli nel menu moderno tornano solo con l’app.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>Ciò che hai disattivato o eliminato nei menu resta così. Resta anche ciò che gli altri utenti di questo computer conservano nei propri account.</value>
+    <value>Ciò che hai disattivato o eliminato nei menu resta così, a meno che non scelga diversamente qui sotto. Resta anche ciò che gli altri utenti di questo computer conservano nei propri account.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Rimuovi anche i miei comandi, la cronologia e le impostazioni</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Ripristina anche ciò che ho disattivato o eliminato</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Per le voci di Windows e di altri programmi. Non ne fanno parte i tuoi comandi, né ciò che hai eliminato perché il suo programma non c’era più.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Senza la cronologia non si può più revocare nulla di ciò che l’app ha modificato. Se rivuoi qualcosa nei menu, revoca prima la modifica nell’app. I programmi che hai bloccato nel firewall restano bloccati: usa prima “Rimuovi blocco”.</value>
+    <value>Senza la cronologia non si può più revocare nulla di ciò che l’app ha modificato. I programmi che hai bloccato nel firewall restano bloccati: usa prima “Rimuovi blocco”.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Disinstalla</value>

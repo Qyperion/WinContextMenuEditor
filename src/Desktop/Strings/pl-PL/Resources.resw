@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Nie wiadomo, kto to wyłączył: w historii tej aplikacji nic o tym nie ma.</value>
+    <value>Według historii to nie ta aplikacja wyłączyła ten element.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Cofnij tę i wszystkie nowsze zmiany…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Cofnąć tę i wszystkie nowsze zmiany?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>Menu będą takie jak przed tą zmianą. Każda zmiana zostaje w historii i można ją ponowić.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Co zostanie cofnięte</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Sprawdzanie, co można cofnąć</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Postęp zmian</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Nie ma nic do cofnięcia.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Cofanie zmian</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Ponawianie zmian</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>Reszta jest w historii jak dotąd, więc można spróbować ponownie.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Nie wszystko wróciło</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Nic z aplikacji nie usunięto: historia jest potrzebna dla reszty.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Nie da się jej cofnąć</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Teraz można to zmienić tylko w ustawieniach systemu Windows</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Od tego czasu coś innego zmieniło to samo miejsce. Nadal można ją cofnąć osobno</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>Elementu już nie ma, więc nie ma czego cofać</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Dotyczy wszystkich użytkowników</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Dodała też elementy do menu. W razie potrzeby cofnij ją na stronie Historia</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Czegoś nie udało się zapisać</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Nic tu nie ma</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Pokaż także włączone elementy: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Także te dla wszystkich użytkowników tego komputera: {0}. To wymaga uprawnień administratora.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Zmiany do cofnięcia, od ostatniej: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Te zostają bez zmian: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Cofnięte zmiany: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Ponowione zmiany: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Pozostawiono bez zmian, bo coś stało na przeszkodzie: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>W menu: „{0}”</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Tylko dla {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Tylko {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Tylko te ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>Historia</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Wszystko, co zmieniła ta aplikacja. Zmiany można cofać w dowolnej kolejności.</value>
+    <value>Wszystko, co zmieniła ta aplikacja. Zmiany można cofać w dowolnej kolejności. Otwórz jedną, aby cofnąć ją wraz ze wszystkimi nowszymi.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Jeszcze nic nie zmieniono</value>
@@ -3538,7 +3626,7 @@
     <value>Co jest usuwane</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Twoje polecenia znikają z menu. Usuwane są też: historia zmian, to, co aplikacja pamięta o menu, ustawienia, pakiet dla nowoczesnego menu i ikona w obszarze powiadomień. Bez historii niczego nie można już cofnąć. To, co wyłączono lub usunięto w menu, pozostaje bez zmian: jeśli ma wrócić, najpierw cofnij to na stronie Historia. Pozostają też skróty w Wyślij do i Win⁠+⁠X. Programy zablokowane w zaporze pozostają zablokowane: najpierw użyj polecenia „Odblokuj”.</value>
+    <value>Twoje polecenia znikają z menu. Usuwane są też: historia zmian, to, co aplikacja pamięta o menu, ustawienia, pakiet dla nowoczesnego menu i ikona w obszarze powiadomień. Bez historii niczego nie można już cofnąć. To, co wyłączono lub usunięto w menu, pozostaje bez zmian, chyba że zaznaczysz pole na końcu. Pozostają też skróty w Wyślij do i Win⁠+⁠X. Programy zablokowane w zaporze pozostają zablokowane: najpierw użyj polecenia „Odblokuj”.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Usuń to, co przechowuje aplikacja</value>
@@ -3556,13 +3644,20 @@
     <value>To usuwa aplikację, a z Twojego konta jej pakiet dla nowoczesnego menu i ikonę w obszarze powiadomień. Twoje polecenia w klasycznym menu będą nadal działać bez niej; te w nowoczesnym menu wrócą tylko razem z aplikacją.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>To, co wyłączono lub usunięto w menu, pozostaje bez zmian. Pozostaje też to, co inni użytkownicy tego komputera mają na swoich kontach.</value>
+    <value>To, co wyłączono lub usunięto w menu, pozostaje bez zmian, chyba że poniżej wybierzesz inaczej. Pozostaje też to, co inni użytkownicy tego komputera mają na swoich kontach.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Usuń też moje polecenia, historię i ustawienia</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Przywróć też to, co wyłączono lub usunięto</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Dotyczy elementów systemu Windows i innych programów. Nie obejmuje własnych poleceń ani tego, co usunięto, bo programu już nie było.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Bez historii nie można już cofnąć niczego, co zmieniła aplikacja. Jeśli coś ma wrócić do menu, najpierw cofnij to w aplikacji. Programy zablokowane w zaporze pozostają zablokowane: najpierw użyj polecenia „Odblokuj”.</value>
+    <value>Bez historii nie można już cofnąć niczego, co zmieniła aplikacja. Programy zablokowane w zaporze pozostają zablokowane: najpierw użyj polecenia „Odblokuj”.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Odinstaluj</value>

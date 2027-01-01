@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Kimin kapattığı bilinmiyor: bu uygulamanın geçmişinde bununla ilgili bir şey yok.</value>
+    <value>Geçmişe göre bunu kapatan bu uygulama değil.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Bunu ve daha yeni tüm değişiklikleri geri al…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Bu değişiklik ve daha yeni tüm değişiklikler geri alınsın mı?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>Menüler bu değişiklikten önceki gibi olur. Her değişiklik geçmişte kalır ve yinelenebilir.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Geri alınacaklar</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Nelerin geri alınabileceğine bakılıyor</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Değişikliklerin ilerlemesi</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Geri alınacak bir şey yok.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Değişiklikler geri alınıyor</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Değişiklikler yineleniyor</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>Geri kalanlar eskisi gibi geçmişte duruyor, yeniden deneyebilirsiniz.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Her şey geri gelmedi</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Uygulamadan hiçbir şey kaldırılmadı: Geri kalanlar için geçmiş gerekiyor.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Geri alınamıyor</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Bu artık yalnızca Windows ayarlarından değiştirilebilir</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>O zamandan beri aynı yeri başka bir şey değiştirdi. Tek başına yine de geri alabilirsiniz</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>Öğe artık yok, dolayısıyla geri alınacak bir şey de yok</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Tüm kullanıcılar için geçerli</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Menülere öğe de ekledi. İsterseniz Geçmiş sayfasında geri alın</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Bir şey yazılamadı</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Burada bir şey yok</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Açık öğeleri de göster: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Bu bilgisayarın tüm kullanıcıları için yapılanlar da dahil: {0}. Bunun için yönetici hakları gerekir.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Geri alınacak değişiklikler, en sonuncusu başta: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Bunlar olduğu gibi kalır: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Geri alınan değişiklikler: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Yinelenen değişiklikler: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Bir engel olduğu için olduğu gibi bırakılanlar: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>Menüde: “{0}”</value>
@@ -937,7 +1025,7 @@
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
     <value>Yalnızca {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Yalnızca bu {0} tür</value>
@@ -1042,7 +1130,7 @@
     <value>Geçmiş</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Bu uygulamanın değiştirdiği her şey. Değişiklikleri istediğiniz sırayla geri alabilirsiniz.</value>
+    <value>Bu uygulamanın değiştirdiği her şey. Değişiklikleri istediğiniz sırayla geri alabilirsiniz. Birini açarak daha yenileriyle birlikte geri alabilirsiniz.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Henüz hiçbir şey değiştirilmedi</value>
@@ -3538,7 +3626,7 @@
     <value>Kaldırılacaklar</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Komutlarınız menülerden çıkar; değişikliklerin geçmişi, uygulamanın menüler hakkında hatırladıkları, ayarlar, modern menü paketi ve bildirim alanındaki simge silinir. Geçmiş olmadan artık hiçbir şey geri alınamaz. Menülerde kapattıklarınız ve sildikleriniz öyle kalır: Geri gelmelerini istiyorsanız önce Geçmiş sayfasında geri alın. Gönder ve Win⁠+⁠X içindeki kısayollar da kalır. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
+    <value>Komutlarınız menülerden çıkar; değişikliklerin geçmişi, uygulamanın menüler hakkında hatırladıkları, ayarlar, modern menü paketi ve bildirim alanındaki simge silinir. Geçmiş olmadan artık hiçbir şey geri alınamaz. Menülerde kapattıklarınız ve sildikleriniz, sondaki kutuyu işaretlemezseniz öyle kalır. Gönder ve Win⁠+⁠X içindeki kısayollar da kalır. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Uygulamanın sakladıklarını kaldır</value>
@@ -3556,13 +3644,20 @@
     <value>Bu işlem uygulamayı, hesabınızdan da uygulamanın modern menü paketini ve bildirim alanındaki simgesini kaldırır. Klasik menüdeki komutlarınız uygulama olmadan da çalışmaya devam eder; modern menüdekiler ancak uygulamayla birlikte geri gelir.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>Menülerde kapattıklarınız ve sildikleriniz öyle kalır. Bu bilgisayarın diğer kullanıcılarının hesaplarında sakladıkları da yerinde kalır.</value>
+    <value>Menülerde kapattıklarınız ve sildikleriniz, aşağıda başka bir seçim yapmazsanız öyle kalır. Bu bilgisayarın diğer kullanıcılarının hesaplarında sakladıkları da yerinde kalır.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Komutlarımı, geçmişi ve ayarları da kaldır</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Kapattıklarımı ve sildiklerimi de geri getir</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Windows’un ve diğer programların öğeleri içindir. Kendi komutlarınız ve programı artık olmadığı için sildikleriniz buna dahil değildir.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Geçmiş olmadan, uygulamanın değiştirdiği hiçbir şey artık geri alınamaz. Menülerde bir şeyin geri gelmesini istiyorsanız önce uygulamada geri alın. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
+    <value>Geçmiş olmadan, uygulamanın değiştirdiği hiçbir şey artık geri alınamaz. Güvenlik duvarında engellediğiniz programlar engellenmiş olarak kalır: Önce “Engellemeyi kaldır” komutunu kullanın.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Kaldır</value>

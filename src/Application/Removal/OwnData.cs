@@ -21,6 +21,21 @@ public sealed class OwnData(
 {
     private static readonly RegistryLocation Folder = RegistryLocation.ModernMenu.Parent!; // in the hive, not at its root
 
+    private readonly SeveralChanges _several = new(runner, registry, files, log);
+
+    /// <summary>Plans to undo what the user has turned off or deleted, for those who want that before the history goes.</summary>
+    /// <inheritdoc cref="SeveralChanges.PlanTurnedOff"/>
+    public SeveralPlan PlanToBringBack(bool ofAllUsers) => _several.PlanTurnedOff(reader, ofAllUsers);
+
+    /// <summary>Undoes it. A plan of what is to be removed has to be made anew after that: it may be about the same keys.</summary>
+    /// <inheritdoc cref="SeveralChanges.Run"/>
+    public SeveralOutcome BringBack(SeveralPlan plan, Action<int> next)
+    {
+        ArgumentNullException.ThrowIfNull(plan);
+
+        return _several.Run(plan.Changes, next, plan.Wholes);
+    }
+
     /// <summary>Lists what is deleted from the menus with the data. It takes noticeable time: not for the thread of a window.</summary>
     /// <param name="ofAllUsers">False to leave the commands made for all users, which takes no administrator rights.</param>
     /// <exception cref="UnauthorizedAccessException"/>

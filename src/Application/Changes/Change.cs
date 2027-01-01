@@ -247,4 +247,10 @@ public sealed record Replay(Change Change, IReadOnlyList<ChangeWrite> Writes, IR
 {
     /// <summary>True when a part of the change stays as it is, since Windows takes the switches of its menu from nobody else by now.</summary>
     public bool LeavesSwitches { get; init; }
+
+    /// <summary>True when somebody else has written to what is there still, and going on would undo that too. An item that is only gone is another matter.</summary>
+    public bool Overwrites { get; init; }
+
+    /// <summary>True when nothing is left of what the change was about.</summary>
+    public bool IsOfNothing { get; init; }
 }

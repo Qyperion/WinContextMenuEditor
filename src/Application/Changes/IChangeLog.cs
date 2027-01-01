@@ -10,10 +10,14 @@ public interface IChangeLog
     /// left out.</summary>
     IReadOnlyList<Change> ReadSavedSince(DateTimeOffset time);
 
+    /// <returns>Null for one that is not here.</returns>
+    DateTimeOffset? SavedAt(Guid id);
+
     /// <summary>Adds the change, or takes the place of the one with the same id.</summary>
+    /// <param name="savedAt">For one that is only put back as it was: when that was saved, so that it keeps its place among the others.</param>
     /// <exception cref="IOException"/>
     /// <exception cref="UnauthorizedAccessException"/>
-    void Save(Change change);
+    void Save(Change change, DateTimeOffset? savedAt = null);
 
     /// <exception cref="IOException"/>
     /// <exception cref="UnauthorizedAccessException"/>

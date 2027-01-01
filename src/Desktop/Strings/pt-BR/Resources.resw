@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Não se sabe quem desativou: o histórico deste aplicativo não tem nada sobre isso.</value>
+    <value>Pelo que consta no histórico, não foi este aplicativo que o desativou.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Desfazer esta e todas as mais recentes…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Desfazer esta alteração e todas as mais recentes?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>Os menus ficarão como estavam antes desta alteração. Cada alteração continua no histórico e pode ser refeita.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>O que será desfeito</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Verificando o que pode ser desfeito</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Progresso das alterações</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Não há nada para desfazer.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Desfazendo as alterações</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Refazendo as alterações</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>O resto está no histórico como antes, então você pode tentar de novo.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Nem tudo voltou</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Nada do aplicativo foi removido: o histórico é necessário para o resto.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Não pode ser desfeita</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Agora isso só pode ser alterado nas configurações do Windows</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Desde então, outra coisa alterou o mesmo lugar. Você ainda pode desfazê-la separadamente</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>O item não existe mais, então não há nada para desfazer</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Aplica-se a todos os usuários</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Ela também trouxe itens para os menus. Desfaça em Histórico, se quiser</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Algo não pôde ser gravado</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Nada aqui</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Mostrar também os itens ativados: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Também as feitas para todos os usuários deste computador: {0}. Isso exige direitos de administrador.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Alterações a desfazer, da última à primeira: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Estas ficam como estão: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Alterações desfeitas: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Alterações refeitas: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Deixadas como estão, pois algo impediu: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>No menu: “{0}”</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Só para {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Só {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Só estes ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>Histórico</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Tudo o que este aplicativo alterou. As alterações podem ser desfeitas em qualquer ordem.</value>
+    <value>Tudo o que este aplicativo alterou. As alterações podem ser desfeitas em qualquer ordem. Abra uma para desfazê-la com todas as mais recentes.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Nada alterado ainda</value>
@@ -3538,7 +3626,7 @@
     <value>O que é removido</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Seus comandos saem dos menus, e o histórico de alterações, o que o aplicativo lembra dos menus, as configurações, o pacote para o menu moderno e o ícone na área de notificação são excluídos. Sem o histórico, nada mais pode ser desfeito. O que você desativou ou excluiu nos menus continua assim: se quiser de volta, desfaça antes em Histórico. Os atalhos em Enviar para e Win⁠+⁠X também ficam. Os programas que você bloqueou no firewall continuam bloqueados: use “Desbloquear” antes.</value>
+    <value>Seus comandos saem dos menus, e o histórico de alterações, o que o aplicativo lembra dos menus, as configurações, o pacote para o menu moderno e o ícone na área de notificação são excluídos. Sem o histórico, nada mais pode ser desfeito. O que você desativou ou excluiu nos menus continua assim, a menos que você marque a caixa no final. Os atalhos em Enviar para e Win⁠+⁠X também ficam. Os programas que você bloqueou no firewall continuam bloqueados: use “Desbloquear” antes.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Remover o que o aplicativo guarda</value>
@@ -3556,13 +3644,20 @@
     <value>Isto remove o aplicativo e, da sua conta, o pacote dele para o menu moderno e o ícone dele na área de notificação. Seus comandos no menu clássico continuam funcionando sem ele; os do menu moderno só voltam com o aplicativo.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>O que você desativou ou excluiu nos menus continua assim. O que outros usuários deste computador têm nas contas deles também continua lá.</value>
+    <value>O que você desativou ou excluiu nos menus continua assim, a menos que você escolha outra coisa abaixo. O que outros usuários deste computador têm nas contas deles também continua lá.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Remover também meus comandos, o histórico e as configurações</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Trazer de volta também o que desativei ou excluí</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Para os itens do Windows e de outros programas. Não inclui seus próprios comandos nem o que você excluiu porque o programa já não existia.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Sem o histórico, nada do que o aplicativo alterou pode mais ser desfeito. Para ter algo de volta nos menus, desfaça antes no aplicativo. Os programas que você bloqueou no firewall continuam bloqueados: use “Desbloquear” antes.</value>
+    <value>Sem o histórico, nada do que o aplicativo alterou pode mais ser desfeito. Os programas que você bloqueou no firewall continuam bloqueados: use “Desbloquear” antes.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Desinstalar</value>

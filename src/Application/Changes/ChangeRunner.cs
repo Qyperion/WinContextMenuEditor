@@ -43,7 +43,10 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
     /// <summary>Finds out what it takes to undo the change, or to make it again when it is undone.</summary>
     /// <exception cref="ProtectedMenuException">The change is about nothing else than switches Windows protects by now.</exception>
     /// <exception cref="UnauthorizedAccessException"/>
-    public Replay Plan(Change change)
+    public Replay Plan(Change change) => Plan(change, registry, files);
+
+    /// <summary>The same for a registry and files as they would be.</summary>
+    internal static Replay Plan(Change change, IRegistry registry, IMenuFiles files)
     {
         ArgumentNullException.ThrowIfNull(change);
 
@@ -55,6 +58,7 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
         var writes = new WriteList(registry, files);
         List<string> conflicts = [];
         List<ChangeWrite> made = [];
+        var (overwrites, isWithoutItem) = (false, false);
         foreach (var recorded in (isUndone ? change.Writes : change.Writes.Reversed).Where(write => !leavesSwitches || !ArrangedMenu.IsOfSwitches(write)))
         {
             // Other changes may have been made to the rest of the same number.
@@ -65,11 +69,17 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
                 continue;
             }
 
-            if (!writes.Holds(write.Reversed))
+            var isOther = !writes.Holds(write.Reversed);
+            if (isOther)
                 conflicts.Add(write.Place);
 
             if (IsOfItemThatIsGone(write, writes.Registry))
+            {
+                isWithoutItem = true;
                 continue;
+            }
+
+            overwrites |= isOther;
 
             // Once this app wrote nothing but the mark. Taken away under a class that was dashed since, it would leave a command without a name.
             var before = writes.Writes.Count;
@@ -83,15 +93,8 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
             made.AddRange(writes.Writes.Skip(before));
         }
 
-        // Made again, such a change has to do what it says: by itself the mark hides nothing of what a class makes. One that found the mark there wrote only the dash, and that alone
-        // leaves a command without a name. What only brings a mark along, as a copy may, says nothing of that.
         if (isUndone && change.Kind is ChangeKind.TurnOff or ChangeKind.TurnOffForAllUsers or ChangeKind.TurnOffAgain)
-        {
-            var before = writes.Writes.Count;
-            foreach (var half in change.Writes.OfType<ValueWrite>().Where(write => ((write.After is not null && VerbMarks.IsByFeature(write.Name)) || StoredCommand.IsDash(write)) && writes.Registry.Read(write.Key) is not null))
-                StoredCommand.Complete(writes, half.Key);
-            made.AddRange(writes.Writes.Skip(before));
-        }
+            made.AddRange(Complete(change, writes));
 
         return new Replay(change, writes.Writes, [.. conflicts.Distinct()], change with
         {
@@ -100,26 +103,45 @@ public sealed class ChangeRunner(IRegistry registry, IMenuFiles files, IChangeWr
         })
         {
             LeavesSwitches = leavesSwitches,
+            Overwrites = overwrites,
+            IsOfNothing = isWithoutItem && writes.Writes.Count == 0,
         };
     }
 
-    public Change Run(Replay replay)
+    /// <summary>Made again, a change that turns something off has to do what it says: by itself the mark hides nothing of what a class makes. One that found the mark there wrote only the
+    /// dash, and that alone leaves a command without a name. What only brings a mark along, as a copy may, says nothing of that.</summary>
+    /// <returns>What is written for it.</returns>
+    private static IEnumerable<ChangeWrite> Complete(Change change, WriteList writes)
+    {
+        var before = writes.Writes.Count;
+        foreach (var half in change.Writes.OfType<ValueWrite>().Where(write => ((write.After is not null && VerbMarks.IsByFeature(write.Name)) || StoredCommand.IsDash(write)) && writes.Registry.Read(write.Key) is not null))
+            StoredCommand.Complete(writes, half.Key);
+        return [.. writes.Writes.Skip(before)];
+    }
+
+    /// <summary>Has Windows ask for the rights that writes for all users take, before anything is written. Nothing is written by this.</summary>
+    public void AskForRights() => ofAllUsers.Write([]);
+
+    /// <param name="whole">What the history has, when the replay is only about a part of that; null otherwise. It stays as it is then: the rest can still be undone, and what is undone
+    /// already takes nothing when it is undone once more.</param>
+    public Change Run(Replay replay, Change? whole = null)
     {
         ArgumentNullException.ThrowIfNull(replay);
 
-        log.Save(replay.Result with { State = ChangeState.Started });
+        var savedAt = log.SavedAt(replay.Change.Id);
+        log.Save((whole ?? replay.Result) with { State = ChangeState.Started });
         try
         {
             Write(replay.Writes);
         }
         catch (Exception exception) when (exception is not IncompleteChangeException)
         {
-            Record(() => log.Save(replay.Change));
+            Record(() => log.Save(whole ?? replay.Change, savedAt));
             throw;
         }
 
-        Record(() => log.Save(replay.Result));
-        return replay.Result;
+        Record(() => log.Save(whole ?? replay.Result, whole is null ? null : savedAt));
+        return whole ?? replay.Result;
     }
 
     /// <summary>A folder that was made for one item may hold others by now: it is there for them too.</summary>

@@ -2,6 +2,7 @@
     x:Class="WinContextMenuEditor.Desktop.Removal.RemovalDialog"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:removal="using:WinContextMenuEditor.Desktop.Removal"
     DefaultButton="Close"
     Style="{StaticResource DefaultContentDialogStyle}">
 
@@ -9,6 +10,7 @@
         <StackPanel MinWidth="280" Spacing="12">
             <TextBlock x:Uid="RemovalHint" TextWrapping="Wrap" />
             <ContentPresenter x:Name="ListPlace" />
+            <removal:BringBackPart x:Name="Back" />
         </StackPanel>
     </ScrollViewer>
 

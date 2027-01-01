@@ -260,6 +260,18 @@ internal static class ChangeWording
     ];
 
     /// <summary>True for items that have nothing in common but that the user has picked them.</summary>
+    /// <summary>Why a change stays while others are undone.</summary>
+    public static string Of(LeftBecause because) => because switch
+    {
+        LeftBecause.ItHasNoWayBack => UiText.LeftNoWayBack,
+        LeftBecause.WindowsKeepsIt => UiText.LeftToWindows,
+        LeftBecause.ItWasChangedSince => UiText.LeftChangedSince,
+        LeftBecause.NothingIsLeft => UiText.LeftNothing,
+        LeftBecause.ItIsForAllUsers => UiText.LeftForAllUsers,
+        LeftBecause.ItIsFromACopy => UiText.LeftFromCopy,
+        _ => UiText.LeftFailed,
+    };
+
     private static bool IsOfSeveral(string subject, int count) => count > 1 && subject.Length == 0;
 
     /// <summary>True for one item in the menus of several types of files.</summary>

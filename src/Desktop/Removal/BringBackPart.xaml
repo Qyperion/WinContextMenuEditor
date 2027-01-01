@@ -1,0 +1,17 @@
+<UserControl
+    x:Class="WinContextMenuEditor.Desktop.Removal.BringBackPart"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:changes="using:WinContextMenuEditor.Desktop.Changes"
+    IsTabStop="False">
+
+    <StackPanel>
+        <CheckBox x:Name="Box" x:Uid="BringBackBox" Click="OnClick" />
+        <StackPanel x:Name="Part" Margin="28,0,0,0" Spacing="12" Visibility="Collapsed">
+            <TextBlock x:Uid="BringBackHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+            <changes:UndoList x:Name="List" />
+            <TextBlock x:Name="FailedText" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" Visibility="Collapsed" />
+        </StackPanel>
+    </StackPanel>
+
+</UserControl>

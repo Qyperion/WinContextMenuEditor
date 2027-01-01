@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Хто вимкнув, невідомо: у журналі цієї програми про це нічого немає.</value>
+    <value>Цю зміну зробила не ця програма, наскільки відомо з її журналу.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Повернути як було цю зміну й усі новіші…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Повернути як було цю зміну й усі новіші?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>Меню стануть такими, якими були до цієї зміни. Кожна зміна залишиться в журналі, і її можна буде зробити знову.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Які зміни буде скасовано</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Визначення, які зміни можна скасувати</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Хід змін</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Повертати нічого.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Повернення як було</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Повторення змін</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>Решта змін є в журналі, як і була, тож можна спробувати ще раз.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Повернулося не все</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Саму програму та її дані не видалено: журнал потрібен для решти змін.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Скасувати її неможливо</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Тепер це можна змінити лише в налаштуваннях Windows</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Відтоді це місце змінило щось інше. Цю зміну можна скасувати окремо</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>Пункту вже немає, тож повертати нічого</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Вона стосується всіх користувачів</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Вона ще й додала пункти до меню. За потреби скасуйте її на сторінці «Журнал»</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Щось не вдалося записати</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Тут нічого немає</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Показати й увімкнені пункти: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Також зроблені для всіх користувачів цього комп’ютера: {0}. Для цього потрібні права адміністратора.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Зміни, які буде скасовано, від останньої: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Ці зміни залишаться: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Повернуто як було. Скасовано змін: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Зроблено знову змін: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Залишено як є, бо щось завадило: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>У меню: «{0}»</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Лише для {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Лише {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Лише ці ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>Журнал</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Усе, що змінила ця програма. Повертати як було можна в будь-якому порядку.</value>
+    <value>Усе, що змінила ця програма. Повертати як було можна в будь-якому порядку. Розгорніть зміну, щоб повернути як було її й усі новіші.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Ще нічого не змінено</value>
@@ -3538,7 +3626,7 @@
     <value>Що буде видалено</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Ваші команди зникнуть із меню. Журнал змін, дані про ваші меню, налаштування, пакет для сучасного меню й піктограму в області сповіщень буде видалено. Без журналу повернути вже нічого не вийде. Те, що ви вимкнули чи видалили в меню, залишиться як є: якщо хочете щось повернути, спершу зробіть це на сторінці «Журнал». Ярлики в підменю «Надіслати» і меню Win⁠+⁠X теж залишаться. Програми, які ви заблокували в брандмауері, залишаться заблокованими: спершу скористайтеся командою «Розблокувати».</value>
+    <value>Ваші команди зникнуть із меню. Журнал змін, дані про ваші меню, налаштування, пакет для сучасного меню й піктограму в області сповіщень буде видалено. Без журналу повернути вже нічого не вийде. Те, що ви вимкнули чи видалили в меню, залишиться як є, якщо не поставити позначку в кінці. Ярлики в підменю «Надіслати» і меню Win⁠+⁠X теж залишаться. Програми, які ви заблокували в брандмауері, залишаться заблокованими: спершу скористайтеся командою «Розблокувати».</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Видалити дані програми</value>
@@ -3556,13 +3644,20 @@
     <value>Буде видалено програму, а з вашого облікового запису — її пакет для сучасного меню й піктограму в області сповіщень. Ваші команди в класичному меню працюватимуть і без неї, а команди в сучасному меню повернуться лише разом із нею.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>Те, що ви вимкнули чи видалили в меню, залишиться як є. Дані інших користувачів цього комп’ютера теж залишаться в їхніх облікових записах.</value>
+    <value>Те, що ви вимкнули чи видалили в меню, залишиться як є, якщо нижче не вибрати інше. Дані інших користувачів цього комп’ютера теж залишаться в їхніх облікових записах.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Також видалити мої команди, журнал і налаштування</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Також повернути те, що я вимкнув або видалив</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Це стосується пунктів Windows та інших програм. Ваших власних команд це не стосується, як і того, що ви видалили, бо програми вже не було.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Без журналу повернути зміни, які зробила програма, вже не вийде. Якщо хочете щось повернути в меню, спершу зробіть це в програмі. Програми, які ви заблокували в брандмауері, залишаться заблокованими: спершу скористайтеся командою «Розблокувати».</value>
+    <value>Без журналу повернути зміни, які зробила програма, вже не вийде. Програми, які ви заблокували в брандмауері, залишаться заблокованими: спершу скористайтеся командою «Розблокувати».</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Видалити</value>

@@ -24,7 +24,8 @@
                             HorizontalAlignment="Stretch"
                             HorizontalContentAlignment="Stretch"
                             AutomationProperties.AutomationId="{x:Bind Id}"
-                            AutomationProperties.Name="{x:Bind FullName}">
+                            AutomationProperties.Name="{x:Bind FullName}"
+                            IsExpanded="{x:Bind IsOpen, Mode=TwoWay}">
                             <Expander.Header>
                                 <Grid Padding="0,12" ColumnDefinitions="Auto,*" ColumnSpacing="14">
                                     <FontIcon FontSize="16" Glyph="{x:Bind Glyph}" Opacity="{x:Bind Opacity}" />
@@ -54,7 +55,10 @@
                                     </desktop:TextWithAside>
                                 </Grid>
                             </Expander.Header>
-                            <changes:StepList Lines="{x:Bind Lines}" />
+                            <StackPanel Spacing="12">
+                                <changes:StepList Lines="{x:Bind Lines}" />
+                                <Button x:Uid="UndoSinceButton" Click="OnUndoSinceClick" Tag="{x:Bind}" Visibility="{x:Bind HasNewer}" />
+                            </StackPanel>
                         </Expander>
                     </DataTemplate>
                 </ItemsRepeater.ItemTemplate>

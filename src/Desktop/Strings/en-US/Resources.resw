@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Nobody knows who turned it off: the history of this app has nothing about it.</value>
+    <value>This app did not turn it off, as far as its history knows.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Undo this and all newer changes…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Undo this and all newer changes?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>The menus will be as they were before this change. Each change stays in the history and can be made again.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>What will be undone</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Finding out what can be undone</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Progress of the changes</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>There is nothing to undo.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Undoing the changes</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Making the changes again</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>The rest is in the history as before, so you can try again.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Not everything came back</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Nothing of the app was removed: the history is needed for the rest.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>It has no way back</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>By now only the settings of Windows can change this</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Something else has changed the same place since. You can still undo it by itself</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>The item is gone, so there is nothing to undo</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>It applies to all users</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>It also brought items into the menus. Undo it under History, if you want that</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Something could not be written</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Nothing here</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Show the items that are on as well: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Also those made for all users of this computer: {0}. This takes administrator rights.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Changes to undo, the last one first: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>These stay as they are: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Changes undone: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Changes made again: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Left as they are, since something was in the way: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>In the menu: “{0}”</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Only for {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Only {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Only these ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>History</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Everything this app has changed. Changes can be undone in any order.</value>
+    <value>Everything this app has changed. Changes can be undone in any order. Open one to undo it with all newer ones.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Nothing changed yet</value>
@@ -3538,7 +3626,7 @@
     <value>What is removed</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Your commands leave the menus, and the history of changes, what the app remembers of the menus, the settings, the package for the modern menu and the icon in the notification area are deleted. Without the history nothing can be undone any more. What you turned off or deleted in the menus stays that way: undo it under History first if you want it back. Shortcuts in Send to and Win⁠+⁠X stay too. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
+    <value>Your commands leave the menus, and the history of changes, what the app remembers of the menus, the settings, the package for the modern menu and the icon in the notification area are deleted. Without the history nothing can be undone any more. What you turned off or deleted in the menus stays that way, unless you tick the box at the end. Shortcuts in Send to and Win⁠+⁠X stay too. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Remove what the app keeps</value>
@@ -3556,13 +3644,20 @@
     <value>This removes the app, and from your account its package for the modern menu and its icon in the notification area. Your commands in the classic menu go on working without it; those in the modern menu come back only with the app.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>What you turned off or deleted in the menus stays that way. What other users of this computer keep in their accounts stays there too.</value>
+    <value>What you turned off or deleted in the menus stays that way, unless you choose below to have it back. What other users of this computer keep in their accounts stays there too.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Also remove my commands, the history and the settings</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Also bring back what I turned off or deleted</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>For the items of Windows and of other programs. Your own commands are no part of it, and neither is what you deleted because its program was gone.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Without the history nothing the app changed can be undone any more. To have anything back in the menus, undo it in the app first. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
+    <value>Without the history nothing the app changed can be undone any more. Programs you blocked in the firewall stay blocked: use “Stop blocking” first.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Uninstall</value>

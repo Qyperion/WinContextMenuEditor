@@ -221,6 +221,20 @@ internal static class UiText
     public static string ShownOn => Get();
     public static string ShownOff => Get();
     public static string TurnedOffByOthers => Get();
+    public static string UndoSinceTitle => Get();
+    public static string NothingToUndo => Get();
+    public static string UndoingChanges => Get();
+    public static string RedoingChanges => Get();
+    public static string RestIsInHistory => Get();
+    public static string NotAllCameBack => Get();
+    public static string NothingRemovedYet => Get();
+    public static string LeftNoWayBack => Get();
+    public static string LeftToWindows => Get();
+    public static string LeftChangedSince => Get();
+    public static string LeftNothing => Get();
+    public static string LeftForAllUsers => Get();
+    public static string LeftFromCopy => Get();
+    public static string LeftFailed => Get();
     public static string NothingHere => Get();
     public static string NothingHereHint => Get();
     public static string ReadingFailed => Get();
@@ -823,6 +837,12 @@ internal static class UiText
     private static string FoundFormat => Get();
     private static string HiddenCountFormat => Get();
     private static string HiddenOnCountFormat => Get();
+    private static string UndoForAllUsersFormat => Get();
+    private static string ChangesToUndoFormat => Get();
+    private static string ChangesThatStayFormat => Get();
+    private static string ChangesUndoneFormat => Get();
+    private static string ChangesRedoneFormat => Get();
+    private static string ChangesLeftOutFormat => Get();
     private static string InMenuAsFormat => Get();
     private static string AddedNothingFormat => Get();
     private static string LinesWithoutTextFormat => Get();
@@ -1092,6 +1112,12 @@ internal static class UiText
 
     public static string HiddenCount(int count) => Format(HiddenCountFormat, count);
     public static string HiddenOnCount(int count) => Format(HiddenOnCountFormat, count);
+    public static string UndoForAllUsers(int count) => Format(UndoForAllUsersFormat, count);
+    public static string ChangesToUndo(int count) => Format(ChangesToUndoFormat, count);
+    public static string ChangesThatStay(int count) => Format(ChangesThatStayFormat, count);
+    public static string ChangesUndone(int count) => Format(ChangesUndoneFormat, count);
+    public static string ChangesRedone(int count) => Format(ChangesRedoneFormat, count);
+    public static string ChangesLeftOut(int count) => Format(ChangesLeftOutFormat, count);
     public static string InMenuAs(string line) => Format(InMenuAsFormat, line);
     public static string AddedNothing(int count) => Format(AddedNothingFormat, count);
     public static string LinesWithoutText(string names) => Format(LinesWithoutTextFormat, names);

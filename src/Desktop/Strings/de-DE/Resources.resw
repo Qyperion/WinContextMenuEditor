@@ -363,8 +363,72 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
-    <value>Wer das deaktiviert hat, ist nicht bekannt: Im Verlauf dieser App steht nichts davon.</value>
+    <value>Soweit der Verlauf es zeigt, hat diese App den Eintrag nicht deaktiviert.</value>
     <comment>Stands in the details of an item.</comment>
+  </data>
+  <data name="UndoSinceButton.Content" xml:space="preserve">
+    <value>Diese und alle neueren rückgängig machen…</value>
+    <comment>A button in an opened line of the history.</comment>
+  </data>
+  <data name="UndoSinceTitle" xml:space="preserve">
+    <value>Diese und alle neueren Änderungen rückgängig machen?</value>
+  </data>
+  <data name="UndoSinceHint.Text" xml:space="preserve">
+    <value>Die Menüs sind danach so wie vor dieser Änderung. Jede Änderung bleibt im Verlauf und lässt sich wiederholen.</value>
+  </data>
+  <data name="UndoScroller.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Was rückgängig gemacht wird</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="UndoReadingBar.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Ermitteln, was sich rückgängig machen lässt</value>
+    <comment>What a screen reader calls the bar while it is looked for.</comment>
+  </data>
+  <data name="ChangesProgress.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Fortschritt der Änderungen</value>
+    <comment>What a screen reader calls the bar.</comment>
+  </data>
+  <data name="NothingToUndo" xml:space="preserve">
+    <value>Es gibt nichts rückgängig zu machen.</value>
+  </data>
+  <data name="UndoingChanges" xml:space="preserve">
+    <value>Änderungen werden rückgängig gemacht</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RedoingChanges" xml:space="preserve">
+    <value>Änderungen werden wiederholt</value>
+    <comment>The title of a dialog while it is done.</comment>
+  </data>
+  <data name="RestIsInHistory" xml:space="preserve">
+    <value>Der Rest steht wie zuvor im Verlauf, Sie können es also noch einmal versuchen.</value>
+  </data>
+  <data name="NotAllCameBack" xml:space="preserve">
+    <value>Nicht alles kam zurück</value>
+  </data>
+  <data name="NothingRemovedYet" xml:space="preserve">
+    <value>Von der App wurde nichts entfernt: Der Verlauf wird für den Rest gebraucht.</value>
+  </data>
+  <data name="LeftNoWayBack" xml:space="preserve">
+    <value>Sie lässt sich nicht rückgängig machen</value>
+    <comment>Why a change is not undone with the others. The same goes for the texts after it.</comment>
+  </data>
+  <data name="LeftToWindows" xml:space="preserve">
+    <value>Das lässt sich inzwischen nur noch in den Windows-Einstellungen ändern</value>
+  </data>
+  <data name="LeftChangedSince" xml:space="preserve">
+    <value>Etwas anderes hat dieselbe Stelle seither geändert. Einzeln lässt sie sich weiterhin rückgängig machen</value>
+  </data>
+  <data name="LeftNothing" xml:space="preserve">
+    <value>Den Eintrag gibt es nicht mehr, also ist nichts rückgängig zu machen</value>
+  </data>
+  <data name="LeftForAllUsers" xml:space="preserve">
+    <value>Sie gilt für alle Benutzer</value>
+  </data>
+  <data name="LeftFromCopy" xml:space="preserve">
+    <value>Sie hat auch Einträge in die Menüs gebracht. Machen Sie sie unter „Verlauf“ rückgängig, wenn Sie das möchten</value>
+  </data>
+  <data name="LeftFailed" xml:space="preserve">
+    <value>Etwas konnte nicht geschrieben werden</value>
   </data>
   <data name="NothingHere" xml:space="preserve">
     <value>Hier ist nichts</value>
@@ -489,6 +553,30 @@
   <data name="HiddenOnCountFormat" xml:space="preserve">
     <value>Auch aktivierte Einträge anzeigen: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
+  </data>
+  <data name="UndoForAllUsersFormat" xml:space="preserve">
+    <value>Auch die für alle Benutzer dieses Computers: {0}. Dafür sind Administratorrechte nötig.</value>
+    <comment>A box to tick. {0} is a number of changes.</comment>
+  </data>
+  <data name="ChangesToUndoFormat" xml:space="preserve">
+    <value>Änderungen, die rückgängig gemacht werden, die letzte zuerst: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesThatStayFormat" xml:space="preserve">
+    <value>Diese bleiben, wie sie sind: {0}</value>
+    <comment>A heading. {0} is a number.</comment>
+  </data>
+  <data name="ChangesUndoneFormat" xml:space="preserve">
+    <value>Rückgängig gemachte Änderungen: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesRedoneFormat" xml:space="preserve">
+    <value>Wiederholte Änderungen: {0}</value>
+    <comment>{0} is a number.</comment>
+  </data>
+  <data name="ChangesLeftOutFormat" xml:space="preserve">
+    <value>Unverändert gelassen, weil etwas im Weg war: {0}</value>
+    <comment>{0} is a number.</comment>
   </data>
   <data name="InMenuAsFormat" xml:space="preserve">
     <value>Im Menü: „{0}“</value>
@@ -936,8 +1024,8 @@
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">
-    <value>Nur für {0}</value>
-    <comment>A button. {0} is a type of files, such as “.mp4”.</comment>
+    <value>Nur {0}</value>
+    <comment>A button. {0} is a type of files, such as “.mp4”, or a kind, such as “images”.</comment>
   </data>
   <data name="OnlyTheseTypesFormat" xml:space="preserve">
     <value>Nur diese ({0})</value>
@@ -1042,7 +1130,7 @@
     <value>Verlauf</value>
   </data>
   <data name="HistoryHint.Text" xml:space="preserve">
-    <value>Alles, was diese App geändert hat. Änderungen lassen sich in beliebiger Reihenfolge rückgängig machen.</value>
+    <value>Alles, was diese App geändert hat. Änderungen lassen sich in beliebiger Reihenfolge rückgängig machen. Öffnen Sie eine, um sie mit allen neueren rückgängig zu machen.</value>
   </data>
   <data name="HistoryEmptyTitle.Text" xml:space="preserve">
     <value>Noch nichts geändert</value>
@@ -3538,7 +3626,7 @@
     <value>Was entfernt wird</value>
   </data>
   <data name="RemovalHint.Text" xml:space="preserve">
-    <value>Ihre Befehle verschwinden aus den Menüs. Der Verlauf der Änderungen, was die App sich über die Menüs merkt, die Einstellungen, das Paket für das moderne Menü und das Symbol im Infobereich werden gelöscht. Ohne den Verlauf lässt sich nichts mehr rückgängig machen. Was Sie in den Menüs deaktiviert oder gelöscht haben, bleibt so: Machen Sie es vorher unter „Verlauf“ rückgängig, wenn Sie es zurückhaben möchten. Auch Verknüpfungen in „Senden an“ und Win⁠+⁠X bleiben. Programme, die Sie in der Firewall blockiert haben, bleiben blockiert: Verwenden Sie vorher „Blockierung aufheben“.</value>
+    <value>Ihre Befehle verschwinden aus den Menüs. Der Verlauf der Änderungen, was die App sich über die Menüs merkt, die Einstellungen, das Paket für das moderne Menü und das Symbol im Infobereich werden gelöscht. Ohne den Verlauf lässt sich nichts mehr rückgängig machen. Was Sie in den Menüs deaktiviert oder gelöscht haben, bleibt so, es sei denn, Sie aktivieren das Kästchen am Ende. Auch Verknüpfungen in „Senden an“ und Win⁠+⁠X bleiben. Programme, die Sie in der Firewall blockiert haben, bleiben blockiert: Verwenden Sie vorher „Blockierung aufheben“.</value>
   </data>
   <data name="RemovalCardTitle.Text" xml:space="preserve">
     <value>Daten der App entfernen</value>
@@ -3556,13 +3644,20 @@
     <value>Entfernt werden die App und aus Ihrem Konto ihr Paket für das moderne Menü und ihr Symbol im Infobereich. Ihre Befehle im klassischen Menü funktionieren ohne die App weiter, die im modernen Menü kommen nur mit ihr zurück.</value>
   </data>
   <data name="UninstallKeepsHint.Text" xml:space="preserve">
-    <value>Was Sie in den Menüs deaktiviert oder gelöscht haben, bleibt so. Auch was andere Benutzer dieses Computers in ihren Konten haben, bleibt dort.</value>
+    <value>Was Sie in den Menüs deaktiviert oder gelöscht haben, bleibt so, wenn Sie unten nichts anderes wählen. Auch was andere Benutzer dieses Computers in ihren Konten haben, bleibt dort.</value>
   </data>
   <data name="UninstallDataBox.Content" xml:space="preserve">
     <value>Auch meine Befehle, den Verlauf und die Einstellungen entfernen</value>
   </data>
+  <data name="BringBackBox.Content" xml:space="preserve">
+    <value>Auch zurückholen, was ich deaktiviert oder gelöscht habe</value>
+    <comment>A box under what happens to the data of the app.</comment>
+  </data>
+  <data name="BringBackHint.Text" xml:space="preserve">
+    <value>Gilt für die Einträge von Windows und anderen Programmen. Ihre eigenen Befehle gehören nicht dazu, ebenso wenig, was Sie gelöscht haben, weil sein Programm nicht mehr da war.</value>
+  </data>
   <data name="UninstallDataHint.Text" xml:space="preserve">
-    <value>Ohne den Verlauf lässt sich nichts mehr rückgängig machen, was die App geändert hat. Wenn Sie in den Menüs etwas zurückhaben möchten, machen Sie es vorher in der App rückgängig. Programme, die Sie in der Firewall blockiert haben, bleiben blockiert: Verwenden Sie vorher „Blockierung aufheben“.</value>
+    <value>Ohne den Verlauf lässt sich nichts mehr rückgängig machen, was die App geändert hat. Programme, die Sie in der Firewall blockiert haben, bleiben blockiert: Verwenden Sie vorher „Blockierung aufheben“.</value>
   </data>
   <data name="UninstallButton.Content" xml:space="preserve">
     <value>Deinstallieren</value>

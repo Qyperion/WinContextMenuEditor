@@ -18,7 +18,10 @@ internal sealed partial class RemovalList
     public RemovalList() => InitializeComponent();
 
     /// <summary>What the user wants to be deleted; null as long as the menus are read, or when they cannot be.</summary>
-    public ChangePlan? Plan => AllUsersBox.IsChecked is true ? _whole : _ofUser;
+    public ChangePlan? Plan => IsOfAllUsers ? _whole : _ofUser;
+
+    /// <summary>False when the user leaves what is there for others too.</summary>
+    public bool IsOfAllUsers => AllUsersBox.IsChecked is true;
 
     /// <param name="noteOnRights">What to say when the rights of an administrator are needed; null for nothing.</param>
     /// <exception cref="UnauthorizedAccessException"/>

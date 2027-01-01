@@ -123,6 +123,28 @@ public sealed class ChangeLogFolderTests : IDisposable
     }
 
     [Fact]
+    public void ChangeThatIsOnlyPutBack_KeepsItsPlaceAmongThoseSavedLater()
+    {
+        // Arrange
+        var (first, second) = (Change(DateTimeOffset.Now), Change(DateTimeOffset.Now));
+        _log.Save(first);
+        Thread.Sleep(20);
+        _log.Save(second);
+        var savedAt = _log.SavedAt(first.Id);
+
+        // Act
+        _log.Save(first with { State = ChangeState.Started });
+        var meanwhile = _log.ReadSavedSince(DateTimeOffset.MinValue);
+        _log.Save(first, savedAt);
+
+        // Assert
+        meanwhile.Select(change => change.Id).Should().Equal(second.Id, first.Id);
+        _log.ReadSavedSince(DateTimeOffset.MinValue).Select(change => (change.Id, change.State)).Should().Equal((first.Id, ChangeState.Done), (second.Id, ChangeState.Done));
+        _log.SavedAt(first.Id).Should().Be(savedAt);
+        _log.SavedAt(Guid.NewGuid()).Should().BeNull();
+    }
+
+    [Fact]
     public void Changes_ComeNewestFirst_AndOneTakesThePlaceOfItself()
     {
         // Arrange

@@ -57,6 +57,9 @@ choose its name, icon and order under **My commands** with **Order in the modern
 **Settings › Place in the modern menu** changes that. Where Windows accepts it only from its own settings, they start out under “App extensions”, and you
 move them there.
 
+**Other file managers.** Files 4.4 shows your commands of the modern menu too, for files, folders, their background and drives. An older part of this app in the menu did not show there: see
+[Update](install.md#update). Files doesn't heed it when you turn off the items of packaged apps. Others weren't tried.
+
 ## Ready-made commands
 
 One press on the page **Ready-made commands** adds one, only for you, to both menus or to the one you choose. You can edit or delete it like any

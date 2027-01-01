@@ -83,6 +83,41 @@ public sealed class ModernMenuTests : IDisposable
         starts.Single().Arguments.Should().Equal(@"C:\Мої файли");
     }
 
+    [Theory]
+    [InlineData("file", false)]
+    [InlineData("file", true)]
+    [InlineData("folder", false)]
+    [InlineData("folder", true)]
+    [InlineData("space", false)]
+    [InlineData("space", true)]
+    public async Task FileManagerThatDoesNotTellItsWindow_ShowsTheCommands_AndStartsThem(string kind, bool hasSeveral)
+    {
+        // Arrange
+        if (hasSeveral)
+            Add("Other", OwnPackage.Places);
+        Add("Tool", OwnPackage.Places, arguments: "\"%V\"");
+
+        // Act
+        var starts = await _program.StartsOfAsync(1, () => OpenedMenu.ForAsync(_registry, "Tool", ["--file-manager"], (kind, @"C:\Мої файли")));
+
+        // Assert
+        starts.Single().Arguments.Should().Equal(@"C:\Мої файли");
+    }
+
+    /// <summary>So it is in newer versions of Windows. Taken for that of a file manager, it would have the command twice: it has one by a key of its own.</summary>
+    [Fact]
+    public async Task ClassicMenuThatDoesNotTellItsWindow_IsKnownByItsQuestions()
+    {
+        // Arrange
+        Add("Tool", OwnPackage.Places);
+
+        // Act
+        var lines = await OpenedMenu.ForAsync(_registry, start: null, ["--classic", "--file-manager"], ("file", @"C:\x"));
+
+        // Assert
+        lines.Should().BeEmpty();
+    }
+
     /// <summary>Explorer opens an archive like a folder, but it is a file: no program could start in it.</summary>
     [Fact]
     public async Task OpenArchive_IsNoFolder()

@@ -14,8 +14,10 @@ internal abstract class MenuLine
     protected const uint LeftOut = 2; // ECS_HIDDEN
     private const uint HasEntries = 1; // ECF_HASSUBCOMMANDS
 
+    private nint _site;
+
     /// <summary>Where the menu is opened. Explorer gives another one, and to the chosen line itself, before a command is started.</summary>
-    protected nint Site { get; private set; }
+    internal virtual nint Site => _site;
 
     /// <summary>True for the empty space of a folder.</summary>
     protected bool IsForSpace { get; set; }
@@ -27,16 +29,16 @@ internal abstract class MenuLine
     {
         if (site != 0)
             Marshal.AddRef(site);
-        if (Site != 0)
-            Marshal.Release(Site);
-        Site = site;
+        if (_site != 0)
+            Marshal.Release(_site);
+        _site = site;
         return ComCalls.Ok;
     }
 
     public int GetSite(in Guid interfaceId, out nint site)
     {
         site = 0;
-        return Site == 0 ? ComCalls.Failed : Marshal.QueryInterface(Site, interfaceId, out site);
+        return _site == 0 ? ComCalls.Failed : Marshal.QueryInterface(_site, interfaceId, out site);
     }
 
     protected int TitleOf(nint items, out nint title)
@@ -85,7 +87,7 @@ internal abstract class MenuLine
     {
         nint made = 0;
         var result = ComCalls.Guard(() => EntryFor(0) is { Entries: { Count: > 0 } entries }
-            ? ComCalls.Give(new MenuEntries(entries, 0, IsForSpace), typeof(IEnumExplorerCommand).GUID, out made)
+            ? ComCalls.Give(new MenuEntries(entries, 0, this, IsForSpace), typeof(IEnumExplorerCommand).GUID, out made)
             : ComCalls.NotImplemented);
         commands = made;
         return result;
@@ -154,12 +156,17 @@ internal sealed partial class MenuRoot : MenuLine, IExplorerCommand, IObjectWith
 }
 
 /// <summary>An entry of the submenu.</summary>
+/// <remarks>Not every program that shows menus gives a site to the entry that is chosen, so it looks at the one of the submenu. It keeps the submenu and not that site: a reference to
+/// a site that nobody takes back would last as long as the process.</remarks>
 [GeneratedComClass]
 internal sealed partial class MenuEntry : MenuLine, IExplorerCommand, IObjectWithSite
 {
     private readonly ModernEntry _entry;
+    private readonly MenuLine _submenu;
 
-    public MenuEntry(ModernEntry entry, bool isForSpace) => (_entry, IsForSpace) = (entry, isForSpace);
+    public MenuEntry(ModernEntry entry, MenuLine submenu, bool isForSpace) => (_entry, _submenu, IsForSpace) = (entry, submenu, isForSpace);
+
+    internal override nint Site => base.Site is not 0 and var own ? own : _submenu.Site;
 
     public int GetTitle(nint items, out nint title) => TitleOf(items, out title);
 
@@ -193,7 +200,7 @@ internal sealed partial class MenuEntry : MenuLine, IExplorerCommand, IObjectWit
 }
 
 [GeneratedComClass]
-internal sealed unsafe partial class MenuEntries(IReadOnlyList<ModernEntry> entries, int next, bool isForSpace) : IEnumExplorerCommand
+internal sealed unsafe partial class MenuEntries(IReadOnlyList<ModernEntry> entries, int next, MenuLine submenu, bool isForSpace) : IEnumExplorerCommand
 {
     private int _next = next;
 
@@ -204,7 +211,7 @@ internal sealed unsafe partial class MenuEntries(IReadOnlyList<ModernEntry> entr
         {
             while (given < count && _next < entries.Count)
             {
-                var result = ComCalls.Give(new MenuEntry(entries[_next], isForSpace), typeof(IExplorerCommand).GUID, out commands[given]);
+                var result = ComCalls.Give(new MenuEntry(entries[_next], submenu, isForSpace), typeof(IExplorerCommand).GUID, out commands[given]);
                 if (result != ComCalls.Ok)
                     break;
 
@@ -240,7 +247,7 @@ internal sealed unsafe partial class MenuEntries(IReadOnlyList<ModernEntry> entr
     public int Clone(out nint copy)
     {
         nint made = 0;
-        var result = ComCalls.Guard(() => ComCalls.Give(new MenuEntries(entries, _next, isForSpace), typeof(IEnumExplorerCommand).GUID, out made));
+        var result = ComCalls.Guard(() => ComCalls.Give(new MenuEntries(entries, _next, submenu, isForSpace), typeof(IEnumExplorerCommand).GUID, out made));
         copy = made;
         return result;
     }

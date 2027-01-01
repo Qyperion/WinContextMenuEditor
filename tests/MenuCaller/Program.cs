@@ -11,9 +11,10 @@ using WinContextMenuEditor.Infrastructure.Windows.Com;
 using WinContextMenuEditor.Infrastructure.Windows.Looks;
 using WinContextMenuEditor.MenuCaller;
 
-// MenuCaller <library> <key under HKCU> [--class <class>] [--classic] [--tree] [--on-desktop] [--empty] [--start <title>] [--message] [--times <count>]
+// MenuCaller <library> <key under HKCU> [--class <class>] [--classic] [--tree] [--on-desktop] [--empty] [--file-manager] [--start <title>] [--message] [--times <count>]
 //     file|folder|space|archive|desktop <path> ...
 // Tells the lines of the menu: "title | icon", those of the submenu after a tab. Nothing when there is no line.
+// --file-manager: asks as Files 4.4 does. Its site refuses to tell the window, only the submenu ever gets one, and the state is asked for again before a line is chosen.
 // --on-desktop: what is clicked lies on the desktop. --empty: for an empty space there is an array with nothing in it. "archive" is the space in an archive that is
 // open. --message: waits for what Windows says when the line is chosen, on a desktop that nobody sees, and tells the title of the window it belongs to.
 // MenuCaller --classic [<key for the classes under HKCU>] <path>
@@ -59,6 +60,7 @@ var isClassic = options.Remove("--classic");
 var isTree = options.Remove("--tree");
 var isOnDesktop = options.Remove("--on-desktop");
 var isEmpty = options.Remove("--empty");
+var isFileManager = options.Remove("--file-manager");
 var hasMessage = options.Remove("--message");
 var classOfMenu = Option("--class") is { } id ? new Guid(id) : OwnPackage.Class;
 var start = Option("--start");
@@ -111,14 +113,14 @@ void Run()
 
     var clock = Stopwatch.StartNew();
     var factory = FactoryOf(args[0], classOfMenu);
-    var menu = Open(factory, items, sitePointer, isClassic);
+    var menu = Open(factory, items, sitePointer, isClassic, keepsSite: isFileManager);
     if (times > 0)
     {
         Console.WriteLine($"first {clock.Elapsed.TotalMilliseconds:0.000}");
         for (var index = 0; index < times; index++)
         {
             clock.Restart();
-            _ = Open(factory, items, sitePointer, isClassic);
+            _ = Open(factory, items, sitePointer, isClassic, keepsSite: false);
             Console.WriteLine($"later {clock.Elapsed.TotalMilliseconds:0.000}");
         }
 
@@ -132,6 +134,16 @@ void Run()
     {
         // For the empty space Explorer now gives the folder, and a site that knows its window in either menu.
         var chosen = menu.Find(line => line.Title == start) ?? throw new InvalidOperationException($"No line {start}.");
+        if (isFileManager)
+        {
+            ComCalls.Ask<IExplorerCommand, object>(chosen.Command, line =>
+            {
+                Checked(line.GetState(items, 1, out _));
+                return Checked(line.Invoke(items, 0));
+            });
+            return;
+        }
+
         var folderItems = isSpace && !isEmpty ? ShellItems.ArrayOf([(clicked[0].Kind, clicked[0].Path)]) : items;
         Marshal.ThrowExceptionForHR(ComCalls.Give(SiteOf(hasMessage ? MessageOfWindows.Owner : MenuSite.AnyWindow), new Guid("00000000-0000-0000-C000-000000000046"), out var newSite));
         ComCalls.Ask<IObjectWithSite, object>(chosen.Command, line => Checked(line.SetSite(newSite)));
@@ -139,11 +151,11 @@ void Run()
         ComCalls.Ask<IObjectWithSite, object>(chosen.Command, line => Checked(line.SetSite(0)));
     }
 
-    MenuSite SiteOf(nint? window) => new(folder is null ? null : () => ShellItems.Of(isSpace ? clicked[0].Kind : "folder", folder), isDesktop: isOnDesktop || clicked[0].Kind is "desktop", window);
+    MenuSite SiteOf(nint? window) => new(folder is null ? null : () => ShellItems.Of(isSpace ? clicked[0].Kind : "folder", folder), isDesktop: isOnDesktop || clicked[0].Kind is "desktop", window) { RefusesWindow = isFileManager };
 }
 
 // In the order Explorer was seen to ask: for the whole of the submenu at once, before it is opened.
-static unsafe List<Line> Open(IClassFactory factory, nint items, nint site, bool isClassic)
+static unsafe List<Line> Open(IClassFactory factory, nint items, nint site, bool isClassic, bool keepsSite)
 {
     List<Line> lines = [];
     Marshal.ThrowExceptionForHR(factory.CreateInstance(0, typeof(IExplorerCommand).GUID, out var root));
@@ -177,7 +189,8 @@ static unsafe List<Line> Open(IClassFactory factory, nint items, nint site, bool
 
         return null;
     });
-    ComCalls.Ask<IObjectWithSite, object>(root, menu => Checked(menu.SetSite(0)));
+    if (!keepsSite)
+        ComCalls.Ask<IObjectWithSite, object>(root, menu => Checked(menu.SetSite(0)));
     return lines;
 }
 

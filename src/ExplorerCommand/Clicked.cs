@@ -16,6 +16,8 @@ internal static partial class Clicked
     private const uint IsFolder = 0x20000000; // SFGAO_FOLDER
     private const uint IsStream = 0x00400000; // SFGAO_STREAM, which an archive has as well: it is a file all the same, also when it is open like a folder
 
+    private const string Untold = "?"; // no window class is called so
+
     private static readonly Guid View = typeof(IFolderView).GUID;
     private static readonly Guid TopLevelBrowser = new("4C96BE40-915C-11CF-99D3-00AA004AE837");
 
@@ -64,10 +66,10 @@ internal static partial class Clicked
     /// <param name="isAskedInItsOrder">True when the menu wanted to know anything else before the state.</param>
     public static bool IsInClassicMenu(nint site, bool isAskedInItsOrder)
     {
-        // The site of the modern menu does not tell its window. That of the tree beside a folder does so in either menu, and there
-        // only the order of the questions is not the same.
-        var window = ComCalls.Ask<IOleWindow, string>(site, owner => owner.GetWindow(out var handle) == ComCalls.Ok ? ClassOf(handle) : "");
-        return window is not null && (isAskedInItsOrder || window is not "NamespaceTreeControl");
+        // The site of the modern menu does not know that question at all. That of the tree beside a folder tells its window in either menu, and those of the classic menu in newer versions
+        // of Windows and of the file manager Files know the question and refuse to answer it. There only the order of the questions is not the same.
+        var window = ComCalls.Ask<IOleWindow, string>(site, owner => owner.GetWindow(out var handle) == ComCalls.Ok ? ClassOf(handle) : Untold);
+        return window is not null && (isAskedInItsOrder || window is not ("NamespaceTreeControl" or Untold));
     }
 
     private static SelectedItem? Read(IShellItem item) =>

@@ -26,6 +26,9 @@ internal sealed partial class MenuSite : IServiceProvider, ICustomQueryInterface
 
     public static nint AnyWindow => GetDesktopWindow();
 
+    /// <summary>True for a site that knows the question for its window and does not answer it, as that of the classic menu in newer versions of Windows, and of a file manager.</summary>
+    public bool RefusesWindow { get; init; }
+
     public int QueryService(in Guid service, in Guid interfaceId, out nint found)
     {
         if (service == Associations && _associations != 0)
@@ -43,13 +46,13 @@ internal sealed partial class MenuSite : IServiceProvider, ICustomQueryInterface
     public CustomQueryInterfaceResult GetInterface(ref Guid iid, out nint ppv)
     {
         ppv = 0;
-        return iid == typeof(IOleWindow).GUID && _window is null ? CustomQueryInterfaceResult.Failed : CustomQueryInterfaceResult.NotHandled;
+        return iid == typeof(IOleWindow).GUID && _window is null && !RefusesWindow ? CustomQueryInterfaceResult.Failed : CustomQueryInterfaceResult.NotHandled;
     }
 
     public int GetWindow(out nint window)
     {
         window = _window ?? 0;
-        return ComCalls.Ok;
+        return RefusesWindow ? ComCalls.NotImplemented : ComCalls.Ok;
     }
 
     public int ContextSensitiveHelp(int isEntered) => ComCalls.NotImplemented;

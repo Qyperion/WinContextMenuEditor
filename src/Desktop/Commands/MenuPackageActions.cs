@@ -31,7 +31,7 @@ internal sealed class MenuPackageActions(OwnMenuPackage package, string version,
     public string? FamilyName { get; private set; }
 
     /// <summary>True when Windows shows the commands of the user in the modern menu, those of an older version of the app too.</summary>
-    public bool IsLetIn => State is MenuPackageState.Registered or MenuPackageState.Outdated;
+    public bool IsLetIn => State is MenuPackageState.Registered or MenuPackageState.Outdated or MenuPackageState.Behind;
 
     public bool CanBeRegistered => State is not (MenuPackageState.NotIncluded or MenuPackageState.ForOtherProcessor or MenuPackageState.NeedsDeveloperMode);
 

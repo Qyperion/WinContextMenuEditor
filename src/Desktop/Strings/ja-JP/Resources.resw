@@ -2462,6 +2462,10 @@
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>モダン メニューの自分のコマンド</value>
   </data>
+  <data name="PackageBehindHint.Text" xml:space="preserve">
+    <value>この部分は以前のバージョンのアプリのものです。コマンドは引き続き動作しますが、その後の修正はメニューに反映されません。更新するには、開発者モードをオンにして、アプリを再起動してください。</value>
+    <comment>Under the text that says that the commands are in the modern menu.</comment>
+  </data>
   <data name="ClassicMenuOpensInstead" xml:space="preserve">
     <value>このコンピューターでは、モダン メニューの代わりにクラシック メニューが開きます。モダン メニューのみのコマンドは、そこには表示されません。</value>
   </data>

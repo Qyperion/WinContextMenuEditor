@@ -81,7 +81,7 @@
 
             <arranging:ArrangeCard x:Name="ArrangePart" Changed="OnArranged" />
 
-            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto" Style="{StaticResource Card}">
+            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto" Style="{StaticResource Card}">
                 <FontIcon Glyph="&#xE710;" />
                 <desktop:TextWithAside Grid.Column="1">
                     <StackPanel VerticalAlignment="Center">
@@ -91,6 +91,10 @@
                     <Button x:Name="PackageButton" MinWidth="160" VerticalAlignment="Center" Click="OnPackageClick" />
                 </desktop:TextWithAside>
                 <arranging:PlaceChoice x:Name="OwnPlace" Grid.Row="1" Grid.Column="1" Margin="0,12,0,0" Changed="OnArranged" />
+                <StackPanel x:Name="BehindPart" Grid.Row="2" Grid.Column="1" Margin="0,12,0,0" Visibility="Collapsed">
+                    <TextBlock x:Uid="PackageBehindHint" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" />
+                    <HyperlinkButton x:Name="DeveloperLink" Margin="-12,0,0,0" Click="OnDeveloperSettingsClick" />
+                </StackPanel>
             </Grid>
 
             <Grid ColumnDefinitions="Auto,*" Style="{StaticResource Card}">

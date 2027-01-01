@@ -2462,6 +2462,10 @@
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Ваші команди в сучасному меню</value>
   </data>
+  <data name="PackageBehindHint.Text" xml:space="preserve">
+    <value>Ця частина — з попередньої версії програми. Ваші команди працюють, але виправлення, зроблені в ній відтоді, до меню не доходять. Щоб оновити її, увімкніть режим розробника й запустіть програму ще раз.</value>
+    <comment>Under the text that says that the commands are in the modern menu.</comment>
+  </data>
   <data name="ClassicMenuOpensInstead" xml:space="preserve">
     <value>На цьому комп’ютері замість сучасного меню відкривається класичне. Команд лише для сучасного меню в ньому немає.</value>
   </data>

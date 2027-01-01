@@ -86,6 +86,8 @@ page. It downloads and installs nothing by itself.
 - **Installed:** run the new installer. It replaces the old version.
 - **Archive:** close the app, and choose **Quit** in the menu of its icon if you turned that on. Replace the folder with the new one and start the app
   once.
+- **The part for the modern menu** is renewed when you start the new version, if developer mode is on. Otherwise the older one goes on to work, and
+  **Settings › Your commands in the modern menu** says so.
 - **Version 1.0.0 on Windows on ARM:** take the files with `arm64` now. They replace the others.
 
 Your settings, commands and history stay either way.
@@ -105,14 +107,20 @@ Uninstall it like any other app, in the settings of Windows under Apps. The app 
 | Settings and history | Kept | Removed: nothing can be undone after that |
 | The order of New, if the app kept it | Stays | Windows sorts it again |
 
+A second box, **Also bring back what I turned off or deleted**, undoes that first, for the items of Windows and of other programs. It lists what comes back
+and what doesn't, and why. If something can't be written, nothing of the app is removed, so that the history is still there for another try.
+
 ### An unpacked archive
 
-1. Press **Settings › Remove what the app keeps › Remove…**. It does the same as the ticked box above.
+1. Press **Settings › Remove what the app keeps › Remove…**. It does the same as the first box above, and has the second one too.
 2. Close the app and delete its folder.
 
 ### What stays in any case
 
-- **What you turned off, blocked or deleted** of other programs. If you want it back, undo it under History before you uninstall.
+- **What you turned off, blocked or deleted** of other programs, unless you tick the second box. Even then this stays:
+  - what you deleted because its program was gone;
+  - what something else has changed since, and what you turned off by restoring a copy. Undo these under History before you uninstall;
+  - in a menu that Windows guards, what only its own settings can change.
 - **Shortcuts** you made in Send to and Win+X, and programs you added to Open with.
 - **Programs you blocked in the firewall** with the ready-made command. Use “Stop blocking” first, or delete the rules of the group
   `WinContextMenuEditor` in the Windows firewall.
@@ -131,7 +139,7 @@ $app = "$env:ProgramFiles\WinContextMenuEditor\WinContextMenuEditor.exe"
 (Start-Process $app '--uninstall --quiet' -Wait -PassThru).ExitCode
 ```
 
-This keeps your data. With `--uninstall --quiet --with-data` that goes too.
+This keeps your data. With `--uninstall --quiet --with-data` that goes too. Neither brings back what you turned off.
 
 | Exit code | Meaning |
 |---|---|

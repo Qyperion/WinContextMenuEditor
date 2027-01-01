@@ -17,6 +17,9 @@ public enum MenuPackageState
 
     /// <summary>What is registered is older than what this copy of the app brings. It goes on to work until it is renewed.</summary>
     Outdated,
+
+    /// <summary>The same, but Windows would not take the new one: developer mode was turned off since.</summary>
+    Behind,
     Registered,
 }
 

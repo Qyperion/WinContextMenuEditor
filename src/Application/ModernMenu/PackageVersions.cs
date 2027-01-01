@@ -42,8 +42,8 @@ public static class PackageVersions
         if (works && (installed!.HasSameLibrary || (installed.IsSigned && installed.Version == included.Version)))
             return MenuPackageState.Registered;
 
-        // An older one goes on to work, so that developer mode was turned off since is no matter.
-        return isDeveloperModeOn ? toReplace : works ? MenuPackageState.Registered : MenuPackageState.NeedsDeveloperMode;
+        // An older one goes on to work, so that nobody has to be asked for developer mode again.
+        return isDeveloperModeOn ? toReplace : works ? MenuPackageState.Behind : MenuPackageState.NeedsDeveloperMode;
     }
 
     /// <summary>The version to give loose files, so that Windows puts them in the place of those it has. For one it has already it takes no others, and two

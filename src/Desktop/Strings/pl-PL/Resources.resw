@@ -2462,6 +2462,10 @@
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Twoje polecenia w nowoczesnym menu</value>
   </data>
+  <data name="PackageBehindHint.Text" xml:space="preserve">
+    <value>Ta część pochodzi z wcześniejszej wersji aplikacji. Twoje polecenia nadal działają, ale to, co w niej od tego czasu naprawiono, nie trafia do menu. Aby ją odnowić, włącz tryb dewelopera i uruchom aplikację ponownie.</value>
+    <comment>Under the text that says that the commands are in the modern menu.</comment>
+  </data>
   <data name="ClassicMenuOpensInstead" xml:space="preserve">
     <value>Na tym komputerze zamiast nowoczesnego menu otwiera się klasyczne. Nie ma w nim poleceń utworzonych tylko dla nowoczesnego menu.</value>
   </data>

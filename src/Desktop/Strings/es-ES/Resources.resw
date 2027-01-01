@@ -2462,6 +2462,10 @@
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>Tus comandos en el menú moderno</value>
   </data>
+  <data name="PackageBehindHint.Text" xml:space="preserve">
+    <value>Esta parte es de una versión anterior de la aplicación. Tus comandos siguen funcionando, pero lo que se ha corregido en ella desde entonces no llega al menú. Para renovarla, activa el modo de desarrollador y vuelve a iniciar la aplicación.</value>
+    <comment>Under the text that says that the commands are in the modern menu.</comment>
+  </data>
   <data name="ClassicMenuOpensInstead" xml:space="preserve">
     <value>En este equipo se abre el menú clásico en lugar del moderno. Los comandos que son solo para el menú moderno no están en él.</value>
   </data>

@@ -2462,6 +2462,10 @@
   <data name="PackageTitle.Text" xml:space="preserve">
     <value>你在现代菜单中的命令</value>
   </data>
+  <data name="PackageBehindHint.Text" xml:space="preserve">
+    <value>此部分来自应用的早期版本。你的命令仍可使用，但此后所做的修复不会反映到菜单中。要更新它，请打开开发人员模式，然后重新启动应用。</value>
+    <comment>Under the text that says that the commands are in the modern menu.</comment>
+  </data>
   <data name="ClassicMenuOpensInstead" xml:space="preserve">
     <value>在这台电脑上，打开的是经典菜单而不是现代菜单。仅用于现代菜单的命令不在其中。</value>
   </data>

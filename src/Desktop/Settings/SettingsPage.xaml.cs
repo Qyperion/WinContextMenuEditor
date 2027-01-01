@@ -40,7 +40,7 @@ internal sealed partial class SettingsPage
 
         // The window says the same once: see MainWindow.
         (LostClassicBar.Title, LostClassicText.Text) = (UiText.ClassicMenuLost, UiText.ClassicMenuLostHint);
-        (ClassicFirstButton.Content, KeepModernButton.Content) = (UiText.OpenClassicMenuFirst, UiText.KeepModernMenu);
+        (ClassicFirstButton.Content, KeepModernButton.Content, DeveloperLink.Content) = (UiText.OpenClassicMenuFirst, UiText.KeepModernMenu, UiText.OpenDeveloperSettings);
     }
 
     /// <param name="restart">Starts the app anew, so that what is read only at the start takes effect. False when this window stays.</param>
@@ -126,6 +126,7 @@ internal sealed partial class SettingsPage
             { State: MenuPackageState.NeedsDeveloperMode } => UiText.OpenDeveloperSettings,
             _ => UiText.RegisterPackage,
         };
+        BehindPart.Visibility = package.State is MenuPackageState.Behind ? Visibility.Visible : Visibility.Collapsed;
         PackageButton.Visibility = package.State is MenuPackageState.NotIncluded or MenuPackageState.ForOtherProcessor ? Visibility.Collapsed : Visibility.Visible;
     }
 
@@ -182,6 +183,8 @@ internal sealed partial class SettingsPage
 
         await ShowPackageAsync();
     }
+
+    private void OnDeveloperSettingsClick(object sender, RoutedEventArgs e) => _package?.OpenDeveloperSettings();
 
     private void OnThemeChanged(object sender, SelectionChangedEventArgs e) =>
         _preferences?.Change(settings => settings with { Theme = (AppTheme)ThemeBox.SelectedIndex });

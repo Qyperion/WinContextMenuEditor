@@ -45,7 +45,7 @@ public class PackageVersionsTests
     {
         PackageVersions.Compare(Loose, SameLoose, isDeveloperModeOn: true).Should().Be(MenuPackageState.Registered);
         PackageVersions.Compare(Loose, SameLoose with { HasSameLibrary = false }, isDeveloperModeOn: true).Should().Be(MenuPackageState.Outdated);
-        PackageVersions.Compare(Loose, SameLoose with { HasSameLibrary = false }, isDeveloperModeOn: false).Should().Be(MenuPackageState.Registered, "the older one goes on to work");
+        PackageVersions.Compare(Loose, SameLoose with { HasSameLibrary = false }, isDeveloperModeOn: false).Should().Be(MenuPackageState.Behind, "the older one goes on to work, but nobody could renew it");
     }
 
     [Fact]

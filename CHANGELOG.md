@@ -5,7 +5,7 @@ What is new for the people who use the app. The newest version comes first.
 ## 1.2.0
 
 - Notices when an older setting for the classic menu has stopped working, since Windows has a newer modern menu now, and repairs it or takes it away. A page of the
-  documentation tells more: [The classic menu](docs/classic-menu.md).
+  documentation tells more: [The classic menu](https://github.com/Qyperion/WinContextMenuEditor/blob/main/docs/classic-menu.md).
 - Takes commands from a file also where the modern menu cannot have them: you choose the menus, and without developer mode it is the classic one. One command is one line.
 - Lists only the items that are turned off, if you want that, on every page, in the search and by app, and says of each when it was turned off in this app.
 - Finds an item by the words you have seen in the menu, though it is registered by another name: the extensions are asked what they show, once you want that, also for a file of

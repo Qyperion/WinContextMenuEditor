@@ -345,10 +345,10 @@
     <comment>A button under NothingOff.</comment>
   </data>
   <data name="NothingOff" xml:space="preserve">
-    <value>此处没有已关闭的项目</value>
+    <value>此处没有已禁用的项目</value>
   </data>
   <data name="NothingOffHint" xml:space="preserve">
-    <value>当前仅显示已关闭的项目。</value>
+    <value>当前仅显示已禁用的项目。</value>
   </data>
   <data name="ShownAll" xml:space="preserve">
     <value>所有项目</value>
@@ -359,7 +359,7 @@
     <comment>See ShownAll.</comment>
   </data>
   <data name="ShownOff" xml:space="preserve">
-    <value>仅已关闭</value>
+    <value>仅已禁用</value>
     <comment>See ShownAll.</comment>
   </data>
   <data name="TurnedOffByOthers" xml:space="preserve">
@@ -619,7 +619,7 @@
     <comment>{0} is a list of names.</comment>
   </data>
   <data name="NotAskedSinceOffFormat" xml:space="preserve">
-    <value>因已关闭而未询问：{0}</value>
+    <value>因已禁用而未询问：{0}</value>
     <comment>{0} is a number.</comment>
   </data>
   <data name="NotInMenuOfFormat" xml:space="preserve">
@@ -631,11 +631,11 @@
     <comment>{0} is ShownAll, ShownOn or ShownOff. What a screen reader says of the button.</comment>
   </data>
   <data name="TurnedOffHereFormat" xml:space="preserve">
-    <value>在此应用中关闭：{0}</value>
+    <value>在本应用中禁用：{0}</value>
     <comment>{0} is a date with the time.</comment>
   </data>
   <data name="TurnedOffHereWithOthersFormat" xml:space="preserve">
-    <value>在此应用中与其他项目一起关闭：{0}</value>
+    <value>在本应用中与其他项目一起禁用：{0}</value>
     <comment>{0} is a date with the time.</comment>
   </data>
   <data name="CopyFieldFormat" xml:space="preserve">

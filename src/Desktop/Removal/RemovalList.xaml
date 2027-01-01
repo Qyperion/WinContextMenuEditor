@@ -7,7 +7,7 @@
 
     <StackPanel Spacing="8">
         <ProgressBar x:Name="ReadingBar" x:Uid="RemovalReadingBar" IsIndeterminate="True" />
-        <CheckBox x:Name="AllUsersBox" IsChecked="True" Click="OnAllUsersClick" Visibility="Collapsed" />
+        <CheckBox x:Name="AllUsersBox" Padding="8,5,8,0" IsChecked="True" Click="OnAllUsersClick" Visibility="Collapsed" />
         <TextBlock x:Name="CountText" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" />
         <changes:StepList x:Name="List" />
         <TextBlock x:Name="NoteText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" Visibility="Collapsed" />

@@ -46,7 +46,7 @@ are signed. For an unsigned one:
 1. Get the checksum of your file in PowerShell:
 
    ```powershell
-   Get-FileHash .\WinContextMenuEditor-1.1.0-x64-setup.exe
+   Get-FileHash .\WinContextMenuEditor-1.2.0-x64-setup.exe
    ```
 
 2. Compare it with the line for that file in `SHA256SUMS.txt` of the same release. Upper and lower case don't matter.

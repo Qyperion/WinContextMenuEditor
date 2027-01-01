@@ -15,7 +15,7 @@ What is new for the people who use the app. The newest version comes first.
 - Shows your commands for the modern menu in the file manager Files as well, where they were missing but for drives. The settings say when the part for the menu is still that of an
   older version.
 - Undoes a change of the history with all newer ones at once, and makes them again. When you uninstall the app, it can first bring back what you turned off or deleted.
-- Tells of an item of a packaged app that you had turned off also when an update has brought it back under another number right after that.
+- Tells you when an update brings back an item of a packaged app that you have turned off, also when that was before the app had looked at the menus again.
 - Opens the terminal each time from a submenu of the classic menu, where it sometimes did not come. That goes for commands that are added from now on.
 
 ## 1.1.0

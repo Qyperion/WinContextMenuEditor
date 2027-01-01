@@ -208,6 +208,33 @@ public class TurnedOnAgainTests
         Decide(Look(), Again).Should().Be((0, 1, 0));
     }
 
+    /// <summary>What turns off an item of a package is a mark on its class. With another class the new version of the package is on, and the old item is gone for good.</summary>
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void ItemOfAPackageThatComesWithAnotherClass_IsToldOf_AlsoWhenNobodyHadSeenItOff(bool isLookedAt)
+    {
+        // Arrange
+        ForTheWindow["package"].Install(_system);
+        Look();
+        TurnOff();
+        if (isLookedAt)
+            Look();
+        _clock.Pass(TimeSpan.FromDays(1));
+
+        // Act
+        _system.WithoutPackage("Zip_1").WithPackage(
+            new InstalledPackage { FullName = "Zip_2", FamilyName = "Zip_abc", DisplayName = "Zip" },
+            """<Package><FileExplorerContextMenus><ItemType Type="*"><Verb Id="Zip" Clsid="{ABCDEF99-2222-3333-4444-555555555555}" /></ItemType></FileExplorerContextMenus><ComServer><SurrogateServer DisplayName="Zip"><Class Id="{ABCDEF99-2222-3333-4444-555555555555}" Path="zip.dll" /></SurrogateServer></ComServer></Package>""");
+        var look = Look();
+
+        // Assert
+        var entry = look.Untold.Should().ContainSingle().Subject;
+        (entry.Kind, entry.WasOffByUser).Should().Be((NewsKind.TurnedOn, true));
+        Decide(look, Again).Should().Be((0, 0, 0), "others may go from the classic menu with it");
+        MenuNews.OnAgain(look.Catalog, look.News).Should().ContainSingle("the window offers to turn it off again");
+    }
+
     [Fact]
     public void ItemThatAnotherProgramHadTurnedOff_IsNotTheUsers()
     {

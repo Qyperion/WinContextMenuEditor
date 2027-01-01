@@ -75,7 +75,7 @@ internal sealed class OwnChanges
 
     /// <summary>What is known of an item that is gone, with what the user did to it before it went.</summary>
     public SeenItem Left(SeenItem item) =>
-        _effects.GetValueOrDefault(item.Id)?.IsOff is { } isOff ? item with { IsOff = isOff, IsOffByUser = isOff ? true : null } : item;
+        (_effects.GetValueOrDefault(item.Id)?.IsOff ?? (NewsIds.OfClassIn(item.Id) is { } ofClass ? _effects.GetValueOrDefault(ofClass)?.IsOff : null)) is { } isOff ? item with { IsOff = isOff, IsOffByUser = isOff ? true : null } : item;
 
     /// <summary>True when nobody has changed since what the writes left.</summary>
     private static bool IsAsLeft(IReadOnlyList<ChangeWrite> writes, IRegistry registry, IMenuFiles files)

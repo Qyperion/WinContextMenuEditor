@@ -30,6 +30,10 @@ internal static class NewsIds
     /// <summary>Stands for all the items a class is behind.</summary>
     public static string OfClass(Guid classId) => $@"Class\{classId:B}";
 
+    /// <summary>The id of the class behind an item of a package, under which it is known what was done to that: an item that is gone has nothing else that would tell it.</summary>
+    /// <returns>Null for the id of anything else.</returns>
+    public static string? OfClassIn(string id) => IsOfPackage(id) && ClassIds.Parse(id[(id.LastIndexOf('\\') + 1)..]) is { } classId ? OfClass(classId) : null;
+
     public static bool IsOfPackage(string id) => AreOfSameMenu(id, CopyIds.OfPackaged(""));
 
     /// <summary>True for two items of the same kind, wherever in their menus they are.</summary>

@@ -1040,7 +1040,7 @@
     <comment>{0} is a list of types of files.</comment>
   </data>
   <data name="AllTypesFormat" xml:space="preserve">
-    <value>Dla wszystkich ({0})</value>
+    <value>Wszystkie ({0})</value>
     <comment>A button. {0} is a number of types of files.</comment>
   </data>
   <data name="OnlyTypeFormat" xml:space="preserve">

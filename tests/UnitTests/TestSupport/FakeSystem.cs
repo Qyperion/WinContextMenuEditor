@@ -134,6 +134,9 @@ internal sealed class FakeSystem : ITextResources, IFiles, IPackages, IFileTypes
 
     byte[]? IFiles.ReadSmall(string path) => _onDisk.TryGetValue(path, out var found) ? Encoding.UTF8.GetBytes(found.Text) : null;
 
+    IReadOnlyList<string> IFiles.FilesIn(string folder, string extension) =>
+        [.. _onDisk.Keys.Where(path => string.Equals(Path.GetDirectoryName(path), folder, StringComparison.OrdinalIgnoreCase) && path.EndsWith(extension, StringComparison.OrdinalIgnoreCase))];
+
     FileDetails? IFiles.Describe(string path) => _files.GetValueOrDefault(path);
 
     LibraryFit IFiles.FitOf(string path) => Fits.GetValueOrDefault(path);

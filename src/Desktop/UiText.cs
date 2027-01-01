@@ -221,6 +221,13 @@ internal static class UiText
     public static string ShownOn => Get();
     public static string ShownOff => Get();
     public static string TurnedOffByOthers => Get();
+    public static string ChooseProfiles => Get();
+    public static string TerminalProfilesTitle => Get();
+    public static string TerminalProfilesList => Get();
+    public static string TerminalName => Get();
+    public static string TerminalPreviewName => Get();
+    public static string ProfileIsAdded => Get();
+    public static string NoTerminalProfiles => Get();
     public static string UndoSinceTitle => Get();
     public static string NothingToUndo => Get();
     public static string UndoingChanges => Get();
@@ -837,6 +844,11 @@ internal static class UiText
     private static string FoundFormat => Get();
     private static string HiddenCountFormat => Get();
     private static string HiddenOnCountFormat => Get();
+    private static string OpenHereWithFormat => Get();
+    private static string TerminalNeverOpenedFormat => Get();
+    private static string TerminalUnreadableFormat => Get();
+    private static string TerminalProfilesHintFormat => Get();
+    private static string TooManyProfilesFormat => Get();
     private static string UndoForAllUsersFormat => Get();
     private static string ChangesToUndoFormat => Get();
     private static string ChangesThatStayFormat => Get();
@@ -1112,6 +1124,11 @@ internal static class UiText
 
     public static string HiddenCount(int count) => Format(HiddenCountFormat, count);
     public static string HiddenOnCount(int count) => Format(HiddenOnCountFormat, count);
+    public static string OpenHereWith(string profile) => Format(OpenHereWithFormat, profile);
+    public static string TerminalNeverOpened(string terminal) => Format(TerminalNeverOpenedFormat, terminal);
+    public static string TerminalUnreadable(string terminal) => Format(TerminalUnreadableFormat, terminal);
+    public static string TerminalProfilesHint(string submenu) => Format(TerminalProfilesHintFormat, submenu);
+    public static string TooManyProfiles(int most, int count) => Format(TooManyProfilesFormat, most, count);
     public static string UndoForAllUsers(int count) => Format(UndoForAllUsersFormat, count);
     public static string ChangesToUndo(int count) => Format(ChangesToUndoFormat, count);
     public static string ChangesThatStay(int count) => Format(ChangesThatStayFormat, count);

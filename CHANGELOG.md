@@ -11,6 +11,7 @@ What is new for the people who use the app. The newest version comes first.
 - Finds an item by the words you have seen in the menu, though it is registered by another name: the extensions are asked what they show, once you want that, also for a file of
   yours.
 - Turns a command off for all types of files that have it, from the page of any one of them, as one change.
+- Opens Windows Terminal in a folder with a profile you choose, such as Git Bash or Ubuntu, by a command for each or by a submenu.
 - Undoes a change of the history with all newer ones at once, and makes them again. When you uninstall the app, it can first bring back what you turned off or deleted.
 
 ## 1.1.0

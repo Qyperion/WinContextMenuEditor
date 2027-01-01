@@ -34,6 +34,22 @@ public sealed class UserPackagesTests : IDisposable
         picture.Should().Be(Path.Combine(_folder, "assets", expected));
     }
 
+    /// <summary>A name may come from a file that somebody else has written, and a server that is asked learns who asks.</summary>
+    [Fact]
+    public void PictureOutsideOfThePackage_IsNotLookedFor()
+    {
+        // Arrange
+        var package = Directory.CreateDirectory(Path.Combine(_folder, "Tool")).FullName;
+        File.WriteAllText(Path.Combine(_folder, "icon.png"), "");
+        var packages = new UserPackages();
+
+        // Act
+        var found = new[] { @"..\icon.png", Path.Combine(_folder, "icon.png"), @"\\localhost\no-such-share\icon.png" }.Select(name => packages.FindPicture(Package with { InstallPath = package }, name, isOnLight: false));
+
+        // Assert
+        found.Should().OnlyContain(picture => picture == null);
+    }
+
     [Theory]
     [InlineData("icon.png")]
     [InlineData(@"no such folder\icon.png")]

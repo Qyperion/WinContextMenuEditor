@@ -52,7 +52,7 @@ public class UiTextGuardTests
         var mismatches = UiTextScan.KeyMismatches(
             UiTextScan.TextsIn(Resources[$"Strings/{English}/Resources.resw"]).Keys,
             Markup.Values.SelectMany(UiTextScan.UidsIn),
-            [.. UiTextScan.KeysReadIn(Code["UiText.cs"]), .. ReadyMade.All.SelectMany(KeysOf), .. KnownItems.All.SelectMany(KeysOfKnown), .. KnownNames.All.Where(name => KnownItems.All.All(known => known.Id != name.Id)).Select(name => $"Named{name.Id}")]);
+            [.. UiTextScan.KeysReadIn(Code["UiText.cs"]), .. ReadyMade.Listed.SelectMany(KeysOf), .. KnownItems.All.SelectMany(KeysOfKnown), .. KnownNames.All.Where(name => KnownItems.All.All(known => known.Id != name.Id)).Select(name => $"Named{name.Id}")]);
 
         // Assert
         mismatches.Should().BeEmpty("a missing text leaves an empty control without an error");
@@ -172,7 +172,7 @@ public class UiTextGuardTests
     {
         // Act
         var tooLong = Resources.SelectMany(file => UiTextScan.TextsIn(file.Value)
-            .Where(text => ReadyMade.All.SelectMany(item => item.Entries.Append(item.Command)).Any(entry => text.Key == $"ReadyMade{entry.Id}") && MenuText.ToStore(text.Value).Length > MenuText.Longest)
+            .Where(text => ReadyMade.Listed.SelectMany(item => item.Entries.Append(item.Command)).Any(entry => text.Key == $"ReadyMade{entry.Id}") && MenuText.ToStore(text.Value).Length > MenuText.Longest)
             .Select(text => $"{file.Key}: {text.Key} is longer than {MenuText.Longest} characters"));
 
         // Assert

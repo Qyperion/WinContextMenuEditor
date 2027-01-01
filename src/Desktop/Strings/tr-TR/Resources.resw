@@ -554,6 +554,26 @@
     <value>Açık öğeleri de göster: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="OpenHereWithFormat" xml:space="preserve">
+    <value>Burada aç: {0}</value>
+    <comment>The name of a command in the menu. {0} is the name of a profile of the terminal.</comment>
+  </data>
+  <data name="TerminalNeverOpenedFormat" xml:space="preserve">
+    <value>{0} için henüz ayar yok. Bir kez açın; bu bilgisayarın profillerini bulur.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalUnreadableFormat" xml:space="preserve">
+    <value>Ayarlar okunamıyor. {0}: settings.json dosyasında bir hata var.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalProfilesHintFormat" xml:space="preserve">
+    <value>Bir profil komut olur, birkaç profil ise “{0}” alt menüsü olur.</value>
+    <comment>{0} is the name of the submenu: ReadyMadeTerminalProfile.</comment>
+  </data>
+  <data name="TooManyProfilesFormat" xml:space="preserve">
+    <value>Windows’un bir alt menüde gösterdiği en fazla öğe: {0}. Seçilen: {1}</value>
+    <comment>{0} is how many a submenu takes, {1} how many are picked.</comment>
+  </data>
   <data name="UndoForAllUsersFormat" xml:space="preserve">
     <value>Bu bilgisayarın tüm kullanıcıları için yapılanlar da dahil: {0}. Bunun için yönetici hakları gerekir.</value>
     <comment>A box to tick. {0} is a number of changes.</comment>
@@ -1464,6 +1484,31 @@
   <data name="ReadyMadeGroupWindows" xml:space="preserve">
     <value>Windows</value>
   </data>
+  <data name="ChooseProfiles" xml:space="preserve">
+    <value>Seç…</value>
+    <comment>A button that opens a dialog.</comment>
+  </data>
+  <data name="TerminalProfilesTitle" xml:space="preserve">
+    <value>Terminal profillerini seçin</value>
+  </data>
+  <data name="TerminalProfilesList" xml:space="preserve">
+    <value>Profiller</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="TerminalName" xml:space="preserve">
+    <value>Windows Terminal</value>
+  </data>
+  <data name="TerminalPreviewName" xml:space="preserve">
+    <value>Windows Terminal (Preview)</value>
+    <comment>The edition of Windows Terminal with what comes in the next version.</comment>
+  </data>
+  <data name="ProfileIsAdded" xml:space="preserve">
+    <value>Menülerinizde zaten var</value>
+    <comment>Under the name of a profile that a command opens already.</comment>
+  </data>
+  <data name="NoTerminalProfiles" xml:space="preserve">
+    <value>Seçilebilecek bir profil yok.</value>
+  </data>
   <data name="EditTitleFormat" xml:space="preserve">
     <value>“{0}” öğesini düzenle</value>
   </data>
@@ -1874,6 +1919,12 @@
   </data>
   <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
     <value>Windows Terminal’i bu klasörde yönetici haklarıyla açar.</value>
+  </data>
+  <data name="ReadyMadeTerminalProfile" xml:space="preserve">
+    <value>Profille Terminal</value>
+  </data>
+  <data name="ReadyMadeTerminalProfileHint" xml:space="preserve">
+    <value>Windows Terminal’i bu klasörde Git Bash veya Ubuntu gibi bir profilinizle açar. Hangileri olacağını siz seçersiniz.</value>
   </data>
   <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
     <value>Komut İstemi’ni burada aç</value>

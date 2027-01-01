@@ -23,6 +23,11 @@ public interface IFiles
     /// <returns>Null when there is no such file, when it is no small one, or when this user may not read it.</returns>
     byte[]? ReadSmall(string path);
 
+    /// <param name="folder">A full path.</param>
+    /// <param name="extension">With the dot.</param>
+    /// <returns>The full paths of the files in the folder itself; empty when there is no such folder, or this user may not see it.</returns>
+    IReadOnlyList<string> FilesIn(string folder, string extension);
+
     /// <returns>What the file tells of itself; null when it has no version information.</returns>
     FileDetails? Describe(string path);
 

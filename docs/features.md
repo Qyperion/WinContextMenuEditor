@@ -49,7 +49,7 @@
 - **Try it first.** Start the command from the form, with a file made for it or one of yours, before anything is saved.
 - **Decide when it shows:** for which places, which file extensions or names, and for how many selected files.
 - **Submenus** of several levels, with separators, in your order.
-- **Ready-made commands** to add with one press: open a terminal here, copy a path without quotation marks, shrink or convert a picture, move what is
+- **Ready-made commands** to add with one press: open a terminal here, also with a profile of yours, copy a path without quotation marks, shrink or convert a picture, move what is
   selected to a new folder, block a program in the firewall, and more.
 - **From the classic menu.** Copy a command of another app, such as “Open Git Bash here”, into the modern menu.
 - **Duplicate** a command, or save one or several to a file for another computer.
@@ -97,6 +97,8 @@ Where Windows accepts these changes only from its own page, the app shows the sw
 
 - **See it first.** Before a change for all users, the app shows what it writes to the registry.
 - **History.** Every change can be undone, in any order and after a restart. **Put it right** is the one exception.
+- **Several at once.** Open a change in the history to undo it with all newer ones. The app lists them first, leaves what something else has changed since, and
+  can make them all again.
 - **[Copies](copies.md).** Keep all your menus in one file, see what has changed since, and restore what you pick, here or on another computer.
 - **Save list.** Save the page you see, or all menus, as a table for Excel or as a web page. It has paths of your computer in it, so look through it
   before you send it to somebody.

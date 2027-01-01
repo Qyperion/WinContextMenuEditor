@@ -59,7 +59,11 @@ public sealed class UserPackages : IPackages
         if (package.InstallPath is not { } folder)
             return null;
 
+        // The name may come from a file that anybody could have written, and lead elsewhere.
         var picture = Path.GetFullPath(Path.Combine(folder, name));
+        if (!picture.StartsWith(Path.TrimEndingDirectorySeparator(Path.GetFullPath(folder)) + '\\', StringComparison.OrdinalIgnoreCase))
+            return null;
+
         try
         {
             return Directory.EnumerateFiles(Path.GetDirectoryName(picture) ?? folder, $"{Path.GetFileNameWithoutExtension(picture)}*{Path.GetExtension(picture)}")

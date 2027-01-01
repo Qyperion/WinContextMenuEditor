@@ -554,6 +554,26 @@
     <value>Показать и включённые пункты: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="OpenHereWithFormat" xml:space="preserve">
+    <value>Открыть здесь: {0}</value>
+    <comment>The name of a command in the menu. {0} is the name of a profile of the terminal.</comment>
+  </data>
+  <data name="TerminalNeverOpenedFormat" xml:space="preserve">
+    <value>У приложения «{0}» ещё нет параметров. Откройте его один раз, и оно найдёт профили этого компьютера.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalUnreadableFormat" xml:space="preserve">
+    <value>Не удалось прочитать параметры. {0}: в файле settings.json есть ошибка.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalProfilesHintFormat" xml:space="preserve">
+    <value>Один профиль станет командой, несколько — подменю «{0}».</value>
+    <comment>{0} is the name of the submenu: ReadyMadeTerminalProfile.</comment>
+  </data>
+  <data name="TooManyProfilesFormat" xml:space="preserve">
+    <value>Больше всего пунктов, которые Windows показывает в подменю: {0}. Выбрано: {1}</value>
+    <comment>{0} is how many a submenu takes, {1} how many are picked.</comment>
+  </data>
   <data name="UndoForAllUsersFormat" xml:space="preserve">
     <value>Также сделанные для всех пользователей этого компьютера: {0}. Для этого нужны права администратора.</value>
     <comment>A box to tick. {0} is a number of changes.</comment>
@@ -1464,6 +1484,31 @@
   <data name="ReadyMadeGroupWindows" xml:space="preserve">
     <value>Windows</value>
   </data>
+  <data name="ChooseProfiles" xml:space="preserve">
+    <value>Выбрать…</value>
+    <comment>A button that opens a dialog.</comment>
+  </data>
+  <data name="TerminalProfilesTitle" xml:space="preserve">
+    <value>Выберите профили Терминала</value>
+  </data>
+  <data name="TerminalProfilesList" xml:space="preserve">
+    <value>Профили</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="TerminalName" xml:space="preserve">
+    <value>Терминал Windows</value>
+  </data>
+  <data name="TerminalPreviewName" xml:space="preserve">
+    <value>Терминал Windows (Preview)</value>
+    <comment>The edition of Windows Terminal with what comes in the next version.</comment>
+  </data>
+  <data name="ProfileIsAdded" xml:space="preserve">
+    <value>Уже есть в ваших меню</value>
+    <comment>Under the name of a profile that a command opens already.</comment>
+  </data>
+  <data name="NoTerminalProfiles" xml:space="preserve">
+    <value>Выбирать не из чего: профили не найдены.</value>
+  </data>
   <data name="EditTitleFormat" xml:space="preserve">
     <value>Изменить «{0}»</value>
   </data>
@@ -1874,6 +1919,12 @@
   </data>
   <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
     <value>Открывает Терминал Windows в этой папке с правами администратора.</value>
+  </data>
+  <data name="ReadyMadeTerminalProfile" xml:space="preserve">
+    <value>Терминал с профилем</value>
+  </data>
+  <data name="ReadyMadeTerminalProfileHint" xml:space="preserve">
+    <value>Открывает Терминал Windows в этой папке с вашим профилем, например Git Bash или Ubuntu. Вы выбираете, с какими.</value>
   </data>
   <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
     <value>Открыть командную строку здесь</value>

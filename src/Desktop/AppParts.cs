@@ -27,6 +27,7 @@ internal sealed class AppParts
         Reader = NewReader();
         Samples = LookSamples.OfUser(Shortcuts);
         Apps = new StoreApps(new InstalledApps(), Packages, Files);
+        Terminals = new TerminalProfiles(Files, Packages);
         Package = new OwnMenuPackage(RegisteredPackage, Registry, Runner, Privileges.AreRaised);
 
         OwnData = new OwnData(Reader, Registry, MenuFiles, Runner, Log, Seen, Settings, AppIcons, Package, Icon);
@@ -54,6 +55,8 @@ internal sealed class AppParts
     private IWindowsFeatures Features { get; } = new WindowsFeatures();
 
     public IInstalledApps Apps { get; }
+
+    public TerminalProfiles Terminals { get; }
 
     public IAppIcons AppIcons { get; } = Infrastructure.Windows.AppIcons.OfUser;
 

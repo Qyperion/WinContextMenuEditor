@@ -136,6 +136,13 @@ public sealed record ReadyMade(
             Entry("PowerPlanPerformance", System + "powercfg.exe", "/setactive SCHEME_MIN", window: CommandWindow.Hidden)),
     ];
 
+    /// <summary>The one whose command the user has to choose first, since each computer has other profiles; see <see cref="TerminalProfiles"/>. It starts nothing by itself.</summary>
+    public static ReadyMade TerminalProfile { get; } =
+        new(ReadyMadeGroup.OpenHere, InFolders, new ReadyMadeEntry("TerminalProfile", new CommandSettings { Icon = Pictures + "-5323", SelectionLimit = SelectionLimit.Fifteen }), []);
+
+    /// <summary>All of them as they are listed, that one behind the others for the terminal.</summary>
+    public static IReadOnlyList<ReadyMade> Listed { get; } = [All[0], All[1], TerminalProfile, .. All.Skip(2)];
+
     public string Id => Command.Id;
 
     /// <summary>The name of the keys it is added with.</summary>
@@ -200,9 +207,7 @@ public sealed record ReadyMade(
     /// one. Only a script can tell those of the path from others in the line.</remarks>
     private static ReadyMade OfTerminal(string id, string icon, bool asAdministrator = false)
     {
-        var made = Of(
-            ReadyMadeGroup.OpenHere, InFolders, id, PowerShell,
-            Script(Unseen, $@"Start-Process {(asAdministrator ? "-Verb RunAs " : "")}$env:LOCALAPPDATA\{Terminal} ('-d '+[char]34+$p.Replace(';','\;')+'\.'+[char]34)"), icon);
+        var made = Of(ReadyMadeGroup.OpenHere, InFolders, id, PowerShell, ScriptOfTerminal($"{Terminal} ('", asAdministrator), icon);
         return made with
         {
             Command = made.Command with
@@ -212,6 +217,25 @@ public sealed record ReadyMade(
             },
         };
     }
+
+    /// <summary>What opens the terminal with one of its profiles. It is told by its number: the terminal takes its name as well, but anybody may choose that, and a script would have it
+    /// in it.</summary>
+    /// <param name="family">The package of the terminal.</param>
+    internal static CommandSettings OfTerminal(string family, Guid profile, bool asAdministrator) =>
+        TerminalProfile.Command.Settings with { Line = LineOf(PowerShell, ScriptOfTerminal(NameInTerminal(family, profile) + " ", asAdministrator), asAdministrator: false), HasShield = asAdministrator, IsNeverDefault = true };
+
+    /// <summary>What such a command has in its line, and no other.</summary>
+    internal static string NameInTerminal(string family, Guid profile) => $@"{ProgramInTerminal(family)} ('-p {profile:B}";
+
+    /// <summary>The name Windows keeps for the package itself. The usual one is that of whichever terminal was installed last.</summary>
+    internal static string ProgramOfTerminal(string family) => $@"%LOCALAPPDATA%\{ProgramInTerminal(family)}";
+
+    private static string ProgramInTerminal(string family) => $@"Microsoft\WindowsApps\{family}\wt.exe";
+
+    /// <remarks>It waits for a moment at its end: started from a submenu of the classic menu, the terminal was seen not to open about one time in four when the script had ended at once.</remarks>
+    /// <param name="program">Beneath the folder of the user, with the start of its arguments.</param>
+    private static string ScriptOfTerminal(string program, bool asAdministrator) =>
+        Script(Unseen, $@"Start-Process {(asAdministrator ? "-Verb RunAs " : "")}$env:LOCALAPPDATA\{program}-d '+[char]34+$p.Replace(';','\;')+'\.'+[char]34); Start-Sleep -Milliseconds 500");
 
     private static ReadyMade Of(
         ReadyMadeGroup group, IReadOnlyList<MenuPlace> places, string id, string icon, SelectionLimit limit, params IReadOnlyList<ReadyMadeEntry> entries) =>

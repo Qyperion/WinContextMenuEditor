@@ -554,6 +554,26 @@
     <value>同时显示已启用的项目：{0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="OpenHereWithFormat" xml:space="preserve">
+    <value>在此处打开：{0}</value>
+    <comment>The name of a command in the menu. {0} is the name of a profile of the terminal.</comment>
+  </data>
+  <data name="TerminalNeverOpenedFormat" xml:space="preserve">
+    <value>{0} 尚无设置。打开一次后，它就会找到这台电脑上的配置文件。</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalUnreadableFormat" xml:space="preserve">
+    <value>无法读取设置。{0}：settings.json 中存在错误。</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalProfilesHintFormat" xml:space="preserve">
+    <value>选择一个配置文件会生成一条命令，选择多个则生成子菜单“{0}”。</value>
+    <comment>{0} is the name of the submenu: ReadyMadeTerminalProfile.</comment>
+  </data>
+  <data name="TooManyProfilesFormat" xml:space="preserve">
+    <value>Windows 在子菜单中最多显示的项目数：{0}。已选择：{1}</value>
+    <comment>{0} is how many a submenu takes, {1} how many are picked.</comment>
+  </data>
   <data name="UndoForAllUsersFormat" xml:space="preserve">
     <value>包括为这台电脑的所有用户所做的更改：{0}。这需要管理员权限。</value>
     <comment>A box to tick. {0} is a number of changes.</comment>
@@ -1464,6 +1484,31 @@
   <data name="ReadyMadeGroupWindows" xml:space="preserve">
     <value>Windows</value>
   </data>
+  <data name="ChooseProfiles" xml:space="preserve">
+    <value>选择…</value>
+    <comment>A button that opens a dialog.</comment>
+  </data>
+  <data name="TerminalProfilesTitle" xml:space="preserve">
+    <value>选择终端配置文件</value>
+  </data>
+  <data name="TerminalProfilesList" xml:space="preserve">
+    <value>配置文件</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="TerminalName" xml:space="preserve">
+    <value>Windows 终端</value>
+  </data>
+  <data name="TerminalPreviewName" xml:space="preserve">
+    <value>Windows 终端（Preview）</value>
+    <comment>The edition of Windows Terminal with what comes in the next version.</comment>
+  </data>
+  <data name="ProfileIsAdded" xml:space="preserve">
+    <value>已在你的菜单中</value>
+    <comment>Under the name of a profile that a command opens already.</comment>
+  </data>
+  <data name="NoTerminalProfiles" xml:space="preserve">
+    <value>没有可选择的配置文件。</value>
+  </data>
   <data name="EditTitleFormat" xml:space="preserve">
     <value>编辑“{0}”</value>
   </data>
@@ -1874,6 +1919,12 @@
   </data>
   <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
     <value>以管理员权限在此文件夹中打开 Windows 终端。</value>
+  </data>
+  <data name="ReadyMadeTerminalProfile" xml:space="preserve">
+    <value>使用指定配置文件的终端</value>
+  </data>
+  <data name="ReadyMadeTerminalProfileHint" xml:space="preserve">
+    <value>在此文件夹中用你的配置文件（例如 Git Bash 或 Ubuntu）打开 Windows 终端。由你选择使用哪些。</value>
   </data>
   <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
     <value>在此处打开命令提示符</value>

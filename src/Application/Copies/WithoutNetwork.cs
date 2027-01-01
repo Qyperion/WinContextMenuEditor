@@ -44,6 +44,8 @@ internal sealed class WithoutNetwork(IFiles files, ITextResources texts, bool an
 
     public byte[]? ReadSmall(string path) => IsElsewhere(path) ? null : files.ReadSmall(path);
 
+    public IReadOnlyList<string> FilesIn(string folder, string extension) => IsElsewhere(folder) ? [] : files.FilesIn(folder, extension);
+
     public FileDetails? Describe(string path) => IsElsewhere(path) ? null : files.Describe(path);
 
     public LibraryFit FitOf(string path) => IsElsewhere(path) ? LibraryFit.Fits : files.FitOf(path);

@@ -554,6 +554,26 @@
     <value>オンの項目も表示：{0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="OpenHereWithFormat" xml:space="preserve">
+    <value>ここで開く：{0}</value>
+    <comment>The name of a command in the menu. {0} is the name of a profile of the terminal.</comment>
+  </data>
+  <data name="TerminalNeverOpenedFormat" xml:space="preserve">
+    <value>{0} にはまだ設定がありません。一度開くと、このコンピューターのプロファイルが見つかります。</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalUnreadableFormat" xml:space="preserve">
+    <value>設定を読み取れません。{0}：settings.json に問題があります。</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalProfilesHintFormat" xml:space="preserve">
+    <value>1 つ選ぶとコマンドに、複数選ぶとサブメニュー「{0}」になります。</value>
+    <comment>{0} is the name of the submenu: ReadyMadeTerminalProfile.</comment>
+  </data>
+  <data name="TooManyProfilesFormat" xml:space="preserve">
+    <value>Windows がサブメニューに表示する項目の上限：{0}。選択済み：{1}</value>
+    <comment>{0} is how many a submenu takes, {1} how many are picked.</comment>
+  </data>
   <data name="UndoForAllUsersFormat" xml:space="preserve">
     <value>このコンピューターのすべてのユーザー向けの変更も含める：{0}。これには管理者権限が必要です。</value>
     <comment>A box to tick. {0} is a number of changes.</comment>
@@ -1464,6 +1484,31 @@
   <data name="ReadyMadeGroupWindows" xml:space="preserve">
     <value>Windows</value>
   </data>
+  <data name="ChooseProfiles" xml:space="preserve">
+    <value>選択…</value>
+    <comment>A button that opens a dialog.</comment>
+  </data>
+  <data name="TerminalProfilesTitle" xml:space="preserve">
+    <value>ターミナルのプロファイルを選択</value>
+  </data>
+  <data name="TerminalProfilesList" xml:space="preserve">
+    <value>プロファイル</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="TerminalName" xml:space="preserve">
+    <value>Windows ターミナル</value>
+  </data>
+  <data name="TerminalPreviewName" xml:space="preserve">
+    <value>Windows ターミナル (Preview)</value>
+    <comment>The edition of Windows Terminal with what comes in the next version.</comment>
+  </data>
+  <data name="ProfileIsAdded" xml:space="preserve">
+    <value>すでにメニューにあります</value>
+    <comment>Under the name of a profile that a command opens already.</comment>
+  </data>
+  <data name="NoTerminalProfiles" xml:space="preserve">
+    <value>選択できるプロファイルがありません。</value>
+  </data>
   <data name="EditTitleFormat" xml:space="preserve">
     <value>「{0}」を編集</value>
   </data>
@@ -1874,6 +1919,12 @@
   </data>
   <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
     <value>このフォルダーで Windows ターミナルを管理者権限で開きます。</value>
+  </data>
+  <data name="ReadyMadeTerminalProfile" xml:space="preserve">
+    <value>プロファイルを指定してターミナルを開く</value>
+  </data>
+  <data name="ReadyMadeTerminalProfileHint" xml:space="preserve">
+    <value>Git Bash や Ubuntu など、選択したプロファイルで Windows ターミナルをこのフォルダーに開きます。</value>
   </data>
   <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
     <value>ここでコマンド プロンプトを開く</value>

@@ -34,7 +34,7 @@ internal sealed partial class ReadyMadeRow(ReadyMade item, OwnCommand? added, bo
         : item.Command.Settings.Line.AsAdministrator ? UiText.ShownForAsAdministrator(Places)
         : UiText.ShownFor(Places);
 
-    public string Action => added is null ? UiText.Add : UiText.Edit;
+    public string Action => item == ReadyMade.TerminalProfile ? UiText.ChooseProfiles : added is null ? UiText.Add : UiText.Edit;
 
     public string ActionName => added is null ? UiText.AddItem(Name) : UiText.EditTitle(Name);
 
@@ -107,8 +107,8 @@ internal sealed partial class ReadyMadePage
         var (shown, available) = await Task.Run(() =>
         {
             var places = submenu is null ? null : tools.Reader.PlacesOf(submenu.Keys);
-            var fitting = ReadyMade.All.Where(item => submenu is null || (item.Places.Intersect(places!).Any() && (item.FitsModernMenu || submenu.Keys.Any(key => !key.IsModern)) && (item.FitsClassicMenu || submenu.Keys.All(key => key.IsModern)))).ToList();
-            return (fitting, fitting.Where(item => item.IsAvailable(tools.Files, tools.Registry)).ToHashSet());
+            var fitting = ReadyMade.Listed.Where(item => submenu is null || (item.Places.Intersect(places!).Any() && (item.FitsModernMenu || submenu.Keys.Any(key => !key.IsModern)) && (item.FitsClassicMenu || submenu.Keys.All(key => key.IsModern)))).ToList();
+            return (fitting, fitting.Where(item => item == ReadyMade.TerminalProfile ? tools.Terminals.AreThere : item.IsAvailable(tools.Files, tools.Registry)).ToHashSet());
         });
         var own = _submenu is null ? tools.Changes.Catalog?.OwnCommands ?? [] : [];
 
@@ -215,7 +215,10 @@ internal sealed partial class ReadyMadePage
             return;
         }
 
-        var draft = row.Item.ToDraft(UiText.ReadyMade);
+        var isChosen = row.Item == ReadyMade.TerminalProfile;
+        if ((isChosen ? await ChooseProfilesAsync(tools) : row.Item.ToDraft(UiText.ReadyMade)) is not { } draft)
+            return;
+
         if (_submenu is { } submenu)
         {
             if (await tools.Changes.MakeAsync(planner => planner.Commands.AddEntry(submenu.Keys, draft, submenu.Index)))
@@ -223,8 +226,21 @@ internal sealed partial class ReadyMadePage
         }
         else if (!row.Menus.HasFlag(CommandMenus.Modern) || await tools.Package.EnsureAsync())
         {
-            await tools.Changes.MakeAsync(planner => planner.Commands.Add(draft, row.Item.Places, Hive.CurrentUser, row.Item.KeyName, row.Menus));
+            await tools.Changes.MakeAsync(planner => planner.Commands.Add(draft, row.Item.Places, Hive.CurrentUser, isChosen ? CommandPlanner.NewKeyName(draft) : row.Item.KeyName, row.Menus));
         }
+    }
+
+    /// <returns>Null when the user has chosen none.</returns>
+    private static async Task<MenuDraft?> ChooseProfilesAsync(CommandTools tools)
+    {
+        IReadOnlyList<OwnCommand> own = tools.Changes.Catalog?.OwnCommands ?? [];
+        var (editions, isAdded) = await Task.Run(() => (tools.Terminals.Read(), TerminalProfiles.AddedIn(tools.Registry, own)));
+        var dialog = new TerminalProfilesDialog(editions, isAdded, tools.Reader, tools.Icons);
+        if (!await tools.Changes.AskAsync(dialog) || dialog.Chosen is not { Count: > 0 } chosen)
+            return null;
+
+        var (asAdministrator, submenu) = (dialog.AsAdministrator, UiText.ReadyMade(ReadyMade.TerminalProfile.Id));
+        return await Task.Run(() => TerminalProfiles.ToDraft(chosen, asAdministrator, submenu, UiText.OpenHereWith, tools.AppIcons));
     }
 
     private void OnActualThemeChanged(FrameworkElement sender, object args) => LoadIcons();

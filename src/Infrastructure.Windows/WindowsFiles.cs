@@ -92,6 +92,18 @@ public sealed partial class WindowsFiles : IFiles
         }
     }
 
+    public IReadOnlyList<string> FilesIn(string folder, string extension)
+    {
+        try
+        {
+            return Directory.Exists(folder) ? Directory.EnumerateFiles(folder).Where(file => Path.GetExtension(file).Equals(extension, StringComparison.OrdinalIgnoreCase)).Order(StringComparer.OrdinalIgnoreCase).ToList() : [];
+        }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or SecurityException)
+        {
+            return [];
+        }
+    }
+
     public FileDetails? Describe(string path)
     {
         try

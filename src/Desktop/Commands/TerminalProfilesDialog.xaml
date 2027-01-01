@@ -1,0 +1,30 @@
+<ContentDialog
+    x:Class="WinContextMenuEditor.Desktop.Commands.TerminalProfilesDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:commands="using:WinContextMenuEditor.Desktop.Commands"
+    DefaultButton="Primary"
+    IsPrimaryButtonEnabled="False"
+    Style="{StaticResource DefaultContentDialogStyle}">
+
+    <Grid MinWidth="280" RowDefinitions="Auto,Auto,*,Auto,Auto" RowSpacing="8">
+        <TextBlock x:Name="HintText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+        <TextBlock x:Name="StateText" Grid.Row="1" TextWrapping="Wrap" Visibility="Collapsed" />
+        <ListView x:Name="List" Grid.Row="2" MaxHeight="320" Margin="-12,0" ContainerContentChanging="OnContainerContentChanging" SelectionChanged="OnSelectionChanged" SelectionMode="Multiple">
+            <ListView.ItemTemplate>
+                <DataTemplate x:DataType="commands:TerminalProfileRow">
+                    <Grid MinHeight="44" ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                        <Image Width="16" Height="16" Source="{x:Bind Icon, Mode=OneWay}" />
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                            <TextBlock Text="{x:Bind Name}" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Description}" TextWrapping="Wrap" Visibility="{x:Bind HasDescription}" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <TextBlock x:Name="LimitText" Grid.Row="3" AutomationProperties.LiveSetting="Polite" TextWrapping="Wrap" Visibility="Collapsed" />
+        <CheckBox x:Name="AdministratorChoice" x:Uid="AdministratorBox" Grid.Row="4" />
+    </Grid>
+
+</ContentDialog>

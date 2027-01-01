@@ -241,5 +241,30 @@ public sealed class CommandLineTests : IDisposable
         }
     }
 
+    /// <summary>The number of the profile goes before the folder, and what is done to the path of that stays as it is.</summary>
+    [Theory]
+    [InlineData(false, @"C:\a;calc.exe;$(b) 'c'", @"C:\a\;calc.exe\;$(b) 'c'\.")]
+    [InlineData(true, @"C:\a;calc.exe", @"C:\a\;calc.exe\.")]
+    [InlineData(false, @"C:\", @"C:\")]
+    public async Task TerminalWithAProfile_GetsItsNumber_AndTheFolder(bool asAdministrator, string clicked, string expected)
+    {
+        // Arrange
+        const string profile = "{2ece5bfe-50ed-5f3a-ab87-5cd4baafed2b}";
+        const string family = "Microsoft.WindowsTerminal_8wekyb3d8bbwe";
+        using var terminal = new ArgumentsProgram("Terminal");
+        var place = clicked.Length > 3 ? MenuPlace.Directory : MenuPlace.Drive;
+        var chosen = (new TerminalEdition(family, IsPreview: false, TerminalSettingsState.Read, []), new TerminalProfile(new Guid(profile), "Git Bash; calc.exe"));
+        var settings = ((CommandDraft)TerminalProfiles.ToDraft([chosen], asAdministrator, "", name => name, Infrastructure.Windows.AppIcons.OfUser)).Settings;
+        settings = settings with { Line = settings.Line with { Arguments = settings.Line.Arguments.Replace($@"$env:LOCALAPPDATA\Microsoft\WindowsApps\{family}\wt.exe", terminal.ExecutablePath, StringComparison.Ordinal).Replace("-Verb RunAs ", "", StringComparison.Ordinal) } };
+
+        // Act
+        var got = await terminal.RunAsync(settings.Line.For(place), place, clicked, @"C:\");
+
+        // Assert
+        got.Should().HaveCount(4);
+        got[..3].Should().Equal("-p", profile, "-d");
+        Path.GetFullPath(got[3]).Should().Be(Path.GetFullPath(expected));
+    }
+
     private static string OfThisComputer(string argument) => argument is "C:" ? Environment.GetEnvironmentVariable("SystemDrive")! : argument;
 }

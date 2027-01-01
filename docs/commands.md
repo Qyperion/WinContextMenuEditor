@@ -64,7 +64,7 @@ other.
 
 | Group | Commands |
 |---|---|
-| Open here | Terminal, Command Prompt and PowerShell, each also as administrator |
+| Open here | Terminal, Command Prompt and PowerShell, each also as administrator · Terminal with [a profile](#the-terminal-with-a-profile) such as Git Bash or Ubuntu |
 | Files and folders | Copy the path without quotation marks, the name, the text of a file or a list of files · Open in Notepad, also as administrator · Copy to, Move to · Open in a new window · Move to a new folder · Paste as link · Shrink picture · Convert picture · Unblock file · File hash · Attributes |
 | Programs and libraries | Run with arguments · Internet access: block a program in the firewall · Register library |
 | Explorer | Show hidden files · Show file name extensions · Empty the Recycle Bin · Refresh icons · Restart Explorer |
@@ -82,6 +82,18 @@ A few things to know about those that make or change files:
   leaves the other. Across drives Windows allows it only to administrators or in developer mode, and tells you so.
 - **Move to a new folder** takes a few hundred items at a time. More than that end up in several folders.
 - **Unblock file** cannot be undone. It is the same as **Unblock** in the properties of the file.
+
+### The terminal with a profile
+
+**Terminal with a profile › Choose…** lists the profiles of Windows Terminal, and of its Preview if you have that too. Tick one to get a command such as “Open here: Ubuntu”,
+or several to get a submenu. It can also open them as administrator.
+
+- **The list comes from the settings of the terminal.** If it's empty, open the terminal once: it finds WSL, PowerShell 7, Visual Studio and others by itself. What you have
+  hidden there isn't listed here either.
+- **A new window or a new tab?** That's for the terminal to decide, in its own settings.
+- **If you delete a profile,** its command opens the default one, or the plain Command Prompt, and the terminal says nothing.
+- **A profile that goes to a folder of its own,** as those of Cygwin and MSYS2 do, opens there and not where you clicked.
+- **A terminal from Scoop or from an unpacked archive** isn't found. Add a command for its `wt.exe` yourself.
 
 ## What the arguments can hold
 

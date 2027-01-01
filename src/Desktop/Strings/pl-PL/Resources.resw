@@ -554,6 +554,26 @@
     <value>Pokaż także włączone elementy: {0}</value>
     <comment>{0} is a number. Stands under a list that has only turned-off items.</comment>
   </data>
+  <data name="OpenHereWithFormat" xml:space="preserve">
+    <value>Otwórz tutaj: {0}</value>
+    <comment>The name of a command in the menu. {0} is the name of a profile of the terminal.</comment>
+  </data>
+  <data name="TerminalNeverOpenedFormat" xml:space="preserve">
+    <value>{0} nie ma jeszcze ustawień. Otwórz go raz, a znajdzie profile tego komputera.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalUnreadableFormat" xml:space="preserve">
+    <value>Nie można odczytać ustawień. {0}: w pliku settings.json jest błąd.</value>
+    <comment>{0} is TerminalName or TerminalPreviewName.</comment>
+  </data>
+  <data name="TerminalProfilesHintFormat" xml:space="preserve">
+    <value>Jeden profil stanie się poleceniem, kilka — podmenu „{0}”.</value>
+    <comment>{0} is the name of the submenu: ReadyMadeTerminalProfile.</comment>
+  </data>
+  <data name="TooManyProfilesFormat" xml:space="preserve">
+    <value>Najwięcej elementów, które system Windows pokazuje w podmenu: {0}. Wybrano: {1}</value>
+    <comment>{0} is how many a submenu takes, {1} how many are picked.</comment>
+  </data>
   <data name="UndoForAllUsersFormat" xml:space="preserve">
     <value>Także te dla wszystkich użytkowników tego komputera: {0}. To wymaga uprawnień administratora.</value>
     <comment>A box to tick. {0} is a number of changes.</comment>
@@ -1464,6 +1484,31 @@
   <data name="ReadyMadeGroupWindows" xml:space="preserve">
     <value>Windows</value>
   </data>
+  <data name="ChooseProfiles" xml:space="preserve">
+    <value>Wybierz…</value>
+    <comment>A button that opens a dialog.</comment>
+  </data>
+  <data name="TerminalProfilesTitle" xml:space="preserve">
+    <value>Wybierz profile Terminalu</value>
+  </data>
+  <data name="TerminalProfilesList" xml:space="preserve">
+    <value>Profile</value>
+    <comment>What a screen reader calls the list.</comment>
+  </data>
+  <data name="TerminalName" xml:space="preserve">
+    <value>Terminal Windows</value>
+  </data>
+  <data name="TerminalPreviewName" xml:space="preserve">
+    <value>Terminal Windows (Preview)</value>
+    <comment>The edition of Windows Terminal with what comes in the next version.</comment>
+  </data>
+  <data name="ProfileIsAdded" xml:space="preserve">
+    <value>Jest już w Twoich menu</value>
+    <comment>Under the name of a profile that a command opens already.</comment>
+  </data>
+  <data name="NoTerminalProfiles" xml:space="preserve">
+    <value>Nie ma profilu do wyboru.</value>
+  </data>
   <data name="EditTitleFormat" xml:space="preserve">
     <value>Edytuj „{0}”</value>
   </data>
@@ -1874,6 +1919,12 @@
   </data>
   <data name="ReadyMadeTerminalHereAsAdministratorHint" xml:space="preserve">
     <value>Otwiera Terminal Windows w tym folderze z uprawnieniami administratora.</value>
+  </data>
+  <data name="ReadyMadeTerminalProfile" xml:space="preserve">
+    <value>Terminal z wybranym profilem</value>
+  </data>
+  <data name="ReadyMadeTerminalProfileHint" xml:space="preserve">
+    <value>Otwiera Terminal Windows w tym folderze z jednym z Twoich profili, na przykład Git Bash lub Ubuntu. Wybierasz, z którymi.</value>
   </data>
   <data name="ReadyMadeCommandPromptHere" xml:space="preserve">
     <value>Otwórz tutaj Wiersz polecenia</value>

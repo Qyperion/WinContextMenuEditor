@@ -139,7 +139,7 @@ public sealed partial class MainWindow
         _news = new NewsActions(parts.NewNews(), _changes, TimeProvider.System, Show, ShowNewsAsync);
         _news.Changed += OnNewsChanged;
         var copies = new CopyActions(registry, menuFiles, shortcuts, parts.Types, parts.Reader, parts.AppMenus, parts.AppIcons, _changes, _package, shell, AppWindow.Id, Show);
-        var tools = new CommandTools(new CommandReader(registry, parts.Texts, files), new CommandRules(files, shortcuts), registry, files, shell, images, _changes, _package, parts.Apps, parts.AppIcons, copies,
+        var tools = new CommandTools(new CommandReader(registry, parts.Texts, files), new CommandRules(files, shortcuts), registry, files, shell, images, _changes, _package, parts.Apps, parts.AppIcons, parts.Terminals, copies,
             new ClassicCommands(registry, parts.Texts, files, parts.Types), parts.Samples, parts.Starter, AppWindow.Id);
         Commands.Initialize(tools);
         Commands.FileChosen += OnCommandFileChosen;
